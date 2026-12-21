@@ -132,6 +132,15 @@ export default function NEOMPage() {
                 </div>
             </section>
 
+            <section className="py-14 bg-cyan-50 border-t border-cyan-100">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4 text-center">Also Visiting AlUla?</h2>
+                    <p className="text-gray-600 leading-relaxed text-center">
+                        Many visitors pair NEOM&apos;s Vision 2030 coastline with <Link href="/locations/al-ula" className="text-cyan-700 font-semibold hover:underline">AlUla&apos;s</Link> Nabataean heritage sites as a two-stop Saudi itinerary. We run a direct <Link href="/routes/neom-to-alula" className="text-cyan-700 font-semibold hover:underline">NEOM to AlUla transfer</Link> (and the reverse, <Link href="/routes/alula-to-neom" className="text-cyan-700 font-semibold hover:underline">AlUla to NEOM</Link>), so you don&apos;t need to book the journey in separate legs.
+                    </p>
+                </div>
+            </section>
+
             <section className="py-16 bg-white">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">NEOM Transport FAQ</h2>

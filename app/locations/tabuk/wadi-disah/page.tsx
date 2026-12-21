@@ -135,6 +135,15 @@ export default function WadiDisahPage() {
                 </div>
             </section>
 
+            <section className="py-14 bg-green-50 border-t border-green-100">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Continuing Your Trip in the Tabuk Region</h2>
+                    <p className="text-gray-600 leading-relaxed">
+                        Wadi Disah is easy to combine with the rest of the Tabuk region — continue on to <Link href="/locations/tabuk/neom" className="text-green-700 font-semibold hover:underline">NEOM</Link> for Saudi Arabia&apos;s coastal megaproject, or <Link href="/locations/tabuk/haql" className="text-green-700 font-semibold hover:underline">Haql</Link> for the Gulf of Aqaba shipwreck and diving. Let us know your full itinerary when booking and we can plan the route accordingly.
+                    </p>
+                </div>
+            </section>
+
             <section className="py-16 bg-white">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Wadi Disah FAQ</h2>

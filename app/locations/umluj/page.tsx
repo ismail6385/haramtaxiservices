@@ -284,6 +284,16 @@ export default function UmlujLocationPage() {
                 </div>
             </section>
 
+            {/* Continuing to AlUla */}
+            <section className="py-14 bg-cyan-50 border-t border-cyan-100">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Continuing to AlUla?</h2>
+                    <p className="text-gray-600 leading-relaxed">
+                        Umluj&apos;s Red Sea beaches pair naturally with a heritage stop at <Link href="/locations/al-ula" className="text-cyan-700 font-semibold hover:underline">AlUla</Link>, home to the Hegra UNESCO site. We run a direct <Link href="/routes/umluj-to-alula" className="text-cyan-700 font-semibold hover:underline">Umluj to AlUla transfer</Link> (and the reverse, <Link href="/routes/alula-to-umluj" className="text-cyan-700 font-semibold hover:underline">AlUla to Umluj</Link>), so you don&apos;t need to book the journey in separate legs.
+                    </p>
+                </div>
+            </section>
+
             {/* Nearby Cities Component */}
             <div className="container mx-auto px-4 pb-20">
                 <NearbyCities currentCity="Umluj" />

@@ -68,16 +68,16 @@ const districts = [
 ];
 
 const travelTimes = [
-    { destination: 'Madinah', distance: '340 km', time: '3.5 hrs' },
-    { destination: 'Tabuk', distance: '280 km', time: '3 hrs' },
-    { destination: 'Jeddah', distance: '680 km', time: '7 hrs' },
-    { destination: 'Riyadh', distance: '1,100 km', time: '11 hrs' },
+    { destination: 'Madinah', distance: '340 km', time: '3.5 hrs', href: '/routes/alula-to-madinah' },
+    { destination: 'Tabuk', distance: '280 km', time: '3 hrs', href: '/routes/alula-to-tabuk' },
+    { destination: 'Jeddah', distance: '680 km', time: '7 hrs', href: '/routes/alula-to-jeddah' },
+    { destination: 'Riyadh', distance: '1,100 km', time: '11 hrs', href: '/routes/alula-to-riyadh' },
     { destination: 'Hail', distance: '720 km', time: '7 hrs' },
     { destination: 'Yanbu', distance: '520 km', time: '5 hrs' },
-    { destination: 'NEOM', distance: '450 km', time: '4.5 hrs' },
-    { destination: 'Hegra (Madain Saleh)', distance: '20 km', time: '20 min' },
-    { destination: 'Elephant Rock', distance: '15 km', time: '15 min' },
-    { destination: 'AlUla Old Town', distance: '5 km', time: '5 min' },
+    { destination: 'NEOM', distance: '450 km', time: '4.5 hrs', href: '/routes/alula-to-neom' },
+    { destination: 'Hegra (Madain Saleh)', distance: '20 km', time: '20 min', href: '/locations/al-ula/hegra' },
+    { destination: 'Elephant Rock', distance: '15 km', time: '15 min', href: '/locations/al-ula/elephant-rock' },
+    { destination: 'AlUla Old Town', distance: '5 km', time: '5 min', href: '/locations/al-ula/old-town' },
 ];
 
 export default function AlUlaPage() {
@@ -162,13 +162,22 @@ export default function AlUlaPage() {
                                         <td className="px-6 py-4 text-center text-gray-600">{r.distance}</td>
                                         <td className="px-6 py-4 text-center text-gray-600">{r.time}</td>
                                         <td className="px-6 py-4 text-center">
-                                            <Link href="/booking" className="text-amber-700 hover:text-amber-900 font-medium text-xs">Book →</Link>
+                                            <Link href={r.href || '/booking'} className="text-amber-700 hover:text-amber-900 font-medium text-xs">Book →</Link>
                                         </td>
                                     </tr>
                                 ))}
                             </tbody>
                         </table>
                     </div>
+                </div>
+            </section>
+
+            <section className="py-14 bg-white border-t border-amber-100">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4 text-center">Continuing to the Red Sea Coast?</h2>
+                    <p className="text-gray-600 leading-relaxed text-center">
+                        AlUla&apos;s desert heritage pairs naturally with a Red Sea beach stop — <Link href="/routes/alula-to-umluj" className="text-amber-700 font-semibold hover:underline">AlUla to Umluj</Link> connects you directly to <Link href="/locations/umluj" className="text-amber-700 font-semibold hover:underline">Umluj</Link>, the coastal town often compared to the Maldives, with its own Red Sea International Airport. The route also runs in reverse as <Link href="/routes/umluj-to-alula" className="text-amber-700 font-semibold hover:underline">Umluj to AlUla</Link> for travelers doing the trip the other way.
+                    </p>
                 </div>
             </section>
 
