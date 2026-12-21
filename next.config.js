@@ -1,3 +1,18 @@
+// NEXT_PUBLIC_* values are inlined into the browser bundle at BUILD time.
+// If they are missing during a production build, the booking form and admin
+// panel ship broken ("URL and API key are required"). Fail the build instead,
+// so a broken bundle can never be deployed over a working one.
+if (process.env.NODE_ENV === 'production') {
+  const missing = ['NEXT_PUBLIC_SUPABASE_URL', 'NEXT_PUBLIC_SUPABASE_ANON_KEY']
+    .filter((name) => !process.env[name]);
+  if (missing.length > 0) {
+    throw new Error(
+      `Missing build-time env vars: ${missing.join(', ')}. ` +
+      'Add them as BUILD variables in your hosting provider (Cloudflare: Workers & Pages → Settings → Build → Variables and secrets), then rebuild.'
+    );
+  }
+}
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // Enable compression
@@ -90,7 +105,7 @@ const nextConfig = {
           },
           {
             key: 'Content-Security-Policy',
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://vercel.live https://analytics.ahrefs.com https://www.clarity.ms https://c.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://images.unsplash.com https://www.google-analytics.com https://www.googletagmanager.com https://www.clarity.ms; connect-src 'self' https://www.google-analytics.com https://vitals.vercel-insights.com https://vercel.live https://*.supabase.co wss://*.supabase.co https://analytics.ahrefs.com https://www.clarity.ms https://c.clarity.ms; frame-src 'self' https://vercel.live; object-src 'none'; base-uri 'self'; form-action 'self';"
+            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://vercel.live https://analytics.ahrefs.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://images.unsplash.com https://www.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com; connect-src 'self' https://www.google-analytics.com https://vitals.vercel-insights.com https://vercel.live https://*.supabase.co wss://*.supabase.co https://analytics.ahrefs.com https://*.clarity.ms https://c.bing.com; frame-src 'self' https://vercel.live; object-src 'none'; base-uri 'self'; form-action 'self';"
           }
         ],
       },
