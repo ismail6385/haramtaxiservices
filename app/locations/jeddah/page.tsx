@@ -14,6 +14,7 @@ import PopularServicesForCity from '@/components/PopularServicesForCity';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import LocationNAP from '@/components/LocationNAP';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
     description: 'Trusted Jeddah taxi 24/7. KAIA airport to Makkah (75 min), Al Balad city tours, Corniche transfers, Hajj 2026 permits — fixed fares, no surge. Book via WhatsApp.',
     keywords: ['Jeddah taxi', 'Jeddah airport taxi', 'KAIA taxi to Makkah', 'Jeddah to Makkah taxi', 'Hajj 2026 Jeddah transfer', 'Al Balad taxi Jeddah', 'Jeddah city tour taxi', 'Jeddah Corniche taxi', 'Jeddah intercity taxi', 'KAIA transfer Makkah Madinah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Jeddah Taxi Service | KAIA Airport, Al Balad & Hajj 2026',
         description: 'Professional taxi in Jeddah. KAIA airport transfers, Al Balad city tours, Corniche transfers, Makkah & Madinah routes. Book 24/7 via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/jeddah',

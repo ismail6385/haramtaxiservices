@@ -13,6 +13,7 @@ import NearbyCities from '@/components/NearbyCities';
 import PopularServicesForCity from '@/components/PopularServicesForCity';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
     description: 'Trusted Taif taxi 24/7. Miqat transfers to Makkah (90 min), Al Hada & Shafa mountain tours, rose farm visits, airport transfers — fixed fares, no surge pricing.',
     keywords: ['Taif taxi', 'Taif to Makkah taxi', 'Taif Miqat taxi Hajj 2026', 'Hajj 2026 Taif transport', 'Taif taxi service', 'Taif mountain tour taxi', 'Taif Al Hada Shafa tour', 'Al Hada taxi', 'Shafa taxi', 'Taif rose farm tour', 'Taif airport taxi', 'Taif chauffeur service'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taif Taxi Service | Miqat, Mountain Tours & Hajj 2026',
         description: 'Professional taxi in Taif. Miqat transfers for Hajj/Umrah, Al Hada mountain tours, rose farm visits. Book 24/7 via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/taif',

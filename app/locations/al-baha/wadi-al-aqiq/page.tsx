@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-baha/wadi-al-aqiq' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Wadi Al-Aqiq from Al-Baha — scenic highland valley, dam reservoir, terraced pomegranate farms, mountain views. Most scenic wadi drive in Al-Baha Province. Fixed rate.',
     keywords: ['Wadi Al-Aqiq taxi', 'Al-Aqiq Al-Baha taxi', 'Al-Baha wadi taxi', 'Al-Baha valley taxi', 'Al-Aqiq valley transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Wadi Al-Aqiq Taxi — Al-Baha Scenic Valley & Dam Transfer",
         description: 'Taxi to Wadi Al-Aqiq, Al-Baha. Scenic highland valley, dam, terraced farms. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-baha/wadi-al-aqiq',

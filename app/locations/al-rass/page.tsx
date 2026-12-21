@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Star, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Al Rass. Transfers to Buraidah, Qassim Airport, and Medina. Reliable local and intercity rides.',
     keywords: ['taxi Al Rass', 'Al Rass taxi', 'Qassim airport taxi', 'Al Rass to Medina taxi', 'Al Rass to Buraidah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Rass | Qassim Gateway',
         description: 'Professional transport in Al Rass. Connecting you to Qassim Airport and the Holy Cities.',
         url: 'https://haramtaxiservice.com/locations/al-rass',

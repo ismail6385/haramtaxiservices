@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Grape, Waves, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Bisha. Transfers to Bisha Airport (BHH), King Fahd Dam, and agricultural tours. Connecting Asir with Central Saudi.',
     keywords: ['taxi Bisha', 'Bisha airport taxi', 'King Fahd Dam taxi', 'Bisha date farm tour', 'taxi to Abha from Bisha'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Bisha | Airport & Farm Tours',
         description: 'Reliable rides in Bisha. Airport transfers (BHH) and visits to the famous date palms and King Fahd Dam.',
         url: 'https://haramtaxiservice.com/locations/bisha',

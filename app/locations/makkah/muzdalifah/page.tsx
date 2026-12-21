@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah/muzdalifah' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Transport guide for Muzdalifah — the open-air Hajj overnight site between Arafat and Mina. Arafat to Muzdalifah transfer on 9 Dhul Hijjah, pebble collection, and Muzdalifah to Mina transport.',
     keywords: ['Muzdalifah taxi Hajj', 'Arafat to Muzdalifah transport', 'Muzdalifah Mina transfer', 'Hajj overnight Muzdalifah', 'pebble collection Muzdalifah', 'Hajj 2026 transport Muzdalifah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Muzdalifah Transport — Hajj Overnight Site Between Arafat and Mina',
         description: 'Private taxi for the Arafat → Muzdalifah → Mina Hajj journey. Hajj-permitted vehicles, fixed rate.',
         url: 'https://haramtaxiservice.com/locations/makkah/muzdalifah',

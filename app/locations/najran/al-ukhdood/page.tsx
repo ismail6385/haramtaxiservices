@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/najran/al-ukhdood' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Al-Ukhdood from Najran — 5km, 5 minutes. Pre-Islamic Sabaean city, referenced in Surah Al-Burooj (Quran). Iron Age ruins, archaeological park. Fixed rate.",
     keywords: ["Al-Ukhdood taxi", "Ukhdood Najran taxi", "Najran archaeological site taxi", "Sabaean ruins Najran taxi", "People of the Trench Najran"],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Al-Ukhdood Taxi — Najran Quranic Archaeological Site Transfer",
         description: "Taxi to Al-Ukhdood, Najran. Quranic pre-Islamic ruins. 5km. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/najran/al-ukhdood',

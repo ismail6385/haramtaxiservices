@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ahsa/qasr-ibrahim' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Qasr Ibrahim (Ibrahim Palace) in Al-Ahsa — 5km from Hofuf city centre. 16th-century Ottoman fortress, Al-Khamis Mosque inside walls. Most accessible heritage site in Al-Ahsa. Fixed rate.',
     keywords: ['Qasr Ibrahim taxi', 'Ibrahim Palace Al-Ahsa taxi', 'Hofuf palace taxi', 'Al-Ahsa Ottoman fortress taxi', 'Qasr Ibrahim Hofuf taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Qasr Ibrahim Taxi — Al-Ahsa Ottoman Fortress Transfer',
         description: 'Taxi to Qasr Ibrahim, Al-Ahsa. 16th-century Ottoman fortress. 5km from Hofuf. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ahsa/qasr-ibrahim',

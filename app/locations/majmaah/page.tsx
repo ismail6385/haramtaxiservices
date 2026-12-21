@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Train, School, ArrowRight } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Al Majma\'ah. Transfers to Majmaah SAR Train Station, Sudair Industrial City, and Majmaah University. Riyadh airport rides.',
     keywords: ['taxi Majmaah', 'Majmaah train station taxi', 'Sudair Industrial City taxi', 'Majmaah University taxi', 'taxi to Riyadh from Majmaah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Majmaah | Train & Industrial',
         description: 'Reliable rides in Al Majma\'ah. Connecting SAR Railway Station, Sudair Industrial City, and University.',
         url: 'https://haramtaxiservice.com/locations/majmaah',

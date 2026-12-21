@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Anchor, Castle, ArrowRight, Sunset, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Al Wajh. Airport transfers (EJH), Old Town tours, and rides to Red Sea project sites.',
     keywords: ['taxi Al Wajh', 'Al Wajh airport taxi', 'Red Sea Project taxi', 'Al Wajh old town tour', 'Al Wajh to Umluj taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Wajh | Historic Coast',
         description: 'Reliable transport in Al Wajh. Connecting the airport to the historic Balad and Red Sea resorts.',
         url: 'https://haramtaxiservice.com/locations/al-wajh',

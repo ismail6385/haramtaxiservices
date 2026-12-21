@@ -12,9 +12,10 @@ import {
 import RelatedVehicles from '@/components/RelatedVehicles';
 import PopularRoutesForVehicle from '@/components/PopularRoutesForVehicle';
 import RelatedLinks from '@/components/RelatedLinks';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'GMC Yukon Taxi in Saudi Arabia | Luxury SUV Rental - Haram Taxi',
+    title: 'GMC Yukon Taxi in Saudi Arabia | Luxury SUV Rental',
     description: 'Book GMC Yukon luxury SUV taxi in Saudi Arabia. Premium 7-seater for VIP transport in Makkah, Madinah, Jeddah. Professional drivers, competitive quotes.',
     keywords: ['GMC Yukon taxi', 'luxury SUV rental Saudi Arabia', 'VIP taxi Makkah', 'GMC Yukon Madinah', '7 seater taxi'],
     alternates: {
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
         },
     },
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'GMC Yukon Luxury Taxi | Premium SUV Rental',
         description: 'Book GMC Yukon luxury SUV for VIP transport in Saudi Arabia.',
         url: 'https://haramtaxiservice.com/fleet/gmc-yukon',

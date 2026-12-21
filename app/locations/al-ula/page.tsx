@@ -7,6 +7,7 @@ import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import NearbyCities from '@/components/NearbyCities';
 import PopularServicesForCity from '@/components/PopularServicesForCity';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ula' },
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     description: 'Private taxi in AlUla — ULH Airport pickups, Hegra (Madain Saleh) UNESCO transfers, Elephant Rock, Dadan, Old Town. No Uber in AlUla — pre-book essential. Fixed rate 24/7.',
     keywords: ['AlUla taxi', 'Al Ula taxi', 'Hegra taxi transfer', 'Madain Saleh taxi', 'ULH airport transfer', 'Elephant Rock taxi', 'AlUla private car', 'AlUla transport'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'AlUla Taxi — Private Transfers, Hegra Tours & Heritage Valley Transport',
         description: 'No Uber in AlUla — pre-book a private taxi. ULH Airport, Hegra UNESCO, Elephant Rock, Dadan, Old Town. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ula',

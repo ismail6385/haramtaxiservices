@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Car, CheckCircle2, Navigation, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi in Arar. Transfers to Arar Airport (RAE) and Jadeed Arar Border (Iraq). 24/7 Service for business and pilgrims.',
     keywords: ['taxi Arar', 'Arar airport taxi', 'Iraq border taxi', 'Jadeed Arar border transport', 'taxi to Iraq border'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Arar | Iraq Border Crossing',
         description: 'Professional transport in Arar. Airport pickups and direct transfers to the Iraqi border.',
         url: 'https://haramtaxiservice.com/locations/arar',

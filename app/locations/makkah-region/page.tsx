@@ -4,13 +4,15 @@ import { MapPin, ArrowRight, Car, Clock, Shield, Users, Star, CheckCircle2 } fro
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { Button } from '@/components/ui/button';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah-region' },
-    title: 'Makkah Region Taxi Service | Jeddah, Taif, Rabigh, KAEC — Haram Taxi',
+    title: 'Makkah Region Taxi Service | Jeddah, Taif, Rabigh, KAEC',
     description: 'Professional taxi service across the entire Makkah Region (Mecca Province) — Makkah, Jeddah, Taif, Rabigh, KAEC, and Al Qunfudhah. Fixed rates, 24/7 WhatsApp booking, Hajj-permitted vehicles.',
     keywords: ['Makkah region taxi', 'Mecca Province taxi', 'Hejaz taxi service', 'Jeddah Makkah Taif taxi', 'Western Saudi Arabia taxi', 'Makkah province transport', 'Jeddah KAIA airport taxi', 'Taif mountain taxi', 'KAEC taxi service', 'Rabigh taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Makkah Region Taxi Service | Hejaz Transport — Haram Taxi',
         description: 'Covering Makkah, Jeddah, Taif, Rabigh, KAEC & Al Qunfudhah. Fixed rates, Hajj-permitted vehicles, 24/7 service.',
         url: 'https://haramtaxiservice.com/locations/makkah-region',

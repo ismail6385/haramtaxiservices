@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Plane } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah/buraidah-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Meet & greet taxi at Prince Naif Airport (ELQ), Buraidah. Flight tracked, name board. Buraidah city, Unaizah, Riyadh transfers. Fixed rate, 24/7.',
     keywords: ['Buraidah airport taxi', 'ELQ airport taxi', 'Prince Naif Airport taxi', 'Qassim airport taxi', 'Buraidah arrivals transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Buraidah Airport (ELQ) Taxi — Meet & Greet Arrivals Transfer',
         description: 'Pre-booked taxi at Prince Naif Airport (ELQ). Flight tracked, name board. Buraidah, Unaizah, Riyadh.',
         url: 'https://haramtaxiservice.com/locations/buraidah/buraidah-airport',

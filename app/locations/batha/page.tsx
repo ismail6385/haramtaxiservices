@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Car, ArrowRight, CheckCircle2, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Batha. Long-distance transfers to UAE border, visa run trips, and rides from Riyadh & Al Ahsa.',
     keywords: ['taxi Batha', 'Batha border taxi', 'taxi to UAE border', 'Riyadh to Batha taxi', 'Saudi UAE border taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Batha | Saudi-UAE Border',
         description: 'Reliable border transport. Connecting Riyadh and the Kingdom to the Batha Land Port.',
         url: 'https://haramtaxiservice.com/locations/batha',

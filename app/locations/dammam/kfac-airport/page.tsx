@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, Plane } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/dammam/kfac-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Meet & greet taxi at King Fahd International Airport (KFAC/DMM). Flight tracked, name board at arrivals. Dammam, Khobar, Dhahran, Jubail, Bahrain Causeway. Fixed rates, 24/7.',
     keywords: ['KFAC airport taxi', 'DMM airport transfer', 'King Fahd International Airport taxi', 'Dammam airport pickup', 'Khobar airport taxi', 'Dhahran airport transfer', 'DMM arrivals taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'KFAC Airport (DMM) Taxi — Meet & Greet Arrivals Transfer Dammam',
         description: 'Pre-booked taxi at King Fahd International Airport. Flight tracked, name board. Dammam, Khobar, Aramco, Jubail. Fixed rates.',
         url: 'https://haramtaxiservice.com/locations/dammam/kfac-airport',

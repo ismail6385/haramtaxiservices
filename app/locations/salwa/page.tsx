@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Car, ArrowRight, CheckCircle2, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Salwa. Direct transfers to Qatar border, visa run trips, and rides from Al Ahsa & Dammam. 24/7 Service.',
     keywords: ['taxi Salwa', 'Salwa border taxi', 'taxi to Qatar border', 'Al Ahsa to Salwa taxi', 'taxi for visa run Saudi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Salwa | Saudi-Qatar Border',
         description: 'Reliable border transport. Connecting Dammam and Al Ahsa to the Salwa Land Port.',
         url: 'https://haramtaxiservice.com/locations/salwa',

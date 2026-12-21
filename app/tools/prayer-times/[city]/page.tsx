@@ -18,7 +18,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const { city: citySlug } = await params;
     const city = capitalize(citySlug);
     return {
-        title: `Prayer Times ${city} | Today's Salah Time - Haram Taxi`,
+        alternates: { canonical: `/tools/prayer-times/${citySlug}` },
+        title: `Prayer Times ${city} | Today's Salah Time`,
         description: `Get accurate prayer times (Salah time) for ${city} today. Fajr, Dhuhr, Asr, Maghrib, and Isha timings provided by Haram Taxi Service.`,
     };
 }

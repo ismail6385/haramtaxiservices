@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Star, Shield, Car, CheckCircle2, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi in Hafr Al Batin. Direct transfers to Al Raqi (Kuwait Border) and Qaisumah Airport (AQI). 24/7 Service.',
     keywords: ['taxi Hafr Al Batin', 'Kuwait border taxi', 'Al Raqi border taxi', 'Hafr Al Batin airport taxi', 'taxi to Kuwait'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Hafr Al Batin | Kuwait Border',
         description: 'Professional transfers to the Kuwait border and Qaisumah Airport. Safe and affordable.',
         url: 'https://haramtaxiservice.com/locations/hafr-al-batin',

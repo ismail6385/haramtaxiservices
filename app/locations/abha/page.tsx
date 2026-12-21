@@ -6,6 +6,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/abha' },
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     description: 'Private taxi in Abha — Al-Soudah 2,910m, Habala cliffside village (cable car), Rijal Almaa UNESCO village, Asir National Park, AHB Airport. Khareef season specialists. Fixed rate 24/7.',
     keywords: ['Abha taxi', 'Al-Soudah taxi', 'Habala Village taxi', 'Rijal Almaa taxi', 'Abha airport taxi', 'AHB airport transfer', 'Asir National Park taxi', 'khareef season Abha taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Abha Taxi — Al-Soudah, Habala Village, Rijal Almaa & AHB Airport",
         description: "Private taxi in Abha. Al-Soudah (2,910m), Habala village, Rijal Almaa UNESCO, Asir National Park. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/abha',

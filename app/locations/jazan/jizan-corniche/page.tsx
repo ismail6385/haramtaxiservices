@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jazan/jizan-corniche' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Jizan Corniche — 9km Red Sea promenade, beachfront hotels, Jazan fish market, seafood restaurants. Jazan city centre hotel transfers. Fixed rate.',
     keywords: ['Jizan Corniche taxi', 'Jazan corniche hotel taxi', 'Jizan beach hotel taxi', 'Jazan seafood taxi', 'Jizan city centre taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Jizan Corniche Taxi — Red Sea Promenade & Hotel Transfers',
         description: 'Taxi to Jizan Corniche, beachfront hotels, fish market and seafood restaurants. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/jazan/jizan-corniche',

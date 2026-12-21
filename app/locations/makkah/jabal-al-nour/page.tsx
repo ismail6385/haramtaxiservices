@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2, Clock } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah/jabal-al-nour' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Private taxi to Jabal Al-Nour (Mountain of Light) and Cave of Hira (Ghar Hira) in Makkah — where the first Quranic revelation was revealed to Prophet Muhammad ﷺ. 5km from Haram. Fixed rate.',
     keywords: ['Jabal Al-Nour taxi', 'Cave of Hira taxi Makkah', 'Ghar Hira transport', 'Mountain of Light Makkah taxi', 'Makkah Ziyarat taxi', 'first revelation site Makkah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Jabal Al-Nour Taxi — Cave of Hira Transport from Makkah',
         description: 'Private taxi to Jabal Al-Nour and Ghar Hira — site of the first Quranic revelation. 5km north of Masjid Al-Haram. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/makkah/jabal-al-nour',

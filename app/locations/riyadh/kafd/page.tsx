@@ -9,6 +9,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi and corporate chauffeur in KAFD Riyadh. KKIA airport to KAFD transfers, Diplomatic Quarter, Olaya runs. Named driver, fixed rate, 24/7 booking via WhatsApp.',
     keywords: ['KAFD taxi', 'King Abdullah Financial District taxi', 'KAFD to KKIA airport', 'corporate chauffeur KAFD Riyadh', 'taxi KAFD Riyadh', 'KAFD transfer service', 'chauffeur service King Abdullah Financial District'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'KAFD Taxi Riyadh | Corporate Chauffeur — King Abdullah Financial District',
         description: 'Named driver, fixed rate corporate taxi in KAFD. Airport transfers, intercity, and Riyadh business circuits. Book via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/riyadh/kafd',

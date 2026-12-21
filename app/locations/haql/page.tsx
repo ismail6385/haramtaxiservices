@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Anchor, Sunset, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Haql. Transfers to the Georgios G. shipwreck, Jordanian border, and Neom. Enjoy views of 3 countries.',
     keywords: ['taxi Haql', 'Haql shipwreck taxi', 'Jordan border taxi', 'Haql to Neom taxi', 'Tabuk to Haql ride'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Haql | Northern Gem',
         description: 'Reliable transport in Haql. Visit the famous shipwreck and the northern borders ease.',
         url: 'https://haramtaxiservice.com/locations/haql',

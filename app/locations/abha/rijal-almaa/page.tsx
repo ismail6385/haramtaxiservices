@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/abha/rijal-almaa' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Abha to Rijal Almaa (Rijal Alma) — 70km, 1.5 hours. UNESCO tentative list decorated stone tower houses, colourful gypsum facades, heritage museum. Driver waits. Fixed rate.',
     keywords: ['Rijal Almaa taxi', 'Rijal Alma taxi Abha', 'Rijal Almaa Abha day trip taxi', 'Asir heritage village taxi', 'Rijal Almaa heritage village taxi', 'Abha UNESCO village taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Rijal Almaa Taxi — Abha UNESCO Heritage Village Transfer',
         description: 'Taxi from Abha to Rijal Almaa. UNESCO tentative list. Coloured tower houses. 70km. Driver waits.',
         url: 'https://haramtaxiservice.com/locations/abha/rijal-almaa',

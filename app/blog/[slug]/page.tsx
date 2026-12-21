@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (!post) return { title: 'Blog Post Not Found' };
 
     return {
-        title: `${post.title} | Haram Taxi Service`,
+        title: post.title,
         description: post.excerpt,
         alternates: { canonical: `https://haramtaxiservice.com/blog/${slug}` },
         openGraph: {

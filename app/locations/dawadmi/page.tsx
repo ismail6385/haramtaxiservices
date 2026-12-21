@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Plane, Users, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Dawadmi. Airport transfers (DWD), intercity rides to Riyadh and Taif, and local transport.',
     keywords: ['taxi Dawadmi', 'Dawadmi airport taxi', 'taxi to Riyadh from Dawadmi', 'taxi to Taif from Dawadmi', 'Dawadmi intercity ride'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Dawadmi | Heart of Najd',
         description: 'Reliable taxis in Dawadmi. Connecting King Salman Domestic Airport to the city and region.',
         url: 'https://haramtaxiservice.com/locations/dawadmi',

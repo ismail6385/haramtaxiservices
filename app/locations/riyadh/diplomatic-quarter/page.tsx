@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi in Riyadh Diplomatic Quarter (DQ). Embassy transfers, KKIA airport runs, expat family transfers, and corporate chauffeur. Fixed rate, named driver, 24/7.',
     keywords: ['Diplomatic Quarter taxi Riyadh', 'DQ taxi Riyadh', 'taxi Diplomatic Quarter', 'embassy transfer Riyadh', 'expat taxi Riyadh DQ', 'Riyadh diplomatic area taxi', 'chauffeur Diplomatic Quarter Riyadh'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Diplomatic Quarter Taxi Riyadh | Embassy & Expat Transfers',
         description: 'Named driver, fixed rate taxi in Riyadh DQ. KKIA airport, KAFD, and intercity transfers. Book via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/riyadh/diplomatic-quarter',

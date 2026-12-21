@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: 'Haram Taxi Service | Trusted Saudi Arabia Transportation',
     description: 'Book your private taxi for Umrah or intercity travel. Professional, reliable, and luxury transport.',
     url: 'https://haramtaxiservice.com',
@@ -45,6 +46,7 @@ import PilgrimTips from '@/components/PilgrimTips';
 import HomeFAQ from '@/components/HomeFAQ';
 import WhatsAppFloating from '@/components/WhatsAppFloating';
 import StickyCallButton from '@/components/StickyCallButton';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 
 

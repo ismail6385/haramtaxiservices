@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Plane, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/hail/hail-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Meet & greet taxi at Ha'il Regional Airport (HAS). Flight tracked, name board at arrivals. Hail city, Jubbah, Qasr Barzan. Fixed rate, 24/7.",
     keywords: ['Hail airport taxi', 'HAS airport transfer', "Ha'il airport taxi", 'Hail arrivals pickup', 'Hail city airport taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Hail Airport (HAS) Taxi — Meet & Greet Arrivals Transfer",
         description: "Pre-booked taxi at Ha'il Airport. Flight tracked, name board. Hail city, Jubbah. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/hail/hail-airport',

@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Train, Ship, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in King Abdullah Economic City (KAEC) and Rabigh. Transfers to Haramain Train Station, KAEC Port, and resorts. JED airport rides.',
     keywords: ['taxi KAEC', 'King Abdullah Economic City taxi', 'Haramain Train taxi', 'Rabigh taxi service', 'KAEC to Jeddah airport'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in KAEC (Rabigh)',
         description: 'Reliable transport for KAEC, Rabigh, and the Industrial Valley. Connect to Haramain Station and Jeddah Airport.',
         url: 'https://haramtaxiservice.com/locations/kaec',

@@ -12,9 +12,10 @@ import {
 import RelatedVehicles from '@/components/RelatedVehicles';
 import PopularRoutesForVehicle from '@/components/PopularRoutesForVehicle';
 import RelatedLinks from '@/components/RelatedLinks';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Toyota Hiace Taxi in Saudi Arabia | 11-Seater Van Rental - Haram Taxi',
+    title: 'Toyota Hiace Taxi in Saudi Arabia | 11-Seater Van Rental',
     description: 'Book Toyota Hiace 11-seater van taxi in Saudi Arabia. Perfect for group travel in Makkah, Madinah, Jeddah. Spacious and reliable.',
     keywords: ['Toyota Hiace taxi', 'group van Saudi Arabia', '11 seater taxi', 'group travel Makkah', 'tour van'],
     alternates: {
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
         },
     },
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Toyota Hiace Group Van Taxi | 11-Seater',
         description: 'Book Toyota Hiace for group travel and tours in Saudi Arabia.',
         url: 'https://haramtaxiservice.com/fleet/toyota-hiace',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-baha/dhee-ain' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Dhee Ain (Thee Ain) from Al-Baha — 25km, 25 minutes. Pre-Islamic white quartz village on a rocky cliff. Most photographed heritage site in Al-Baha. Driver waits. Fixed rate.',
     keywords: ['Dhee Ain taxi', 'Thee Ain taxi', 'Dhee Ain Al-Baha taxi', 'marble village Al-Baha taxi', 'white village Al-Baha taxi', 'Al-Baha heritage village taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Dhee Ain Taxi — Al-Baha White Marble Village Transfer',
         description: 'Taxi to Dhee Ain, Al-Baha. Pre-Islamic white stone village. 25km. Driver waits. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-baha/dhee-ain',

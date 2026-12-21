@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ula/elephant-rock' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Elephant Rock (Jabal AlFil) from AlUla — 15km, 15 minutes. AlUla's most iconic natural sandstone formation. Sunset market, evening food stalls. Fixed rate.",
     keywords: ['Elephant Rock AlUla taxi', 'Jabal AlFil taxi', 'Elephant Rock transfer AlUla', 'AlUla natural rock taxi', 'Elephant Rock sunset taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Elephant Rock Taxi — Jabal AlFil AlUla Sunset Transfer",
         description: "Taxi to Elephant Rock (Jabal AlFil) AlUla. 15km, sunset market, iconic formation. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/al-ula/elephant-rock',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-baha/zahran-heritage-village' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Zahran Heritage Village from Al-Baha — traditional Hejazi stone tower-house architecture, heritage museum, multi-story decorated facades. Driver waits. Fixed rate.',
     keywords: ['Zahran Heritage Village taxi', 'Al-Baha heritage village taxi', 'Zahran village taxi', 'Al-Baha stone village taxi', 'Hejazi tower houses Al-Baha taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Zahran Heritage Village Taxi — Al-Baha Stone Tower Houses Transfer',
         description: 'Taxi to Zahran Heritage Village, Al-Baha. Traditional stone tower houses, heritage museum. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-baha/zahran-heritage-village',

@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Boulevard City Riyadh Season venue. Pre-booked fixed rate, no post-event surge, return pickups confirmed. From KKIA, KAFD, Olaya, and all Riyadh hotels.',
     keywords: ['Boulevard City taxi', 'taxi to Boulevard City Riyadh', 'Riyadh Season taxi', 'Boulevard World taxi', 'taxi Boulevard Riyadh', 'Riyadh Season transfer', 'Boulevard City transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Boulevard City Taxi — Riyadh Season Transfers | Fixed Rate',
         description: 'Pre-booked taxi to and from Boulevard City — no surge after events. Confirm your return pickup when you book. Book via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/riyadh/boulevard-city',

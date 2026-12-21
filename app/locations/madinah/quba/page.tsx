@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/madinah/quba' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Private taxi to Masjid Quba — the first mosque built in Islam, 10 minutes from Madinah's Haram zone. Half-day Ziyarat tours including Quba, Uhud & Seven Mosques. Fixed rate.",
     keywords: ['Quba Mosque taxi Madinah', 'Masjid Quba taxi', 'Quba Ziyarat taxi', 'Quba tour Madinah', 'Madinah south Ziyarat taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Quba Mosque Taxi — Madinah's First Mosque Ziyarat Transfer",
         description: "Fixed-rate taxi to Masjid Quba from all Madinah hotels. Half-day Ziyarat tours including Quba, Uhud & Seven Mosques. Book via WhatsApp.",
         url: 'https://haramtaxiservice.com/locations/madinah/quba',

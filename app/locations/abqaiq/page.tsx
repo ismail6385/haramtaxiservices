@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Briefcase, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Abqaiq (Buqayq). Reliable transfers to Dammam Airport, Hofuf, and Dhahran. Serving Aramco compounds.',
     keywords: ['taxi Abqaiq', 'Buqayq taxi service', 'Aramco airline taxi', 'Abqaiq to Dammam airport', 'Abqaiq to Hofuf taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Abqaiq | Oil Industry Hub',
         description: 'Trusted drivers in Abqaiq. Safe transport for Aramco employees and families.',
         url: 'https://haramtaxiservice.com/locations/abqaiq',

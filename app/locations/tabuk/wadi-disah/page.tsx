@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk/wadi-disah' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Tabuk to Wadi Disah (Wadi Qaraqir) — 60km south, 50 minutes. Dramatic sandstone canyon with towering walls, palm groves, and freshwater springs. Half-day and full-day driver-waits tours.',
     keywords: ['Wadi Disah taxi Tabuk', 'Wadi Qaraqir tour Tabuk', 'Tabuk canyon day trip', 'Wadi Disah transport', 'Tabuk desert canyon taxi', 'Tabuk nature tours'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Wadi Disah (Wadi Qaraqir) — Canyon Day Trip Taxi from Tabuk',
         description: 'Private taxi Tabuk to Wadi Disah. 60km south, 50 mins. Driver waits while you explore the sandstone canyon. Half-day or full-day tours.',
         url: 'https://haramtaxiservice.com/locations/tabuk/wadi-disah',

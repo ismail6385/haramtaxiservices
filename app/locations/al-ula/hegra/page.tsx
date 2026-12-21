@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, AlertTriangle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ula/hegra' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Hegra (Madain Saleh) from AlUla — 20km, 20 minutes. Saudi Arabia's first UNESCO World Heritage Site. Driver waits at site. No taxis at Hegra — pre-book essential. Fixed rate.",
     keywords: ['Hegra taxi', 'Madain Saleh taxi', 'Hegra AlUla transfer', 'Mada\'in Saleh taxi', 'AlUla UNESCO taxi', 'Hegra driver waits', 'Nabataean tombs taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Hegra (Madain Saleh) Taxi — AlUla UNESCO Transfer",
         description: "Taxi to Hegra (Madain Saleh). 20km from AlUla. Driver waits at site. No taxis at Hegra — pre-book essential.",
         url: 'https://haramtaxiservice.com/locations/al-ula/hegra',

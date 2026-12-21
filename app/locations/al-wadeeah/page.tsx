@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Car, ArrowRight, User, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Al Wadeeah. Direct transfers to Yemen border and Sharurah. Safe, licensed, and 24/7 border rides.',
     keywords: ['taxi Al Wadeeah', 'Al Wadeeah border taxi', 'Yemen border taxi Saudi', 'Sharurah to Wadeeah taxi', 'Al Wadeeah port transport'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Wadeeah | Yemen Gateway',
         description: 'Reliable border transport. Connecting Sharurah and Najran to the Al Wadeeah Land Port.',
         url: 'https://haramtaxiservice.com/locations/al-wadeeah',

@@ -9,6 +9,7 @@ import {
     AccordionItem,
     AccordionTrigger,
 } from '@/components/ui/accordion';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
     description: 'Learn about Haram Chauffeur - elite transportation in Makkah, Madinah, and Jeddah. Serving the Guests of Allah with reliable, safe, and comfortable executive rides since 2020.',
     keywords: ['about Haram Chauffeur', 'chauffeur agency Saudi Arabia', 'premium VIP transport', 'Makkah executive car', 'Madinah elite transportation', 'reliable chauffeur Saudi Arabia'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'About Us | Elite Chauffeur Service in Saudi Arabia',
         description: 'Distinguished transportation in Makkah, Madinah, Jeddah. Serving the Guests of Allah across Saudi Arabia.',
         url: 'https://haramtaxiservice.com/about',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jazan/al-dayer' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Al Dayer from Jazan — 70km, 1 hour. Mountain gateway at the foot of the Asir escarpment. Ancient terraced farms, cool mountain air, Jazan highlands. Fixed rate.',
     keywords: ['Al Dayer taxi', 'Al Dayer Jazan taxi', 'Jazan mountain taxi', 'Jazan to Al Dayer taxi', 'Asir foothills Jazan taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al Dayer Taxi — Jazan Mountain Gateway & Terraced Farms',
         description: 'Taxi from Jazan to Al Dayer mountain gateway. 70km, cool highlands, ancient terraces.',
         url: 'https://haramtaxiservice.com/locations/jazan/al-dayer',

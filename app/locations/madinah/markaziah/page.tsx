@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/madinah/markaziah' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Private taxi in Markaziah — Madinah's central hotel zone around Masjid Al-Nabawi. Airport transfers, Ziyarat pickups, Makkah connections. All Markaziah hotels served. Fixed rate.",
     keywords: ["Markaziah Madinah taxi", "Prophet's Mosque hotel taxi", "Madinah central hotel taxi", "Masjid Nabawi taxi", "Markaziah hotel transfer", "Madinah Haram hotel taxi"],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Markaziah Madinah Taxi | Prophet's Mosque Central Zone",
         description: "Reliable taxi in Markaziah, Madinah's central hotel district around Masjid Al-Nabawi. MED airport, Ziyarat tours, Makkah intercity. Fixed rates.",
         url: 'https://haramtaxiservice.com/locations/madinah/markaziah',

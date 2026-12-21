@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Book a taxi from Riyadh to Diriyah. At-Turaif UNESCO World Heritage Site, Bujairi Terrace, and Diriyah Gate. Fixed rate, return trips, day tours — WhatsApp booking.',
     keywords: ['Diriyah taxi', 'Riyadh to Diriyah taxi', 'taxi to At-Turaif', 'Diriyah Gate taxi', 'Diriyah day trip from Riyadh', 'Bujairi Terrace taxi', 'taxi Diriyah Riyadh'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Riyadh to Diriyah Taxi | At-Turaif UNESCO & Diriyah Gate',
         description: 'Fixed-rate taxi from Riyadh hotels and KKIA to Diriyah. Return trips and full-day tours available. Book via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/riyadh/diriyah',

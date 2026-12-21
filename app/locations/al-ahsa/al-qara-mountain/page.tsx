@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ahsa/al-qara-mountain' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Al-Qara Mountain from Al-Ahsa — 15km, 20 minutes. Cave networks at 18°C year-round inside a 45°C desert. UNESCO oasis area. Driver waits. Fixed rate.",
     keywords: ['Al-Qara Mountain taxi', 'Jabal Al-Qara taxi', 'Al-Ahsa caves taxi', 'Al-Qara caves Al-Ahsa', 'Al-Ahsa mountain taxi', 'Hofuf Al-Qara taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al-Qara Mountain Taxi — Al-Ahsa Cave Network Transfer',
         description: 'Taxi to Al-Qara Mountain, Al-Ahsa. 18°C cave networks. 15km. Driver waits. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ahsa/al-qara-mountain',

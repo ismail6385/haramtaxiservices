@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Tent, Plane, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Rafha. Transfers to Rafha Airport (RAH), Lina historic village, and intercity rides to Hafr Al Batin or Arar.',
     keywords: ['taxi Rafha', 'Rafha airport taxi', 'Lina village taxi', 'Rafha to Hafr Al Batin', 'Northern Borders taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Rafha | Airport & History',
         description: 'Reliable transport in Rafha. Connecting you to the airport (RAH) and the historic village of Lina.',
         url: 'https://haramtaxiservice.com/locations/rafha',

@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Leaf, Heart, ArrowRight } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi in Al Jouf. Transfers to Al Jouf Airport (AJF), Marid Castle tours, and visits to olive farms. Reliable Sakaka and Dumat al-Jandal transport.',
     keywords: ['taxi Al Jouf', 'Sakaka taxi', 'Al Jouf airport taxi', 'Dumat al-Jandal taxi', 'olive farm tour Saudi Arabia'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Jouf (Sakaka) | Heritage & Airport',
         description: 'Explore the land of olives with a private driver. Airport transfers (AJF) and historical tours in Sakaka.',
         url: 'https://haramtaxiservice.com/locations/al-jouf',

@@ -4,13 +4,15 @@ import { MapPin, ArrowRight, Car, Clock, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { Button } from '@/components/ui/button';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/riyadh-region' },
-    title: 'Riyadh Region Taxi Service | Capital, Kharj, Majmaah, Dawadmi — Haram Taxi',
+    title: 'Riyadh Region Taxi Service | Capital, Kharj, Majmaah, Dawadmi',
     description: 'Professional taxi service across Riyadh Region — Riyadh capital, Al Kharj, Majmaah, Dawadmi, Shaqra, Zulfi, and Wadi Ad Dawasir. Fixed rates, airport transfers, 24/7 WhatsApp booking.',
     keywords: ['Riyadh region taxi', 'Riyadh taxi service', 'Riyadh airport taxi', 'Al Kharj taxi', 'Majmaah taxi', 'Riyadh to Makkah taxi', 'capital region taxi Saudi Arabia', 'Dawadmi taxi', 'Shaqra taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Riyadh Region Taxi Service | Capital & Surrounding Cities — Haram Taxi',
         description: 'Full coverage across Riyadh Province — capital city transfers, airport service, and intercity routes to Makkah, Madinah & Eastern Province.',
         url: 'https://haramtaxiservice.com/locations/riyadh-region',

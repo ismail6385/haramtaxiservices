@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ahsa/al-qaysariyya-market' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Al-Qaysariyya Market in Al-Ahsa (Hofuf) — traditional covered souq, Al-Sadu weaving (UNESCO intangible heritage), dates, honey, silver, spices. Most authentic market in Eastern Province.',
     keywords: ['Al-Qaysariyya Market taxi', 'Hofuf souq taxi', 'Al-Ahsa traditional market taxi', 'Al-Sadu weaving Al-Ahsa', 'Hofuf market taxi', 'Al-Ahsa dates market taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Al-Qaysariyya Market Taxi — Al-Ahsa Traditional Souq Transfer",
         description: 'Taxi to Al-Qaysariyya Market, Al-Ahsa. UNESCO weaving, dates, silver. Traditional souq. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ahsa/al-qaysariyya-market',

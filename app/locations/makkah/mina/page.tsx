@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah/mina' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Transport guide for Mina Tent City during Hajj. Jamarat (Ramy Al-Jamarat) access, Mina to Arafat transfers, Hajj Day 8–13 logistics. Private taxi with Hajj permits.',
     keywords: ['Mina taxi Hajj', 'Jamarat transport Makkah', 'Mina tent city transfer', 'Ramy Al-Jamarat taxi', 'Hajj transport Mina', 'Mina Makkah taxi service'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Mina Taxi — Hajj Tent City & Jamarat Transport Guide',
         description: 'Private taxi to Mina for Hajj. Jamarat access, Mina-Arafat-Muzdalifah transfers. Hajj-permitted vehicles.',
         url: 'https://haramtaxiservice.com/locations/makkah/mina',

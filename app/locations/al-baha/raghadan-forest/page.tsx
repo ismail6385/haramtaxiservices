@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-baha/raghadan-forest' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Raghadan Forest Park from Al-Baha city — 5km, 10 minutes. Highland cedar and juniper forest, cable car with panoramic valley views. Main recreation area in Al-Baha Province. Fixed rate.',
     keywords: ['Raghadan Forest taxi', 'Raghadan Park Al-Baha taxi', 'Al-Baha cable car taxi', 'Raghadan cable car taxi', 'Al-Baha forest park taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Raghadan Forest Taxi — Al-Baha Cable Car & Highland Forest Transfer',
         description: 'Taxi to Raghadan Forest Park, Al-Baha. Cable car, highland forest, 5km. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-baha/raghadan-forest',

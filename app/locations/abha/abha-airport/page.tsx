@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Plane, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/abha/abha-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Meet & greet taxi at Abha Airport (AHB/Prince Sultan bin Abdulaziz Airport). Flight tracked, name board. Abha city, Khamis Mushait, Al-Soudah. Fixed rate, 24/7.',
     keywords: ['Abha airport taxi', 'AHB airport transfer', 'Prince Sultan Airport Abha taxi', 'Abha arrivals pickup', 'Khamis Mushait airport taxi', 'Asir airport transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Abha Airport (AHB) Taxi — Meet & Greet Arrivals Transfer',
         description: 'Pre-booked taxi at Abha Airport. Flight tracked, name board. Abha, Khamis Mushait, Al-Soudah. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/abha/abha-airport',

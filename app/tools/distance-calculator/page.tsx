@@ -2,7 +2,8 @@ import { Metadata } from 'next';
 import DistanceCalculator from '@/components/tools/DistanceCalculator';
 
 export const metadata: Metadata = {
-    title: 'Distance Calculator Saudi Arabia | Makkah to Madinah Travel Time - Haram Taxi',
+    alternates: { canonical: '/tools/distance-calculator' },
+    title: 'Distance Calculator Saudi Arabia | Makkah to Madinah Travel Time',
     description: 'Calculate driving distance and estimated taxi travel time between Makkah, Madinah, Jeddah Airport, and Taif. Plan your Umrah journey efficiently.',
     keywords: ['distance calculator Saudi Arabia', 'Makkah to Madinah distance', 'Jeddah to Makkah travel time', 'taxi travel time Saudi Arabia'],
 };

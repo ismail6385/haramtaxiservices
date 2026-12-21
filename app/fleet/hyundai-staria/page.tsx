@@ -12,9 +12,10 @@ import {
 import RelatedVehicles from '@/components/RelatedVehicles';
 import PopularRoutesForVehicle from '@/components/PopularRoutesForVehicle';
 import RelatedLinks from '@/components/RelatedLinks';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Hyundai Staria Taxi in Saudi Arabia | Family Van Rental - Haram Taxi',
+    title: 'Hyundai Staria Taxi in Saudi Arabia | Family Van Rental',
     description: 'Book Hyundai Staria family van taxi in Saudi Arabia. Modern 7-seater for families in Makkah, Madinah, Jeddah. Spacious and comfortable.',
     keywords: ['Hyundai Staria taxi', 'family van Saudi Arabia', '7 seater taxi Makkah', 'family taxi Madinah', 'spacious van'],
     alternates: {
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
         },
     },
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Hyundai Staria Family Van Taxi | 7-Seater',
         description: 'Book Hyundai Staria for comfortable family travel in Saudi Arabia.',
         url: 'https://haramtaxiservice.com/fleet/hyundai-staria',

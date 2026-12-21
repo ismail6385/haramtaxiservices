@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/hail/jubbah-rock-art' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi day trip from Hail to Jubbah UNESCO petroglyphs — 100km, 1 hour. 10,000-year-old rock art on sandstone inselbergs. Driver waits. No taxis at Jubbah — pre-book essential.",
     keywords: ['Jubbah rock art taxi', 'Jubbah petroglyphs taxi', 'Hail UNESCO taxi', 'Jubbah day trip from Hail', 'Hail rock art tour', 'Jubbah Hail taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Jubbah Rock Art Taxi — UNESCO Petroglyphs Day Trip from Hail',
         description: "Taxi to Jubbah UNESCO petroglyphs from Hail. 100km, driver waits. Pre-book essential — no taxis at Jubbah.",
         url: 'https://haramtaxiservice.com/locations/hail/jubbah-rock-art',

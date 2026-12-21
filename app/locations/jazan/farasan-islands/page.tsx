@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, AlertTriangle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jazan/farasan-islands' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Jazan to Farasan Islands ferry port — morning drop-off and return pickup. No cars on the islands. Pre-book essential. Red Sea coral reefs, Ottoman fort, wildlife.',
     keywords: ['Farasan Islands taxi', 'Farasan ferry port taxi', 'Jazan Farasan taxi', 'Farasan Al-Kabeer ferry', 'Jizan Farasan Islands transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Farasan Islands Taxi — Jazan Ferry Port Transfer',
         description: 'Taxi to Farasan Islands ferry port from Jazan. No taxis on islands — pre-book return pickup. Coral reefs, Ottoman fort.',
         url: 'https://haramtaxiservice.com/locations/jazan/farasan-islands',

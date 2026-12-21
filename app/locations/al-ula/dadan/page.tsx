@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ula/dadan' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Dadan ancient city from AlUla — Dadanite and Lihyanite kingdom capital (6th–4th century BCE). Rock-cut lion tombs on cliff face. 10km from AlUla. Fixed rate.',
     keywords: ['Dadan AlUla taxi', 'Dadan ancient city taxi', 'Lihyan tombs taxi', 'Dadanite kingdom AlUla', 'AlUla ancient ruins taxi', 'lion tombs AlUla taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Dadan Ancient City Taxi — AlUla Dadanite Kingdom Transfer',
         description: 'Taxi to Dadan ancient city, AlUla. Dadanite capital, lion tombs, 10km. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ula/dadan',

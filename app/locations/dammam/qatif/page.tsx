@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/dammam/qatif' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi service in Qatif — Qatif old town, Tarout Island, date palm groves, Qatif Corniche. Dammam to Qatif, KFAC Airport transfers. Fixed rates, 24/7.',
     keywords: ['Qatif taxi', 'Tarout Island taxi', 'Qatif old town taxi', 'Dammam to Qatif taxi', 'Qatif Corniche taxi', 'Eastern Province taxi', 'Qatif heritage taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Qatif Taxi — Old Town, Tarout Island & Heritage Transfers',
         description: 'Professional taxi in Qatif. Old town, Tarout Island, date palm groves. Fixed rates, 24/7.',
         url: 'https://haramtaxiservice.com/locations/dammam/qatif',

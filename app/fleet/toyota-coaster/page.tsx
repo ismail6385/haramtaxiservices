@@ -12,9 +12,10 @@ import {
 import RelatedVehicles from '@/components/RelatedVehicles';
 import PopularRoutesForVehicle from '@/components/PopularRoutesForVehicle';
 import RelatedLinks from '@/components/RelatedLinks';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Toyota Coaster Taxi in Saudi Arabia | 17-Seater Bus Rental - Haram Taxi',
+    title: 'Toyota Coaster Taxi in Saudi Arabia | 17-Seater Bus Rental',
     description: 'Book Toyota Coaster 17-seater mini bus taxi in Saudi Arabia. Perfect for large groups, corporate events, tours in Makkah, Madinah.',
     keywords: ['Toyota Coaster taxi', 'mini bus Saudi Arabia', '17 seater bus', 'large group taxi', 'corporate bus'],
     alternates: {
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
         },
     },
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Toyota Coaster Mini Bus Taxi | 17-Seater',
         description: 'Book Toyota Coaster for large group travel and corporate events.',
         url: 'https://haramtaxiservice.com/fleet/toyota-coaster',

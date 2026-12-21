@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, AlertCircle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk/neom' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Tabuk to NEOM (The Line, NEOM Bay, Sindalah, Gayal, Trojena). 200km northwest, 2.5 hours. NEOM workers and visitors: checkpoint-familiar drivers, fixed rates, 24/7.',
     keywords: ['NEOM taxi Tabuk', 'The Line NEOM transfer', 'NEOM Bay transport', 'Sindalah taxi', 'Tabuk to NEOM taxi', 'NEOM worker transport', 'Gayal NEOM taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Tabuk to NEOM — The Line, NEOM Bay, Sindalah Taxi & Transfer Guide',
         description: 'Private taxi from Tabuk to NEOM megaproject. 200km, 2.5 hrs. Worker rotations, visitor transfers, fixed rates.',
         url: 'https://haramtaxiservice.com/locations/tabuk/neom',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jazan/sabya' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Sabya from Jazan — 55km, 45 minutes. Largest inland city of Jazan Region, agricultural hub, traditional souq. Fixed rate.',
     keywords: ['Sabya taxi', 'Sabya Jazan taxi', 'Jazan to Sabya taxi', 'Sabya city transfer', 'Jazan inland taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Sabya Taxi — Jazan Region Inland City Transfer',
         description: 'Taxi from Jazan to Sabya, largest inland city of Jazan Region. 55km, 45 min.',
         url: 'https://haramtaxiservice.com/locations/jazan/sabya',

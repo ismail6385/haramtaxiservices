@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah/masjid-al-haram' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Private taxi to and from Masjid Al-Haram in Makkah. Hotel drop-off logistics, Haram access zones, closest drop-off points, and Hajj/Umrah transport. Fixed rates, 24/7.',
     keywords: ['Masjid Al-Haram taxi', 'Haram taxi Makkah', 'taxi near Grand Mosque Makkah', 'hotel to Haram transfer', 'Makkah Haram transport', 'Clock Tower taxi Makkah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Masjid Al-Haram Taxi — Hotel Drop-Off & Haram Access Transport',
         description: 'Fixed-rate private taxi to Masjid Al-Haram — closest legal drop-off for every Markaziah hotel zone. Hajj permits included.',
         url: 'https://haramtaxiservice.com/locations/makkah/masjid-al-haram',

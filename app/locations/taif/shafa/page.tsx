@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Taxi in Al Shafa, Taif — highland resort transfers, mountain viewpoint tours, hotel pickups, Makkah transfers (90 min). Expert mountain drivers, 24/7 WhatsApp booking.',
     keywords: ['Shafa taxi', 'Al Shafa Taif taxi', 'Shafa mountain taxi', 'Shafa resort transfer', 'Al Shafa to Makkah taxi', 'Shafa Taif tour', 'highland resort taxi Taif'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Shafa Taxi Taif | Highland Resort Transfer & Mountain Tours',
         description: 'Pre-booked taxi in Al Shafa, Taif. Resort pickups, mountain tours, Makkah transfers. Fixed rate, expert drivers via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/taif/shafa',

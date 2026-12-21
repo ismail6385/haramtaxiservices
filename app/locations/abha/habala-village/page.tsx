@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/abha/habala-village' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Abha to Habala Village (Al-Habalah) — the cliffside Qahtani village accessible only by cable car. Driver waits at the cliff top. 50 minutes from Abha. Fixed rate.',
     keywords: ['Habala Village taxi', 'Al-Habalah taxi Abha', 'Habala cable car taxi', 'Abha cliffside village taxi', 'Qahtani village taxi Asir', 'Habala Abha day trip'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Habala Village Taxi — Cliffside Village, Cable Car from Abha',
         description: 'Taxi to Habala Village cable car station. Driver waits. 50 min from Abha. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/abha/habala-village',

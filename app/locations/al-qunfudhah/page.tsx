@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Sun, ArrowRight, CheckCircle2, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi service in Al Qunfudhah near the Corniche & 28821. Flat-rate transfers to Jeddah/Abha with no hidden fees. Call or book online today.',
     keywords: ['taxi Al Qunfudhah', 'Qunfudhah airport transfer', 'taxi near Corniche', 'Al Qunfudhah to Jeddah taxi', 'taxi 28821'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Qunfudhah | Coastal Transport',
         description: 'Professional limo and taxi service in Al Qunfudhah. Safe rides to Palm Beach, Historical Castle, and hospitals.',
         url: 'https://haramtaxiservice.com/locations/al-qunfudhah',

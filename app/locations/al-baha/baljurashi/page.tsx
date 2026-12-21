@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-baha/baljurashi' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Baljurashi from Al-Baha — 55km, 45 minutes. Al-Baha Province's second city, traditional weekly market, pomegranate valley, scenic highland descent. Fixed rate.",
     keywords: ['Baljurashi taxi', 'Baljurashi Al-Baha taxi', 'Al-Baha to Baljurashi taxi', 'Baljurashi market taxi', 'Baljurashi transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Baljurashi Taxi — Al-Baha Province Market Town Transfer",
         description: "Taxi to Baljurashi, Al-Baha Province. 55km, weekly market, pomegranate valley. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/al-baha/baljurashi',

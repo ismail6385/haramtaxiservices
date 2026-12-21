@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-baha/al-baha-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Al-Baha Airport (ABT) — King Saud bin Abdulaziz Airport. Pre-book essential — limited on-demand transport. Saudia, flynas. City, Dhee Ain, Raghadan transfers. Fixed rate.',
     keywords: ['Al-Baha airport taxi', 'ABT airport transfer', 'Al-Baha airport pickup', 'King Saud airport Al-Baha taxi', 'ABT taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al-Baha Airport (ABT) Taxi — King Saud Airport Transfer',
         description: 'Pre-book Al-Baha Airport (ABT) taxi. Limited transport at arrivals. City, heritage sites. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-baha/al-baha-airport',

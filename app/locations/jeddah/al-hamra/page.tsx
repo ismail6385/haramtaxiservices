@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/al-hamra' },
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     description: 'Private taxi in Al Hamra and Al Rawdah — Jeddah\'s upscale residential and commercial district. KAIA airport transfers, compound pickups, and intercity routes. Fixed rate.',
     keywords: ['Al Hamra Jeddah taxi', 'Al Rawdah Jeddah taxi', 'Jeddah residential district taxi', 'Al Hamra compound taxi', 'Jeddah expat taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al Hamra & Al Rawdah Jeddah Taxi | Private Residential Transfer',
         description: 'Reliable taxi in Al Hamra and Al Rawdah, Jeddah. Airport transfers, city routes, and intercity connections. Fixed rates, no surge.',
         url: 'https://haramtaxiservice.com/locations/jeddah/al-hamra',

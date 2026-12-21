@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Taxi in Al Hada, Taif — cable car (Telefric), zigzag road scenic tours, hotel pickups, and transfers to Makkah (60 min). Fixed rate, mountain-expert drivers, 24/7 WhatsApp.',
     keywords: ['Al Hada taxi', 'Al Hada Taif taxi', 'Al Hada cable car taxi', 'Telefric Al Hada', 'Al Hada mountain tour', 'Al Hada to Makkah taxi', 'zigzag road Taif taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al Hada Taxi | Cable Car, Zigzag Road & Makkah Transfer',
         description: 'Pre-booked taxi in Al Hada, Taif. Cable car, zigzag road tours, hotel pickups. 60 min to Makkah. Fixed rate via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/taif/al-hada',

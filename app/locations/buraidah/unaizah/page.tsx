@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah/unaizah' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Unaizah from Buraidah — 25km, 25 minutes. Historic old souq, Al Ulayya heritage district, Qassim University. Unaizah hotel transfers. Fixed rate.",
     keywords: ['Unaizah taxi', 'Unaizah Buraidah taxi', 'Unaizah old souq taxi', 'Qassim Unaizah taxi', 'Unaizah hotel transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Unaizah Taxi — Buraidah Twin City & Old Souq Transfer',
         description: 'Taxi from Buraidah to Unaizah. 25km, old souq, Al Ulayya heritage. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/buraidah/unaizah',

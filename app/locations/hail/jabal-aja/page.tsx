@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/hail/jabal-aja' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Jabal Aja from Hail city — the sacred granite mountain of Hail, celebrated in pre-Islamic Arabic poetry alongside Jabal Salma. Desert landscape photography. 15km from Hail.",
     keywords: ['Jabal Aja taxi', 'Jabal Aja Hail taxi', 'Hail mountain taxi', 'Aja Salma mountains Hail', 'Hail nature tour taxi', 'Hail desert photography taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Jabal Aja Hail — Sacred Mountain Tour Taxi",
         description: "Taxi to Jabal Aja, the sacred granite mountain of Hail. Desert photography, mountain scenery. 15km from city.",
         url: 'https://haramtaxiservice.com/locations/hail/jabal-aja',

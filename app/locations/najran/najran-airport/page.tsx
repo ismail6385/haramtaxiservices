@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/najran/najran-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Najran Airport (EAM) — Prince Abdulmajeed bin Abdulaziz Airport. Pre-book essential — limited taxis at arrivals. Saudia, flynas. City transfers, heritage sites. Fixed rate.',
     keywords: ['Najran airport taxi', 'EAM airport transfer', 'Prince Abdulmajeed airport taxi', 'Najran airport pickup', 'Najran EAM taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Najran Airport (EAM) Taxi — Prince Abdulmajeed Airport Transfer',
         description: 'Pre-book Najran Airport (EAM) taxi. Limited transport at arrivals. City drops, heritage sites. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/najran/najran-airport',

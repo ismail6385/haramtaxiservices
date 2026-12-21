@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/najran/najran-old-town' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Najran Old Town — traditional tower-house architecture, heritage souq, Yemeni-influenced mud-brick buildings. Most distinctive streetscape in southwest Saudi Arabia. Fixed rate.',
     keywords: ['Najran old town taxi', 'Najran traditional architecture taxi', 'Najran tower houses taxi', 'Najran heritage souq taxi', 'Najran old city taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Najran Old Town Taxi — Tower Houses & Heritage Souq Transfer',
         description: "Taxi to Najran Old Town. Traditional tower houses, heritage souq, unique architecture. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/najran/najran-old-town',

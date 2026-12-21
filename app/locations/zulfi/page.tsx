@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Tent, Mountain, ArrowRight } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi service in Zulfi. Transfers to Qassim Airport, Riyadh, and desert trips to Al-Kasar Heritage Village.',
     keywords: ['taxi Zulfi', 'Zulfi desert safari taxi', 'taxi to Riyadh from Zulfi', 'Zulfi to Buraidah taxi', 'Al Zulfi transport'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Zulfi | Dunes of Najd',
         description: 'Comfortable transport in Zulfi. Connecting you to the stunning sand dunes and heritage sites.',
         url: 'https://haramtaxiservice.com/locations/zulfi',

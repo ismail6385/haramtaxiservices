@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Taxi in Al Hawiya, Taif — residential mountain district transfers, Makkah connections (1.5 hrs), Jeddah Airport runs. Expert drivers, fixed rate, 24/7 WhatsApp booking.',
     keywords: ['Al Hawiya taxi', 'Al Hawiya Taif taxi', 'Hawiya mountain taxi', 'Al Hawiya to Makkah', 'Al Hawiya to Jeddah', 'Taif mountain district taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al Hawiya Taxi Taif | Mountain District Transfers',
         description: 'Pre-booked taxi in Al Hawiya, Taif. Mountain transfers, Makkah and Jeddah connections. Fixed rate via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/taif/al-hawiya',

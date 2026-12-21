@@ -2,7 +2,8 @@ import { Metadata } from 'next';
 import UmrahEstimator from '@/components/tools/UmrahEstimator';
 
 export const metadata: Metadata = {
-    title: 'Umrah Trip Cost Estimator | Taxi Budget Planner - Haram Taxi',
+    alternates: { canonical: '/tools/umrah-trip-planner' },
+    title: 'Umrah Trip Cost Estimator | Taxi Budget Planner',
     description: 'Plan your Umrah transportation budget. Estimate taxi costs for airport transfers, Makkah-Madinah travel, and Ziyarat tours for individuals and groups.',
     keywords: ['Umrah cost estimator', 'Umrah transport budget', 'taxi cost Makkah Madinah', 'Umrah trip planner'],
 };

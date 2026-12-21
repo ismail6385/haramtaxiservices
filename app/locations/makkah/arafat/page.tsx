@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah/arafat' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Private taxi to the Plain of Arafat (Wuquf) on 9 Dhul Hijjah — the most critical day of Hajj. Makkah to Arafat transfer, Jabal Al-Rahma, Masjid Namirah transport. Hajj permits included.',
     keywords: ['Arafat taxi Hajj', 'Plain of Arafat transport', 'Wuquf Arafat taxi', 'Makkah to Arafat transfer', 'Jabal Al-Rahma taxi', 'Hajj Day 9 transport'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Arafat Taxi — Wuquf Transport on Hajj Day 9 (9 Dhul Hijjah)',
         description: 'Private taxi to the Plain of Arafat for Wuquf — the essential pillar of Hajj. Hajj-permitted vehicles, fixed rate.',
         url: 'https://haramtaxiservice.com/locations/makkah/arafat',

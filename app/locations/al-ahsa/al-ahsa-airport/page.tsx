@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ahsa/al-ahsa-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Al-Ahsa Airport (HOF) — Al-Ahsa International Airport. Pre-book essential. Saudia, flynas. City, Al-Qara Mountain, Qatar border transfers. Fixed rate.',
     keywords: ['Al-Ahsa airport taxi', 'HOF airport transfer', 'Al-Ahsa airport pickup', 'Hofuf airport taxi', 'HOF taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al-Ahsa Airport (HOF) Taxi — Pre-Book Essential',
         description: 'Pre-book Al-Ahsa Airport (HOF) taxi. Saudia, flynas. City, heritage sites. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ahsa/al-ahsa-airport',

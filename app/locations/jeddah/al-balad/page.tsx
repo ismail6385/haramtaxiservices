@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, Building2, ArrowRight } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/al-balad' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Private taxi for Al Balad (Historic Jeddah). UNESCO World Heritage coral houses, Naseef House, Al-Shafi\'i Mosque & old souq. Half-day and full-day city tours — fixed rate.',
     keywords: ['Al Balad taxi Jeddah', 'Historic Jeddah taxi', 'Al Balad city tour', 'UNESCO Jeddah taxi', 'Naseef House Jeddah taxi', 'Al Balad tour car', 'Jeddah old town taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al Balad Jeddah Taxi | UNESCO Historic Jeddah City Tour',
         description: 'Private taxi for Al Balad UNESCO Heritage district. Fixed-rate half-day and full-day tours of Historic Jeddah. Book via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/jeddah/al-balad',

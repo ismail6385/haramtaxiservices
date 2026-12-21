@@ -6,6 +6,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-baha' },
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     description: 'Private taxi in Al-Baha — ABT Airport pickups, Dhee Ain marble village, Raghadan Forest cable car, Zahran Heritage Village, Baljurashi. Fixed rate 24/7.',
     keywords: ['Al-Baha taxi', 'Dhee Ain taxi', 'Al-Baha airport taxi', 'ABT airport transfer', 'Raghadan Forest taxi', 'Al-Baha private car', 'Baljurashi taxi', 'Thee Ain village taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al-Baha Taxi — Dhee Ain, Raghadan Forest & ABT Airport Transfers',
         description: 'Private taxi in Al-Baha. ABT Airport, Dhee Ain marble village, Raghadan Forest. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-baha',

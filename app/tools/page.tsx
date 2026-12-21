@@ -3,7 +3,8 @@ import Link from 'next/link';
 import { Calculator, Clock, Calendar, Navigation, Map, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: 'Travel Tools & Resources | Taxi Fare, Prayer Times, Hijri Date - Haram Taxi',
+    alternates: { canonical: '/tools' },
+    title: 'Travel Tools & Resources | Taxi Fare, Prayer Times, Hijri Date',
     description: 'Free utility tools for pilgrims and travelers in Saudi Arabia. Calculate taxi fares, check prayer times, convert Hijri dates, and plan your Umrah trip.',
 };
 

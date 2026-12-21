@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Sun, ArrowRight, Mountain, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Wadi Ad Dawasir. Transfers to Wadi Ad Dawasir Airport (WAE), Empty Quarter gateway, and historic palaces. 24/7 service.',
     keywords: ['taxi Wadi Ad Dawasir', 'Wadi Ad Dawasir airport taxi', 'Empty Quarter taxi', 'Al-Faw heritage taxi', 'taxi to Riyadh from Wadi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Wadi Ad Dawasir',
         description: 'Reliable transport in Wadi Ad Dawasir. Connecting you to the airport (WAE) and the gateway to the Empty Quarter.',
         url: 'https://haramtaxiservice.com/locations/wadi-ad-dawasir',

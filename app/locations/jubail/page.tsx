@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Factory, CheckCircle2, Waves, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Jubail. Transfers to Jubail Industrial City, Royal Commission, and Dammam Airport (DMM). Contract transport available.',
     keywords: ['taxi Jubail', 'Jubail Industrial City taxi', 'Royal Commission transport', 'Jubail to Dammam taxi', 'Jubail airport transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Jubail | Industrial Hub Transport',
         description: 'Reliable transfers for Jubail Industrial City and Royal Commission. Corporate accounts and airport rides.',
         url: 'https://haramtaxiservice.com/locations/jubail',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/dammam/bahrain-causeway' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi across the King Fahd Causeway — Dammam / Khobar to Manama Bahrain. Experienced drivers, immigration checkpoint guidance, 24/7. SAR to BHD crossing specialist.',
     keywords: ['Bahrain Causeway taxi', 'King Fahd Causeway taxi', 'Saudi Arabia to Bahrain taxi', 'Khobar to Manama taxi', 'Dammam to Bahrain taxi', 'causeway crossing transfer', 'Bahrain border taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Bahrain Causeway Taxi — King Fahd Causeway Saudi to Bahrain Transfer',
         description: 'Taxi across King Fahd Causeway. Khobar or Dammam to Manama. Experienced drivers, checkpoint guidance. 24/7.',
         url: 'https://haramtaxiservice.com/locations/dammam/bahrain-causeway',

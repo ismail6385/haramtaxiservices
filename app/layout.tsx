@@ -2,19 +2,14 @@ import './globals.css';
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import SiteChrome from '@/components/SiteChrome';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
-
-
+// Only site-wide defaults belong here: every page that doesn't override a
+// field inherits it. A canonical or og:url set here made pages without their
+// own (e.g. /tools/*) point Google and share previews at the homepage. Each
+// page sets its own canonical; the homepage's is in app/page.tsx.
 export const metadata: Metadata = {
   metadataBase: new URL('https://haramtaxiservice.com'),
-  alternates: {
-    canonical: '/',
-    languages: {
-      'x-default': '/',
-      'en-US': '/',
-      'en-GB': '/',
-    },
-  },
   title: {
     default: 'Haram Taxi Service | Private Taxi & Airport Transfers Saudi Arabia',
     template: '%s | Haram Taxi Service'
@@ -43,29 +38,17 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+  // No title/description/url here: pages without their own openGraph would
+  // inherit the homepage's. Share previews fall back to the page <title>.
   openGraph: {
-    title: 'Haram Taxi Service | Private Umrah Taxi Saudi Arabia | Book Now',
-    description: 'Trusted by thousands of pilgrims. Book your Umrah taxi from Jeddah to Makkah, ' +
-                 'Madinah to Makkah. VIP & Economy cars. Airport transfers 24/7.',
-    url: 'https://haramtaxiservice.com',
     siteName: 'Haram Taxi Service',
     locale: 'en_US',
     type: 'website',
-    images: [
-      {
-        url: 'https://haramtaxiservice.com/makkah-clock-tower-new.webp',
-        width: 1200,
-        height: 630,
-        alt: 'Haram Taxi Service - Private Taxi & Airport Transfers in Saudi Arabia',
-      },
-    ],
+    images: DEFAULT_OG_IMAGES,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Haram Taxi Service | Private Taxi Saudi Arabia | Book Now',
-    description: 'Professional taxi & chauffeur service in Makkah, Madinah, Jeddah, Riyadh. ' +
-                 'Airport transfers, Umrah taxi, intercity routes. Available 24/7.',
-    images: ['https://haramtaxiservice.com/makkah-clock-tower-new.webp'],
+    images: [DEFAULT_OG_IMAGES[0].url],
     creator: '@haramtaxi',
   },
   verification: {

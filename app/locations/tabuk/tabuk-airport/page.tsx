@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, Plane } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk/tabuk-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Meet & greet taxi service at Prince Sultan bin Abdulaziz Airport Tabuk (TUU). Arrivals pickup, NEOM worker transfers, hotel drop-offs. Flight tracked. Fixed rates, 24/7 WhatsApp.',
     keywords: ['Tabuk airport taxi', 'Prince Sultan Airport transfer', 'TUU airport pickup', 'Tabuk airport to hotel', 'NEOM airport transfer Tabuk', 'Tabuk airport meet greet'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Tabuk Airport (TUU) Taxi — Meet & Greet Arrivals Transfer',
         description: 'Pre-booked taxi from Tabuk Airport (TUU). Flight tracked, name board at arrivals. NEOM, hotel, or onward city transfers.',
         url: 'https://haramtaxiservice.com/locations/tabuk/tabuk-airport',

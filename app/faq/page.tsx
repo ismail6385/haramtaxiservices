@@ -148,8 +148,25 @@ export default function FAQPage() {
         }
     ];
 
+    // FAQPage schema built from the same questions shown on the page.
+    const faqSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqCategories.flatMap((category) =>
+            category.questions.map((faq) => ({
+                '@type': 'Question',
+                name: faq.question,
+                acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+            }))
+        ),
+    };
+
     return (
         <div className="bg-gray-50 min-h-screen pt-24 pb-20">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+            />
             <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
 
                 {/* Header */}

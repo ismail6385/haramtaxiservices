@@ -4,13 +4,15 @@ import { MapPin, ArrowRight, Car, Clock, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { Button } from '@/components/ui/button';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/asir-region' },
-    title: 'Asir Region Taxi Service | Abha, Khamis Mushait, Bisha, Al Namas — Haram Taxi',
+    title: 'Asir Region Taxi Service | Abha, Khamis Mushait, Bisha, Al Namas',
     description: 'Professional taxi service across Asir Region — Abha (mountain capital), Khamis Mushait, Bisha, Al Namas, and Soudah. Airport transfers, mountain tours, Rijal Almaa village. Fixed rates 24/7.',
     keywords: ['Asir taxi service', 'Abha taxi', 'Khamis Mushait taxi', 'Asir mountain taxi', 'Abha airport taxi', 'Soudah taxi', 'Rijal Almaa transfer', 'Bisha taxi', 'Al Namas taxi', 'Aseer region transport'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Asir Region Taxi Service | Abha, Khamis Mushait, Soudah — Haram Taxi',
         description: 'Covering all of Asir Province — Abha Airport, mountain tours, Soudah Peak, Rijal Almaa. Fixed rates, 24/7 service.',
         url: 'https://haramtaxiservice.com/locations/asir-region',

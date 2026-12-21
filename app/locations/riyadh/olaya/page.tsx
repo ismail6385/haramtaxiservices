@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Taxi in Olaya Riyadh — Kingdom Tower, Bourjain Tower, King Fahd Road. KKIA airport transfers, KAFD runs, intercity. Fixed rate, named driver, 24/7 WhatsApp booking.',
     keywords: ['Olaya taxi Riyadh', 'taxi Olaya Street Riyadh', 'Kingdom Tower taxi', 'Bourjain taxi Riyadh', 'King Fahd Road taxi', 'taxi central Riyadh', 'Olaya chauffeur service'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Olaya Taxi Riyadh | Kingdom Tower & Central CBD Transfers',
         description: 'Pre-booked taxi in Olaya, Riyadh. Named driver, fixed rate. KKIA airport, KAFD, intercity. Book via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/riyadh/olaya',

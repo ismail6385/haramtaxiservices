@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Plane, Building2, ShoppingBag, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Top-rated taxi service in Khamis Mushait. Transfers to Abha Airport, King Khalid Air Base, and commercial centers. 24/7 Service.',
     keywords: ['taxi Khamis Mushait', 'Khamis Mushait airport taxi', 'taxi to Abha', 'King Khalid Air Base taxi', 'Khamis Mushait industrial taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Khamis Mushait | Southern Hub',
         description: 'Reliable transport in Khamis Mushait. Connecting the Military City, Abha Airport, and local markets.',
         url: 'https://haramtaxiservice.com/locations/khamis-mushait',

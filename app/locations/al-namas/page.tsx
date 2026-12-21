@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Cloud, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Al Namas and Tanomah. Transfers to Abha Airport, local parks, and scenic mountain tours. 24/7 Availability.',
     keywords: ['taxi Al Namas', 'Al Namas airport taxi', 'Tanomah taxi', 'Al Namas misty mountains', 'Abha to Al Namas taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Namas | Asir Mountains',
         description: 'Explore the City of Fog. Safe rides through the scenic Sarawat Mountains and Al Namas parks.',
         url: 'https://haramtaxiservice.com/locations/al-namas',

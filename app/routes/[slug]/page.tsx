@@ -11,6 +11,7 @@ import { ChevronRight, Home } from 'lucide-react';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import { getFleetSlugForVehicle, getRelatedServicesForRoute } from '@/lib/routeRelated';
 import { Compass } from 'lucide-react';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 
@@ -29,12 +30,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     }
 
     return {
-        title: `${route.title} | Haram Taxi Service`,
+        title: route.title,
         description: `Book a reliable ${route.h1} with Haram Taxi Service. Fixed rates, professional licensed drivers, and door-to-door service across Saudi Arabia. Available 24/7 with instant WhatsApp confirmation.`,
         alternates: {
             canonical: `https://haramtaxiservice.com/routes/${slug}`,
         },
         openGraph: {
+            images: DEFAULT_OG_IMAGES,
             title: `${route.title} | Haram Taxi`,
             description: route.description,
             type: 'website',

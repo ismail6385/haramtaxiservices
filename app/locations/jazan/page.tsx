@@ -6,6 +6,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import NearbyCities from '@/components/NearbyCities';
 import CustomerUpdates from '@/components/CustomerUpdates';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jazan' },
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     description: 'Taxi in Jazan — Jazan Airport (GIZ), Farasan Islands ferry, Jizan Corniche, Sabya, Abu Arish, Al Dayer. Tropical coast, khareef greenery, Red Sea fishing. Fixed rates, 24/7.',
     keywords: ['Jazan taxi', 'Jizan taxi', 'Jazan airport taxi', 'Farasan Islands taxi', 'Jizan corniche taxi', 'Sabya taxi', 'Jazan to Abha taxi', 'Jazan Red Sea taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Jazan Taxi Service — Farasan Islands, Airport & Red Sea Coast',
         description: 'Professional taxi in Jazan. Airport transfers, Farasan Islands ferry, Jizan Corniche, Abha mountain route. Fixed rates, 24/7.',
         url: 'https://haramtaxiservice.com/locations/jazan',

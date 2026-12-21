@@ -4,13 +4,15 @@ import { MapPin, ArrowRight, Car, Clock, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { Button } from '@/components/ui/button';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk-region' },
-    title: 'Tabuk Region Taxi Service | Tabuk, NEOM, Haql, Al Wajh, Duba — Haram Taxi',
+    title: 'Tabuk Region Taxi Service | Tabuk, NEOM, Haql, Al Wajh, Duba',
     description: 'Professional taxi across Tabuk Region — Tabuk city (PSAA Airport), NEOM megaproject, Haql Red Sea beaches, Al Wajh, Duba, and Umluj. Fixed rates, 24/7 WhatsApp booking.',
     keywords: ['Tabuk taxi service', 'NEOM taxi', 'Haql taxi', 'Tabuk airport taxi', 'Al Wajh taxi', 'Duba Saudi Arabia taxi', 'Umluj taxi', 'NEOM transfer', 'Tabuk region transport', 'The Line taxi', 'SINDALAH taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Tabuk Region Taxi Service | Tabuk, NEOM, Haql, Red Sea — Haram Taxi',
         description: 'Complete taxi coverage across Tabuk Province — NEOM megaproject, Tabuk Airport, Haql beach, Al Wajh, Duba. Fixed rates 24/7.',
         url: 'https://haramtaxiservice.com/locations/tabuk-region',

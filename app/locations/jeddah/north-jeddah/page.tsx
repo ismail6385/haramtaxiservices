@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/north-jeddah' },
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     description: 'Private taxi in North Jeddah — Obhur Creek, KAUST Thuwal, Red Sea Mall, Al Shallal, and all northern residential compounds. Fixed-rate KAIA and intercity transfers.',
     keywords: ['North Jeddah taxi', 'Obhur taxi Jeddah', 'KAUST taxi Jeddah', 'Al Shallal Jeddah taxi', 'Red Sea Mall Jeddah taxi', 'North Jeddah compound taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'North Jeddah Taxi | Obhur, KAUST & New Districts',
         description: 'Reliable taxi in North Jeddah, Obhur, KAUST, and northern compounds. Airport transfers and intercity routes at fixed rates.',
         url: 'https://haramtaxiservice.com/locations/jeddah/north-jeddah',

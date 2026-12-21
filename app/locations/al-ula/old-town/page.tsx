@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ula/old-town' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to AlUla Old Town (Al-Ula Al-Qadimah) — 5km from AlUla centre. 900-year mud-brick city abandoned 1983. 800 houses, old souq, restored heritage site. Fixed rate.',
     keywords: ['AlUla Old Town taxi', 'Al-Ula Al-Qadimah taxi', 'AlUla old city taxi', 'AlUla mud-brick city taxi', 'old town AlUla transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'AlUla Old Town Taxi — Al-Ula Al-Qadimah Heritage Transfer',
         description: 'Taxi to AlUla Old Town. 900-year mud-brick city, 5km from AlUla. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ula/old-town',

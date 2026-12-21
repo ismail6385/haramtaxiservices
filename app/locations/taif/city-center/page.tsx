@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Taxi in Taif City Center — Shubra Palace, Abdullah Ibn Abbas Mosque, Taif Airport (TIF), and intercity transfers to Makkah & Jeddah. Fixed fares, 24/7 WhatsApp.',
     keywords: ['Taif city center taxi', 'Shubra Palace taxi Taif', 'Taif airport taxi', 'TIF airport transfer', 'downtown Taif taxi', 'Abdullah Ibn Abbas Mosque taxi', 'Taif souq taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taif City Center Taxi | Shubra Palace, Airport & Transfers',
         description: 'Pre-booked taxi in downtown Taif. Shubra Palace, Taif Airport, and intercity connections. Fixed rate via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/taif/city-center',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/najran/emara-palace' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Emara Palace (Najran Palace) — traditional Najrani mud-brick architecture, Najran Regional Museum. 2km from city centre. Unique decorated tower-house design. Fixed rate.',
     keywords: ['Emara Palace Najran taxi', 'Najran Palace taxi', 'Najran Regional Museum taxi', 'Najran traditional palace taxi', 'Al-Emara Najran taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Emara Palace Taxi — Najran Traditional Palace & Museum Transfer',
         description: 'Taxi to Emara Palace, Najran. Traditional mud palace, Najran Regional Museum. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/najran/emara-palace',

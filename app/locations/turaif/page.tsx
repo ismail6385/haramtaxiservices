@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Pickaxe, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi service in Turaif. Transfers to Turaif Domestic Airport (UIH), Ma\'aden Wa\'ad Al Shamal City, and Northern Borders.',
     keywords: ['taxi Turaif', 'Turaif airport taxi', 'Wa\'ad Al Shamal taxi', 'Maaden transport', 'Turaif to Arar taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Turaif | Industrial & Airport',
         description: 'Professional transport in Turaif. Serving the airport (UIH) and Wa\'ad Al Shamal industrial city.',
         url: 'https://haramtaxiservice.com/locations/turaif',

@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Fuel, Building, Briefcase, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Executive taxi service in Ras Tanura. Transfers to Aramco Refinery, Najmah Compound, and Dammam Airport.',
     keywords: ['taxi Ras Tanura', 'Ras Tanura Aramco taxi', 'Najmah compound taxi', 'Ras Tanura to Dammam airport', 'corporate taxi Ras Tanura'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Ras Tanura | Energy Hub',
         description: 'Professional transport in Ras Tanura. Connecting the Oil & Gas sector to the Eastern Province.',
         url: 'https://haramtaxiservice.com/locations/ras-tanura',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ahsa/al-uqair' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Al-Uqair from Al-Ahsa — 80km, 1 hour. Ancient Arabian Gulf port ruins, 1922 Uqair Protocol site, isolated beach. No public transport. Driver waits. Fixed rate.',
     keywords: ['Al-Uqair taxi', 'Uqair Al-Ahsa taxi', 'Al-Ahsa coastal taxi', 'Arabian Gulf Al-Ahsa taxi', 'Al-Uqair port ruins taxi', 'Hofuf beach taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al-Uqair Taxi — Al-Ahsa Arabian Gulf Coast & Ancient Port Ruins Transfer',
         description: 'Taxi to Al-Uqair, Al-Ahsa. Ancient port ruins, isolated beach, 1922 border treaty site. 80km. Driver waits.',
         url: 'https://haramtaxiservice.com/locations/al-ahsa/al-uqair',

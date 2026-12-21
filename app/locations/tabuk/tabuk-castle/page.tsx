@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk/tabuk-castle' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Tabuk Castle (Al-Qal\'a) — the Ottoman fort where the Prophet Muhammad ﷺ camped during the Tabuk Expedition, 630 CE. Includes Hijaz Railway museum and old Tabuk city walking tour.',
     keywords: ['Tabuk Castle taxi', 'Al-Qala Tabuk transport', 'Hijaz Railway station Tabuk', 'Tabuk old city tour', 'Prophet expedition Tabuk', 'Tabuk heritage sites'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Tabuk Castle & Old City — Taxi & Transport Guide',
         description: 'Visit Tabuk Castle (Ottoman fort, 630 CE Expedition site) and Hijaz Railway station. Private taxi from anywhere in Tabuk.',
         url: 'https://haramtaxiservice.com/locations/tabuk/tabuk-castle',

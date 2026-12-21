@@ -3,15 +3,17 @@ import Image from 'next/image';
 import { Suspense } from 'react';
 import { CheckCircle2, Shield, Clock, Car } from 'lucide-react';
 import { Metadata } from 'next';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
         canonical: 'https://haramtaxiservice.com/booking',
     },
-    title: 'Book a Taxi in Saudi Arabia | Instant Confirmation | Haram Taxi Service',
+    title: 'Book a Taxi in Saudi Arabia | Instant Confirmation',
     description: 'Book your private taxi in Saudi Arabia online. Serving Makkah, Madinah, Jeddah, and Riyadh. Fixed rates with no hidden charges — confirm via WhatsApp in under 2 minutes.',
     keywords: ['book taxi online Saudi Arabia', 'VIP car booking Makkah', 'book private transport Madinah', 'executive car service booking', 'taxi reservation Saudi Arabia'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Book Elite Taxi in Saudi Arabia | VIP Transport',
         description: 'Book premium taxi service with instant confirmation. Makkah, Madinah, Jeddah. Available 24/7.',
         url: 'https://haramtaxiservice.com/booking',

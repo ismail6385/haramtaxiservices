@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Anchor, Briefcase, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Khafji. Transfers to Kuwait Border (Al Khafji Joint Operations), Dammam Airport, and local business hubs.',
     keywords: ['taxi Khafji', 'Khafji Kuwait border taxi', 'Khafji to Dammam taxi', 'KJO taxi', 'Al Khafji Joint Operations taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Khafji | Border & Business',
         description: 'Reliable transport in Al Khafji. Connecting you to the Kuwait Border and Dammam/Khobar.',
         url: 'https://haramtaxiservice.com/locations/khafji',

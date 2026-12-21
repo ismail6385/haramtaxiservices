@@ -11,15 +11,17 @@ import {
     AccordionItem,
     AccordionTrigger,
 } from '@/components/ui/accordion';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
         canonical: 'https://haramtaxiservice.com/contact',
     },
-    title: 'Contact Haram Taxi Service | WhatsApp & Phone 24/7',
+    title: { absolute: 'Contact Haram Taxi Service | WhatsApp & Phone 24/7' },
     description: 'Contact Haram Taxi Service for taxi bookings in Makkah, Madinah, Jeddah, and across Saudi Arabia. Available 24 hours via WhatsApp — we reply in under 2 minutes.',
     keywords: ['contact taxi Saudi Arabia', 'book luxury transport Makkah', 'premium transfer Madinah', 'VIP taxi Jeddah', 'executive car booking'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Contact Us | Executive Taxi Service Saudi Arabia',
         description: 'Contact us for premium transfers in Makkah, Madinah, and Jeddah. 24/7 VIP support available via WhatsApp.',
         url: 'https://haramtaxiservice.com/contact',

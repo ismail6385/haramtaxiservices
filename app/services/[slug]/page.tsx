@@ -9,6 +9,7 @@ import { ArrowRight, CheckCircle2, Star, Clock, MapPin, Phone, Home, ChevronRigh
 import { Suspense } from 'react';
 import PilgrimTips from '@/components/PilgrimTips';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 interface Props {
     params: Promise<{ slug: string }>;
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             canonical: `https://haramtaxiservice.com/services/${slug}`,
         },
         openGraph: {
+            images: DEFAULT_OG_IMAGES,
             title: seoTitle,
             description: service.description,
             type: 'website',

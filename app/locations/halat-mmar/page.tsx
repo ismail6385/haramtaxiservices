@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Send, User, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Halat Ammar. Serving pilgrims and travelers crossing the Saudi-Jordan border. Transfers to Tabuk and Medinah.',
     keywords: ['taxi Halat Ammar', 'Halat Ammar border taxi', 'pilgrim taxi Saudi', 'Tabuk to Halat Ammar taxi', 'Jordan border taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Halat Ammar | Pilgrim Gateway',
         description: 'Dedicated transport for Hajj and Umrah pilgrims entering from Jordan. Reliable transfers to Tabuk.',
         url: 'https://haramtaxiservice.com/locations/halat-mmar',

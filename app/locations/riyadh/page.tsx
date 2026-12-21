@@ -14,6 +14,7 @@ import CustomerUpdates from '@/components/CustomerUpdates';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import LocationNAP from '@/components/LocationNAP';
 import PopularServicesForCity from '@/components/PopularServicesForCity';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
     description: 'Book trusted taxi in Riyadh 24/7. KKIA airport transfers, Riyadh to Jeddah/Madinah/Khobar intercity, corporate chauffeur — fixed rates, no surge, WhatsApp booking.',
     keywords: ['taxi Riyadh', 'Riyadh airport taxi', 'KKIA taxi', 'Riyadh to Jeddah taxi', 'Riyadh to Madinah taxi', 'Riyadh to Makkah taxi', 'Riyadh to AlUla taxi', 'Riyadh to Khobar taxi', 'KAFD taxi', 'chauffeur service Riyadh', 'taxi service Riyadh Saudi Arabia', 'King Faisal Specialist Hospital taxi', 'Diriyah taxi', 'Diplomatic Quarter taxi Riyadh', 'female solo travel taxi Riyadh', 'expat taxi Riyadh'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Riyadh Taxi | KKIA Airport, Intercity & Corporate Chauffeur',
         description: 'Trusted taxi in Riyadh. KKIA airport transfers, Riyadh to Jeddah/Madinah/Khobar routes, corporate chauffeur. Fixed rates, 24/7 WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/riyadh',

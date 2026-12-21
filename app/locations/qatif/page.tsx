@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, ShoppingBag, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi service in Qatif, Tarout, and Saihat. Transfers to Dammam Airport, Jubail, and Khobar. 24/7 Service.',
     keywords: ['taxi Qatif', 'Qatif airport taxi', 'Tarout taxi', 'Saihat taxi', 'Dammam airport transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Qatif | Eastern Province',
         description: 'Professional transport in Qatif. Safe rides to Dammam, Jubail, and King Fahd Airport.',
         url: 'https://haramtaxiservice.com/locations/qatif',

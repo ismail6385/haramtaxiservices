@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/abha/al-soudah' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi from Abha to Al-Soudah — Saudi Arabia's highest accessible peak at 2,910m. Al-Soudah Adventure Park, cable car to Habala, escarpment views. Driver waits. Fixed rate.",
     keywords: ['Al-Soudah taxi', 'Al Soudah Abha taxi', "Saudi Arabia highest point taxi", 'Al-Soudah adventure park taxi', 'Abha mountain tour taxi', 'Habala cable car Al-Soudah taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Al-Soudah Taxi — Saudi Arabia's Highest Peak, Adventure Park & Cable Car",
         description: "Taxi to Al-Soudah (2,910m). Adventure park, cable car to Habala, escarpment views. Driver waits.",
         url: 'https://haramtaxiservice.com/locations/abha/al-soudah',

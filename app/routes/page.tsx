@@ -4,7 +4,7 @@ import { routesData } from '@/lib/routesData';
 import { MapPin, Clock, ArrowRight, Route as RouteIcon } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: 'Popular Taxi Routes in Saudi Arabia | Haram Taxi',
+    title: 'Popular Taxi Routes in Saudi Arabia',
     description: 'Explore our long-distance intercity taxi routes, cross-border transfers, and specialized Umrah transport services across Saudi Arabia.',
     alternates: {
         canonical: 'https://haramtaxiservice.com/routes',

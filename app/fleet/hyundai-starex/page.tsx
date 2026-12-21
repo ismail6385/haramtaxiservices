@@ -12,9 +12,10 @@ import {
 import RelatedVehicles from '@/components/RelatedVehicles';
 import PopularRoutesForVehicle from '@/components/PopularRoutesForVehicle';
 import RelatedLinks from '@/components/RelatedLinks';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Hyundai Starex Taxi in Saudi Arabia | 7-Seater Van Rental - Haram Taxi',
+    title: 'Hyundai Starex Taxi in Saudi Arabia | 7-Seater Van Rental',
     description: 'Book Hyundai Starex 7-seater van taxi in Saudi Arabia. Reliable family van for airport transfers and trips in Makkah, Madinah, Jeddah.',
     keywords: ['Hyundai Starex taxi', 'family van Saudi Arabia', '7 seater taxi', 'airport transfer van', 'reliable van'],
     alternates: {
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
         },
     },
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Hyundai Starex Family Van Taxi | 7-Seater',
         description: 'Book Hyundai Starex for reliable family travel in Saudi Arabia.',
         url: 'https://haramtaxiservice.com/fleet/hyundai-starex',

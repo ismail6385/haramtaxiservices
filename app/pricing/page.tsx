@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://haramtaxiservice.com/pricing',
     },
-    title: 'Our Executive Fleet & Service Areas | Haram Taxi Service',
+    title: 'Our Executive Fleet & Service Areas',
     description: 'Explore our premium fleet for Umrah & Hajj transfers. competitive quotes for Camry, GMC Yukon, Staria, and Hiace. WhatsApp for an instant quote.',
 };
 

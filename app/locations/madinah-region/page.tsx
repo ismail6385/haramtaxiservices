@@ -4,13 +4,15 @@ import { MapPin, ArrowRight, Car, Clock, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { Button } from '@/components/ui/button';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/madinah-region' },
-    title: 'Madinah Region Taxi Service | Madinah, Yanbu, Al Ula — Haram Taxi',
+    title: 'Madinah Region Taxi Service | Madinah, Yanbu, Al Ula',
     description: 'Trusted taxi service across the Madinah Region — Madinah Al-Munawwarah (PMIA Airport), Yanbu Industrial City, and Al Ula heritage site. Fixed rates, Ziyarat tours, 24/7 WhatsApp.',
     keywords: ['Madinah region taxi', 'Madinah taxi service', 'PMIA airport transfer', 'Yanbu taxi', 'Al Ula taxi', 'Madinah Ziyarat tour', 'Madinah to Makkah taxi', 'Yanbu to Madinah taxi', 'Hejaz taxi service', 'Al Ula tour transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Madinah Region Taxi Service | Madinah, Yanbu, Al Ula — Haram Taxi',
         description: 'Covering all of Madinah Province — Prophet\'s Mosque transfers, Ziyarat tours, Yanbu airport service, Al Ula heritage tours. Fixed rates 24/7.',
         url: 'https://haramtaxiservice.com/locations/madinah-region',

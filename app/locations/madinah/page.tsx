@@ -14,6 +14,7 @@ import PopularServicesForCity from '@/components/PopularServicesForCity';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import LocationNAP from '@/components/LocationNAP';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
     description: 'Trusted 24/7 taxi in Madinah. MED airport transfers, Quba & Uhud Ziyarat tours, Madinah to Makkah (4.5 hrs), Wadi Al-Jinn, and Hajj 2026 — fixed fares, no surge.',
     keywords: ['Madinah taxi', 'Madinah airport taxi', 'MED airport transfer Madinah', 'Madinah Ziyarat taxi', 'Madinah to Makkah taxi', 'Hajj 2026 taxi Madinah', 'Quba Mosque taxi', 'Mount Uhud taxi Madinah', 'Wadi Al-Jinn taxi', 'Madinah intercity taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Madinah Taxi — MED Airport, Ziyarat & Hajj 2026',
         description: 'Professional taxi in Madinah, City of the Prophet ﷺ. Airport transfers, Ziyarat tours, Makkah connections, Wadi Al-Jinn. 24/7 fixed rates.',
         url: 'https://haramtaxiservice.com/locations/madinah',

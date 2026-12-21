@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Sun, Flag, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Specialized taxi service in Sharurah. Transfers to Sharurah Airport (SHW) and Al Wadeeah Border (Yemen Crossing). Deep desert transport.',
     keywords: ['taxi Sharurah', 'Sharurah airport taxi', 'Al Wadeeah border taxi', 'Yemen border transfer', 'Empty Quarter taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Sharurah | Border & Desert',
         description: 'Your reliable ride in Sharurah. Airport pickups (SHW) and direct transfers to Al Wadeeah Border Post.',
         url: 'https://haramtaxiservice.com/locations/sharurah',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, AlertTriangle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/najran/bir-hima' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Bir Hima UNESCO World Heritage Site from Najran — 100km, 1 hour. 25,000+ ancient rock carvings (2021 UNESCO inscription). Driver waits — no transport at site. Fixed rate.',
     keywords: ['Bir Hima taxi', 'Bir Hima UNESCO taxi', 'Najran rock art taxi', 'Bir Hima day trip Najran', 'Bir Hima driver waits', 'UNESCO Najran taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Bir Hima UNESCO Taxi — Rock Art Day Trip from Najran',
         description: 'Taxi to Bir Hima UNESCO (2021). 100km from Najran. 25,000+ rock carvings. Driver waits. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/najran/bir-hima',

@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Anchor, Ship, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi service in Duba. Transfers to Duba Port (Egypt Ferry), Neom, and Tabuk Airport. 24/7 port pickup service.',
     keywords: ['taxi Duba', 'Duba port taxi', 'Duba ferry transfer', 'taxi to Tabuk from Duba', 'taxi to Neom from Duba'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Duba | Pearl of the Red Sea',
         description: 'Transport services in Duba. Connecting the Ferry Port to Tabuk, Neom, and local hotels.',
         url: 'https://haramtaxiservice.com/locations/duba',

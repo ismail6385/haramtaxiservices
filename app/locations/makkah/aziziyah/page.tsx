@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2, Clock } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah/aziziyah' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Aziziyah to Masjid Al-Haram in Makkah — 3km, 10 minutes. Aziziyah hotel pickup, KAIA airport transfers, Ziyarat tours. Fixed rate, 24/7 service for Hajj & Umrah.',
     keywords: ['Aziziyah taxi Makkah', 'Aziziyah to Haram taxi', 'Makkah Aziziyah transport', 'Aziziyah hotel taxi service', 'Hajj Aziziyah transfer', 'Umrah taxi Aziziyah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Aziziyah Taxi Makkah — Hotel to Haram Transport',
         description: 'Private taxi from Aziziyah hotels to Masjid Al-Haram. 10 minutes, fixed rate. KAIA airport transfers and Ziyarat tours available.',
         url: 'https://haramtaxiservice.com/locations/makkah/aziziyah',

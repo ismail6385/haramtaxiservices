@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: "Taxi to King Salman Park Riyadh — the world's largest urban park. Fixed rate transfers from KKIA, KAFD, Olaya, and all Riyadh hotels. Return trips and hourly chauffeur available.",
     keywords: ["King Salman Park taxi", "taxi to King Salman Park Riyadh", "King Salman Park transfer", "Riyadh park taxi", "Vision 2030 park Riyadh taxi"],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "King Salman Park Taxi Riyadh | World's Largest Urban Park",
         description: "Pre-booked taxi to King Salman Park. Fixed rate, return trips, hourly chauffeur. Book via WhatsApp.",
         url: 'https://haramtaxiservice.com/locations/riyadh/king-salman-park',

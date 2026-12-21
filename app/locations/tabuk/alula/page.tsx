@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk/alula' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from Tabuk to AlUla — 340km south, 3.5 hours. Hegra (Madain Saleh) Nabataean tombs, Dadan, Jabal Ikmah, AlUla Old Town. Day trips and overnight transfers from Tabuk.',
     keywords: ['AlUla taxi Tabuk', 'Hegra taxi from Tabuk', 'Madain Saleh taxi Tabuk', 'AlUla day trip Tabuk', 'Nabataean heritage tour', 'Dadan AlUla transport', 'Jabal Ikmah taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Tabuk to AlUla — Hegra, Madain Saleh & UNESCO Heritage Taxi Guide',
         description: 'Day trip or overnight taxi from Tabuk to AlUla. Nabataean tombs at Hegra, Dadan, Jabal Ikmah, AlUla Old Town. 3.5 hours each way.',
         url: 'https://haramtaxiservice.com/locations/tabuk/alula',

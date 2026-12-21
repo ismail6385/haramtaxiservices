@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/hail/al-qishla' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Al-Qishla Palace in Hail — Ottoman-era barracks and cultural heritage centre in Hail city centre. Part of the Hail heritage circuit. Fixed rate.',
     keywords: ['Al-Qishla Hail taxi', 'Hail Ottoman palace taxi', 'Hail cultural centre taxi', 'Hail heritage circuit taxi', 'Al Qishla Palace Hail'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al-Qishla Palace Hail — Ottoman Heritage & Cultural Centre Taxi',
         description: 'Taxi to Al-Qishla Palace, Hail Ottoman heritage centre. Part of Hail heritage circuit.',
         url: 'https://haramtaxiservice.com/locations/hail/al-qishla',

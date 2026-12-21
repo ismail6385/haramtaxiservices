@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Taxi in Al Rudaf, Taif — Al Rudaf Park, Taif Zoo, family recreational area transfers. Fixed rate, 24/7 service, WhatsApp booking.',
     keywords: ['Al Rudaf taxi', 'Al Rudaf Park taxi Taif', 'Taif zoo taxi', 'Al Rudaf Taif transfer', 'family taxi Taif', 'Taif recreation area taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al Rudaf Taxi Taif | Park & Recreation Transfers',
         description: 'Taxi to Al Rudaf Park, Taif Zoo, and all recreational areas. Fixed rate, family vehicles, 24/7 WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/taif/al-rudaf',

@@ -6,6 +6,7 @@ import { Suspense } from 'react';
 import { MapPin, Clock, Shield, Globe, Landmark, ArrowRight } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in Al Hofuf and Al Ahsa. Transfers to Al Ahsa Airport, Al Qara Mountain, and Riyadh. 24/7 Service.',
     keywords: ['taxi Al Hofuf', 'Al Ahsa taxi', 'Al Ahsa airport taxi', 'taxi to Al Qara', 'Hofuf local taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Hofuf | UNESCO Oasis',
         description: "Reliable transport in Al Ahsa. Connecting you to the world's largest oasis and heritage sites.",
         url: 'https://haramtaxiservice.com/locations/al-hofuf',

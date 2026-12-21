@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Plane } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jazan/jazan-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Meet & greet taxi at Jazan Airport (GIZ — King Abdullah bin Abdulaziz Airport). Flight tracked, name board at arrivals. Jazan city, Farasan Islands, Abha. Fixed rate, 24/7.',
     keywords: ['Jazan airport taxi', 'GIZ airport taxi', 'Jizan airport transfer', 'Jazan arrivals pickup', 'King Abdullah Airport Jazan taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Jazan Airport (GIZ) Taxi — Meet & Greet Arrivals Transfer',
         description: 'Pre-booked taxi at Jazan Airport (GIZ). Flight tracked, name board. City, Farasan Islands, Abha. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/jazan/jazan-airport',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/abha/khamis-mushait' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi in Khamis Mushait — Asir's twin city to Abha. King Khalid Military Academy, Khamis Mushait Souq, and intercity transfers. Fixed rate, 24/7.",
     keywords: ['Khamis Mushait taxi', 'Abha Khamis Mushait taxi', 'Khamis Mushait airport taxi', 'Khamis Mushait souq taxi', 'Asir taxi service'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Khamis Mushait Taxi — Asir Twin City, Souq & Airport",
         description: "Taxi in Khamis Mushait. King Khalid Military Academy, Khamis Mushait Souq. Abha airport, 24/7.",
         url: 'https://haramtaxiservice.com/locations/abha/khamis-mushait',

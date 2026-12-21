@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah/buraydah-dates-market' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Buraidah Dates Market (Souq Al-Tamr) — world's largest dates market, active August–September. Sukkari, Ruthab, 100+ varieties. Festival season transfers. Fixed rate.",
     keywords: ['Buraidah dates market taxi', 'Mahrajan Al-Tamr taxi', 'Souq Al-Tamr Buraidah', 'Buraidah dates festival taxi', 'Sukkari dates Buraidah', 'Qassim dates market'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Buraidah Dates Market Taxi — World's Largest Dates Market",
         description: "Taxi to Buraidah Dates Market, world's largest. Sukkari, 100+ varieties. August–September festival.",
         url: 'https://haramtaxiservice.com/locations/buraidah/buraydah-dates-market',

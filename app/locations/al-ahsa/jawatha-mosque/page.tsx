@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ahsa/jawatha-mosque' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Jawatha Mosque from Al-Ahsa — 25km, 30 minutes. One of the oldest mosques in the Arabian Peninsula, 7th century CE. First Jumu'ah outside Makkah. Driver waits. Fixed rate.",
     keywords: ["Jawatha Mosque taxi", "Al-Ahsa mosque taxi", "oldest mosque Eastern Arabia taxi", "Jawatha Al-Ahsa taxi", "Jawatha mosque transfer"],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Jawatha Mosque Taxi — Al-Ahsa Oldest Mosque Transfer",
         description: "Taxi to Jawatha Mosque, Al-Ahsa. 7th century CE, oldest mosque in Eastern Arabia. 25km. Driver waits.",
         url: 'https://haramtaxiservice.com/locations/al-ahsa/jawatha-mosque',

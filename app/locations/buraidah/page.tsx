@@ -6,6 +6,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import NearbyCities from '@/components/NearbyCities';
 import CustomerUpdates from '@/components/CustomerUpdates';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah' },
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     description: 'Taxi in Buraidah — Prince Naif Airport (ELQ), Buraidah Dates Market (world\'s largest), Unaizah, Ar Rass, Al Asyah. Capital of Qassim Region. Fixed rates, 24/7.',
     keywords: ['Buraidah taxi', 'Buraydah taxi', 'Qassim taxi', 'Buraidah airport taxi', 'ELQ airport taxi', 'Buraidah dates market taxi', 'Unaizah taxi', 'Riyadh to Buraidah taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Buraidah Taxi Service — Qassim Airport, Dates Market & Unaizah',
         description: 'Professional taxi in Buraidah. Airport transfers, dates market, Unaizah, Riyadh transfers. Fixed rates, 24/7.',
         url: 'https://haramtaxiservice.com/locations/buraidah',

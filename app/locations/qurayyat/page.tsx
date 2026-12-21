@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Flag, Plane, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi in Al Qurayyat. Direct transfers to Al Haditha Border (Jordan), Gurayat Domestic Airport (URY), and Al Jouf. 24/7 border crossing service.',
     keywords: ['taxi Qurayyat', 'taxi Al Haditha border', 'Jordan border taxi', 'Gurayat airport taxi', 'taxi to Amman from Saudi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Qurayyat | Jordan Border',
         description: 'Professional transport to Al Haditha Border (Jordan) and Qurayyat Airport (URY).',
         url: 'https://haramtaxiservice.com/locations/qurayyat',

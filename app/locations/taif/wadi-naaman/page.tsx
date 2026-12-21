@@ -8,6 +8,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Wadi Naaman, Taif — Damask rose farm tours, honey markets, and traditional perfume distilleries. Best in March–April rose season. Fixed rate, 24/7 WhatsApp.',
     keywords: ['Wadi Naaman taxi', 'Taif rose farm taxi', 'Taif rose festival taxi', 'Wadi Naaman tour', 'Taif honey market taxi', 'Taif perfume factory tour', 'Damask rose farm Taif'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Wadi Naaman Taxi | Rose Farm Tours & Honey Market, Taif',
         description: 'Taxi to Wadi Naaman rose farms, honey markets, and perfume factories in Taif. Best March–April. Fixed rate via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/taif/wadi-naaman',

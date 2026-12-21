@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/madinah/wadi-al-jinn' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Private taxi to Wadi Al-Jinn (Al-Baida Magnetic Valley) — 40km north of Madinah. Cars roll uphill, water flows against gravity. Popular Madinah day trip. Fixed rate.",
     keywords: ['Wadi Al-Jinn taxi Madinah', 'Magnetic Hill Madinah taxi', 'Al-Baida Valley taxi', 'Wadi Al-Jinn tour', 'Madinah day trip Wadi Jinn'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Wadi Al-Jinn Taxi — Magnetic Valley Day Trip from Madinah',
         description: "Private taxi to the magnetic Wadi Al-Jinn (Al-Baida Valley) from Madinah — where cars appear to roll uphill. 40 minutes. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/madinah/wadi-al-jinn',

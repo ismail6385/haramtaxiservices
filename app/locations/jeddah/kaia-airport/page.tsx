@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, Car, ArrowRight, Plane, AlertCircle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/kaia-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Pre-booked KAIA airport taxi — Terminal 1 and Hajj Terminal. Fixed-rate transfers to Makkah (75 min), Madinah (4 hrs), and all Jeddah hotels. Hajj 2026 permitted.',
     keywords: ['KAIA airport taxi', 'Jeddah airport transfer', 'KAIA to Makkah taxi', 'King Abdulaziz airport taxi', 'Jeddah airport Makkah', 'Hajj terminal taxi Jeddah', 'KAIA T1 taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'KAIA Airport Taxi Jeddah — Fixed Fare to Makkah & Madinah',
         description: 'Meet & greet at KAIA Terminal 1 and Hajj Terminal. Fixed fares to Makkah, Madinah, Taif and Jeddah hotels. Hajj-permitted. 24/7.',
         url: 'https://haramtaxiservice.com/locations/jeddah/kaia-airport',

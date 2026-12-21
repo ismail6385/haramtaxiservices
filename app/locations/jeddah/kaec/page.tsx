@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, Building2 } from 'lucide-react';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/kaec' },
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     description: 'Private taxi between KAEC (King Abdullah Economic City) and Jeddah KAIA Airport. 90-minute fixed-rate transfer. Business and expat transfers, Makkah connections available.',
     keywords: ['KAEC taxi', 'King Abdullah Economic City taxi', 'KAEC to Jeddah taxi', 'KAEC airport transfer', 'KAEC to KAIA taxi', 'Rabigh KAEC taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'KAEC Taxi — King Abdullah Economic City to Jeddah & KAIA',
         description: 'Fixed-rate taxi between KAEC and Jeddah. 90 min. Business, expat, and airport transfers. Book via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/jeddah/kaec',

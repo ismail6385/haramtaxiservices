@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Tractor, Castle, ArrowRight, Building, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service in Al Kharj. Transfers to Al Kharj Industrial City, Prince Sattam University, and Riyadh. 24/7 service.',
     keywords: ['taxi Al Kharj', 'Al Kharj industrial city taxi', 'taxi to Riyadh from Kharj', 'Al Kharj palaces taxi', 'Prince Sattam University taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Kharj | Industry & History',
         description: 'Reliable transport in Al Kharj. Connecting the Industrial City, University, and historic palaces to Riyadh.',
         url: 'https://haramtaxiservice.com/locations/kharj',

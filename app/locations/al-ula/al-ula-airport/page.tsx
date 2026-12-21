@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ula/al-ula-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi from AlUla Airport (ULH) — Prince Abdul Majeed bin Abdulaziz Airport. Pre-book essential — no taxis at ULH arrivals. Saudia, flyadeal, flynas. Resort drop-offs, fixed rate.',
     keywords: ['AlUla airport taxi', 'ULH airport transfer', 'Prince Abdul Majeed airport taxi', 'AlUla airport pickup', 'AlUla ULH taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'AlUla Airport (ULH) Taxi — Prince Abdul Majeed Airport Transfer',
         description: 'Pre-book ULH AlUla airport taxi. No taxis at arrivals. Resort drops, fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ula/al-ula-airport',

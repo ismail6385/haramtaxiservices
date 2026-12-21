@@ -6,6 +6,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/najran' },
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     description: "Private taxi in Najran — EAM Airport pickups, Al-Ukhdood archaeological site, Bir Hima UNESCO rock art, Emara Palace, Wadi Najran. Fixed rate 24/7.",
     keywords: ['Najran taxi', 'Al-Ukhdood taxi', 'Najran airport taxi', 'EAM airport transfer', 'Bir Hima taxi', 'Najran private car', 'Najran heritage tour taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Najran Taxi — Al-Ukhdood, Bir Hima UNESCO & Airport Transfers',
         description: "Private taxi in Najran. EAM Airport, Al-Ukhdood ruins, Bir Hima UNESCO, Emara Palace. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/najran',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2, Building2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/dammam/jubail' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Jubail Industrial City — SABIC, petrochem plants, contractor transfers, KFAC Airport pickups to Jubail. Fixed rates for individuals and corporate groups. 24/7.',
     keywords: ['Jubail taxi', 'Jubail Industrial City taxi', 'SABIC Jubail taxi', 'contractor transfer Jubail', 'Dammam to Jubail taxi', 'Khobar to Jubail taxi', 'KFAC to Jubail transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Jubail Taxi — Industrial City, SABIC & Contractor Airport Transfers',
         description: 'Professional taxi to Jubail Industrial City. SABIC, contractor transfers, KFAC Airport. Fixed rates, group vehicles.',
         url: 'https://haramtaxiservice.com/locations/dammam/jubail',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/madinah/mount-uhud' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Private taxi to Mount Uhud (Jabal Uhud) — site of the Battle of Uhud in 625 CE and the Martyrs' Cemetery. 15 minutes from Madinah's Haram zone. Fixed rate, all hotels served.",
     keywords: ['Mount Uhud taxi Madinah', 'Jabal Uhud taxi', 'Battle of Uhud Ziyarat', 'Uhud martyrs cemetery taxi', 'Madinah Uhud transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Mount Uhud Taxi Madinah — Battle of Uhud Ziyarat Transfer',
         description: "Fixed-rate taxi to Jabal Uhud and the Martyrs' Cemetery from all Madinah hotels. 15-minute transfer. Half-day Ziyarat tours available.",
         url: 'https://haramtaxiservice.com/locations/madinah/mount-uhud',

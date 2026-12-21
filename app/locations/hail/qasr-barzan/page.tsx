@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/hail/qasr-barzan' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Qasr Barzan in Hail — the 19th-century mud-brick palace of the Al Rashid Shammar dynasty. City centre, walking distance from hotels. Fixed rate.',
     keywords: ['Qasr Barzan Hail taxi', 'Hail heritage taxi', 'Al Rashid palace Hail', 'Shammar palace taxi', 'Hail city tour taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Qasr Barzan Hail — Shammar Emirate Palace Heritage Tour',
         description: 'Taxi to Qasr Barzan, the historic Shammar palace in Hail city centre. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/hail/qasr-barzan',

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah/ar-rass' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Ar Rass from Buraidah — 110km south, 1 hour. Historic Qassim town, old fort, traditional souq. Fixed rate.',
     keywords: ['Ar Rass taxi', 'Al Rass taxi', 'Ar Rass Buraidah taxi', 'Qassim Ar Rass taxi', 'Ar Rass historic town taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Ar Rass Taxi — Historic Qassim Town Transfer',
         description: 'Taxi from Buraidah to Ar Rass. 110km, historic town, old fort. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/buraidah/ar-rass',

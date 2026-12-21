@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/abha/asir-national-park' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Asir National Park from Abha — juniper cloud forest, Dalghan Adventure Park, Al-Soudah peak, Habala viewpoint. Driver waits. Fixed rate, 24/7.',
     keywords: ['Asir National Park taxi', 'Dalghan adventure park taxi', 'Abha national park taxi', 'cloud forest Asir taxi', 'Al-Soudah taxi', 'Abha day trip taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Asir National Park Taxi — Cloud Forest, Dalghan & Day Trips from Abha',
         description: 'Taxi to Asir National Park. Cloud forest, Dalghan Adventure Park, Al-Soudah. Driver waits. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/abha/asir-national-park',

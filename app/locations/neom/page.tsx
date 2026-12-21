@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Anchor, Zap, ArrowRight, Building } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Premier taxi service in NEOM. Luxury transfers to The Line, Trojena, Sindalah, and Oxagon. Connecting NEOM Bay Airport (NUM) with the future.',
     keywords: ['taxi NEOM', 'NEOM Bay airport taxi', 'The Line taxi', 'Trojena transfer', 'Sindalah ride', 'taxi to Tabuk from NEOM'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in NEOM | Future City Transport',
         description: 'Reliable rides in NEOM. Connecting you to the airport (NUM), The Line, and Trojena.',
         url: 'https://haramtaxiservice.com/locations/neom',

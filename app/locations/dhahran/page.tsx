@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Briefcase, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Executive taxi service in Dhahran. Serving Saudi Aramco Camp, KFUPM, and Techno Valley. Reliable airport transfers to Dammam Airport.',
     keywords: ['taxi Dhahran', 'Dhahran taxi service', 'Aramco taxi', 'KFUPM taxi', 'Dhahran to Bahrain taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Dhahran | Energy Capital',
         description: 'Professional transport in Dhahran. Safe rides for Aramco employees, KFUPM students, and business travelers.',
         url: 'https://haramtaxiservice.com/locations/dhahran',

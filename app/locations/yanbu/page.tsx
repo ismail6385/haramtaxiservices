@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Star, Shield, Car, CheckCircle2, Factory, Ship, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Professional taxi service in Yanbu. Reliable transfers to Prince Abdul Mohsin Airport (YNB), Royal Commission, and Yanbu Industrial City. 24/7.',
     keywords: ['taxi Yanbu', 'Yanbu airport taxi', 'Yanbu Industrial City transport', 'Yanbu driver', 'Royal Commission taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Yanbu | Royal Commission & Airport',
         description: 'Trusted transport in Yanbu. Serving the Industrial City, Airport (YNB), and Historic Yanbu.',
         url: 'https://haramtaxiservice.com/locations/yanbu',

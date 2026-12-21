@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, Anchor } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/corniche' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi for Jeddah Corniche — 30km Red Sea waterfront, King Fahd Fountain, Al Hamra Corniche, and seafront hotels. Fixed-rate private transfers and city tours.',
     keywords: ['Jeddah Corniche taxi', 'King Fahd Fountain taxi', 'Jeddah waterfront taxi', 'Jeddah Corniche transfer', 'Jeddah seafront taxi', 'Al Hamra Corniche taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Jeddah Corniche Taxi | Red Sea Waterfront Transfer',
         description: 'Private taxi for Jeddah Corniche, King Fahd Fountain, and Red Sea seafront hotels. Fixed rate. 24/7.',
         url: 'https://haramtaxiservice.com/locations/jeddah/corniche',

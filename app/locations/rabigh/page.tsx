@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Factory, Fuel, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Professional taxi service in Rabigh. Serving Rabigh Refining, Petro Rabigh, and KAEC. Reliable corporate transport.',
     keywords: ['taxi Rabigh', 'Rabigh industrial taxi', 'Petro Rabigh taxi', 'Rabigh to KAEC taxi', 'Rabigh to Jeddah taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Rabigh | Industrial Hub',
         description: 'Reliable transport in Rabigh. Corporate rides for Petro Rabigh and industrial sectors.',
         url: 'https://haramtaxiservice.com/locations/rabigh',

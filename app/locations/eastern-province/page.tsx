@@ -4,13 +4,15 @@ import { MapPin, ArrowRight, Car, Clock, Shield, Users, Star } from 'lucide-reac
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { Button } from '@/components/ui/button';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/eastern-province' },
-    title: 'Eastern Province Taxi Service | Dammam, Khobar, Jubail, Dhahran — Haram Taxi',
+    title: 'Eastern Province Taxi Service | Dammam, Khobar, Jubail, Dhahran',
     description: 'Trusted taxi service across Saudi Arabia\'s Eastern Province — Dammam, Al Khobar, Dhahran, Jubail, Qatif, Al Ahsa, Ras Tanura, Khafji, Abqaiq, Salwa. Fixed rates, 24/7.',
     keywords: ['Eastern Province taxi', 'Dammam taxi', 'Khobar taxi service', 'Jubail taxi', 'Dhahran taxi', 'Qatif taxi', 'Al Ahsa taxi', 'Bahrain Causeway taxi', 'King Fahd Causeway transfer', 'Eastern Saudi Arabia taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Eastern Province Taxi Service | Dammam, Khobar, Jubail — Haram Taxi',
         description: 'Complete taxi coverage across Saudi Arabia\'s Eastern Province. Bahrain Causeway, oil city transfers, airport service. Fixed rates 24/7.',
         url: 'https://haramtaxiservice.com/locations/eastern-province',

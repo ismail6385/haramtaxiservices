@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Truck, Landmark, UserCheck, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Trusted taxi service at Al Haditha Land Port. Transfers to Qurayyat, Tabuk, and Jordan border. 24/7 passenger and cargo logistics support.',
     keywords: ['taxi Al Haditha', 'Al Haditha border taxi', 'Saudi Jordan border taxi', 'Qurayyat to Haditha taxi', 'Al Haditha customs taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Haditha | Largest Land Port',
         description: 'Reliable transport at the Middle East\'s largest land port. Connecting Saudi Arabia and Jordan.',
         url: 'https://haramtaxiservice.com/locations/al-haditha',

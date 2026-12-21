@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Waves, Ship, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premium taxi service in Umluj. Transfers to Red Sea Airport (RSI), Umluj Port, and white sand beaches. Intercity rides to Yanbu and Tabuk.',
     keywords: ['taxi Umluj', 'Umluj airport taxi', 'Red Sea Project taxi', 'Red Sea airport transfer', 'Umluj beach taxi', 'taxi to Yanbu from Umluj'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Umluj | Red Sea Paradise',
         description: 'Reliable transport in Umluj. Connecting you to the pristine beaches and the Red Sea International Airport.',
         url: 'https://haramtaxiservice.com/locations/umluj',

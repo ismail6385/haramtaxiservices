@@ -1,58 +1,21 @@
 import { MetadataRoute } from 'next'
-import fs from 'fs'
-import path from 'path'
 import { routesData } from '@/lib/routesData'
 import { servicesData } from '@/lib/servicesData'
 import { blogData } from '@/lib/blogData'
+// Generated at build time by scripts/generate-sitemap-pages.mjs. Don't read
+// app/ with fs here: that folder doesn't exist on Cloudflare Workers, which
+// silently dropped every location and fleet page from the sitemap.
+import { locationsPages, fleetPages, toolsPages } from '@/lib/sitemapPages.generated'
+
+// Keep in sync with the city list in app/tools/prayer-times/page.tsx.
+const PRAYER_TIME_CITIES = ['makkah', 'madinah', 'jeddah', 'taif']
+
+// app/blog/[slug]/page.tsx only serves the first 30 posts; listing the rest
+// would send Google to 404s. Keep this number in sync with that page.
+const LIVE_BLOG_COUNT = 30
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://haramtaxiservice.com'
-
-    // Get all location directories dynamically (including nested sub-districts)
-    const locationsDir = path.join(process.cwd(), 'app/locations')
-    let locationPages: string[] = []
-
-    try {
-        if (fs.existsSync(locationsDir)) {
-            const topLevel = fs.readdirSync(locationsDir)
-                .filter(file => {
-                    const fullPath = path.join(locationsDir, file)
-                    return fs.statSync(fullPath).isDirectory() && file !== '[slug]'
-                })
-
-            for (const city of topLevel) {
-                locationPages.push(`/locations/${city}`)
-                // Include sub-district pages (e.g. /locations/taif/al-hada)
-                const cityDir = path.join(locationsDir, city)
-                const subDirs = fs.readdirSync(cityDir).filter(sub => {
-                    const fullPath = path.join(cityDir, sub)
-                    return fs.statSync(fullPath).isDirectory() && sub !== '[slug]'
-                })
-                for (const sub of subDirs) {
-                    locationPages.push(`/locations/${city}/${sub}`)
-                }
-            }
-        }
-    } catch (e) {
-        console.error('Error reading locations directory for sitemap:', e)
-    }
-
-    // Get all fleet directories dynamically
-    const fleetDir = path.join(process.cwd(), 'app/fleet')
-    let fleetPages: string[] = []
-
-    try {
-        if (fs.existsSync(fleetDir)) {
-            fleetPages = fs.readdirSync(fleetDir)
-                .filter(file => {
-                    const fullPath = path.join(fleetDir, file)
-                    return fs.statSync(fullPath).isDirectory() && file !== '[slug]'
-                })
-                .map(vehicle => `/fleet/${vehicle}`)
-        }
-    } catch (e) {
-        console.error('Error reading fleet directory for sitemap:', e)
-    }
 
     // Static pages
     const routes = [
@@ -85,12 +48,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.7,
     }))
 
-    // Add location pages to sitemap
-    const locationSitemap = locationPages.map((route) => ({
+    // Add location pages to sitemap (cities and their sub-districts)
+    const locationSitemap = locationsPages.map((route) => ({
         url: `${baseUrl}${route}`,
         lastModified: new Date(),
         changeFrequency: 'weekly' as const,
         priority: 0.9,
+    }))
+
+    // Add tool pages (calculators, converters, prayer times per city)
+    const toolSitemap = [
+        ...toolsPages,
+        ...PRAYER_TIME_CITIES.map((city) => `/tools/prayer-times/${city}`),
+    ].map((route) => ({
+        url: `${baseUrl}${route}`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly' as const,
+        priority: 0.6,
     }))
 
     // Add dynamic routes (from lib/routesData)
@@ -109,13 +83,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.8,
     }))
 
-    // Add dynamic blog posts (from lib/blogData)
-    const blogSitemap = blogData.map((post) => ({
+    // Add blog posts that are actually live (from lib/blogData)
+    const blogSitemap = blogData.slice(0, LIVE_BLOG_COUNT).map((post) => ({
         url: `${baseUrl}/blog/${post.slug}`,
         lastModified: new Date(post.date), // Use actual post date if available
         changeFrequency: 'monthly' as const,
         priority: 0.6,
     }))
 
-    return [...routes, ...fleetSitemap, ...locationSitemap, ...routesSitemap, ...servicesSitemap, ...blogSitemap]
+    return [...routes, ...fleetSitemap, ...locationSitemap, ...toolSitemap, ...routesSitemap, ...servicesSitemap, ...blogSitemap]
 }

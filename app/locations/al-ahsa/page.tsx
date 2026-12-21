@@ -7,6 +7,7 @@ import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import NearbyCities from '@/components/NearbyCities';
 import PopularServicesForCity from '@/components/PopularServicesForCity';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ahsa' },
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     description: 'Private taxi in Al-Ahsa (Hofuf) — Al-Qara Mountain caves, Jawatha Mosque (oldest in Eastern Arabia), Qasr Ibrahim, UNESCO Oasis, Al-Uqair coast, HOF Airport. Fixed rate 24/7.',
     keywords: ['Al-Ahsa taxi', 'Hofuf taxi', 'Al-Qara Mountain taxi', 'Jawatha Mosque taxi', 'UNESCO oasis Al-Ahsa taxi', 'HOF airport taxi', 'Al-Ahsa airport transfer', 'Al-Uqair taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al-Ahsa Taxi — UNESCO Oasis, Al-Qara Mountain & HOF Airport',
         description: 'Private taxi in Al-Ahsa. UNESCO oasis, Al-Qara caves, Jawatha Mosque. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/al-ahsa',

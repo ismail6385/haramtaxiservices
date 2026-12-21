@@ -1,15 +1,17 @@
 ﻿import { Metadata } from 'next';
 import Link from 'next/link';
 import { MapPin, ArrowRight } from 'lucide-react';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Taxi Service Locations in Saudi Arabia | All 13 Regions — Haram Taxi',
+    title: 'Taxi Service Locations in Saudi Arabia | All 13 Regions',
     description: 'Professional taxi service across all Saudi Arabia regions — Makkah, Madinah, Riyadh, Eastern Province, Asir, Tabuk and more. 50+ cities, 24/7 WhatsApp booking, fixed rates.',
     keywords: ['taxi service Saudi Arabia', 'Saudi Arabia regions taxi', 'Makkah region taxi', 'Eastern Province taxi', 'Riyadh region taxi', 'Madinah region taxi', 'Asir taxi', 'Tabuk taxi', 'all Saudi cities taxi', 'KSA private taxi'],
     alternates: {
         canonical: 'https://haramtaxiservice.com/locations',
     },
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service Locations in Saudi Arabia — All Regions',
         description: 'Covering all 13 Saudi Arabia regions. 50+ cities served with fixed rates and 24/7 WhatsApp booking.',
         url: 'https://haramtaxiservice.com/locations',

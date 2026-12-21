@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah/al-asyah' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Al Asyah from Buraidah — 90km, 55 minutes. Heritage village, traditional pottery, dramatic sandstone cliffs. Qassim hidden gem. Fixed rate.',
     keywords: ['Al Asyah taxi', 'Al Asyah Buraidah taxi', 'Al Asyah heritage village', 'Qassim pottery village taxi', 'Al Asyah sandstone taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al Asyah Taxi — Heritage Village & Pottery, Qassim',
         description: 'Taxi from Buraidah to Al Asyah heritage village. 90km, pottery, sandstone landscape.',
         url: 'https://haramtaxiservice.com/locations/buraidah/al-asyah',

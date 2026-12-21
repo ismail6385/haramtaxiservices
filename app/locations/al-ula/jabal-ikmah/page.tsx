@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ula/jabal-ikmah' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Jabal Ikmah from AlUla — AlUla's open-air library with thousands of Nabataean, Lihyanite, and ancient Arabian inscriptions. Sacred valley, 12km from AlUla. Fixed rate.",
     keywords: ['Jabal Ikmah AlUla taxi', 'AlUla open air library taxi', 'ancient inscriptions AlUla taxi', 'Jabal Ikmah transfer', 'AlUla sacred valley taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Jabal Ikmah Taxi — AlUla Open-Air Library Transfer",
         description: "Taxi to Jabal Ikmah, AlUla's open-air library. Ancient inscriptions, sacred valley, 12km. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/al-ula/jabal-ikmah',

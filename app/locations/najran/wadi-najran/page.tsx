@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/najran/wadi-najran' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Wadi Najran and Najran Dam — 20km from city, scenic oasis valley, date palm groves, reservoir. Most picturesque landscape in Najran Province. Fixed rate.',
     keywords: ['Wadi Najran taxi', 'Najran Dam taxi', 'Najran oasis taxi', 'Wadi Najran transfer', 'Najran valley taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Wadi Najran Taxi — Dam, Oasis Valley & Date Palms Transfer',
         description: 'Taxi to Wadi Najran and the dam. Scenic oasis, 20km from city. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/najran/wadi-najran',

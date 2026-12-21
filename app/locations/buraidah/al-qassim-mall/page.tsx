@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah/al-qassim-mall' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Al Qassim Mall area in Buraidah — commercial centre, major hotels, restaurants. Airport connections, hotel pickups. Fixed rate.',
     keywords: ['Al Qassim Mall taxi', 'Buraidah mall taxi', 'Buraidah hotel taxi', 'Buraidah commercial centre taxi', 'Qassim mall transfer'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Al Qassim Mall Taxi — Buraidah Commercial & Hotel District',
         description: 'Taxi to Al Qassim Mall, Buraidah hotels and commercial centre. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/buraidah/al-qassim-mall',

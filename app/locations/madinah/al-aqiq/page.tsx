@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/madinah/al-aqiq' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Private taxi to Miqat Dhul Hulayfah (Abyar Ali / Bir Ali) — where pilgrims from Madinah enter Ihram before Umrah or Hajj. 10 minutes from Markaziah. Fixed rate.",
     keywords: ['Miqat Madinah taxi', 'Dhul Hulayfah taxi', 'Abyar Ali taxi Madinah', 'Bir Ali Madinah taxi', 'Ihram Miqat Madinah taxi', 'Al-Aqiq Madinah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Miqat Dhul Hulayfah Taxi — Ihram Entry Point from Madinah',
         description: "Fixed-rate taxi to Miqat Dhul Hulayfah (Abyar Ali) from all Madinah hotels. Where Madinah-route pilgrims enter Ihram for Umrah and Hajj.",
         url: 'https://haramtaxiservice.com/locations/madinah/al-aqiq',

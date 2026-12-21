@@ -3,15 +3,17 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { Users, Briefcase, CheckCircle2, ArrowRight, Car, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
         canonical: 'https://haramtaxiservice.com/fleet',
     },
-    title: 'Our Taxi Fleet | GMC Yukon, Toyota Camry & VIP Vans | Haram Taxi Service',
+    title: 'Our Taxi Fleet | GMC Yukon, Toyota Camry & VIP Vans',
     description: 'View our private taxi fleet in Saudi Arabia — GMC Yukon XL (7-seat), Toyota Camry, Hyundai Staria, and Toyota Hiace. All vehicles are air-conditioned, licensed, and available 24/7.',
     keywords: ['chauffeur fleet Saudi Arabia', 'GMC Yukon VIP', 'executive sedan Makkah', 'premium family transport', 'luxury SUV chauffeur', 'VIP pilgrimage transport', 'Saudi Arabia executive car'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Elite Chauffeur Fleet | Premium Saudi VIP Transport',
         description: 'Elite SUVs, executive sedans, and VIP vans for distinguished travel in Saudi Arabia. Reserve your professional chauffeur today.',
         url: 'https://haramtaxiservice.com/fleet',

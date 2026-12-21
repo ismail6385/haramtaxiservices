@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Landmark, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Reliable taxi service in Shaqra and Ushaiger. Transfers to Riyadh, Buraydah, and historic heritage villages. Book now.',
     keywords: ['taxi Shaqra', 'Ushaiger taxi', 'Riyadh to Shaqra taxi', 'Shaqra university taxi', 'Ushaiger heritage village'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Shaqra & Ushaiger | Najd Heritage',
         description: 'Explore the heart of Najd. Safe transport to Ushaiger Heritage Village and Shaqra University.',
         url: 'https://haramtaxiservice.com/locations/shaqra',

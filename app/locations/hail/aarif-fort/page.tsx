@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/hail/aarif-fort' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to A'arif Fort in Hail — the hilltop fortress overlooking Hail city. Best panoramic view in Hail. 3km from city centre. Part of Hail heritage circuit.",
     keywords: ["A'arif Fort taxi", "Aarif Fort Hail taxi", 'Hail fort taxi', 'Hail city view taxi', 'Qasr Aarif Hail', 'Hail heritage tour taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "A'arif Fort Hail — Hilltop Fortress Panorama Taxi",
         description: "Taxi to A'arif Fort, Hail's hilltop fortress with best city panorama. 3km from centre.",
         url: 'https://haramtaxiservice.com/locations/hail/aarif-fort',

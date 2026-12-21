@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, Car, Plane } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/madinah/med-airport' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Pre-booked taxi from Madinah Airport (MED) — Prince Mohammad bin Abdulaziz Airport. Meet & greet, name board, 20-min to Markaziah hotels. Fixed rate, 24/7, Hajj 2026.',
     keywords: ['Madinah airport taxi', 'MED airport transfer', 'Prince Mohammad airport taxi Madinah', 'Madinah airport to hotel', 'MED taxi Madinah'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Madinah Airport Taxi (MED) — Prince Mohammad bin Abdulaziz Airport',
         description: 'Meet & greet from Madinah MED Airport to all Madinah hotels. Fixed fare, flight tracked, 24/7. Book via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/madinah/med-airport',

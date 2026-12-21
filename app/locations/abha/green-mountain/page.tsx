@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, CheckCircle2 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/abha/green-mountain' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: "Taxi to Abha Green Mountain (Jabal Akhdar) — cable car, Abha Dam Lake, city panorama. 10 minutes from central Abha. Fixed rate, 24/7.",
     keywords: ['Green Mountain Abha taxi', 'Jabal Akhdar Abha taxi', 'Abha cable car taxi', 'Abha Dam Lake taxi', 'Abha city tour taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: "Green Mountain Abha — Jabal Akhdar Cable Car & City Panorama Taxi",
         description: "Taxi to Abha Green Mountain. Cable car, Abha Dam Lake panorama, city views. Fixed rate.",
         url: 'https://haramtaxiservice.com/locations/abha/green-mountain',

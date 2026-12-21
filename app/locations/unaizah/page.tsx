@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Leaf, Truck, ArrowRight, Sun, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Best taxi service in Unaizah. Transfers to Buraidah, Prince Naif Airport (ELQ), and Al Ghadha Park. Reliable rides for festivals.',
     keywords: ['taxi Unaizah', 'Unaizah airport taxi', 'taxi to Buraidah from Unaizah', 'Al Ghadha Park taxi', 'Unaizah date festival taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Unaizah | Paris of Najd',
         description: 'Comfortable transport in Unaizah. Connecting you to Qassim\'s heritage sites and Prince Naif Airport.',
         url: 'https://haramtaxiservice.com/locations/unaizah',

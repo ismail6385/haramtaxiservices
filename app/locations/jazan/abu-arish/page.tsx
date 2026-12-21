@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jazan/abu-arish' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Taxi to Abu Arish from Jazan — 60km, 50 minutes. Historic trading town, Hamdah Fort (Ottoman-era), traditional souq. Jazan Region heritage transfer. Fixed rate.',
     keywords: ['Abu Arish taxi', 'Abu Arish Jazan taxi', 'Hamdah Fort taxi', 'Jazan to Abu Arish taxi', 'Abu Arish heritage tour'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Abu Arish Taxi — Hamdah Fort & Historic Trading Town',
         description: 'Taxi to Abu Arish from Jazan. 60km, Hamdah Fort, traditional souq. Fixed rate.',
         url: 'https://haramtaxiservice.com/locations/jazan/abu-arish',

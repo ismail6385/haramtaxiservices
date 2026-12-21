@@ -6,6 +6,7 @@ import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Waves, Building2, ArrowRight, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 export const metadata: Metadata = {
     alternates: {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description: 'Premium taxi service in Al Khobar. Transfers to Bahrain (King Fahd Causeway), Dammam Airport (DMM), and Half Moon Bay. VIP Chauffeur services available.',
     keywords: ['taxi Al Khobar', 'Khobar taxi', 'Bahrain Causeway taxi', 'Khobar to Bahrain transfer', 'DMM airport taxi'],
     openGraph: {
+        images: DEFAULT_OG_IMAGES,
         title: 'Taxi Service in Al Khobar | Bahrain & Airport Transfer',
         description: 'Reliable rides in Al Khobar. Direct transfers to Bahrain via the Causeway and King Fahd Airport.',
         url: 'https://haramtaxiservice.com/locations/khobar',
