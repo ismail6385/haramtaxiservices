@@ -2,9 +2,9 @@
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Private Car, Taxi, Limo & Chauffeur Service in Saudi Arabia | 24/7 Service',
+    absolute: 'Private Taxi & Chauffeur in Saudi Arabia & GCC | Haram Taxi',
   },
-  description: 'Saudi Arabia\'s most trusted private taxi service. Specialising in Umrah transfers, Makkah to Madinah routes, and Jeddah Airport pickups. Fixed rates, no pre-payment, 24/7 availability.',
+  description: 'Private taxi & chauffeur service across Saudi Arabia and the GCC. Umrah transfers, airport pickups & cross-border trips to Bahrain, Kuwait, Qatar & UAE. 24/7.',
   keywords: [
     'taxi service saudi arabia', 'umrah taxi', 'makkah to madinah taxi', 'jeddah airport taxi',
     'private driver saudi', 'haram taxi', 'rent a car with driver saudi arabia',
@@ -16,16 +16,16 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: DEFAULT_OG_IMAGES,
-    title: 'Haram Taxi Service | Trusted Saudi Arabia Transportation',
-    description: 'Book your private taxi for Umrah or intercity travel. Professional, reliable, and luxury transport.',
+    title: 'Haram Taxi Service | Private Taxi Across Saudi Arabia & the GCC',
+    description: 'Umrah transfers, airport pickups, intercity and cross-border taxi across Saudi Arabia, Bahrain, Kuwait, Qatar, UAE & Oman.',
     url: 'https://haramtaxiservice.com',
     siteName: 'Haram Taxi Service',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Haram Taxi Service | Private Taxi Saudi Arabia',
-    description: 'Professional taxi service in Makkah, Madinah, and Jeddah. Available 24/7.',
+    title: 'Haram Taxi Service | Private Taxi Saudi Arabia & GCC',
+    description: 'Private taxi across Saudi Arabia and the GCC: Umrah, airports and cross-border trips. Available 24/7.',
   },
 };
 import Hero from '@/components/Hero';

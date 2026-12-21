@@ -29,13 +29,13 @@ export default function Hero() {
 
                     {/* H1 — keyword-focused, deliberately distinct from the <title> tag */}
                     <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-black text-white leading-[1.1] tracking-tight mb-6 animate-in fade-in slide-in-from-bottom-8 duration-1000">
-                        Private Taxi &amp; Chauffeur Service for Umrah Travel<br />
-                        <span className="text-brand-gold">in Makkah, Madinah, Jeddah &amp; Across Saudi Arabia</span>
+                        Private Taxi &amp; Chauffeur Service<br />
+                        <span className="text-brand-gold">Across Saudi Arabia &amp; All GCC Countries</span>
                     </h1>
 
                     {/* Supporting text — keyword-rich, audience-clear */}
                     <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-8 animate-in fade-in duration-1000 delay-150">
-                        Private taxi transfers for Umrah, Hajj, airport pickups, hotel transfers and intercity travel across Jeddah Airport, Makkah, Madinah, Taif and major Saudi cities — for pilgrims, families and tourists.
+                        Umrah and Hajj transfers, airport pickups and intercity travel across Makkah, Madinah, Jeddah, Riyadh and every Saudi city, plus cross-border trips to Bahrain, Kuwait, Qatar, the UAE and Oman, for pilgrims, families and business travellers.
                     </p>
 
                     {/* 2 CTAs only */}

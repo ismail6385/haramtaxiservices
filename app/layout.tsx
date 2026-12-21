@@ -106,7 +106,13 @@ export default function RootLayout({
       { "@type": "City", "name": "Riyadh", "sameAs": "https://www.wikidata.org/wiki/Q3692" },
       { "@type": "City", "name": "Taif" },
       { "@type": "City", "name": "Dammam" },
-      { "@type": "City", "name": "Abha" }
+      { "@type": "City", "name": "Abha" },
+      { "@type": "Country", "name": "Saudi Arabia" },
+      { "@type": "Country", "name": "Bahrain" },
+      { "@type": "Country", "name": "Kuwait" },
+      { "@type": "Country", "name": "Qatar" },
+      { "@type": "Country", "name": "United Arab Emirates" },
+      { "@type": "Country", "name": "Oman" }
     ],
     "serviceType": [
       "Airport Transfer",
