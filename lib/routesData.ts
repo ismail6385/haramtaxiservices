@@ -1452,16 +1452,18 @@ export const routesData: RouteData[] = [
         title: "Riyadh to Bahrain Taxi | Private Cross-Border Transfer",
         description: "Private VIP taxi from Riyadh to Manama, Bahrain. Cross the King Fahd Causeway safely and comfortably.",
         h1: "Riyadh to Bahrain Taxi Service",
-        distance: "430 km",
-        duration: "4.5 hours",
+        distance: "About 470 km",
+        duration: "4.5 - 5 hours (incl. causeway)",
         content: "Experience a seamless, long-distance ride from the capital to the island of Bahrain. Our experienced cross-border drivers will pick you up anywhere in Riyadh and drop you off directly at your hotel or residence in Manama, handling the King Fahd Causeway border crossing efficiently. Popular for business travelers, weekend family trips, and corporate delegations between the two Gulf capitals.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 1,250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Riyadh to Bahrain?", answer: "The journey from Riyadh to Manama, Bahrain is approximately 430 km and takes around 4.5 hours including the King Fahd Causeway crossing." },
-            { question: "Do I need a visa to cross from Saudi Arabia to Bahrain?", answer: "GCC nationals do not require a visa. Other nationalities should arrange their Bahrain visa in advance. Our driver will guide you through the crossing process." }
+            { question: "How long is the drive from Riyadh to Bahrain?", answer: "The journey from Riyadh to Manama, Bahrain is about 470 km and takes around 4.5 to 5 hours including the King Fahd Causeway crossing." },
+            { question: "Do I need a visa to cross from Saudi Arabia to Bahrain?", answer: "GCC nationals do not require a visa. Other nationalities should arrange their Bahrain visa in advance. Our driver will guide you through the crossing process." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops can be made along the Riyadh-Dammam highway." },
         ]
     },
     {
@@ -2027,17 +2029,17 @@ export const routesData: RouteData[] = [
     {
         slug: "riyadh-airport-to-bahrain",
         title: "Riyadh Airport to Bahrain Taxi | Direct from KKIA (RUH)",
-        description: "Direct private taxi from King Khalid International Airport (RUH) to Bahrain via King Fahd Causeway. Meet & greet in arrivals, flight tracking. About 450 km.",
+        description: "Direct private taxi from King Khalid International Airport (RUH) to Bahrain via King Fahd Causeway. Meet & greet in arrivals, flight tracking. About 470 km.",
         h1: "Riyadh Airport to Bahrain Taxi",
-        distance: "About 450 km",
+        distance: "About 470 km",
         duration: "4.5 - 5 hours (incl. causeway)",
-        content: "Travel from Riyadh Airport to Bahrain in a private car with your own driver. We pick you up from the arrivals hall at King Khalid International Airport (RUH) and drive you directly to Bahrain, crossing at the King Fahd Causeway. Your driver knows the border procedure and will guide you through passport and vehicle checks. The trip is about 450 km and usually takes 4.5 - 5 hours (incl. causeway), depending on border queues. Your driver tracks your flight and meets you in arrivals with a name sign, so you can go straight from the plane to the border without a stop in the city. Every passenger needs valid travel documents for Bahrain.",
+        content: "Travel from Riyadh Airport to Bahrain in a private car with your own driver. We pick you up from the arrivals hall at King Khalid International Airport (RUH) and drive you directly to Bahrain, crossing at the King Fahd Causeway. Your driver knows the border procedure and will guide you through passport and vehicle checks. The trip is about 470 km and usually takes 4.5 - 5 hours (incl. causeway), depending on border queues. Your driver tracks your flight and meets you in arrivals with a name sign, so you can go straight from the plane to the border without a stop in the city. Every passenger needs valid travel documents for Bahrain.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 1,250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Riyadh Airport to Bahrain?", answer: "The journey is about 450 km and usually takes 4.5 - 5 hours (incl. causeway). Border waiting times vary with the season, weekends and time of day." },
+            { question: "How long is the drive from Riyadh Airport to Bahrain?", answer: "The journey is about 470 km and usually takes 4.5 - 5 hours (incl. causeway). Border waiting times vary with the season, weekends and time of day." },
             { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway." },
             { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Bahrain visa or eVisa, and a valid Saudi exit/re-entry if they live in Saudi Arabia." },
             { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
@@ -2228,17 +2230,17 @@ export const routesData: RouteData[] = [
     {
         slug: "riyadh-to-bahrain-airport",
         title: "Riyadh to Bahrain Airport Taxi | Private Transfer for Your Flight",
-        description: "Private taxi from Riyadh to Bahrain Airport via King Fahd Causeway, timed for your departure. Door to door. About 450 km.",
+        description: "Private taxi from Riyadh to Bahrain Airport via King Fahd Causeway, timed for your departure. Door to door. About 470 km.",
         h1: "Riyadh to Bahrain Airport Taxi Service",
-        distance: "About 450 km",
+        distance: "About 470 km",
         duration: "4.5 - 5 hours (incl. causeway)",
-        content: "Travel from Riyadh to Bahrain Airport in a private car with your own driver. We pick you up from your home, hotel or office anywhere in Riyadh and drive you directly to Bahrain Airport, crossing at the King Fahd Causeway. Your driver knows the border procedure and will guide you through passport and vehicle checks. The trip is about 450 km and usually takes 4.5 - 5 hours (incl. causeway), depending on border queues. We drop you at Bahrain International Airport (BAH) in Muharraq, timed around your flight. Every passenger needs valid travel documents for Bahrain.",
+        content: "Travel from Riyadh to Bahrain Airport in a private car with your own driver. We pick you up from your home, hotel or office anywhere in Riyadh and drive you directly to Bahrain Airport, crossing at the King Fahd Causeway. Your driver knows the border procedure and will guide you through passport and vehicle checks. The trip is about 470 km and usually takes 4.5 - 5 hours (incl. causeway), depending on border queues. We drop you at Bahrain International Airport (BAH) in Muharraq, timed around your flight. Every passenger needs valid travel documents for Bahrain.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 1,250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Riyadh to Bahrain Airport?", answer: "The journey is about 450 km and usually takes 4.5 - 5 hours (incl. causeway). Border waiting times vary with the season, weekends and time of day." },
+            { question: "How long is the drive from Riyadh to Bahrain Airport?", answer: "The journey is about 470 km and usually takes 4.5 - 5 hours (incl. causeway). Border waiting times vary with the season, weekends and time of day." },
             { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway." },
             { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Bahrain visa or eVisa, and a valid Saudi exit/re-entry if they live in Saudi Arabia." },
             { question: "How early should we leave Riyadh?", answer: "Allow the full 4.5 - 5 hours (incl. causeway) drive plus extra time for the border and airport check-in. We will suggest a departure time when you share your flight." },
@@ -2279,6 +2281,152 @@ export const routesData: RouteData[] = [
             { question: "Which border do you cross?", answer: "We cross at the Al Batha (Saudi) / Ghuwaifat (UAE) border." },
             { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid UAE visa or visa-on-arrival eligibility, plus a valid Saudi exit/re-entry if they live in Saudi Arabia." },
             { question: "How early should we leave Riyadh?", answer: "Allow the full 10 - 11 hours (incl. border) drive plus extra time for the border and airport check-in. We will suggest a departure time when you share your flight." },
+        ]
+    },
+    {
+        slug: "qatif-to-bahrain",
+        title: "Qatif to Bahrain Taxi | Private Transfer via King Fahd Causeway",
+        description: "Private taxi from Qatif to Bahrain across the King Fahd Causeway. Door to door, fixed quote, experienced cross-border drivers. About 90 km.",
+        h1: "Qatif to Bahrain Taxi Service",
+        distance: "About 90 km",
+        duration: "1.5 - 2 hours (incl. causeway)",
+        content: "Travel from Qatif to Bahrain in a private car with your own driver. We pick you up from your home or hotel anywhere in Qatif, Saihat, Safwa or Tarout and drive you directly to your destination, crossing at the King Fahd Causeway. Your driver knows the causeway procedure and will guide you through passport and vehicle checks. The trip is about 90 km and usually takes 1.5 - 2 hours (incl. causeway), depending on causeway queues, which are longest on Thursday evenings, Fridays and public holidays. Every passenger needs valid travel documents for Bahrain.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Qatif to Bahrain?", answer: "The journey is about 90 km and usually takes 1.5 - 2 hours (incl. causeway). Causeway queues are longest on Thursday evenings, Fridays and public holidays." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Bahrain visa or eVisa, and a valid Saudi exit/re-entry if they live in Saudi Arabia." },
+        ]
+    },
+    {
+        slug: "bahrain-to-qatif",
+        title: "Bahrain to Qatif Taxi | Private Transfer via King Fahd Causeway",
+        description: "Private taxi from Bahrain to Qatif across the King Fahd Causeway. Door to door, fixed quote, experienced cross-border drivers. About 90 km.",
+        h1: "Bahrain to Qatif Taxi Service",
+        distance: "About 90 km",
+        duration: "1.5 - 2 hours (incl. causeway)",
+        content: "Travel from Bahrain to Qatif in a private car with your own driver. We pick you up from your hotel, home or Bahrain International Airport and drive you directly to your destination, crossing at the King Fahd Causeway. Your driver knows the causeway procedure and will guide you through passport and vehicle checks. The trip is about 90 km and usually takes 1.5 - 2 hours (incl. causeway), depending on causeway queues, which are longest on Thursday evenings, Fridays and public holidays. Every passenger needs valid travel documents for Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Bahrain to Qatif?", answer: "The journey is about 90 km and usually takes 1.5 - 2 hours (incl. causeway). Causeway queues are longest on Thursday evenings, Fridays and public holidays." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+        ]
+    },
+    {
+        slug: "bahrain-to-al-ahsa",
+        title: "Bahrain to Al Ahsa Taxi | Private Transfer via King Fahd Causeway",
+        description: "Private taxi from Bahrain to Al Ahsa across the King Fahd Causeway. Door to door, fixed quote, experienced cross-border drivers. About 210 km.",
+        h1: "Bahrain to Al Ahsa Taxi Service",
+        distance: "About 210 km",
+        duration: "2.5 - 3 hours (incl. causeway)",
+        content: "Travel from Bahrain to Al Ahsa in a private car with your own driver. We pick you up from your hotel, home or Bahrain International Airport and drive you directly to your destination, crossing at the King Fahd Causeway. Your driver knows the causeway procedure and will guide you through passport and vehicle checks. The trip is about 210 km and usually takes 2.5 - 3 hours (incl. causeway), depending on causeway queues, which are longest on Thursday evenings, Fridays and public holidays. We drop you anywhere in Al Ahsa, including Hofuf, Al Mubarraz and the Al Ahsa train station. Every passenger needs valid travel documents for Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Bahrain to Al Ahsa?", answer: "The journey is about 210 km and usually takes 2.5 - 3 hours (incl. causeway). Causeway queues are longest on Thursday evenings, Fridays and public holidays." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+        ]
+    },
+    {
+        slug: "dammam-railway-station-to-bahrain",
+        title: "Dammam Railway Station to Bahrain Taxi | Train Station Transfer via Causeway",
+        description: "Private taxi from Dammam Railway Station to Bahrain across the King Fahd Causeway. Door to door, fixed quote, experienced cross-border drivers. About 75 km.",
+        h1: "Dammam Railway Station to Bahrain Taxi Service",
+        distance: "About 75 km",
+        duration: "1 - 1.5 hours (incl. causeway)",
+        content: "Travel from Dammam Railway Station to Bahrain in a private car with your own driver. We pick you up from Dammam Railway Station as you step off the train from Riyadh or Al Ahsa and drive you directly to your destination, crossing at the King Fahd Causeway. Your driver knows the causeway procedure and will guide you through passport and vehicle checks. The trip is about 75 km and usually takes 1 - 1.5 hours (incl. causeway), depending on causeway queues, which are longest on Thursday evenings, Fridays and public holidays. Share your train number and the driver will wait at the station exit with a name sign, even if the train runs late. Every passenger needs valid travel documents for Bahrain.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dammam Railway Station to Bahrain?", answer: "The journey is about 75 km and usually takes 1 - 1.5 hours (incl. causeway). Causeway queues are longest on Thursday evenings, Fridays and public holidays." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Bahrain visa or eVisa, and a valid Saudi exit/re-entry if they live in Saudi Arabia." },
+            { question: "What if my train is late?", answer: "Share your train number when booking. The driver follows the arrival time and waits for you at the station exit." },
+        ]
+    },
+    {
+        slug: "bahrain-to-dammam-railway-station",
+        title: "Bahrain to Dammam Railway Station Taxi | Train Station Transfer via Causeway",
+        description: "Private taxi from Bahrain to Dammam Railway Station across the King Fahd Causeway. Door to door, fixed quote, experienced cross-border drivers. About 75 km.",
+        h1: "Bahrain to Dammam Railway Station Taxi Service",
+        distance: "About 75 km",
+        duration: "1 - 1.5 hours (incl. causeway)",
+        content: "Travel from Bahrain to Dammam Railway Station in a private car with your own driver. We pick you up from your hotel, home or Bahrain International Airport and drive you directly to your destination, crossing at the King Fahd Causeway. Your driver knows the causeway procedure and will guide you through passport and vehicle checks. The trip is about 75 km and usually takes 1 - 1.5 hours (incl. causeway), depending on causeway queues, which are longest on Thursday evenings, Fridays and public holidays. We time the pickup so you reach Dammam Railway Station with enough margin for your train to Riyadh or Al Ahsa. Every passenger needs valid travel documents for Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Bahrain to Dammam Railway Station?", answer: "The journey is about 75 km and usually takes 1 - 1.5 hours (incl. causeway). Causeway queues are longest on Thursday evenings, Fridays and public holidays." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+        ]
+    },
+    {
+        slug: "dammam-airport-to-bahrain",
+        title: "Dammam Airport to Bahrain Taxi | Direct from KFIA via Causeway",
+        description: "Private taxi from Dammam Airport to Bahrain across the King Fahd Causeway. Door to door, fixed quote, experienced cross-border drivers. About 100 km.",
+        h1: "Dammam Airport to Bahrain Taxi Service",
+        distance: "About 100 km",
+        duration: "1.5 - 2 hours (incl. causeway)",
+        content: "Travel from Dammam Airport to Bahrain in a private car with your own driver. We pick you up from the arrivals hall at King Fahd International Airport (KFIA / DMM) and drive you directly to your destination, crossing at the King Fahd Causeway. Your driver knows the causeway procedure and will guide you through passport and vehicle checks. The trip is about 100 km and usually takes 1.5 - 2 hours (incl. causeway), depending on causeway queues, which are longest on Thursday evenings, Fridays and public holidays. Your driver tracks your flight and meets you in arrivals with a name sign, so you go straight from the plane to the causeway. Every passenger needs valid travel documents for Bahrain.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dammam Airport to Bahrain?", answer: "The journey is about 100 km and usually takes 1.5 - 2 hours (incl. causeway). Causeway queues are longest on Thursday evenings, Fridays and public holidays." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Bahrain visa or eVisa, and a valid Saudi exit/re-entry if they live in Saudi Arabia." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+        ]
+    },
+    {
+        slug: "bahrain-to-dammam-airport",
+        title: "Bahrain to Dammam Airport Taxi | Transfer to KFIA via Causeway",
+        description: "Private taxi from Bahrain to Dammam Airport across the King Fahd Causeway. Door to door, fixed quote, experienced cross-border drivers. About 100 km.",
+        h1: "Bahrain to Dammam Airport Taxi Service",
+        distance: "About 100 km",
+        duration: "1.5 - 2 hours (incl. causeway)",
+        content: "Travel from Bahrain to Dammam Airport in a private car with your own driver. We pick you up from your hotel, home or office in Bahrain and drive you directly to your destination, crossing at the King Fahd Causeway. Your driver knows the causeway procedure and will guide you through passport and vehicle checks. The trip is about 100 km and usually takes 1.5 - 2 hours (incl. causeway), depending on causeway queues, which are longest on Thursday evenings, Fridays and public holidays. We time the pickup around your flight from King Fahd International Airport (KFIA / DMM), allowing for causeway queues. Every passenger needs valid travel documents for Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Bahrain to Dammam Airport?", answer: "The journey is about 100 km and usually takes 1.5 - 2 hours (incl. causeway). Causeway queues are longest on Thursday evenings, Fridays and public holidays." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+        ]
+    },
+    {
+        slug: "dhahran-to-bahrain",
+        title: "Dhahran to Bahrain Taxi | Private Transfer via King Fahd Causeway",
+        description: "Private taxi from Dhahran to Bahrain across the King Fahd Causeway. Door to door, fixed quote, experienced cross-border drivers. About 55 km.",
+        h1: "Dhahran to Bahrain Taxi Service",
+        distance: "About 55 km",
+        duration: "1 - 1.5 hours (incl. causeway)",
+        content: "Travel from Dhahran to Bahrain in a private car with your own driver. We pick you up from your home, hotel or compound in Dhahran, including the Aramco and KFUPM areas and drive you directly to your destination, crossing at the King Fahd Causeway. Your driver knows the causeway procedure and will guide you through passport and vehicle checks. The trip is about 55 km and usually takes 1 - 1.5 hours (incl. causeway), depending on causeway queues, which are longest on Thursday evenings, Fridays and public holidays. Every passenger needs valid travel documents for Bahrain.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dhahran to Bahrain?", answer: "The journey is about 55 km and usually takes 1 - 1.5 hours (incl. causeway). Causeway queues are longest on Thursday evenings, Fridays and public holidays." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Bahrain visa or eVisa, and a valid Saudi exit/re-entry if they live in Saudi Arabia." },
         ]
     },
     {
@@ -3192,19 +3340,19 @@ export const routesData: RouteData[] = [
         title: "Bahrain to Riyadh Taxi | Private Transfer via King Fahad Causeway — 450km",
         description: "Book a private Bahrain to Riyadh taxi. Fixed rate, door-to-door, approximately 4–4.5 hours via King Fahad Causeway and Route 40. Manama, Muharraq, and all Bahrain areas served.",
         h1: "Bahrain to Riyadh Private Taxi — 450km via King Fahad Causeway",
-        distance: "450 km",
-        duration: "4–4.5 hours",
+        distance: "About 470 km",
+        duration: "4.5 - 5 hours (incl. causeway)",
         content: "The Bahrain to Riyadh route crosses the King Fahad Causeway — the 25km bridge connecting Bahrain to Saudi Arabia's Eastern Province — then continues 400km west via Route 40 to Riyadh. This is a popular business corridor connecting Manama's financial district with KAFD, the Saudi government ministries, and Aramco's Dhahran compound. Our private taxi provides door-to-door transfer with pre-arranged border crossing coordination. Passengers must hold valid Saudi entry visas and Bahrain exit clearance.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Toyota Camry", price: "From 1,250 SAR", capacity: "4 Pax", luggage: "3 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
         ],
         faqs: [
             { question: "How long does it take to drive from Bahrain to Riyadh?", answer: "Bahrain to Riyadh is approximately 450km and takes 4–4.5 hours via the King Fahad Causeway and Route 40. Border crossing time at King Fahad Causeway varies — allow 30–60 minutes extra during peak weekends (Thursday–Friday evenings)." },
             { question: "Do I need a visa to travel from Bahrain to Saudi Arabia by taxi?", answer: "Yes. You need a valid Saudi entry visa (or eVisa) and your passport must be valid for at least 6 months. Saudi nationals and GCC residents have streamlined crossing procedures. Your driver will guide you through the Causeway immigration process." },
             { question: "What is the King Fahad Causeway and how long does it take to cross?", answer: "The King Fahad Causeway is a 25km bridge-and-causeway complex linking Bahrain to Saudi Arabia's Eastern Province. Border crossing (exit Bahrain, enter Saudi) takes 20–60 minutes depending on traffic. It is significantly busier on Thursday and Friday evenings." },
-            { question: "Can the taxi pick me up from Manama city centre?", answer: "Yes. We pick up from your hotel, office, or residence in Manama, Muharraq, Juffair, or anywhere in Bahrain and deliver directly to your Riyadh destination." }
+            { question: "Can the taxi pick me up from Manama city centre?", answer: "Yes. We pick up from your hotel, office, or residence in Manama, Muharraq, Juffair, or anywhere in Bahrain and deliver directly to your Riyadh destination." },
         ]
     },
     {
@@ -4104,8 +4252,8 @@ export const routesData: RouteData[] = [
         title: "Dammam to Bahrain Taxi | King Fahd Causeway Transfer to Manama",
         description: "Taxi from Dammam or Al Khobar to Bahrain via King Fahd Causeway. Door-to-door Manama transfer. Licensed cross-border taxi, immigration experienced. Fixed rate.",
         h1: "Dammam to Bahrain Taxi — King Fahd Causeway to Manama",
-        distance: "100 km",
-        duration: "1.5 hours",
+        distance: "About 75 km",
+        duration: "1 - 1.5 hours (incl. causeway)",
         content: "Private taxi from Dammam (or Al Khobar) to Manama, Bahrain via the King Fahd Causeway. Door-to-door service — pickup at your Dammam hotel or address, drop-off at your Bahrain destination. Our driver is licensed for cross-border Saudi–Bahrain crossings and experienced with both immigration checkpoints. The Causeway is 25km long — allow 20–90 minutes at checkpoints depending on the day.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
@@ -4113,7 +4261,9 @@ export const routesData: RouteData[] = [
         ],
         faqs: [
             { question: "Can all nationalities cross the Bahrain Causeway by taxi?", answer: "GCC nationals can cross freely. Non-GCC residents require a valid Bahrain visa (or eVisa). Some nationalities receive Bahrain visa on arrival. Check Bahrain eVisa eligibility before travel." },
-            { question: "How long does the Causeway crossing take on a normal day?", answer: "Driving the Causeway: 20–30 minutes. Immigration checkpoints (Saudi exit + Bahrain entry): 15–45 minutes on a weekday. Thursday evening / Friday peak: 1.5–2 hours at checkpoints." }
+            { question: "How long does the Causeway crossing take on a normal day?", answer: "Driving the Causeway: 20–30 minutes. Immigration checkpoints (Saudi exit + Bahrain entry): 15–45 minutes on a weekday. Thursday evening / Friday peak: 1.5–2 hours at checkpoints." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "When are causeway queues longest?", answer: "Queues are longest on Thursday evenings, Fridays and public holidays. Travel early in the day to save time." },
         ]
     },
     {
@@ -4121,8 +4271,8 @@ export const routesData: RouteData[] = [
         title: "Bahrain to Dammam Taxi | King Fahd Causeway Return Transfer",
         description: "Taxi from Manama Bahrain to Dammam or Al Khobar via King Fahd Causeway. Licensed cross-border taxi. Airport drop-off to KFAC or city hotels. Fixed rate.",
         h1: "Bahrain to Dammam Taxi — Manama to Eastern Province via Causeway",
-        distance: "100 km",
-        duration: "1.5 hours",
+        distance: "About 75 km",
+        duration: "1 - 1.5 hours (incl. causeway)",
         content: "Return taxi from Manama (or any Bahrain city) to Dammam, Al Khobar, KFAC Airport, or Dhahran via the King Fahd Causeway. Pickup from your Bahrain hotel or address, door-to-door to your Saudi destination. Pre-book the return leg when booking your outward Dammam–Bahrain journey.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
@@ -4130,7 +4280,10 @@ export const routesData: RouteData[] = [
         ],
         faqs: [
             { question: "Can I be dropped at KFAC Airport from Bahrain?", answer: "Yes — pickup in Manama, Bahrain and drop-off at KFAC Airport (DMM) is a common route. Allow 2–2.5 hours total for normal days — add extra buffer if crossing on Thursday/Friday." },
-            { question: "Do I need to pre-book a return from Bahrain?", answer: "Yes — we recommend booking both outward and return at the same time. Pre-booking ensures a licensed cross-border taxi is available for your return regardless of timing." }
+            { question: "Do I need to pre-book a return from Bahrain?", answer: "Yes — we recommend booking both outward and return at the same time. Pre-booking ensures a licensed cross-border taxi is available for your return regardless of timing." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "When are causeway queues longest?", answer: "Queues are longest on Thursday evenings, Fridays and public holidays. Travel early in the day to save time." },
         ]
     },
     {
