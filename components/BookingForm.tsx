@@ -167,7 +167,13 @@ export default function BookingForm({ variant = 'default' }: BookingFormProps) {
             // eslint-disable-next-line
             const { vehicle_image, ...restFormData } = formData;
 
+            // The ID is generated here because visitors may only INSERT into
+            // bookings, not read them back (RLS). `.insert().select()` made
+            // every booking fail with "new row violates row-level security".
+            const bookingId = crypto.randomUUID();
+
             const finalFormData: Record<string, unknown> = {
+                id: bookingId,
                 ...restFormData,
                 customer_phone: fullPhoneNumber,
                 // confirmation_token: confirmationToken, // Disabled due to missing DB column
@@ -178,20 +184,19 @@ export default function BookingForm({ variant = 'default' }: BookingFormProps) {
                 ...(isRoundTrip && returnDate ? { return_date: returnDate, return_time: returnTime || null } : {}),
             };
 
-            const { data, error } = await supabase
+            // No .select(): reading the row back is blocked by RLS.
+            const { error } = await supabase
                 .from('bookings')
-                .insert([finalFormData])
-                .select();
+                .insert([finalFormData]);
 
             if (error) throw error;
-            console.log('Booking saved successfully:', data[0]);
 
             try {
                 await fetch('/api/send-booking-emails', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
-                        booking: data[0],
+                        booking: finalFormData,
                         price: calculatedPrice
                         // confirmationToken // Disabled due to missing DB column
                     })

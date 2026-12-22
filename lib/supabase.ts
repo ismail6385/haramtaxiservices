@@ -1,5 +1,13 @@
-import { createClient, SupabaseClient } from '@supabase/supabase-js'
+import { createBrowserClient } from '@supabase/ssr'
+import type { SupabaseClient } from '@supabase/supabase-js'
 
+// Browser client that shares the admin login session. The admin login
+// (app/admin/login) stores the session in cookies via @supabase/ssr; a plain
+// supabase-js createClient() can't see those cookies, so admin pages using
+// it queried as an anonymous visitor and RLS returned nothing. On public
+// pages there's no session, so this still acts as the anon role (which may
+// only INSERT bookings).
+//
 // Created lazily on first use (not at module import) so that build-time
 // static analysis of routes/pages importing this module doesn't crash when
 // env vars aren't present in the build environment.
@@ -11,7 +19,7 @@ function getClient(): SupabaseClient {
     const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!
     const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 
-    client = createClient(supabaseUrl, supabaseAnonKey)
+    client = createBrowserClient(supabaseUrl, supabaseAnonKey)
     return client
 }
 
