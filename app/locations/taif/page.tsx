@@ -14,6 +14,7 @@ import PopularServicesForCity from '@/components/PopularServicesForCity';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -213,6 +214,7 @@ export default function TaifPage() {
                                         </Button>
                                     </a>
                                 </div>
+                                <HeroBookingForm className="mt-8" defaultPickup="Taif" />
                             </div>
                         </div>
                     </div>

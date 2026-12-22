@@ -5,6 +5,7 @@ import { MapPin, Clock, CheckCircle2, Building2, ArrowRight } from 'lucide-react
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/al-balad' },
@@ -63,6 +64,7 @@ export default function AlBaladJeddahPage() {
                                 <WhatsAppIcon className="w-5 h-5" />Book Al Balad Tour
                             </Button>
                         </a>
+                        <HeroBookingForm className="mt-8" defaultPickup="Al Balad, Jeddah" />
                     </div>
                 </div>
             </section>

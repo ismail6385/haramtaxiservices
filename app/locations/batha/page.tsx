@@ -8,6 +8,7 @@ import { MapPin, Phone, Clock, Shield, Globe, Car, ArrowRight, CheckCircle2, Mes
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -156,6 +157,7 @@ export default function BathaLocationPage() {
                                         </Button>
                                     </a>
                                 </div>
+                        <HeroBookingForm className="mt-8" defaultPickup="Batha" />
                     </div>
                 </div>
             </section>

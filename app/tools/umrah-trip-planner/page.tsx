@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import UmrahEstimator from '@/components/tools/UmrahEstimator';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/tools/umrah-trip-planner' },
@@ -19,6 +20,7 @@ export default function UmrahPlannerPage() {
                     <p className="text-xl text-gray-600 max-w-2xl mx-auto">
                         Budgeting for your sacred journey made easy. Calculate the total cost of transportation for your entire trip in seconds.
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 <div className="flex justify-center">

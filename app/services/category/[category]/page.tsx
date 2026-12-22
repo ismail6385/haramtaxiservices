@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Button } from '@/components/ui/button';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 import { serviceCategories, getServicesByCategory, orderedCategories } from '@/lib/serviceCategories';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 const BASE = 'https://haramtaxiservice.com';
 
@@ -95,6 +96,7 @@ export default async function ServiceCategoryPage({ params }: Props) {
                             </Button>
                         </Link>
                     </div>
+                    <HeroBookingForm className="mt-8" />
                 </div>
             </div>
 

@@ -7,6 +7,7 @@ import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import NearbyCities from '@/components/NearbyCities';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah' },
@@ -103,6 +104,7 @@ export default function BuraidahPage() {
                                 </Button>
                             </a>
                         </div>
+                        <HeroBookingForm className="mt-8" defaultPickup="Buraidah" />
                     </div>
                 </div>
             </section>

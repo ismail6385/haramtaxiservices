@@ -9,6 +9,7 @@ import {
 } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -138,6 +139,7 @@ export default function BoulevardCityPage() {
                                     All Riyadh Services
                                 </Link>
                             </div>
+                            <HeroBookingForm className="mt-8" defaultPickup="Boulevard City, Riyadh" />
                         </div>
                     </div>
                 </section>

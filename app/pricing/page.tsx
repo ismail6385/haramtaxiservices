@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import BookingForm from '@/components/BookingForm';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -187,6 +188,7 @@ export default function PricingPage() {
                     <p className="max-w-2xl mx-auto text-lg md:text-xl text-white/80 leading-relaxed">
                         Moving away from fixed lists to personalized value. WhatsApp us your requirements for a customized, competitive quote tailored to your exact journey.
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
             </section>
 

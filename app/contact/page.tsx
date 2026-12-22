@@ -12,6 +12,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -142,6 +143,7 @@ export default function ContactPage() {
                                 haramtaxiservice@gmail.com
                             </a>
                         </div>
+                        <HeroBookingForm className="mt-8" />
                     </div>
 
                     {/* Features Grid */}

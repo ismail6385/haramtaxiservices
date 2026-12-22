@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2, AlertCircle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk/haql' },
@@ -56,6 +57,7 @@ export default function HaqlPage() {
                                     <WhatsAppIcon className="w-5 h-5" />Book Tabuk–Haql Taxi
                                 </Button>
                             </a>
+                            <HeroBookingForm className="mt-8" defaultPickup="Haql, Tabuk" />
                         </div>
                     </div>
                 </div>

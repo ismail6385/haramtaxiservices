@@ -4,17 +4,24 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { MapPin, Calendar, Users, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
+import { cn } from '@/lib/utils';
 
-export default function HeroBookingForm() {
-    const [pickup, setPickup] = useState('');
-    const [dropoff, setDropoff] = useState('');
+interface HeroBookingFormProps {
+    defaultPickup?: string;
+    defaultDropoff?: string;
+    className?: string;
+}
+
+export default function HeroBookingForm({ defaultPickup = '', defaultDropoff = '', className }: HeroBookingFormProps = {}) {
+    const [pickup, setPickup] = useState(defaultPickup);
+    const [dropoff, setDropoff] = useState(defaultDropoff);
     const [date, setDate] = useState('');
     const [pax, setPax] = useState('');
 
     const today = new Date().toISOString().split('T')[0];
 
     return (
-        <div className="w-full max-w-5xl mx-auto bg-white rounded-[28px] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.3)] border border-brand-gold/20 p-5 sm:p-7">
+        <div className={cn("w-full max-w-5xl mx-auto text-left bg-white rounded-[28px] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.3)] border border-brand-gold/20 p-5 sm:p-7", className)}>
 
             {/* Form Fields */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">

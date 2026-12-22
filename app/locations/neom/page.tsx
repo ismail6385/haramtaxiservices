@@ -8,6 +8,7 @@ import { MapPin, Phone, Clock, Shield, Anchor, Zap, ArrowRight, Building } from 
 import NearbyCities from '@/components/NearbyCities';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -156,6 +157,7 @@ export default function NeomLocationPage() {
                                 </Button>
                             </a>
                         </div>
+                        <HeroBookingForm className="mt-8" defaultPickup="NEOM" />
                     </div>
                 </div>
             </section>

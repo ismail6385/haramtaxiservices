@@ -8,6 +8,7 @@ import { MapPin, Phone, Clock, Shield, Car, CheckCircle2, Navigation, ArrowRight
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -156,6 +157,7 @@ export default function ArarLocationPage() {
                                         </Button>
                                     </a>
                                 </div>
+                        <HeroBookingForm className="mt-8" defaultPickup="Arar" />
                     </div>
                 </div>
             </section>

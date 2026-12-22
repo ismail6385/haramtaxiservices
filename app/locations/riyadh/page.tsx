@@ -15,6 +15,7 @@ import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import LocationNAP from '@/components/LocationNAP';
 import PopularServicesForCity from '@/components/PopularServicesForCity';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -266,6 +267,7 @@ export default function RiyadhLocationPage() {
                                         </Button>
                                     </a>
                                 </div>
+                                <HeroBookingForm className="mt-8" defaultPickup="Riyadh" />
                             </div>
                         </div>
                     </div>

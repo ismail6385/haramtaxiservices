@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import DistanceCalculator from '@/components/tools/DistanceCalculator';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/tools/distance-calculator' },
@@ -16,6 +17,7 @@ export default function DistancePage() {
                     <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
                         Travel Distance <span className="text-slate-600">Calculator</span>
                     </h1>
+                    <HeroBookingForm className="mt-8" />
                 </div>
                 <div className="flex justify-center">
                     <DistanceCalculator />

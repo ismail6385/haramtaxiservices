@@ -10,6 +10,7 @@ import { Suspense } from 'react';
 import PilgrimTips from '@/components/PilgrimTips';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 interface Props {
     params: Promise<{ slug: string }>;
@@ -141,6 +142,7 @@ export default async function ServicePage({ params }: Props) {
                                 </Button>
                             </a>
                         </div>
+                        <HeroBookingForm className="mt-8" />
                     </div>
                 </div>
             </div>

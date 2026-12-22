@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { MapPin, ArrowRight } from 'lucide-react';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     title: 'Taxi Service Locations in Saudi Arabia | All 13 Regions',
@@ -257,6 +258,7 @@ export default function LocationsPage() {
                         <p className="text-xl max-w-3xl mx-auto text-gray-300 leading-relaxed">
                             Professional private taxi across all Saudi Arabia regions — 50+ cities from Makkah to NEOM. Fixed rates, 24/7 WhatsApp booking.
                         </p>
+                        <HeroBookingForm className="mt-8" />
                     </div>
                 </section>
 

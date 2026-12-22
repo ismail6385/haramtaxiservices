@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getPrayerTimes } from '@/lib/prayer-times';
 import PrayerTimesWidget from '@/components/PrayerTimes';
 import { MapPin, ArrowRight } from 'lucide-react';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 // Today's prayer times: render per request. Prerendering would freeze them at
 // build time, since the static-assets cache (open-next.config.ts) never revalidates.
@@ -34,6 +35,7 @@ export default async function PrayerTimesIndex() {
                     <p className="text-xl text-gray-600 max-w-2xl mx-auto">
                         Accurate daily Salah timings for pilgrims and residents. Calculated using Umm Al-Qura University method.
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 <div className="grid lg:grid-cols-2 gap-12 items-start">

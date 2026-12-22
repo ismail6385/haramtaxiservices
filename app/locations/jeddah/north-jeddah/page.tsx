@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/north-jeddah' },
@@ -54,6 +55,7 @@ export default function NorthJeddahPage() {
                                 <WhatsAppIcon className="w-5 h-5" />Book North Jeddah Taxi
                             </Button>
                         </a>
+                        <HeroBookingForm className="mt-8" defaultPickup="North Jeddah, Jeddah" />
                     </div>
                 </div>
             </section>

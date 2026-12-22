@@ -9,6 +9,7 @@ import PopularServicesForCity from '@/components/PopularServicesForCity';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import LocationNAP from '@/components/LocationNAP';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah' },
@@ -146,6 +147,7 @@ export default function MakkahPage() {
                                     <WhatsAppIcon className="w-5 h-5" />Book Makkah Taxi — WhatsApp
                                 </Button>
                             </a>
+                            <HeroBookingForm className="mt-8" defaultPickup="Makkah" />
                         </div>
                     </div>
                 </div>

@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import HijriConverter from '@/components/tools/HijriConverter';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/tools/hijri-date-converter' },
@@ -19,6 +20,7 @@ export default function HijriConverterPage() {
                     <p className="text-xl text-gray-600 max-w-2xl mx-auto">
                         Planning your Umrah or Ziyarat? Use our accurate converter to match your travel dates with the Islamic calendar.
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 <div className="grid lg:grid-cols-12 gap-12">

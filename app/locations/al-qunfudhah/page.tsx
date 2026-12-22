@@ -7,6 +7,7 @@ import { Suspense } from 'react';
 import { MapPin, Phone, Clock, Shield, Globe, Sun, ArrowRight, CheckCircle2, MessageCircle } from 'lucide-react';
 import NearbyCities from '@/components/NearbyCities';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -158,6 +159,7 @@ export default function AlQunfudhahLocationPage() {
                                         </Button>
                                     </a>
                                 </div>
+                        <HeroBookingForm className="mt-8" defaultPickup="Al Qunfudhah" />
                     </div>
                 </div>
             </section>

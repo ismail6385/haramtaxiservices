@@ -7,6 +7,7 @@ import { MapPin, Clock, Shield, Globe, Landmark, ArrowRight } from 'lucide-react
 import NearbyCities from '@/components/NearbyCities';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -154,6 +155,7 @@ export default function AlHofufLocationPage() {
                                 </Button>
                             </a>
                         </div>
+                        <HeroBookingForm className="mt-8" defaultPickup="Al Hofuf" />
                     </div>
                 </div>
             </section>

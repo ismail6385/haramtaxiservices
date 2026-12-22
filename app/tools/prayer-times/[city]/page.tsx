@@ -4,6 +4,7 @@ import PrayerTimesWidget from '@/components/PrayerTimes';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft, Calendar } from 'lucide-react';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 // Today's prayer times: always render per request (see app/tools/prayer-times/page.tsx).
 export const dynamic = 'force-dynamic';
@@ -62,6 +63,7 @@ export default async function CityPrayerPage({ params }: Props) {
                                 <Calendar className="w-4 h-4" />
                                 Updated for today
                             </p>
+                            <HeroBookingForm className="mt-8" />
                         </div>
 
                         <PrayerTimesWidget initialData={times} initialCity={cityName} />

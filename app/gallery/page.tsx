@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Camera, Car, MapPin } from 'lucide-react';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -85,6 +86,7 @@ export default function GalleryPage() {
                     <p className="text-lg text-gray-600 max-w-2xl mx-auto">
                         Explore our premium fleet and services across Saudi Arabia&apos;s most beautiful destinations
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 {/* Gallery Categories */}

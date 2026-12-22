@@ -5,6 +5,7 @@ import { Plane } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah/buraidah-airport' },
@@ -56,6 +57,7 @@ export default function BuraidahAirportPage() {
                                 <WhatsAppIcon className="w-5 h-5" />Book ELQ Airport Pickup
                             </Button>
                         </a>
+                        <HeroBookingForm className="mt-8" defaultPickup="Buraidah Airport, Buraidah" />
                     </div>
                 </div>
             </section>

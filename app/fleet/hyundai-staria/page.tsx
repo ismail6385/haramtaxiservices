@@ -13,6 +13,7 @@ import RelatedVehicles from '@/components/RelatedVehicles';
 import PopularRoutesForVehicle from '@/components/PopularRoutesForVehicle';
 import RelatedLinks from '@/components/RelatedLinks';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     title: 'Hyundai Staria Taxi in Saudi Arabia | Family Van Rental',
@@ -125,6 +126,7 @@ export default function HyundaiStariaPage() {
                                     </Button>
                                 </a>
                             </div>
+                            <HeroBookingForm className="mt-8" />
                         </div>
 
                         <div className="relative">

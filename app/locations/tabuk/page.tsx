@@ -8,6 +8,7 @@ import NearbyCities from '@/components/NearbyCities';
 import PopularServicesForCity from '@/components/PopularServicesForCity';
 import CustomerUpdates from '@/components/CustomerUpdates';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk' },
@@ -111,6 +112,7 @@ export default function TabukPage() {
                                     <WhatsAppIcon className="w-5 h-5" />Book Tabuk Taxi — WhatsApp
                                 </Button>
                             </a>
+                            <HeroBookingForm className="mt-8" defaultPickup="Tabuk" />
                         </div>
                     </div>
                 </div>

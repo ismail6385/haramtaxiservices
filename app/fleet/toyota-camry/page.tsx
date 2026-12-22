@@ -13,6 +13,7 @@ import RelatedVehicles from '@/components/RelatedVehicles';
 import PopularRoutesForVehicle from '@/components/PopularRoutesForVehicle';
 import RelatedLinks from '@/components/RelatedLinks';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     title: 'Toyota Camry Taxi in Saudi Arabia | Sedan Rental',
@@ -127,6 +128,7 @@ export default function ToyotaCamryPage() {
                                     </Button>
                                 </a>
                             </div>
+                            <HeroBookingForm className="mt-8" />
                         </div>
 
                         <div className="relative">

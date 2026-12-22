@@ -5,6 +5,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Star, Shield, Clock } from 'lucide-react';
 import { getServicesByCategory, orderedCategories } from '@/lib/serviceCategories';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -27,6 +28,7 @@ export default function ServicesIndexPage() {
                     Airport transfers, Umrah & Hajj transport, Ziyarat tours, VIP chauffeur, and intercity routes —
                     all across <Link href="/locations" className="text-white hover:text-brand-gold underline decoration-white/20">13 provinces of Saudi Arabia</Link>.
                 </p>
+                <HeroBookingForm className="mt-8" />
             </div>
 
             {/* Sticky Nav */}

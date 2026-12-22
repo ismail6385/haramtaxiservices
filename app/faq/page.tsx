@@ -8,6 +8,7 @@ import {
     AccordionItem,
     AccordionTrigger,
 } from '@/components/ui/accordion';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -180,6 +181,7 @@ export default function FAQPage() {
                     <p className="text-lg text-gray-600 max-w-2xl mx-auto">
                         Find answers to common questions about our taxi and chauffeur services in Saudi Arabia
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 {/* FAQ Categories */}

@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Calculator, Clock, Calendar, Navigation, Map, ArrowRight } from 'lucide-react';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/tools' },
@@ -57,6 +58,7 @@ export default function ToolsIndex() {
                     <p className="text-xl text-gray-600 max-w-2xl mx-auto">
                         Essential free tools to help you plan your journey in Saudi Arabia with ease and confidence.
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

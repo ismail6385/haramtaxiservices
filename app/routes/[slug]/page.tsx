@@ -12,6 +12,8 @@ import CustomerUpdates from '@/components/CustomerUpdates';
 import { getFleetSlugForVehicle, getRelatedServicesForRoute } from '@/lib/routeRelated';
 import { Compass } from 'lucide-react';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
+import { routeEndpoints } from '@/lib/slugNames';
 
 export const dynamic = 'force-static';
 
@@ -183,6 +185,7 @@ export default async function RoutePage({ params }: Props) {
                             <Button variant="outline" className="border-white text-white hover:bg-white/10 px-8">WhatsApp</Button>
                         </a>
                     </div>
+                    <HeroBookingForm className="mt-8" defaultPickup={routeEndpoints(route.slug)?.from} defaultDropoff={routeEndpoints(route.slug)?.to} />
                 </div>
             </section>
 

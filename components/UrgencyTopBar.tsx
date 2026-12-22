@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { usePathname } from "next/navigation";
+import { prettifySlug as prettify } from "@/lib/slugNames";
 
 const WHATSAPP = "966575806733";
 
@@ -18,23 +19,6 @@ const GCC_KEYWORDS: Record<string, string> = {
     oman: "Oman",
     muscat: "Oman",
 };
-
-const NAME_OVERRIDES: Record<string, string> = {
-    kaec: "KAEC",
-    neom: "NEOM",
-    uae: "UAE",
-    "al-ula": "AlUla",
-    alula: "AlUla",
-};
-
-function prettify(slug: string): string {
-    if (NAME_OVERRIDES[slug]) return NAME_OVERRIDES[slug];
-    return slug
-        .split("-")
-        .filter(Boolean)
-        .map(w => NAME_OVERRIDES[w] ?? w.charAt(0).toUpperCase() + w.slice(1))
-        .join(" ");
-}
 
 function findGcc(slug: string): string | null {
     for (const key of Object.keys(GCC_KEYWORDS)) {

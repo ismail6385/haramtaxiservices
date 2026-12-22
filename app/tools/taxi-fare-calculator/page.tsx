@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import FareCalculator from '@/components/tools/FareCalculator';
 import Link from 'next/link';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/tools/taxi-fare-calculator' },
@@ -21,6 +22,7 @@ export default function FareCalculatorPage() {
                         Plan your journey budget with our transparent fare estimator.
                         No hidden fees, just honest pricing for your Umrah travel.
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 <div className="grid lg:grid-cols-12 gap-12">

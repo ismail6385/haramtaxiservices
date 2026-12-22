@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { Users, Briefcase, CheckCircle2, ArrowRight, Car, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -120,6 +121,7 @@ export default function FleetPage() {
                         <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-light">
                             Experience the pinnacle of comfort with our curated selection of late-model executive vehicles. From flagship SUVs to VIP family vans, we provide the ultimate sanctuary on the road.
                         </p>
+                        <HeroBookingForm className="mt-8" />
                     </div>
 
                     {/* Quick Stats */}

@@ -8,6 +8,7 @@ import { MapPin, Phone, Clock, Shield, Flag, Plane, ArrowRight, MessageCircle } 
 import NearbyCities from '@/components/NearbyCities';
 import BorderCrossingTips from '@/components/BorderCrossingTips';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -158,6 +159,7 @@ export default function QurayyatLocationPage() {
                                         </Button>
                                     </a>
                                 </div>
+                        <HeroBookingForm className="mt-8" defaultPickup="Qurayyat" />
                     </div>
                 </div>
             </section>

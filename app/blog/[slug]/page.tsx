@@ -8,6 +8,7 @@ import { ArrowRight, ArrowLeft, User, Calendar, Tag, Clock, ChevronRight, Shield
 import BookingForm from '@/components/BookingForm';
 import { Suspense } from 'react';
 import { ReadingProgress, MobileStickyCTA, ShareArticle, TableOfContents, FAQAccordion } from '@/components/blog/ClientBlogComponents';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 interface Props {
     params: Promise<{ slug: string }>;
@@ -165,6 +166,7 @@ export default async function BlogPostPage({ params }: Props) {
                                     <Clock className="w-4 h-4 text-gray-400" /> {readingTime} min read
                                 </div>
                             </div>
+                            <HeroBookingForm className="mb-10" />
 
                             {/* Hero Image */}
                             <div className="relative aspect-[16/9] w-full mb-10 rounded-2xl overflow-hidden shadow-lg ring-1 ring-black/5">

@@ -13,6 +13,7 @@ import RelatedVehicles from '@/components/RelatedVehicles';
 import PopularRoutesForVehicle from '@/components/PopularRoutesForVehicle';
 import RelatedLinks from '@/components/RelatedLinks';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     title: 'GMC Yukon Taxi in Saudi Arabia | Luxury SUV Rental',
@@ -128,6 +129,7 @@ export default function GMCYukonPage() {
                                     </Button>
                                 </a>
                             </div>
+                            <HeroBookingForm className="mt-8" />
                         </div>
 
                         {/* Image */}

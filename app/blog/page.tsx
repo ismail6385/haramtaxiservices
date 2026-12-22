@@ -5,6 +5,7 @@ import { blogData } from '@/lib/blogData';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Calendar, User } from 'lucide-react';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -20,6 +21,7 @@ export default function BlogIndexPage() {
             <div className="bg-brand-navy text-white py-20 px-4 text-center">
                 <h1 className="text-4xl md:text-5xl font-bold mb-4 font-display">Executive Insights & VIP Guides</h1>
                 <p className="text-xl opacity-90 max-w-2xl mx-auto">Expert advice for your spiritual journey in Saudi Arabia.</p>
+                <HeroBookingForm className="mt-8" />
             </div>
 
             <div className="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8">

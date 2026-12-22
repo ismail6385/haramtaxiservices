@@ -10,6 +10,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: {
@@ -146,6 +147,7 @@ export default function AboutPage() {
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-light">
                         Founded in 2020, Haram Taxi Service began with Umrah transfers in Makkah and Madinah. Today we drive pilgrims, families, tourists and business travellers across every region of Saudi Arabia, and across the border to Bahrain, Kuwait, Qatar, the UAE and Oman.
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 {/* Our Story / Why We Started Section - EEAT SIGNAL */}

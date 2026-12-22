@@ -7,6 +7,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import NearbyCities from '@/components/NearbyCities';
 import CustomerUpdates from '@/components/CustomerUpdates';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/hail' },
@@ -152,6 +153,7 @@ export default function HailPage() {
                                     </Button>
                                 </a>
                             </div>
+                            <HeroBookingForm className="mt-8" defaultPickup="Hail" />
                         </div>
                     </div>
                 </div>

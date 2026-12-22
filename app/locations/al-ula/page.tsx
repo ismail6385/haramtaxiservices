@@ -8,6 +8,7 @@ import CustomerUpdates from '@/components/CustomerUpdates';
 import NearbyCities from '@/components/NearbyCities';
 import PopularServicesForCity from '@/components/PopularServicesForCity';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ula' },
@@ -112,6 +113,7 @@ export default function AlUlaPage() {
                                 <WhatsAppIcon className="w-5 h-5" />Book AlUla Taxi
                             </Button>
                         </a>
+                        <HeroBookingForm className="mt-8" defaultPickup="AlUla" />
                     </div>
                 </div>
             </section>

@@ -5,6 +5,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { Button } from '@/components/ui/button';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah-region' },
@@ -184,6 +185,7 @@ export default function MakkahRegionPage() {
                                 </Button>
                             </Link>
                         </div>
+                        <HeroBookingForm className="mt-8" defaultPickup="Makkah Region" />
                     </div>
                 </div>
             </section>

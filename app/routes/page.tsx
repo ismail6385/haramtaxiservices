@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { routesData } from '@/lib/routesData';
 import { MapPin, Clock, ArrowRight, Route as RouteIcon } from 'lucide-react';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     title: 'Popular Taxi Routes in Saudi Arabia',
@@ -20,6 +21,7 @@ export default function RoutesIndexPage() {
                     <p className="text-lg text-gray-600">
                         From <Link href="/services" className="text-brand-navy hover:text-brand-gold underline decoration-brand-navy/20">VIP intercity transfers</Link> to long-distance cross-border journeys, view all our dedicated routes across <Link href="/locations" className="text-brand-navy hover:text-brand-gold underline decoration-brand-navy/20">Saudi Arabia</Link> and the Gulf.
                     </p>
+                    <HeroBookingForm className="mt-8" />
                 </div>
 
                 <h2 className="sr-only">All Taxi Routes in Saudi Arabia</h2>

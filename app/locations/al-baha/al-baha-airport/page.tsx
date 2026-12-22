@@ -5,6 +5,7 @@ import { MapPin } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-baha/al-baha-airport' },
@@ -64,6 +65,7 @@ export default function AlBahaAirportPage() {
                                 <WhatsAppIcon className="w-5 h-5" />Book ABT Airport Taxi
                             </Button>
                         </a>
+                        <HeroBookingForm className="mt-8" defaultPickup="Al Baha Airport, Al Baha" />
                     </div>
                 </div>
             </section>

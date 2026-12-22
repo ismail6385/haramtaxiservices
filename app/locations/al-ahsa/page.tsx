@@ -8,6 +8,7 @@ import CustomerUpdates from '@/components/CustomerUpdates';
 import NearbyCities from '@/components/NearbyCities';
 import PopularServicesForCity from '@/components/PopularServicesForCity';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/al-ahsa' },
@@ -112,6 +113,7 @@ export default function AlAhsaPage() {
                                 <WhatsAppIcon className="w-5 h-5" />Book Al-Ahsa Taxi
                             </Button>
                         </a>
+                        <HeroBookingForm className="mt-8" defaultPickup="Al Ahsa" />
                     </div>
                 </div>
             </section>
