@@ -36,7 +36,7 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Camry", price: "From 250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         pricingNote: "Airport parking fee: passengers arriving on a tourist visa or an Umrah visa pay an extra 90 SAR airport parking fee. Umrah visa holders are transported in a Nusuk-registered vehicle.",
@@ -55,9 +55,9 @@ export const routesData: RouteData[] = [
         duration: "4 hours",
         content: "Travel seamlessly from Jeddah to the Prophet's City of Madinah with our private door-to-door taxi. Whether departing from a Jeddah hotel or King Abdulaziz International Airport (KAIA), we deliver you directly to any Madinah hotel near Masjid Nabawi via the fast Hijrah Highway in approximately 4 hours. No shared rides, no detours â€” just you, your family, and a professional driver.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 800 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
                   {
@@ -83,10 +83,10 @@ export const routesData: RouteData[] = [
         duration: "4 hours 30 minutes",
         content: "Travel between the Holy Cities via the Hijrah Highway. Our service includes optional stops at Meeqat or Badr Ziyarat upon request. Enjoy a smooth ride in our modern, air-conditioned vehicles.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
+            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "From 550 SAR", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         faqs: [
@@ -929,7 +929,7 @@ export const routesData: RouteData[] = [
         duration: "4 Hours",
         content: "Explore the sacred history of Makkah. Our knowledgeable drivers will take you to Jabal Al-Nour, Jabal Thawr, Masjid Al-Jinn, and the Hajj sites (Mina, Muzdalifah, Arafat).",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "N/A" },
+            { vehicle: "Toyota Camry", price: "From 200 SAR", capacity: "4 Pax", luggage: "N/A" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "N/A" },
             { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "N/A" },
         ],
@@ -1092,10 +1092,10 @@ export const routesData: RouteData[] = [
         duration: "4 hours 30 minutes",
         content: "Travel from the Prophet's City to the Holy City of Makkah. Our experienced drivers take you via the fast Hijrah Highway with an optional stop at Meeqat Dhul Hulayfah for those who wish to enter Ihram. Comfortable, air-conditioned vehicles ensure a smooth journey between the two holiest cities.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
+            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "From 550 SAR", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         faqs: [
@@ -2205,7 +2205,7 @@ export const routesData: RouteData[] = [
         duration: "9â€“10 hours",
         content: "The Riyadh to Jeddah corridor is one of Saudi Arabia's most-travelled intercity routes, connecting the Kingdom's capital to its commercial and cultural gateway on the Red Sea. Our private taxi covers the full 950km via King Abdulaziz Highway (Route 40), passing through the Taif highlands, with a comfortable rest and prayer stop at a well-lit service station mid-route. Whether you are travelling for business to Jeddah's Al-Hamdaniyah district, catching a flight from King Abdulaziz International Airport (KAIA), or visiting family in North Jeddah, we offer a door-to-door, fixed-rate service that eliminates the hassle of stopovers and schedule uncertainty. Choose from a premium Camry for solo or couple travel, a GMC Yukon XL for families with heavy luggage, or a Toyota Staria for groups. All vehicles are 2022â€“2025 model year, fully air-conditioned, and equipped for long-distance comfort. Departure from anywhere in Riyadh â€” King Abdullah Financial District (KAFD), Olaya, Diplomatic Quarter, or directly from King Khalid International Airport (KKIA/RUH) for connecting passengers.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
+            { vehicle: "Toyota Camry", price: "From 1,500 SAR", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "From 2,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },

@@ -17,11 +17,11 @@ const pricingData = {
         icon: Car,
         rates: [
             { route: "Jeddah Airport to Makkah", price: "From 250 SAR", popular: true },
-            { route: "Makkah to Madinah Taxi", price: "From 750 SAR" },
+            { route: "Makkah to Madinah Taxi", price: "From 450 SAR" },
             { route: "Madinah Airport to Madinah Hotel", price: "From 150 SAR" },
             { route: "Riyadh Airport Transfer", price: "From 120 SAR" },
             { route: "Dammam City Ride", price: "From 100 SAR" },
-            { route: "Ziyarat Makkah (4 Hours)", price: "From 350 SAR" },
+            { route: "Ziyarat Makkah (4 Hours)", price: "From 200 SAR" },
         ]
     },
     staria: {
@@ -34,7 +34,7 @@ const pricingData = {
         icon: Users,
         rates: [
             { route: "Jeddah Airport to Makkah", price: "From 450 SAR", popular: true },
-            { route: "Makkah to Madinah Taxi", price: "From 1,000 SAR" },
+            { route: "Makkah to Madinah Taxi", price: "From 550 SAR" },
             { route: "Madinah Airport to Madinah Hotel", price: "From 200 SAR" },
             { route: "Riyadh Airport Transfer", price: "From 180 SAR" },
             { route: "NEOM & Project Sites", price: "From 800 SAR" },
@@ -50,8 +50,8 @@ const pricingData = {
         startPrice: "",
         icon: Briefcase,
         rates: [
-            { route: "Jeddah Airport to Makkah (VIP)", price: "From 550 SAR", popular: true },
-            { route: "Makkah to Madinah (VIP)", price: "From 1,200 SAR" },
+            { route: "Jeddah Airport to Makkah (VIP)", price: "From 500 SAR", popular: true },
+            { route: "Makkah to Madinah (VIP)", price: "From 1,000 SAR" },
             { route: "Riyadh Corporate Full Day", price: "From 800 SAR" },
             { route: "NEOM Business Delegation", price: "From 1,500 SAR" },
             { route: "Border Crossing (Bahrain)", price: "From 400 SAR" },
