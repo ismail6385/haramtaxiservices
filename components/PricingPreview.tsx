@@ -16,7 +16,7 @@ const pricingData = {
         startPrice: "",
         icon: Car,
         rates: [
-            { route: "Jeddah Airport to Makkah", price: "From 280 SAR", popular: true },
+            { route: "Jeddah Airport to Makkah", price: "From 250 SAR", popular: true },
             { route: "Makkah to Madinah Taxi", price: "From 750 SAR" },
             { route: "Madinah Airport to Madinah Hotel", price: "From 150 SAR" },
             { route: "Riyadh Airport Transfer", price: "From 120 SAR" },

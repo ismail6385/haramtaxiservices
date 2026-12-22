@@ -283,6 +283,9 @@ export default async function RoutePage({ params }: Props) {
                                     })}
                                 </div>
                             </div>
+                            {route.pricingNote && (
+                                <p className="mx-6 mb-3 rounded-lg bg-brand-gold-pale border border-brand-gold/40 px-4 py-3 text-sm text-brand-navy">{route.pricingNote}</p>
+                            )}
                             <p className="text-xs text-gray-400 px-6 pb-4">All prices are for the full vehicle, not per person. For common questions about booking, pickup, and luggage, see the FAQ section below.</p>
                         </div>
 

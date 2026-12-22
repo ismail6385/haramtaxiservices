@@ -19,6 +19,8 @@ export interface RouteData {
     // Optional — omitted (undefined) preserves existing behavior for all other routes.
     showPilgrimTips?: boolean;
     contextualLinks?: { label: string; href: string }[];
+    /** Shown under the pricing table, e.g. airport fees. */
+    pricingNote?: string;
 }
 
 export const routesData: RouteData[] = [
@@ -31,13 +33,15 @@ export const routesData: RouteData[] = [
         duration: "1 hour 15 minutes",
         content: "Start your Umrah journey with peace of mind. Our driver will wait for you at the Jeddah Airport arrivals hall with a name sign. We service all terminals including Terminal 1, North Terminal, and Hajj Terminal. Direct transfer to your hotel in Makkah (Clock Tower, Aziziyah, etc).",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
             { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
+        pricingNote: "Airport parking fee: passengers arriving on a tourist visa or an Umrah visa pay an extra 90 SAR airport parking fee. Umrah visa holders are transported in a Nusuk-registered vehicle.",
         faqs: [
+            { question: "Is there an airport parking fee?", answer: "Yes. If you arrive on a tourist visa or an Umrah visa, an extra 90 SAR airport parking fee is added to the fare. Umrah visa holders are transported in a Nusuk-registered vehicle." },
             { question: "How much is a taxi from Jeddah Airport to Makkah?", answer: "Prices start from Get Quote for a Camry and Get Quote for a GMC Yukon." },
             { question: "Do you pick up from the New Terminal 1?", answer: "Yes, we provide pickups from all Jeddah Airport terminals." }
         ]
@@ -567,8 +571,8 @@ export const routesData: RouteData[] = [
         duration: "3.5 hours",
         content: "Private taxi from Riyadh to Buraidah — the main Qassim route north on Highway 65 (Qassim Expressway). Door-to-door from any Riyadh address to Buraidah city, ELQ Airport, hotel, or the Dates Market complex. Standard vehicle for 1–4 passengers; SUV available for larger groups or luggage. Fixed rate confirmed on WhatsApp before departure.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
+            { vehicle: "Toyota Camry", price: "From 550 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,200 SAR", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
             { question: "How long is the drive from Riyadh to Buraidah?", answer: "Approximately 330km — 3 to 3.5 hours on the Qassim Expressway (Highway 65) with normal traffic. The road is a well-maintained 4-lane divided highway for most of the route." },
@@ -1326,8 +1330,8 @@ export const routesData: RouteData[] = [
         duration: "4 hours",
         content: "Travel across Saudi Arabia's major corporate corridor. Our Riyadh to Dammam taxi service provides a direct, uninterrupted 4-hour transfer. Avoid crowded airports and travel door-to-door in our spacious GMC Yukons or Toyota Camrys, arriving directly at your hotel or business meeting in Khobar or Dammam.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Toyota Camry", price: "From 500 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "Do you drop off in Al Khobar as well?", answer: "Yes, we drop off anywhere in the Eastern Province including Dammam, Dhahran, and Al Khobar." }
@@ -1452,12 +1456,64 @@ export const routesData: RouteData[] = [
         duration: "4.5 hours",
         content: "Experience a seamless, long-distance ride from the capital to the island of Bahrain. Our experienced cross-border drivers will pick you up anywhere in Riyadh and drop you off directly at your hotel or residence in Manama, handling the King Fahd Causeway border crossing efficiently. Popular for business travelers, weekend family trips, and corporate delegations between the two Gulf capitals.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Toyota Camry", price: "From 1,250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "How long is the drive from Riyadh to Bahrain?", answer: "The journey from Riyadh to Manama, Bahrain is approximately 430 km and takes around 4.5 hours including the King Fahd Causeway crossing." },
             { question: "Do I need a visa to cross from Saudi Arabia to Bahrain?", answer: "GCC nationals do not require a visa. Other nationalities should arrange their Bahrain visa in advance. Our driver will guide you through the crossing process." }
+        ]
+    },
+    {
+        slug: "riyadh-to-doha",
+        title: "Riyadh to Doha Taxi | Private Cross-Border Transfer to Qatar",
+        description: "Private taxi from Riyadh to Doha, Qatar via the Salwa border. GMC Yukon / Tahoe from 2,500 SAR, mid-size SUV from 1,500 SAR. Door to door.",
+        h1: "Riyadh to Doha Taxi Service",
+        distance: "About 570 km",
+        duration: "6 - 7 hours (incl. border)",
+        content: "Travel from Riyadh to Doha in a private car with a driver experienced in the Saudi-Qatar crossing. We pick you up from your home, hotel or King Khalid International Airport and drive east via Al-Ahsa to the Salwa (Abu Samra) border, then on to your hotel or address anywhere in Doha. Rest and prayer stops are planned along the way. Make sure every passenger has valid entry documents for Qatar before you travel.",
+        pricing: [
+            { vehicle: "GMC Yukon / Chevrolet Tahoe", price: "From 2,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Mid-size SUV", price: "From 1,500 SAR", capacity: "4 Pax", luggage: "3 Bags" },
+        ],
+        faqs: [
+            { question: "How much is a taxi from Riyadh to Doha?", answer: "A mid-size SUV starts from 1,500 SAR and a GMC Yukon or Chevrolet Tahoe from 2,500 SAR, for the whole vehicle." },
+            { question: "Which border do you use to reach Qatar?", answer: "We cross at Salwa on the Saudi side and Abu Samra on the Qatari side, the main land border between the two countries." },
+            { question: "Do I need a visa for Qatar?", answer: "GCC nationals can enter with their ID. Other nationalities need a valid Qatar visa or visa waiver. Share your nationality when booking and we will advise." },
+        ]
+    },
+    {
+        slug: "riyadh-to-dubai",
+        title: "Riyadh to Dubai Taxi | Private SUV Transfer to the UAE",
+        description: "Private SUV taxi from Riyadh to Dubai, UAE, door to door via the Batha border. GMC Yukon from 4,000 SAR.",
+        h1: "Riyadh to Dubai Taxi Service",
+        distance: "About 1,000 km",
+        duration: "10 - 11 hours (incl. border)",
+        content: "A private, long-distance SUV transfer from Riyadh to Dubai. Your driver collects you anywhere in Riyadh and drives via the Al-Batha / Ghuwaifat border into the UAE, past Abu Dhabi and on to your hotel or address in Dubai. This is a long journey, so we plan regular rest, meal and prayer stops. All passengers need valid UAE entry documents.",
+        pricing: [
+            { vehicle: "GMC Yukon XL", price: "From 4,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How much is a taxi from Riyadh to Dubai?", answer: "A private SUV (GMC Yukon XL) from Riyadh to Dubai starts from 4,000 SAR for the whole vehicle." },
+            { question: "How long does the drive take?", answer: "Around 10 to 11 hours including the border crossing and rest stops." },
+            { question: "Do I need a visa for the UAE?", answer: "GCC nationals can enter with their ID. Other nationalities need a valid UAE visa or visa on arrival eligibility. Tell us your nationality when booking." },
+        ]
+    },
+    {
+        slug: "riyadh-to-abu-dhabi",
+        title: "Riyadh to Abu Dhabi Taxi | Private SUV Transfer to the UAE",
+        description: "Private SUV taxi from Riyadh to Abu Dhabi, UAE via the Batha border. GMC Yukon from 3,500 SAR, door to door.",
+        h1: "Riyadh to Abu Dhabi Taxi Service",
+        distance: "About 850 km",
+        duration: "9 - 10 hours (incl. border)",
+        content: "Travel from Riyadh to Abu Dhabi in a private SUV with a driver who knows the route. We pick you up anywhere in Riyadh and cross into the UAE at the Al-Batha / Ghuwaifat border, then continue to your hotel or address in Abu Dhabi. Rest, meal and prayer stops are planned along the way. All passengers need valid UAE entry documents.",
+        pricing: [
+            { vehicle: "GMC Yukon XL", price: "From 3,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How much is a taxi from Riyadh to Abu Dhabi?", answer: "A private SUV (GMC Yukon XL) from Riyadh to Abu Dhabi starts from 3,500 SAR for the whole vehicle." },
+            { question: "Which border do you cross?", answer: "We cross at Al-Batha on the Saudi side and Ghuwaifat on the UAE side." },
+            { question: "Can you continue to Dubai?", answer: "Yes. See our Riyadh to Dubai route, or ask us for a quote with stops in both cities." },
         ]
     },
     {
@@ -2150,7 +2206,7 @@ export const routesData: RouteData[] = [
         content: "The Riyadh to Jeddah corridor is one of Saudi Arabia's most-travelled intercity routes, connecting the Kingdom's capital to its commercial and cultural gateway on the Red Sea. Our private taxi covers the full 950km via King Abdulaziz Highway (Route 40), passing through the Taif highlands, with a comfortable rest and prayer stop at a well-lit service station mid-route. Whether you are travelling for business to Jeddah's Al-Hamdaniyah district, catching a flight from King Abdulaziz International Airport (KAIA), or visiting family in North Jeddah, we offer a door-to-door, fixed-rate service that eliminates the hassle of stopovers and schedule uncertainty. Choose from a premium Camry for solo or couple travel, a GMC Yukon XL for families with heavy luggage, or a Toyota Staria for groups. All vehicles are 2022â€“2025 model year, fully air-conditioned, and equipped for long-distance comfort. Departure from anywhere in Riyadh â€” King Abdullah Financial District (KAFD), Olaya, Diplomatic Quarter, or directly from King Khalid International Airport (KKIA/RUH) for connecting passengers.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 2,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
