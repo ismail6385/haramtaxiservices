@@ -3809,8 +3809,8 @@ export const routesData: RouteData[] = [
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Do I need a 4x4?", answer: "The last part of the road is an unpaved track. We use an SUV for this trip, and we check access conditions before you set off." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3829,8 +3829,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Riyadh to Diriyah?", answer: "It is about 20 km each way and takes 25 - 40 minutes." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3849,8 +3849,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Riyadh Airport to Diriyah?", answer: "It is about 40 km and takes 35 - 45 minutes." },
             { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3869,8 +3869,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Riyadh to Ushaiger Heritage Village?", answer: "It is about 200 km each way and takes 2 - 2.5 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3889,8 +3889,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from AlUla Airport to AlUla?", answer: "It is about 30 - 45 km and takes 35 - 45 minutes." },
             { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3910,8 +3910,8 @@ export const routesData: RouteData[] = [
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Do I need a ticket for Hegra?", answer: "Yes. Hegra is visited on timed tickets booked through Experience AlUla. Share your ticket time and we will plan the pickup." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3931,8 +3931,8 @@ export const routesData: RouteData[] = [
             { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
             { question: "Can non-Muslim visitors use Madinah Airport?", answer: "Yes. The airport is open to all travellers. The central area around the Prophet's Mosque is reserved for Muslims, and this route goes directly from the airport to AlUla." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3951,8 +3951,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from AlUla to Khaybar?", answer: "It is about 160 - 185 km each way and takes 2 - 2.5 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3971,8 +3971,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from AlUla to Tayma?", answer: "It is about 250 km each way and takes 2.5 - 3 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -3990,8 +3990,8 @@ export const routesData: RouteData[] = [
         faqs: [
             { question: "How long is the drive from Jeddah to Umluj?", answer: "It is about 560 km and takes 5.5 - 6 hours." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4009,8 +4009,8 @@ export const routesData: RouteData[] = [
         faqs: [
             { question: "How long is the drive from Yanbu to Umluj?", answer: "It is about 150 km and takes 1.5 - 2 hours." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4029,8 +4029,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Red Sea Airport to Umluj?", answer: "It is about 78 km and takes 1 - 1.5 hours." },
             { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4048,8 +4048,8 @@ export const routesData: RouteData[] = [
         faqs: [
             { question: "How long is the drive from AlUla to Red Sea Airport?", answer: "It is about 380 km and takes 4 - 4.5 hours." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4068,8 +4068,8 @@ export const routesData: RouteData[] = [
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can we hike into the crater?", answer: "Yes, there is a trail to the bottom. Allow two to three hours for the walk down and back, and bring water and sun protection." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4087,8 +4087,8 @@ export const routesData: RouteData[] = [
         faqs: [
             { question: "How long is the drive from Jeddah to Al Lith?", answer: "It is about 200 km and takes 2 - 2.5 hours." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4107,8 +4107,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Abha to Rijal Almaa?", answer: "It is about 50 km each way and takes 1 hour." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4127,8 +4127,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Abha to Habala?", answer: "It is about 60 km each way and takes 1 hour." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4147,8 +4147,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Abha to Al Soudah?", answer: "It is about 25 km each way and takes 30 - 40 minutes." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4168,8 +4168,8 @@ export const routesData: RouteData[] = [
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can we drive into the canyon?", answer: "Part of the canyon floor is sandy. We use an SUV and stay on accessible tracks; tell us if you want to arrange a local 4x4 for the deeper sections." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4188,8 +4188,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Tabuk to Haql?", answer: "It is about 250 km each way and takes 3 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4208,8 +4208,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Tabuk to Maqna?", answer: "It is about 240 km each way and takes 3 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4228,8 +4228,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Al Jouf Airport to Dumat al-Jandal?", answer: "It is about 50 km and takes 45 minutes." },
             { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4248,8 +4248,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Jazan to Fayfa Mountains?", answer: "It is about 100 km each way and takes 2 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4268,8 +4268,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Jazan to Wadi Lajab?", answer: "It is about 120 km each way and takes 2 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4288,8 +4288,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Al Ahsa to Al Uqair?", answer: "It is about 70 km each way and takes 1 hour." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {
@@ -4308,8 +4308,8 @@ export const routesData: RouteData[] = [
             { question: "How long is the drive from Dammam to Half Moon Bay?", answer: "It is about 50 km each way and takes 45 minutes." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "What language does the driver speak?", answer: "Tell us your preferred language when you book and we will confirm the driver's languages before your trip." },
-            { question: "How do I pay?", answer: "You receive a fixed quote for the whole vehicle before booking, and the payment options are confirmed together with your quote." },
+            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
         ]
     },
     {

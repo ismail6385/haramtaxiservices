@@ -504,7 +504,7 @@ export default function AboutPage() {
                                             Arrival at your destination. For hotels, we drop you at the main entrance. For Haram areas with restricted access, we&apos;ll take you to the nearest legal drop-off point and guide you from there.
                                         </p>
                                         <div className="bg-slate-50 p-4 rounded-lg">
-                                            <p className="text-sm text-slate-800"><strong>Payment:</strong> Pay the agreed Competitive Quote. We accept cash (SAR) or can arrange bank transfers for corporate clients.</p>
+                                            <p className="text-sm text-slate-800"><strong>Payment:</strong> Pay the agreed Competitive Quote. We accept cash (SAR) and card payments, and can arrange bank transfers for corporate clients.</p>
                                         </div>
                                     </div>
                                 </div>

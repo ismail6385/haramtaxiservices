@@ -605,7 +605,7 @@ export const blogData: BlogPost[] = [
         faqs: [
             { question: "Do I have to pay anything when making the booking?", answer: "No. Your booking is confirmed entirely via our primary WhatsApp dispatch without any deposit requirement." },
             { question: "Can I combine currencies to pay my total?", answer: "Yes! If you have a mixture of Kuwaiti Dinar and Saudi Riyals, simply message us, and our dispatcher will calculate a fair, equivalent mixed-payment total for your driver." },
-            { question: "Are there any hidden border fees or tolls?", answer: "No. The quote you receive on WhatsApp is exactly what you pay in cash at the end. Everything from border taxes to highway tolls is already covered by us." },
+            { question: "Are there any hidden border fees or tolls?", answer: "No. The quote you receive on WhatsApp is exactly what you pay at the end, in cash or by card. Everything from border taxes to highway tolls is already covered by us." },
             { question: "Do drivers carry change for large bills?", answer: "Yes, our chauffeurs carry adequate change. If you plan on paying with a particularly large denomination (like an 500 SAR note or 100 USD bill), just inform us on WhatsApp so we are prepared." },
             { question: "Do you accept digital transfers?", answer: "Our standard and preferred protocol for maximum flexibility is Cash Upon Arrival. However, if absolutely necessary, you may ask our operators on WhatsApp for digital alternatives." },
             { question: "Is tip included in the cost?", answer: "The quoted price covers the entire journey. Tipping is completely optional, though highly appreciated if you loved the VIP chauffeur experience." },
@@ -11815,7 +11815,7 @@ export const blogData: BlogPost[] = [
 
 <h3>1. Surge Pricing During Peak Hours</h3>
 <p>Ride-hailing apps use dynamic pricing algorithms. During the peak Umrah season (Ramadan, Hajj) or late-night international flight arrivals, Uber and Careem prices from Jeddah to Makkah can spike by 200% to 300%. </p>
-<p><strong>The Haram Taxi Promise:</strong> Our WhatsApp quotes are <strong>100% fixed</strong>. The price we quote you weeks in advance is exactly what you pay in cash to the driver. No surprises.</p>
+<p><strong>The Haram Taxi Promise:</strong> Our WhatsApp quotes are <strong>100% fixed</strong>. The price we quote you weeks in advance is exactly what you pay the driver, in cash or by card. No surprises.</p>
 
 <h3>2. Vehicle Size Roulette</h3>
 <p>When you order an "XL" vehicle on an app, you might get a massive SUV, or you might get a cramped 3rd-row crossover that barely fits two suitcases. For families traveling with heavy luggage, this is unacceptable.</p>
@@ -11864,7 +11864,7 @@ export const blogData: BlogPost[] = [
         faqs: [
             {
                 question: "Do I have to pay upfront to book a private chauffeur?",
-                answer: "No! Unlike ride-hailing apps that put holds on your credit card, we operate on a 'Pay After Journey' trust system. You pay your driver in cash only after arriving safely at your hotel."
+                answer: "No! Unlike ride-hailing apps that put holds on your credit card, we operate on a 'Pay After Journey' trust system. You pay your driver, in cash or by card, only after arriving safely at your hotel."
             },
             {
                 question: "What happens if my flight to Jeddah is delayed? Will the driver cancel?",
@@ -12171,7 +12171,7 @@ export const blogData: BlogPost[] = [
     <p>Our 10 and 12-seater vans are the first to get fully booked during Ramadan and peak Umrah season. Do not wait until you land in Jeddah.</p>
     <ul>
         <li><strong>Luggage Assistance</strong>: Our drivers assist with loading and unloading all heavy luggage.</li>
-        <li><strong>Pay Only Upon Arrival</strong>: No upfront credit card payments required. Pay your driver in cash once you reach your destination safely.</li>
+        <li><strong>Pay Only Upon Arrival</strong>: No upfront credit card payments required. Pay your driver in cash or by card once you reach your destination safely.</li>
     </ul>
     <a href="https://wa.me/966575806733" target="_blank" rel="noopener noreferrer">Message WhatsApp to Check Hiace Availability</a>
 </div>

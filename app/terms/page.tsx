@@ -132,7 +132,7 @@ export default function TermsPage() {
                             <div>
                                 <h3 className="font-bold text-gray-900 mb-2">Payment Methods</h3>
                                 <p className="text-gray-700">
-                                    We accept cash payment (Saudi Riyal) to the driver upon completion of service. Corporate clients may arrange bank transfers with advance agreement. No payment is required when booking.
+                                    We accept cash (Saudi Riyal) and card payments upon completion of service. Corporate clients may arrange bank transfers with advance agreement. No payment is required when booking.
                                 </p>
                             </div>
                         </div>
