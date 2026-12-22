@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://haramtaxiservice.com/about',
     },
-    title: 'About Us | Premier VIP Chauffeur Service Saudi Arabia - Haram Chauffeur',
-    description: 'Learn about Haram Chauffeur - elite transportation in Makkah, Madinah, and Jeddah. Serving the Guests of Allah with reliable, safe, and comfortable executive rides since 2020.',
-    keywords: ['about Haram Chauffeur', 'chauffeur agency Saudi Arabia', 'premium VIP transport', 'Makkah executive car', 'Madinah elite transportation', 'reliable chauffeur Saudi Arabia'],
+    title: 'About Us | Private Taxi & Chauffeur Across Saudi Arabia & the GCC',
+    description: 'Haram Taxi Service has provided private taxi and chauffeur service since 2020, across every region of Saudi Arabia and to Bahrain, Kuwait, Qatar, the UAE and Oman.',
+    keywords: ['about Haram Taxi Service', 'private taxi Saudi Arabia', 'chauffeur service GCC', 'cross-border taxi Saudi Arabia', 'Umrah taxi', 'airport transfer Saudi Arabia'],
     openGraph: {
         images: DEFAULT_OG_IMAGES,
-        title: 'About Us | Elite Chauffeur Service in Saudi Arabia',
-        description: 'Distinguished transportation in Makkah, Madinah, Jeddah. Serving the Guests of Allah across Saudi Arabia.',
+        title: 'About Haram Taxi Service | Saudi Arabia & GCC',
+        description: 'Private taxi and chauffeur service across Saudi Arabia and all GCC countries since 2020.',
         url: 'https://haramtaxiservice.com/about',
         type: 'website',
     },
@@ -36,23 +36,23 @@ export default function AboutPage() {
         },
         {
             icon: Clock,
-            title: 'Prayer Punctuality',
-            description: 'We understand the value of every Salah. Our schedules are optimized to ensure you never miss a prayer.'
+            title: 'Always On Time',
+            description: 'Flights, meetings, hotel check-ins or Salah: we plan every pickup so you arrive when you need to.'
         },
         {
             icon: Star,
             title: 'Royal Comfort',
-            description: 'Travel in the dignity you deserve. Our fleet offers a peaceful sanctuary for your spiritual reflection.'
+            description: 'Clean, air-conditioned, late-model vehicles, from sedans for two to coasters for whole groups.'
         },
         {
             icon: Users,
             title: 'Guest Hospitality',
-            description: 'Serving the Guests of Allah with unmatched patience, respect, and traditional Arab hospitality.'
+            description: 'Every passenger, whether a pilgrim, a family or a business traveller, is treated with patience, respect and Arab hospitality.'
         }
     ];
 
     const achievements = [
-        { number: '15k+', label: 'Pilgrims Served' },
+        { number: '15k+', label: 'Passengers Served' },
         { number: '85+', label: 'Expert Chauffeurs' },
         { number: '85+', label: 'Luxury Fleet' },
         { number: '24/7', label: 'Support System' }
@@ -61,8 +61,8 @@ export default function AboutPage() {
     const whyChooseUs = [
         {
             icon: Award,
-            title: 'Umrah Specialists',
-            description: 'Deep knowledge of Makkah & Madinah routes, ensuring the smoothest access to hotels and Haram.'
+            title: 'Umrah & Airport Specialists',
+            description: 'Deep knowledge of Makkah and Madinah hotel access, and meet & greet at every major Saudi airport.'
         },
         {
             icon: Car,
@@ -71,8 +71,8 @@ export default function AboutPage() {
         },
         {
             icon: MapPin,
-            title: 'Wide Coverage',
-            description: 'Seamless transfers between Jeddah, Makkah, Madinah, Taif, and all Historical Ziyarat sites.'
+            title: 'Saudi Arabia & All GCC',
+            description: 'Every region of the Kingdom, from Riyadh, Jeddah and Dammam to Tabuk, Abha and NEOM, plus cross-border trips to Bahrain, Kuwait, Qatar, the UAE and Oman.'
         },
         {
             icon: Headphones,
@@ -83,20 +83,24 @@ export default function AboutPage() {
 
     const faqs = [
         {
-            question: "Is Umrah Taxi a licensed provider?",
-            answer: "Yes, we are a fully licensed and insured transportation service, operating in strict compliance with the Saudi Public Transport Authority regulations for Hajj and Umrah pilgrims."
+            question: "Is Haram Taxi Service a licensed provider?",
+            answer: "Yes, we are a licensed and insured transportation service operating in compliance with Saudi Transport General Authority regulations."
         },
         {
             question: "Do you offer group bookings?",
-            answer: "Absolutely. We specialize in group logistics, offering luxury Toyota Hiace vans and Coaster buses for families and large delegations performing Umrah together."
+            answer: "Absolutely. We offer Toyota Hiace vans and Coaster buses for families, corporate teams, tour groups and Umrah delegations."
         },
         {
-            question: "How do you ensure pilgrim safety?",
+            question: "How do you ensure passenger safety?",
             answer: "Safety is paramount. All our vehicles are GPS-tracked, and our chauffeurs undergo rigorous background checks and safe-driving training."
         },
         {
             question: "Can I book a customized Ziyarat tour?",
-            answer: "Yes, our Ziyarat tours are not just rides but guided experiences. Our knowledgeable chauffeurs can take you to all significant historical Islamic sites."
+            answer: "Yes. Our chauffeurs know the historical Islamic sites of Makkah and Madinah well and will plan the route around the places you want to visit."
+        },
+        {
+            question: "Do you travel outside Saudi Arabia?",
+            answer: "Yes. We run private cross-border transfers to Bahrain, Kuwait, Qatar, the UAE and Oman, subject to passenger visas and border rules."
         }
     ];
 
@@ -110,7 +114,7 @@ export default function AboutPage() {
             "@type": "ContactPoint",
             "telephone": "+966575806733",
             "contactType": "customer service",
-            "areaServed": "SA",
+            "areaServed": ["SA", "BH", "KW", "QA", "AE", "OM"],
             "availableLanguage": ["English", "Arabic", "Urdu"]
         },
         "sameAs": [
@@ -136,11 +140,11 @@ export default function AboutPage() {
                     </div>
 
                     <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 font-serif">
-                        Serving the <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-gold to-yellow-500">Guests of Allah</span>
+                        Private Taxi Across <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-gold to-yellow-500">Saudi Arabia &amp; the GCC</span>
                     </h1>
 
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-light">
-                        Founded in 2020, we transcend traditional transportation. We are an elite chauffeur agency dedicated to providing a travel experience defined by absolute privacy, dignity, and unrivaled comfort for executive families and VIP pilgrims.
+                        Founded in 2020, Haram Taxi Service began with Umrah transfers in Makkah and Madinah. Today we drive pilgrims, families, tourists and business travellers across every region of Saudi Arabia, and across the border to Bahrain, Kuwait, Qatar, the UAE and Oman.
                     </p>
                 </div>
 
@@ -149,17 +153,17 @@ export default function AboutPage() {
                     <div className="max-w-4xl mx-auto">
                         <div className="text-center mb-12">
                             <Heart className="w-12 h-12 text-brand-navy mx-auto mb-4" />
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4 font-serif">Redefining Religious Transport</h2>
+                            <h2 className="text-4xl font-bold text-gray-900 mb-4 font-serif">How We Started</h2>
                             <div className="w-24 h-1 bg-brand-gold mx-auto"></div>
                         </div>
 
                         <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
                             <p>
-                                Our journey began in 2020 during a time when reliable, transparent transportation for pilgrims and travelers in Saudi Arabia was inconsistent. We witnessed firsthand the challenges faced by visitors to the Holy Citiesâ€”unpredictable pricing, language barriers, chauffeurs unfamiliar with prayer times, and the stress of navigating unfamiliar routes during what should be a spiritually peaceful journey.
+                                Our journey began in 2020, when reliable, transparent transport for travellers in Saudi Arabia was hard to find. We saw it first with visitors to the Holy Cities: unpredictable pricing, language barriers, drivers unfamiliar with prayer times, and the stress of navigating unfamiliar routes. The same problems faced anyone crossing the Kingdom or heading to a neighbouring Gulf country.
                             </p>
 
                             <p>
-                                The founder of Haram Taxi Service recognized a simple truth: <strong>travelers needed a transportation partner they could trust</strong>. Someone who understood that arriving at Fajr on time isn&apos;t just about punctualityâ€”it&apos;s about fulfilling an obligation. Someone who knew that the journey from Jeddah Airport to Makkah after a 12-hour flight should be comfortable, not stressful.
+                                The founder of Haram Taxi Service recognized a simple truth: <strong>travelers needed a transportation partner they could trust</strong>. Someone who understood that arriving at Fajr on time isn&apos;t just about punctuality, it&apos;s about fulfilling an obligation. Someone who knew that the journey from Jeddah Airport to Makkah after a 12-hour flight should be comfortable, not stressful.
                             </p>
 
                             <div className="bg-white rounded-xl p-8 border-l-4 border-slate-500 my-8">
@@ -185,7 +189,7 @@ export default function AboutPage() {
                             </div>
 
                             <p>
-                                Today, we are proud to be the premier transport partner for thousands of VIP pilgrims, diplomats, and families. Our commitment stands firm: <strong>to deliver an impeccably smooth journey so you can focus entirely on your spiritual goals</strong>.
+                                Today we serve pilgrims, families, tourists and companies from Makkah and Madinah to Riyadh, the Eastern Province, the north and the south, and onward to the GCC. Our commitment stands firm: <strong>a smooth, fairly priced journey, so you can focus on why you are travelling</strong>.
                             </p>
 
                             <p className="text-gray-600 italic border-l-4 border-brand-gold pl-6 py-2">
@@ -207,10 +211,10 @@ export default function AboutPage() {
                             <h2 className="text-3xl font-bold text-gray-900 font-serif">Our Mission</h2>
                         </div>
                         <p className="text-gray-600 text-lg leading-relaxed mb-4">
-                            To serve every pilgrim with the highest standard of care, ensuring that transportation is the most seamless part of their ibadah.
+                            To give every passenger in Saudi Arabia and the Gulf the highest standard of care, so that transport is the easiest part of their trip, whether it is for Umrah, business or family.
                         </p>
                         <p className="text-gray-600 text-lg leading-relaxed">
-                            We aim to remove all worldly travel hassles, allowing you to focus entirely on your connection with the Divine.
+                            We remove the travel hassles: fixed prices agreed in advance, punctual drivers and clean vehicles, wherever you are going.
                         </p>
                     </div>
 
@@ -224,10 +228,10 @@ export default function AboutPage() {
                             <h2 className="text-3xl font-bold text-gray-900 font-serif">Our Vision</h2>
                         </div>
                         <p className="text-gray-600 text-lg leading-relaxed mb-4">
-                            To set the global benchmark for religious tourism transport, merging modern luxury with traditional Islamic hospitality.
+                            To be the most trusted private transport network across Saudi Arabia and the GCC, combining modern comfort with traditional Arab hospitality.
                         </p>
                         <p className="text-gray-600 text-lg leading-relaxed">
-                            We envision a future where every pilgrim&apos;s journey is as beautiful and dignified as the destination itself.
+                            We want every journey, from a short city ride to a cross-border trip, to be as comfortable as the destination itself.
                         </p>
                     </div>
                 </div>
@@ -253,7 +257,7 @@ export default function AboutPage() {
                             More Than Just <br /> <span className="text-brand-navy">Drivers</span>
                         </h2>
                         <p className="text-gray-600 text-lg leading-relaxed font-light">
-                            Our chauffeurs are the heart of Haram Taxi. Carefully selected for their experience, patience, and deep knowledge of the Holy Cities, they are not just driving you; they are guiding you.
+                            Our chauffeurs are the heart of Haram Taxi. Carefully selected for their experience, patience, and deep knowledge of Saudi cities and highways, they are not just driving you; they are guiding you.
                         </p>
                         <ul className="space-y-4 pt-4">
                             <li className="flex items-center gap-4">
@@ -262,7 +266,7 @@ export default function AboutPage() {
                                 </span>
                                 <div>
                                     <h4 className="text-gray-900 font-bold">Vetted & Trained</h4>
-                                    <p className="text-sm text-gray-500">Background checked and trained in pilgrim etiquette.</p>
+                                    <p className="text-sm text-gray-500">Background checked and trained in customer care and pilgrim etiquette.</p>
                                 </div>
                             </li>
                             <li className="flex items-center gap-4">
@@ -415,7 +419,7 @@ export default function AboutPage() {
                                     <div className="flex-1">
                                         <h3 className="text-2xl font-bold text-gray-900 mb-3 font-display">Booking Request</h3>
                                         <p className="text-gray-700 mb-4 leading-relaxed">
-                                            Submit your ride details through our simple booking form: pickup location, destination, date, time, and number of passengers. You&apos;ll receive an instant quoteâ€”no hidden fees, no meter guesswork.
+                                            Submit your ride details through our simple booking form: pickup location, destination, date, time, and number of passengers. You&apos;ll receive an instant quote: no hidden fees, no meter guesswork.
                                         </p>
                                         <div className="bg-slate-50 p-4 rounded-lg">
                                             <p className="text-sm text-slate-800"><strong>What we need:</strong> Flight number (for airport pickups), hotel name, preferred pickup time, and any special requests (child seats, luggage assistance).</p>
@@ -438,7 +442,7 @@ export default function AboutPage() {
                                             Within 24 hours (usually much faster), you receive a confirmation via WhatsApp or email with your chauffeur&apos;s name, vehicle details, and contact number. For airport pickups, we track your flight status in real-time.
                                         </p>
                                         <div className="bg-slate-50 p-4 rounded-lg">
-                                            <p className="text-sm text-slate-800"><strong>Peace of mind:</strong> If your flight is delayed, we adjust automaticallyâ€”no extra charges for waiting.</p>
+                                            <p className="text-sm text-slate-800"><strong>Peace of mind:</strong> If your flight is delayed, we adjust automatically, with no extra charges for waiting.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -591,7 +595,7 @@ export default function AboutPage() {
                 <div className="mb-24">
                     <div className="text-center mb-12">
                         <h2 className="text-3xl font-bold text-gray-900 mb-6 font-serif">Explore Our Network</h2>
-                        <p className="text-gray-600">Connecting you to the holiest sites in Islam</p>
+                        <p className="text-gray-600">Connecting the Holy Cities, every Saudi region and the GCC</p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
                         <div className="bg-gray-50 p-8 rounded-2xl hover:shadow-lg transition-all border border-gray-100">
@@ -600,6 +604,8 @@ export default function AboutPage() {
                                 <li><Link href="/locations/makkah" className="text-brand-navy hover:text-slate-800 hover:underline">Chauffeur in Makkah</Link></li>
                                 <li><Link href="/locations/madinah" className="text-brand-navy hover:text-slate-800 hover:underline">Chauffeur in Madinah</Link></li>
                                 <li><Link href="/locations/jeddah" className="text-brand-navy hover:text-slate-800 hover:underline">Chauffeur in Jeddah</Link></li>
+                                <li><Link href="/locations/riyadh" className="text-brand-navy hover:text-slate-800 hover:underline">Chauffeur in Riyadh</Link></li>
+                                <li><Link href="/locations/dammam" className="text-brand-navy hover:text-slate-800 hover:underline">Chauffeur in Dammam</Link></li>
                             </ul>
                         </div>
                         <div className="bg-gray-50 p-8 rounded-2xl hover:shadow-lg transition-all border border-gray-100">
@@ -608,12 +614,15 @@ export default function AboutPage() {
                                 <li><Link href="/routes/jeddah-airport-to-makkah" className="text-brand-navy hover:text-slate-800 hover:underline">Jeddah Airport to Makkah</Link></li>
                                 <li><Link href="/routes/makkah-to-madinah" className="text-brand-navy hover:text-slate-800 hover:underline">Makkah to Madinah</Link></li>
                                 <li><Link href="/routes/madinah-ziyarat-tour" className="text-brand-navy hover:text-slate-800 hover:underline">Madinah Ziyarat</Link></li>
+                                <li><Link href="/routes/riyadh-to-kuwait-city" className="text-brand-navy hover:text-slate-800 hover:underline">Riyadh to Kuwait City</Link></li>
+                                <li><Link href="/routes/al-ahsa-to-qatar" className="text-brand-navy hover:text-slate-800 hover:underline">Al Ahsa to Qatar</Link></li>
                             </ul>
                         </div>
                         <div className="bg-gray-50 p-8 rounded-2xl hover:shadow-lg transition-all border border-gray-100">
                             <h3 className="text-xl font-bold text-gray-900 mb-4">Our Services</h3>
                             <ul className="space-y-3">
                                 <li><Link href="/services" className="text-brand-navy hover:text-slate-800 hover:underline">All Services</Link></li>
+                                <li><Link href="/services/category/intercity-gcc-border" className="text-brand-navy hover:text-slate-800 hover:underline">GCC Cross-Border Taxi</Link></li>
                                 <li><Link href="/fleet" className="text-brand-navy hover:text-slate-800 hover:underline">Our Fleet</Link></li>
                                 <li><Link href="/blog" className="text-brand-navy hover:text-slate-800 hover:underline">Travel Blog</Link></li>
                             </ul>
@@ -628,7 +637,7 @@ export default function AboutPage() {
 
                     <div className="relative z-10">
                         <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 font-serif">
-                            Ready for your <span className="text-slate-400">Sacred Journey?</span>
+                            Ready for your <span className="text-slate-400">Next Journey?</span>
                         </h2>
                         <p className="text-lg text-slate-100 mb-8 max-w-2xl mx-auto">
                             Book your premium transport today and experience the peace of mind you deserve.

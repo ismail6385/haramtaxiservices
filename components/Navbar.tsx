@@ -55,7 +55,7 @@ export default function Navbar() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between">
                     <HeaderDate />
                     <div className="hidden sm:block text-[11px] text-brand-navy-pale uppercase tracking-[0.2em] font-medium">
-                        Serving the Guests of Allah
+                        Serving Saudi Arabia &amp; All GCC Countries
                     </div>
                 </div>
             </div>

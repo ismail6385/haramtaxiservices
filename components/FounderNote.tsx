@@ -15,7 +15,7 @@ export default function FounderNote() {
                                 Our Mission
                             </div>
                             <h2 className="text-4xl md:text-5xl font-display font-bold text-gray-900 leading-tight">
-                                Serving the <span className="text-brand-navy">Guests of Allah</span> with Honor
+                                Serving <span className="text-brand-navy">Saudi Arabia &amp; the GCC</span> with Honor
                             </h2>
                         </div>
 
@@ -24,7 +24,7 @@ export default function FounderNote() {
                                 When we started <strong>Haram Taxi Service</strong>, we saw a gap in the industry. Pilgrims arriving for Umrah or Hajj were often met with uncertainty—haggling for prices, unreliable cars, and unlicensed drivers. This is not how a guest of the Holy Cities should be treated.
                             </p>
                             <p>
-                                We built this company on a simple promise: <strong>Trust & Comfort</strong>. We believe that your spiritual journey begins the moment you land. Our duty is to ensure that your travel between Jeddah, Makkah, and Madinah is safe, peaceful, and respectful.
+                                We built this company on a simple promise: <strong>Trust & Comfort</strong>. We believe that your spiritual journey begins the moment you land. Our duty is to ensure that your travel between Jeddah, Makkah and Madinah, and today across all of Saudi Arabia and the GCC, is safe, peaceful and respectful.
                             </p>
                             <p>
                                 Every driver in our fleet is not just a chauffeur, but a guide who understands the sanctity of your visit. We are honored to be a part of your journey.
