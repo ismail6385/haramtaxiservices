@@ -1,13 +1,14 @@
 'use client'
 
 import { useState, useEffect, useMemo, useCallback, useRef } from 'react'
+import { useRouter } from 'next/navigation'
 import { createBrowserClient } from '@supabase/ssr'
 import { toast } from 'sonner'
 import type { Booking, BookingStatus, SortField, SortDir } from './types'
 import FiltersBar from './FiltersBar'
 import BookingsTable from './BookingsTable'
 import MobileBookingCard from './MobileBookingCard'
-import BookingDetailSheet from './BookingDetailSheet'
+import { useBookingActions } from './useBookingActions'
 import DeleteDialog from './DeleteDialog'
 import TableSkeleton from './TableSkeleton'
 import CreateBookingModal from './CreateBookingModal'
@@ -50,9 +51,8 @@ export default function BookingsClient({ initialBookings }: Props) {
     const [page, setPage] = useState(1)
 
     // UI state
-    const [selectedBooking, setSelectedBooking] = useState<Booking | null>(null)
+    const router = useRouter()
     const [bookingToDelete, setBookingToDelete] = useState<Booking | null>(null)
-    const [updatingId, setUpdatingId] = useState<string | null>(null)
     const [deletingId, setDeletingId] = useState<string | null>(null)
     const [exportingCSV, setExportingCSV] = useState(false)
 
@@ -71,6 +71,22 @@ export default function BookingsClient({ initialBookings }: Props) {
         process.env.NEXT_PUBLIC_SUPABASE_URL!,
         process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
     ), [])
+
+    // Opens a booking on its own full page.
+    const openBooking = useCallback((booking: Booking) => {
+        router.push(`/admin/bookings/${booking.id}`)
+    }, [router])
+
+    // Shared booking actions (also used by the full booking page).
+    const getBooking = useCallback((id: string) => bookingsRef.current.find((b) => b.id === id), [])
+    const patchBooking = useCallback((id: string, data: Partial<Booking>) => {
+        setBookings((bs) => bs.map((b) => (b.id === id ? ({ ...b, ...data } as Booking) : b)))
+    }, [])
+    const { updatingId, handleStatusChange } = useBookingActions({
+        supabase,
+        getBooking,
+        patch: patchBooking,
+    })
 
     // ── Browser notification permission ────────────────────────────────────────
     useEffect(() => {
@@ -163,12 +179,6 @@ export default function BookingsClient({ initialBookings }: Props) {
     useEffect(() => { setPage(1) }, [debouncedSearch, statusFilter, dateFrom, dateTo])
 
     // ── Handlers ────────────────────────────────────────────────────────────────
-    const logAction = useCallback(async (bookingId: string, action: string, details?: string) => {
-        try {
-            await supabase.from('booking_logs').insert([{ booking_id: bookingId, action, details: details ?? null }])
-        } catch { /* silently fail if table not yet created */ }
-    }, [supabase])
-
     const handleSort = useCallback((field: SortField) => {
         setSortField((prev) => {
             if (prev === field) {
@@ -179,53 +189,6 @@ export default function BookingsClient({ initialBookings }: Props) {
             return field
         })
     }, [])
-
-    const handleStatusChange = useCallback(async (id: string, newStatus: BookingStatus) => {
-        const prev = bookingsRef.current.find((b) => b.id === id)
-        if (!prev || prev.status === newStatus || updatingId) return
-
-        const prevStatus = prev.status
-
-        // Optimistic update
-        setBookings((bs) => bs.map((b) => (b.id === id ? { ...b, status: newStatus } : b)))
-        setSelectedBooking((s) => (s?.id === id ? { ...s, status: newStatus } : s))
-        setUpdatingId(id)
-
-        try {
-            const { error } = await supabase
-                .from('bookings')
-                .update({ status: newStatus })
-                .eq('id', id)
-
-            if (error) throw error
-
-            toast.success('Status updated', {
-                description: `Booking marked as ${newStatus}`,
-            })
-            logAction(id, `Status changed to ${newStatus}`, `From ${prevStatus}`)
-
-            // Fire status email (non-blocking)
-            if (['confirmed', 'cancelled', 'completed'].includes(newStatus)) {
-                fetch('/api/admin/send-status-email', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        bookingId: id,
-                        status: newStatus,
-                        customerEmail: prev.customer_email,
-                        customerName: prev.customer_name,
-                    }),
-                }).catch(() => {})
-            }
-        } catch {
-            // Rollback on failure
-            setBookings((bs) => bs.map((b) => (b.id === id ? { ...b, status: prevStatus } : b)))
-            setSelectedBooking((s) => (s?.id === id ? { ...s, status: prevStatus } : s))
-            toast.error('Update failed', { description: 'Could not update booking status' })
-        } finally {
-            setUpdatingId(null)
-        }
-    }, [supabase, updatingId, logAction])
 
     const handleDeleteConfirm = useCallback(async () => {
         if (!bookingToDelete || deletingId) return
@@ -240,7 +203,6 @@ export default function BookingsClient({ initialBookings }: Props) {
             }
 
             setBookings((bs) => bs.filter((b) => b.id !== id))
-            setSelectedBooking((s) => (s?.id === id ? null : s))
             setBookingToDelete(null)
             toast.success('Booking deleted', { description: customer_name })
         } catch (err: unknown) {
@@ -291,38 +253,6 @@ export default function BookingsClient({ initialBookings }: Props) {
             setExportingCSV(false)
         }
     }, [filteredBookings])
-
-    const handleDriverAssign = useCallback(async (id: string, driver: string) => {
-        try {
-            const { error } = await supabase.from('bookings').update({ driver_assigned: driver, status: 'confirmed' }).eq('id', id)
-            if (error) throw error
-            setBookings((bs) => bs.map((b) => b.id === id ? { ...b, driver_assigned: driver, status: 'confirmed' } : b))
-            setSelectedBooking((s) => s?.id === id ? { ...s, driver_assigned: driver, status: 'confirmed' } : s)
-            toast.success('Driver assigned', { description: `${driver} — status set to Confirmed` })
-            logAction(id, `Driver assigned: ${driver}`)
-        } catch { toast.error('Failed to assign driver') }
-    }, [supabase, logAction])
-
-    const handlePriceUpdate = useCallback(async (id: string, price: number) => {
-        try {
-            const { error } = await supabase.from('bookings').update({ total_price: price }).eq('id', id)
-            if (error) throw error
-            setBookings((bs) => bs.map((b) => b.id === id ? { ...b, total_price: price } : b))
-            setSelectedBooking((s) => s?.id === id ? { ...s, total_price: price } : s)
-            toast.success('Price updated', { description: `SAR ${price.toLocaleString()}` })
-            logAction(id, `Price set to SAR ${price.toLocaleString()}`)
-        } catch { toast.error('Failed to update price') }
-    }, [supabase, logAction])
-
-    const handleNoteSave = useCallback(async (id: string, note: string) => {
-        try {
-            const { error } = await supabase.from('bookings').update({ admin_notes: note || null }).eq('id', id)
-            if (error) throw error
-            setBookings((bs) => bs.map((b) => b.id === id ? { ...b, admin_notes: note || undefined } : b))
-            setSelectedBooking((s) => s?.id === id ? { ...s, admin_notes: note || undefined } : s)
-            toast.success('Note saved')
-        } catch { toast.error('Failed to save note') }
-    }, [supabase])
 
     const handleToggleSelect = useCallback((id: string) => {
         setSelectedIds(prev => {
@@ -377,70 +307,6 @@ export default function BookingsClient({ initialBookings }: Props) {
         setBulkUpdating(false)
     }, [selectedIds, bulkUpdating])
 
-    const handlePaymentUpdate = useCallback(async (id: string, data: { payment_status: string; payment_method?: string; amount_paid?: number }) => {
-        try {
-            const { error } = await supabase.from('bookings').update(data).eq('id', id)
-            if (error) throw error
-            setBookings(bs => bs.map(b => b.id === id ? ({ ...b, ...data } as Booking) : b))
-            setSelectedBooking(s => s?.id === id ? ({ ...s, ...data } as Booking) : s)
-            toast.success('Payment updated')
-            logAction(id, `Payment: ${data.payment_status}${data.payment_method ? ` via ${data.payment_method}` : ''}`, data.amount_paid ? `SAR ${data.amount_paid} paid` : undefined)
-        } catch { toast.error('Failed to update payment') }
-    }, [supabase, logAction])
-
-    const handleRoundTripUpdate = useCallback(async (id: string, data: { is_round_trip: boolean; return_date?: string; return_time?: string }) => {
-        try {
-            const { error } = await supabase.from('bookings').update(data).eq('id', id)
-            if (error) throw error
-            setBookings(bs => bs.map(b => b.id === id ? ({ ...b, ...data } as Booking) : b))
-            setSelectedBooking(s => s?.id === id ? ({ ...s, ...data } as Booking) : s)
-            toast.success(data.is_round_trip ? 'Round trip enabled' : 'Set to one-way')
-            logAction(id, data.is_round_trip ? `Round trip set — return ${data.return_date} ${data.return_time}` : 'Changed to one-way trip')
-        } catch { toast.error('Failed to update trip type') }
-    }, [supabase, logAction])
-
-    const handleDuplicate = useCallback(async (booking: Booking) => {
-        try {
-            const payload = {
-                customer_name: booking.customer_name,
-                customer_email: booking.customer_email,
-                customer_phone: booking.customer_phone,
-                pickup_location: booking.pickup_location,
-                destination: booking.destination,
-                pickup_date: booking.pickup_date,
-                pickup_time: booking.pickup_time,
-                vehicle_type: booking.vehicle_type,
-                passengers: booking.passengers,
-                luggage: booking.luggage,
-                special_requests: booking.special_requests,
-                total_price: booking.total_price,
-                is_round_trip: booking.is_round_trip,
-                return_date: booking.return_date,
-                return_time: booking.return_time,
-                status: 'pending' as const,
-            }
-            const { data, error } = await supabase.from('bookings').insert([payload]).select().single()
-            if (error) throw error
-            toast.success('Booking duplicated', { description: `New booking for ${booking.customer_name}` })
-            if (data) {
-                setBookings(bs => [data as Booking, ...bs])
-                setSelectedBooking(data as Booking)
-            }
-        } catch { toast.error('Failed to duplicate booking') }
-    }, [supabase])
-
-    const handleResendEmail = useCallback(async (booking: Booking) => {
-        try {
-            const res = await fetch('/api/admin/send-confirmation-email', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ booking }),
-            })
-            if (!res.ok) throw new Error()
-            toast.success('Confirmation email sent', { description: booking.customer_email })
-        } catch { toast.error('Failed to send email') }
-    }, [])
-
     const handleReset = useCallback(() => {
         setSearch('')
         setStatusFilter('all')
@@ -473,7 +339,7 @@ export default function BookingsClient({ initialBookings }: Props) {
                 onClose={() => setCreateOpen(false)}
                 onCreated={(b) => {
                     setBookings(prev => [b, ...prev])
-                    setSelectedBooking(b)
+                    openBooking(b)
                 }}
             />
 
@@ -537,7 +403,7 @@ export default function BookingsClient({ initialBookings }: Props) {
                         sortField={sortField}
                         sortDir={sortDir}
                         onSort={handleSort}
-                        onView={setSelectedBooking}
+                        onView={openBooking}
                         onStatusChange={handleStatusChange}
                         onDelete={setBookingToDelete}
                         selectedIds={selectedIds}
@@ -565,7 +431,7 @@ export default function BookingsClient({ initialBookings }: Props) {
                             booking={booking}
                             updatingId={updatingId}
                             deletingId={deletingId}
-                            onView={setSelectedBooking}
+                            onView={openBooking}
                             onStatusChange={handleStatusChange}
                             onDelete={setBookingToDelete}
                         />
@@ -623,23 +489,6 @@ export default function BookingsClient({ initialBookings }: Props) {
                     </div>
                 </div>
             )}
-
-            {/* Booking detail drawer */}
-            <BookingDetailSheet
-                booking={selectedBooking}
-                open={!!selectedBooking}
-                onClose={() => setSelectedBooking(null)}
-                onStatusChange={handleStatusChange}
-                onDriverAssign={handleDriverAssign}
-                onPriceUpdate={handlePriceUpdate}
-                onNoteSave={handleNoteSave}
-                onPaymentUpdate={handlePaymentUpdate}
-                onRoundTripUpdate={handleRoundTripUpdate}
-                onDuplicate={handleDuplicate}
-                onResendEmail={handleResendEmail}
-                allBookings={bookings}
-                updatingId={updatingId}
-            />
 
             {/* Delete confirmation dialog */}
             <DeleteDialog

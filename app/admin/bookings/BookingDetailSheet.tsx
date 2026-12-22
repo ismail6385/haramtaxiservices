@@ -34,8 +34,10 @@ import type { Booking, BookingStatus, BookingLog, PaymentStatus, PaymentMethod }
 
 interface Props {
     booking: Booking | null
-    open: boolean
-    onClose: () => void
+    /** 'sheet' (default): slide-over drawer. 'page': full page at /admin/bookings/[id]. */
+    variant?: 'sheet' | 'page'
+    open?: boolean
+    onClose?: () => void
     onStatusChange: (id: string, status: BookingStatus) => void
     onDriverAssign: (id: string, driver: string) => Promise<void>
     onPriceUpdate: (id: string, price: number) => Promise<void>
@@ -110,11 +112,40 @@ function CopyBtn({ text, label }: { text: string; label: string }) {
     )
 }
 
+// Outer frame. Defined outside the component so its identity is stable and
+// typing in the inputs inside never remounts them.
+function DetailShell({ variant, open, onClose, children }: {
+    variant: 'sheet' | 'page'
+    open: boolean
+    onClose?: () => void
+    children: React.ReactNode
+}) {
+    if (variant === 'page') {
+        return (
+            <div className="w-full bg-neutral-950 border border-neutral-800 rounded-2xl text-white flex flex-col overflow-hidden">
+                {children}
+            </div>
+        )
+    }
+    return (
+        <Sheet open={open} onOpenChange={(o) => !o && onClose?.()}>
+            <SheetContent className="w-full sm:max-w-[500px] bg-neutral-950 border-neutral-800 text-white p-0 flex flex-col overflow-hidden">
+                {children}
+            </SheetContent>
+        </Sheet>
+    )
+}
+
 export default function BookingDetailSheet({
-    booking, open, onClose, onStatusChange, onDriverAssign, onPriceUpdate,
+    booking, variant = 'sheet', open = true, onClose, onStatusChange, onDriverAssign, onPriceUpdate,
     onNoteSave, onPaymentUpdate, onRoundTripUpdate, onDuplicate, onResendEmail,
     allBookings, updatingId,
 }: Props) {
+    const isPage = variant === 'page'
+    const HeaderTag: React.ElementType = isPage ? 'div' : SheetHeader
+    const TitleTag: React.ElementType = isPage ? 'h1' : SheetTitle
+    const DescriptionTag: React.ElementType = isPage ? 'div' : SheetDescription
+
     const [activeTab, setActiveTab] = useState<Tab>('details')
 
     // Existing edit state
@@ -302,20 +333,20 @@ export default function BookingDetailSheet({
 
     return (
         <>
-            <Sheet open={open} onOpenChange={(o) => !o && onClose()}>
-                <SheetContent className="w-full sm:max-w-[500px] bg-neutral-950 border-neutral-800 text-white p-0 flex flex-col overflow-hidden">
+            <DetailShell variant={variant} open={open} onClose={onClose}>
 
                     {/* ── Header ─────────────────────────────────────────────────── */}
                     <div className="p-4 border-b border-neutral-800 bg-neutral-900 shrink-0 space-y-3">
-                        <SheetHeader className="text-left space-y-0 pb-0">
+                        {/* Sheet title parts need the Dialog context; the page uses plain tags. */}
+                        <HeaderTag className="text-left space-y-0 pb-0">
                             <div className="flex items-center justify-between">
-                                <SheetTitle className="text-base font-bold text-white">Booking Details</SheetTitle>
-                                <SheetDescription className="text-[10px] text-neutral-600 font-mono mt-0">
+                                <TitleTag className={`${isPage ? 'text-xl' : 'text-base'} font-bold text-white`}>Booking Details</TitleTag>
+                                <DescriptionTag className="text-[10px] text-neutral-600 font-mono mt-0">
                                     #{booking.id.slice(0, 8).toUpperCase()}
                                     <CopyBtn text={booking.id} label="Booking ID" />
-                                </SheetDescription>
+                                </DescriptionTag>
                             </div>
-                        </SheetHeader>
+                        </HeaderTag>
 
                         {/* Status */}
                         <div className="flex items-center gap-2">
@@ -872,8 +903,7 @@ CREATE POLICY "Admin access" ON booking_logs
                             </div>
                         )}
                     </div>
-                </SheetContent>
-            </Sheet>
+            </DetailShell>
 
             <QuotationModal booking={booking} open={quoteOpen} onClose={() => setQuoteOpen(false)} />
             <InvoiceModal booking={booking} open={invoiceOpen} onClose={() => setInvoiceOpen(false)} />

@@ -1,0 +1,178 @@
+'use client'
+
+import { useCallback, useRef, useState } from 'react'
+import { toast } from 'sonner'
+import type { SupabaseClient } from '@supabase/supabase-js'
+import type { Booking, BookingStatus, PaymentMethod, PaymentStatus } from './types'
+
+// Booking actions shared by the bookings list (BookingsClient) and the full
+// booking page (BookingPageClient). Each caller decides how a change is
+// reflected in its own state through `patch` and `onDuplicated`.
+interface Options {
+    supabase: SupabaseClient
+    /** Current state of a booking, used for rollbacks and status emails. */
+    getBooking: (id: string) => Booking | undefined
+    /** Apply a partial update to the caller's local state. */
+    patch: (id: string, data: Partial<Booking>) => void
+    /** Called with the new row after "Duplicate". */
+    onDuplicated?: (booking: Booking) => void
+}
+
+export function useBookingActions({ supabase, getBooking, patch, onDuplicated }: Options) {
+    const [updatingId, setUpdatingId] = useState<string | null>(null)
+    // Ref so a second click during an update is ignored without stale closures.
+    const updatingRef = useRef<string | null>(null)
+
+    const logAction = useCallback(async (bookingId: string, action: string, details?: string) => {
+        try {
+            await supabase.from('booking_logs').insert([{ booking_id: bookingId, action, details: details ?? null }])
+        } catch { /* silently fail if table not yet created */ }
+    }, [supabase])
+
+    const handleStatusChange = useCallback(async (id: string, newStatus: BookingStatus) => {
+        const prev = getBooking(id)
+        if (!prev || prev.status === newStatus || updatingRef.current) return
+
+        const prevStatus = prev.status
+
+        // Optimistic update
+        patch(id, { status: newStatus })
+        updatingRef.current = id
+        setUpdatingId(id)
+
+        try {
+            const { error } = await supabase
+                .from('bookings')
+                .update({ status: newStatus })
+                .eq('id', id)
+
+            if (error) throw error
+
+            toast.success('Status updated', {
+                description: `Booking marked as ${newStatus}`,
+            })
+            logAction(id, `Status changed to ${newStatus}`, `From ${prevStatus}`)
+
+            // Fire status email (non-blocking)
+            if (['confirmed', 'cancelled', 'completed'].includes(newStatus)) {
+                fetch('/api/admin/send-status-email', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        bookingId: id,
+                        status: newStatus,
+                        customerEmail: prev.customer_email,
+                        customerName: prev.customer_name,
+                    }),
+                }).catch(() => {})
+            }
+        } catch {
+            // Rollback on failure
+            patch(id, { status: prevStatus })
+            toast.error('Update failed', { description: 'Could not update booking status' })
+        } finally {
+            updatingRef.current = null
+            setUpdatingId(null)
+        }
+    }, [supabase, getBooking, patch, logAction])
+
+    const handleDriverAssign = useCallback(async (id: string, driver: string) => {
+        try {
+            const { error } = await supabase.from('bookings').update({ driver_assigned: driver, status: 'confirmed' }).eq('id', id)
+            if (error) throw error
+            patch(id, { driver_assigned: driver, status: 'confirmed' })
+            toast.success('Driver assigned', { description: `${driver} — status set to Confirmed` })
+            logAction(id, `Driver assigned: ${driver}`)
+        } catch { toast.error('Failed to assign driver') }
+    }, [supabase, patch, logAction])
+
+    const handlePriceUpdate = useCallback(async (id: string, price: number) => {
+        try {
+            const { error } = await supabase.from('bookings').update({ total_price: price }).eq('id', id)
+            if (error) throw error
+            patch(id, { total_price: price })
+            toast.success('Price updated', { description: `SAR ${price.toLocaleString()}` })
+            logAction(id, `Price set to SAR ${price.toLocaleString()}`)
+        } catch { toast.error('Failed to update price') }
+    }, [supabase, patch, logAction])
+
+    const handleNoteSave = useCallback(async (id: string, note: string) => {
+        try {
+            const { error } = await supabase.from('bookings').update({ admin_notes: note || null }).eq('id', id)
+            if (error) throw error
+            patch(id, { admin_notes: note || undefined })
+            toast.success('Note saved')
+        } catch { toast.error('Failed to save note') }
+    }, [supabase, patch])
+
+    const handlePaymentUpdate = useCallback(async (id: string, data: { payment_status: PaymentStatus; payment_method?: PaymentMethod; amount_paid?: number }) => {
+        try {
+            const { error } = await supabase.from('bookings').update(data).eq('id', id)
+            if (error) throw error
+            patch(id, data)
+            toast.success('Payment updated')
+            logAction(id, `Payment: ${data.payment_status}${data.payment_method ? ` via ${data.payment_method}` : ''}`, data.amount_paid ? `SAR ${data.amount_paid} paid` : undefined)
+        } catch { toast.error('Failed to update payment') }
+    }, [supabase, patch, logAction])
+
+    const handleRoundTripUpdate = useCallback(async (id: string, data: { is_round_trip: boolean; return_date?: string; return_time?: string }) => {
+        try {
+            const { error } = await supabase.from('bookings').update(data).eq('id', id)
+            if (error) throw error
+            patch(id, data)
+            toast.success(data.is_round_trip ? 'Round trip enabled' : 'Set to one-way')
+            logAction(id, data.is_round_trip ? `Round trip set — return ${data.return_date} ${data.return_time}` : 'Changed to one-way trip')
+        } catch { toast.error('Failed to update trip type') }
+    }, [supabase, patch, logAction])
+
+    const handleDuplicate = useCallback(async (booking: Booking) => {
+        try {
+            const payload = {
+                customer_name: booking.customer_name,
+                customer_email: booking.customer_email,
+                customer_phone: booking.customer_phone,
+                pickup_location: booking.pickup_location,
+                destination: booking.destination,
+                pickup_date: booking.pickup_date,
+                pickup_time: booking.pickup_time,
+                vehicle_type: booking.vehicle_type,
+                passengers: booking.passengers,
+                luggage: booking.luggage,
+                special_requests: booking.special_requests,
+                total_price: booking.total_price,
+                is_round_trip: booking.is_round_trip,
+                return_date: booking.return_date,
+                return_time: booking.return_time,
+                status: 'pending' as const,
+            }
+            const { data, error } = await supabase.from('bookings').insert([payload]).select().single()
+            if (error) throw error
+            toast.success('Booking duplicated', { description: `New booking for ${booking.customer_name}` })
+            if (data) onDuplicated?.(data as Booking)
+        } catch { toast.error('Failed to duplicate booking') }
+    }, [supabase, onDuplicated])
+
+    const handleResendEmail = useCallback(async (booking: Booking) => {
+        try {
+            const res = await fetch('/api/admin/send-confirmation-email', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ booking }),
+            })
+            if (!res.ok) throw new Error()
+            toast.success('Confirmation email sent', { description: booking.customer_email })
+        } catch { toast.error('Failed to send email') }
+    }, [])
+
+    return {
+        updatingId,
+        handleStatusChange,
+        handleDriverAssign,
+        handlePriceUpdate,
+        handleNoteSave,
+        handlePaymentUpdate,
+        handleRoundTripUpdate,
+        handleDuplicate,
+        handleResendEmail,
+    }
+}
