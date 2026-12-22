@@ -5,6 +5,9 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft, Calendar } from 'lucide-react';
 
+// Today's prayer times: always render per request (see app/tools/prayer-times/page.tsx).
+export const dynamic = 'force-dynamic';
+
 type Props = {
     params: Promise<{ city: string }>
 };

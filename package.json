@@ -9,8 +9,9 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview"
+    "deploy": "npm run build:cf && opennextjs-cloudflare deploy",
+    "preview": "npm run build:cf && opennextjs-cloudflare preview",
+    "build:cf": "opennextjs-cloudflare build --dangerouslyUseUnsupportedNextVersion"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",
@@ -60,13 +61,13 @@
     "embla-carousel-react": "^8.6.0",
     "embla-carousel-reactive-utils": "^8.6.0",
     "eslint": "8.49.0",
-    "eslint-config-next": "15.5.26",
+    "eslint-config-next": "15.5.29",
     "html2canvas": "^1.4.1",
     "input-otp": "^1.2.4",
     "js-cookie": "^3.0.5",
     "jspdf": "^4.2.1",
     "lucide-react": "^0.446.0",
-    "next": "15.5.26",
+    "next": "15.5.29",
     "next-themes": "^0.3.0",
     "playwright": "^1.59.1",
     "postcss": "8.4.30",

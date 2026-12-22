@@ -4,6 +4,10 @@ import { getPrayerTimes } from '@/lib/prayer-times';
 import PrayerTimesWidget from '@/components/PrayerTimes';
 import { MapPin, ArrowRight } from 'lucide-react';
 
+// Today's prayer times: render per request. Prerendering would freeze them at
+// build time, since the static-assets cache (open-next.config.ts) never revalidates.
+export const dynamic = 'force-dynamic';
+
 export const metadata: Metadata = {
     alternates: { canonical: '/tools/prayer-times' },
     title: 'Prayer Times Saudi Arabia | Makkah, Madinah, Jeddah',
