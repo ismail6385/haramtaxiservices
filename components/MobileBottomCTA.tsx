@@ -24,18 +24,18 @@ export default function MobileBottomCTA() {
     if (!isVisible) return null;
 
     return (
-        <div className="fixed bottom-0 left-0 right-0 z-[998] md:hidden bg-gradient-to-r from-[#001F3F] to-[#003366] border-t border-amber-400/30 px-3 py-2 flex items-center gap-2 shadow-[0_-10px_40px_rgba(0,0,0,0.3)]">
+        <div className="fixed bottom-0 left-0 right-0 z-[998] md:hidden bg-brand-navy border-t border-brand-gold/30 px-3 py-2 flex items-center gap-2 shadow-[0_-10px_40px_rgba(0,0,0,0.3)]">
             <div className="flex-1 min-w-0">
                 <p className="text-white font-bold text-sm truncate">
                     Need a Taxi? 🚖
                 </p>
-                <p className="text-amber-400 text-xs truncate">
+                <p className="text-brand-gold text-xs truncate">
                     Fixed Price • Pay After Arrival
                 </p>
             </div>
             <a
                 href="tel:+966575806733"
-                className="flex items-center gap-1 bg-amber-500 hover:bg-amber-400 text-white font-bold px-3 py-2.5 rounded-lg text-sm transition-colors whitespace-nowrap"
+                className="flex items-center gap-1 bg-brand-gold hover:bg-brand-gold-light text-brand-navy font-bold px-3 py-2.5 rounded-lg text-sm transition-colors whitespace-nowrap"
             >
                 📞 Call
             </a>

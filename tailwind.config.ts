@@ -20,10 +20,12 @@ const config: Config = {
         sm: 'calc(var(--radius) - 4px)',
       },
       fontFamily: {
-        // 30% body — Inter (Humanist sans-serif, legible at all sizes)
+        // Body — Google Sans Text (tuned for small sizes)
         sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        // 10% display — Playfair Display (elegant serif for H1/H2 identity)
-        display: ['var(--font-playfair)', 'Georgia', 'serif'],
+        // Headings — Google Sans
+        display: ['var(--font-playfair)', 'system-ui', 'sans-serif'],
+        // font-serif headings use Google Sans too, so the whole site is one family
+        serif: ['var(--font-playfair)', 'system-ui', 'sans-serif'],
       },
       colors: {
         background: 'hsl(var(--background))',

@@ -11,7 +11,7 @@ export default function StickyCallButton() {
             </div>
             <a
                 href="/booking"
-                className="flex-1 bg-brand-gold text-brand-navy font-black text-sm py-3 px-4 rounded-xl shadow-lg flex items-center justify-center border-b-4 border-yellow-500 active:border-b-0 active:translate-y-1 transition-all"
+                className="flex-1 bg-brand-gold text-brand-navy font-black text-sm py-3 px-4 rounded-xl shadow-lg flex items-center justify-center border-b-4 border-brand-gold active:border-b-0 active:translate-y-1 transition-all"
             >
                 BOOK NOW
             </a>

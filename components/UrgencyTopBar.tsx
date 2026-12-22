@@ -132,7 +132,7 @@ export default function UrgencyTopBar() {
     const msg = getMessage(pathname);
 
     return (
-        <div className="bg-gradient-to-r from-red-600 via-red-500 to-amber-500 text-white text-center py-2 pl-4 pr-8 text-sm font-semibold relative z-[1001] flex items-center justify-center gap-2 flex-wrap">
+        <div className="bg-brand-gold text-brand-navy text-center py-2 pl-4 pr-8 text-sm font-semibold relative z-[1001] flex items-center justify-center gap-2 flex-wrap">
             <span>
                 {msg.icon} <strong>{msg.lead}</strong>
                 <span className="hidden sm:inline"> — {msg.rest}</span>
@@ -141,13 +141,13 @@ export default function UrgencyTopBar() {
                 href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg.whatsapp)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-white text-red-600 font-black px-3 py-1 rounded-full text-xs hover:bg-yellow-100 transition-colors ml-1"
+                className="bg-brand-navy text-white font-bold px-3 py-1 rounded-full text-xs hover:bg-brand-navy-light transition-colors ml-1"
             >
                 Get Quote →
             </a>
             <button
                 onClick={() => setVisible(false)}
-                className="absolute right-2 top-1/2 -translate-y-1/2 text-white/60 hover:text-white text-lg font-bold"
+                className="absolute right-2 top-1/2 -translate-y-1/2 text-brand-navy/50 hover:text-brand-navy text-lg font-bold"
                 aria-label="Close"
             >
                 ×

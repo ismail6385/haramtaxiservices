@@ -6,8 +6,8 @@ export default function TrustMarkers() {
             icon: Shield,
             title: "Licensed & Insured",
             desc: "Every driver and vehicle is licensed and insured.",
-            color: "text-blue-600",
-            bg: "bg-blue-50"
+            color: "text-brand-navy",
+            bg: "bg-brand-gold-pale"
         },
         {
             icon: CheckCircle2,

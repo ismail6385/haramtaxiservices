@@ -40,7 +40,7 @@ export default function Hero() {
 
                     {/* 2 CTAs only */}
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10 animate-in fade-in duration-1000 delay-200">
-                        <Button asChild size="lg" className="h-14 px-10 bg-brand-gold hover:bg-yellow-500 text-brand-navy font-black text-base rounded-2xl shadow-[0_12px_40px_rgba(212,175,55,0.4)] transition-all hover:scale-105 active:scale-95 group w-full sm:w-auto">
+                        <Button asChild size="lg" className="h-14 px-10 bg-brand-gold hover:bg-brand-gold-light text-brand-navy font-black text-base rounded-2xl shadow-[0_12px_40px_rgba(255,204,0,0.4)] transition-all hover:scale-105 active:scale-95 group w-full sm:w-auto">
                             <Link href="/booking">
                                 Get Instant Quote <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform h-4 w-4" />
                             </Link>

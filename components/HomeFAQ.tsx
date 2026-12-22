@@ -101,7 +101,7 @@ export default function HomeFAQ() {
                             <div className="flex items-center gap-3 mb-3">
                                 <div className="flex">
                                     {[1,2,3,4,5].map(i => (
-                                        <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+                                        <Star key={i} className="w-5 h-5 fill-yellow-400 text-brand-gold" />
                                     ))}
                                 </div>
                                 <span className="font-bold text-gray-900">4.9 on Google</span>
@@ -113,7 +113,7 @@ export default function HomeFAQ() {
                         <div className="bg-white border border-gray-100 rounded-2xl p-8 shadow-sm flex flex-col items-center text-center gap-4">
                             <div className="flex gap-0.5">
                                 {[1,2,3,4,5].map(i => (
-                                    <Star key={i} className="w-6 h-6 fill-yellow-400 text-yellow-400" />
+                                    <Star key={i} className="w-6 h-6 fill-yellow-400 text-brand-gold" />
                                 ))}
                             </div>
                             <p className="text-gray-600 text-sm leading-relaxed max-w-sm">

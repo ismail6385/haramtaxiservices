@@ -4,46 +4,46 @@
 
 @layer base {
   :root {
-    --font-inter: 'Montserrat', system-ui, sans-serif;
-    --font-playfair: 'Cormorant Garamond', Georgia, serif;
+    --font-inter: 'Google Sans Text', 'Google Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-playfair: 'Google Sans', 'Google Sans Text', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     /* ─────────────────────────────────────────────────────────
      * Haram Taxi Service — Color System (VIP Transport)
      *
      * 60% Dominant : White / Light Slate  (backgrounds, cards)
-     * 30% Secondary: Navy Blue #0B192C    (nav, sections, borders)
-     * 10% Accent   : Gold #D4AF37         (CTAs, stars, badges)
+     * 30% Secondary: Taxi Black #1A1A1A   (nav, sections, borders)
+     * 10% Accent   : Taxi Yellow #FFCC00  (CTAs, stars, badges)
      * ───────────────────────────────────────────────────────── */
 
     --background: 0 0% 100%;
-    --foreground: 215 60% 11%;
+    --foreground: 0 0% 10%;
 
     --card: 0 0% 100%;
-    --card-foreground: 215 60% 11%;
+    --card-foreground: 0 0% 10%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 215 60% 11%;
+    --popover-foreground: 0 0% 10%;
 
     /* PRIMARY — Navy Blue */
-    --primary: 215 60% 11%;
+    --primary: 0 0% 10%;
     --primary-foreground: 0 0% 100%;
 
     /* SECONDARY — Light Slate */
     --secondary: 214 32% 91%;
-    --secondary-foreground: 215 60% 11%;
+    --secondary-foreground: 0 0% 10%;
 
     --muted: 210 40% 96%;
     --muted-foreground: 215 16% 47%;
 
     /* ACCENT — Gold */
-    --accent: 46 65% 52%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 48 100% 50%;
+    --accent-foreground: 0 0% 10%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: 215 60% 11%;
+    --ring: 0 0% 10%;
 
     --radius: 0.5rem;
 
