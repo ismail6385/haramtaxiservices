@@ -8,13 +8,15 @@ const NAME_OVERRIDES: Record<string, string> = {
     alula: 'AlUla',
 };
 
+const SMALL_WORDS = new Set(['of', 'the', 'and']);
+
 /** "jeddah-airport" -> "Jeddah Airport" */
 export function prettifySlug(slug: string): string {
     if (NAME_OVERRIDES[slug]) return NAME_OVERRIDES[slug];
     return slug
         .split('-')
         .filter(Boolean)
-        .map(w => NAME_OVERRIDES[w] ?? w.charAt(0).toUpperCase() + w.slice(1))
+        .map((w, i) => NAME_OVERRIDES[w] ?? (i > 0 && SMALL_WORDS.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1)))
         .join(' ');
 }
 
