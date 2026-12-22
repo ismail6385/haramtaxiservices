@@ -16,8 +16,15 @@ const GCC_KEYWORDS: Record<string, string> = {
     dubai: "UAE",
     "abu-dhabi": "UAE",
     sharjah: "UAE",
+    "al-ain": "UAE",
+    "ras-al-khaimah": "UAE",
+    ajman: "UAE",
+    fujairah: "UAE",
     oman: "Oman",
     muscat: "Oman",
+    ibri: "Oman",
+    sohar: "Oman",
+    salalah: "Oman",
 };
 
 function findGcc(slug: string): string | null {
