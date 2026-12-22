@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { routesData } from '@/lib/routesData'
 import { servicesData } from '@/lib/servicesData'
+import { serviceCategories } from '@/lib/serviceCategories'
 import { blogData } from '@/lib/blogData'
 // Generated at build time by scripts/generate-sitemap-pages.mjs. Don't read
 // app/ with fs here: that folder doesn't exist on Cloudflare Workers, which
@@ -83,6 +84,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.8,
     }))
 
+    // Service category hubs
+    const categorySitemap = serviceCategories.map((c) => ({
+        url: `${baseUrl}/services/category/${c.slug}`,
+        lastModified: new Date(),
+        changeFrequency: 'weekly' as const,
+        priority: 0.85,
+    }))
+
     // Add blog posts that are actually live (from lib/blogData)
     const blogSitemap = blogData.slice(0, LIVE_BLOG_COUNT).map((post) => ({
         url: `${baseUrl}/blog/${post.slug}`,
@@ -91,5 +100,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.6,
     }))
 
-    return [...routes, ...fleetSitemap, ...locationSitemap, ...toolSitemap, ...routesSitemap, ...servicesSitemap, ...blogSitemap]
+    return [...routes, ...fleetSitemap, ...locationSitemap, ...toolSitemap, ...routesSitemap, ...categorySitemap, ...servicesSitemap, ...blogSitemap]
 }

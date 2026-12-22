@@ -3,7 +3,8 @@ import Link from 'next/link';
 import { servicesData } from '@/lib/servicesData';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Star, Shield, Clock, Plane, Compass, Users, Briefcase, MapPin, Route } from 'lucide-react';
+import { ArrowRight, Star, Shield, Clock } from 'lucide-react';
+import { getServicesByCategory, orderedCategories } from '@/lib/serviceCategories';
 
 export const metadata: Metadata = {
     alternates: {
@@ -13,95 +14,9 @@ export const metadata: Metadata = {
     description: 'All private taxi services in Saudi Arabia — airport transfers from KAIA, PMIA & RUH, Umrah & Hajj transport, Ziyarat tours, heritage tours, VIP chauffeur, and intercity routes. Fixed rates, 24/7.',
 };
 
-const serviceClusters = [
-    {
-        id: 'airport',
-        label: 'Airport Taxi',
-        icon: Plane,
-        color: 'bg-sky-600',
-        lightColor: 'bg-sky-50',
-        borderColor: 'border-sky-200',
-        textColor: 'text-sky-700',
-        description: 'Meet & greet transfers from all Saudi airports — KAIA, PMIA, KFIA, KKIA, and more.',
-        slugs: ['airport-transfers', 'jeddah-airport-transfer', 'madinah-airport-transfer', 'riyadh-airport-transfer', 'dammam-airport-transfer', 'alula-airport-transfer', 'neom-bay-transfer', 'jazan-airport-taxi'],
-        anchor: '#airport-taxi',
-    },
-    {
-        id: 'umrah',
-        label: 'Umrah & Hajj',
-        icon: Compass,
-        color: 'bg-emerald-600',
-        lightColor: 'bg-emerald-50',
-        borderColor: 'border-emerald-200',
-        textColor: 'text-emerald-700',
-        description: 'Dedicated Umrah taxis, Hajj group coaches, and Miqat transfers with Ihram facilities.',
-        slugs: ['umrah-taxi', 'hajj-transport', 'group-transport', 'hajj-umrah-group-bus-coaster', 'taif-miqat-transfer', 'makkah-ziyarat', 'madinah-ziyarat'],
-        anchor: '#umrah-hajj',
-    },
-    {
-        id: 'ziyarat',
-        label: 'Ziyarat & Heritage Tours',
-        icon: Star,
-        color: 'bg-amber-600',
-        lightColor: 'bg-amber-50',
-        borderColor: 'border-amber-200',
-        textColor: 'text-amber-700',
-        description: 'Guided taxi tours of Islamic heritage sites, UNESCO landmarks, and mountain highlands.',
-        slugs: ['ziyarat-tours', 'badr-ziyarat-tour', 'hegra-tour', 'alula-hegra-day-trip', 'alula-old-town-circuit', 'taif-rose-farm-tour', 'taif-mountain-tour', 'taif-city-tour', 'tabuk-city-tour'],
-        anchor: '#ziyarat-tours',
-    },
-    {
-        id: 'intercity',
-        label: 'Intercity & Border',
-        icon: Route,
-        color: 'bg-violet-600',
-        lightColor: 'bg-violet-50',
-        borderColor: 'border-violet-200',
-        textColor: 'text-violet-700',
-        description: 'Long-distance intercity taxis and cross-border transfers to Bahrain and Jordan.',
-        slugs: ['tabuk-to-jordan-border', 'dammam-to-bahrain', 'khobar-to-bahrain-taxi', 'bahrain-taxi'],
-        anchor: '#intercity',
-    },
-    {
-        id: 'vip',
-        label: 'VIP & Corporate',
-        icon: Briefcase,
-        color: 'bg-brand-navy',
-        lightColor: 'bg-slate-50',
-        borderColor: 'border-slate-200',
-        textColor: 'text-slate-800',
-        description: 'Executive chauffeurs, corporate accounts, hourly car-with-driver, and NEOM project transport.',
-        slugs: ['chauffeur-service', 'business-travel', 'hourly-chauffeur', 'luxury-chauffeur', 'neom-taxi', 'neom-bay-transfer'],
-        anchor: '#vip-corporate',
-    },
-    {
-        id: 'city',
-        label: 'City & Local Taxi',
-        icon: MapPin,
-        color: 'bg-teal-600',
-        lightColor: 'bg-teal-50',
-        borderColor: 'border-teal-200',
-        textColor: 'text-teal-700',
-        description: 'Local taxi services across Saudi cities — Taif, Abha, Yanbu, Jubail, and Jazan.',
-        slugs: ['taif-taxi', 'abha-taxi', 'jubail-taxi', 'yanbu-taxi'],
-        anchor: '#city-taxi',
-    },
-];
-
-const clusterSlugs: Record<string, string> = {};
-serviceClusters.forEach(cluster => {
-    cluster.slugs.forEach(slug => { clusterSlugs[slug] = cluster.id; });
-});
-
 export default function ServicesIndexPage() {
-    const servicesByCluster: Record<string, typeof servicesData> = {
-        airport: [], umrah: [], ziyarat: [], intercity: [], vip: [], city: [], other: [],
-    };
-
-    servicesData.forEach(service => {
-        const clusterId = clusterSlugs[service.slug] || 'other';
-        servicesByCluster[clusterId].push(service);
-    });
+    const servicesByCategory = getServicesByCategory();
+    const serviceClusters = orderedCategories();
 
     return (
         <div className="bg-white min-h-screen">
@@ -120,9 +35,9 @@ export default function ServicesIndexPage() {
                     <nav className="flex flex-wrap items-center gap-4 text-sm">
                         <span className="font-bold text-gray-400 uppercase tracking-wider text-[10px]">Browse:</span>
                         {serviceClusters.map(cluster => (
-                            <a key={cluster.id} href={cluster.anchor} className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">
+                            <Link key={cluster.slug} href={`/services/category/${cluster.slug}`} className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">
                                 {cluster.label}
-                            </a>
+                            </Link>
                         ))}
                         <a href="#all-services" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">All Services</a>
                         <a href="#why-choose" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Why Us</a>
@@ -140,15 +55,15 @@ export default function ServicesIndexPage() {
                     {serviceClusters.map(cluster => {
                         const Icon = cluster.icon;
                         return (
-                            <a key={cluster.id} href={cluster.anchor}
+                            <Link key={cluster.slug} href={`/services/category/${cluster.slug}`}
                                 className={`group block rounded-2xl border ${cluster.borderColor} ${cluster.lightColor} p-6 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5`}>
                                 <div className={`w-12 h-12 ${cluster.color} rounded-xl flex items-center justify-center mb-4`}>
                                     <Icon className="w-6 h-6 text-white" />
                                 </div>
                                 <h3 className={`text-lg font-bold mb-2 ${cluster.textColor} group-hover:underline`}>{cluster.label}</h3>
                                 <p className="text-sm text-gray-600 leading-relaxed mb-3">{cluster.description}</p>
-                                <span className="text-xs text-gray-500">{cluster.slugs.length}+ services</span>
-                            </a>
+                                <span className="text-xs text-gray-500">{servicesByCategory[cluster.slug].length} services →</span>
+                            </Link>
                         );
                     })}
                 </div>
@@ -156,11 +71,12 @@ export default function ServicesIndexPage() {
 
             {/* Cluster Sections */}
             {serviceClusters.map(cluster => {
-                const services = servicesByCluster[cluster.id];
+                const all = servicesByCategory[cluster.slug];
+                const services = all.slice(0, 6);
                 if (!services.length) return null;
                 const Icon = cluster.icon;
                 return (
-                    <div key={cluster.id} id={cluster.id + '-taxi'} className="border-t border-gray-100 py-16 scroll-mt-20">
+                    <div key={cluster.slug} id={cluster.slug} className="border-t border-gray-100 py-16 scroll-mt-20">
                         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                             <div className="flex items-center gap-3 mb-8">
                                 <div className={`w-10 h-10 ${cluster.color} rounded-lg flex items-center justify-center`}>
@@ -176,7 +92,7 @@ export default function ServicesIndexPage() {
                                     <Card key={service.slug} className={`hover:shadow-xl transition-all duration-300 ${cluster.borderColor} hover:border-opacity-100 border group`}>
                                         <CardHeader>
                                             <CardTitle className={`text-lg font-bold font-display text-gray-900 line-clamp-2 min-h-[3rem] group-hover:${cluster.textColor} transition-colors`}>
-                                                {service.title}
+                                                {service.title.split('|')[0].trim()}
                                             </CardTitle>
                                             <CardDescription className="line-clamp-2 mt-1 text-gray-600 text-sm">
                                                 {service.description}
@@ -201,6 +117,11 @@ export default function ServicesIndexPage() {
                                         </CardFooter>
                                     </Card>
                                 ))}
+                            </div>
+                            <div className="text-center mt-8">
+                                <Link href={`/services/category/${cluster.slug}`} className={`inline-flex items-center gap-2 font-bold ${cluster.textColor} hover:underline`}>
+                                    View all {all.length} {cluster.label} services <ArrowRight className="w-4 h-4" />
+                                </Link>
                             </div>
                         </div>
                     </div>
