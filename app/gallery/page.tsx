@@ -72,7 +72,7 @@ export default function GalleryPage() {
     ];
 
     return (
-        <div className="bg-gray-50 min-h-screen pt-24 pb-20">
+        <div className="bg-gray-50 min-h-screen pt-12 pb-20">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
                 {/* Header */}

@@ -190,7 +190,7 @@ export default async function RoutePage({ params }: Props) {
             </section>
 
             {/* Quick Navigation / Table of Contents */}
-            <div className="bg-white border-b border-gray-100 sticky top-0 z-40 shadow-sm">
+            <div className="bg-white border-b border-gray-100 sticky top-[117px] z-40 shadow-sm">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
                     <nav className="flex flex-wrap items-center gap-6 text-sm">
                         <span className="font-bold text-gray-900 uppercase tracking-wider text-[10px] text-gray-400">Quick Navigation:</span>

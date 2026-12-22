@@ -126,7 +126,7 @@ export default function AboutPage() {
     };
 
     return (
-        <div className="bg-white min-h-screen pt-32 pb-20 relative text-gray-900 overflow-hidden">
+        <div className="bg-white min-h-screen pt-12 pb-20 relative text-gray-900 overflow-hidden">
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
             {/* Background Decoration */}
             <div className="absolute top-0 left-0 w-[800px] h-[800px] bg-brand-navy/5 rounded-full blur-3xl pointer-events-none"></div>

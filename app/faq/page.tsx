@@ -163,7 +163,7 @@ export default function FAQPage() {
     };
 
     return (
-        <div className="bg-gray-50 min-h-screen pt-24 pb-20">
+        <div className="bg-gray-50 min-h-screen pt-12 pb-20">
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

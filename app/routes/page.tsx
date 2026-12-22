@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function RoutesIndexPage() {
     return (
-        <div className="bg-gray-50 min-h-screen pt-36 pb-16 md:pt-40">
+        <div className="bg-gray-50 min-h-screen py-16">
             <div className="container mx-auto px-4">
                 <div className="text-center max-w-3xl mx-auto mb-16">
                     <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Explore Our Taxi Routes</h1>

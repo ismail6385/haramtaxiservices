@@ -116,7 +116,7 @@ export default function ContactPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
             
             {/* Hero Section */}
-            <section id="contact-options" className="bg-gradient-to-b from-brand-navy/5 to-white pt-32 pb-20 relative overflow-hidden scroll-mt-24">
+            <section id="contact-options" className="bg-gradient-to-b from-brand-navy/5 to-white pt-12 pb-20 relative overflow-hidden scroll-mt-24">
                 <div className="absolute top-0 right-0 w-96 h-96 bg-brand-navy/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     <div className="text-center mb-16">
@@ -162,7 +162,7 @@ export default function ContactPage() {
             </section>
 
             {/* Quick Navigation / Table of Contents */}
-            <div className="bg-white border-b border-gray-100 sticky top-0 z-40 shadow-sm">
+            <div className="bg-white border-b border-gray-100 sticky top-[117px] z-40 shadow-sm">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
                     <nav className="flex flex-wrap items-center gap-6 text-sm">
                         <span className="font-bold text-gray-900 uppercase tracking-wider text-[10px] text-gray-400">Quick Navigation:</span>

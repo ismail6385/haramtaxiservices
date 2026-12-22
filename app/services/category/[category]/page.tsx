@@ -70,7 +70,7 @@ export default async function ServiceCategoryPage({ params }: Props) {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(listJsonLd) }} />
 
             {/* Hero */}
-            <div className="bg-brand-navy text-white pt-36 pb-12 md:pt-44 md:pb-20 px-4">
+            <div className="bg-brand-navy text-white py-12 md:py-20 px-4">
                 <div className="max-w-4xl mx-auto text-center">
                     <nav aria-label="Breadcrumb" className="flex items-center justify-center gap-1 text-sm text-white/70 mb-6">
                         <Link href="/" className="hover:text-brand-gold">Home</Link>

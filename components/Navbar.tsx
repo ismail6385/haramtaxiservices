@@ -49,7 +49,7 @@ export default function Navbar() {
     ];
 
     return (
-        <nav className="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-md transition-all border-b border-gray-100">
+        <nav className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-md transition-all border-b border-gray-100">
             {/* Top Bar - Date Display */}
             <div className="bg-brand-navy-dark w-full border-b border-brand-navy/20">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between">

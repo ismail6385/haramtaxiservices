@@ -7,7 +7,7 @@ import Link from 'next/link';
 
 export default function Hero() {
     return (
-        <section className="relative min-h-[90vh] flex flex-col items-center justify-center pt-32 pb-20 overflow-hidden bg-brand-navy-dark">
+        <section className="relative min-h-[90vh] flex flex-col items-center justify-center pt-16 pb-20 overflow-hidden bg-brand-navy-dark">
             <div className="absolute inset-0 z-0">
                 <div className="absolute inset-0 bg-gradient-to-b from-brand-navy-dark via-brand-navy-dark/90 to-brand-navy-dark z-10" />
                 <div className="absolute inset-0 bg-[url('/hero-slide-1.webp')] bg-cover bg-center opacity-30 mix-blend-overlay" />

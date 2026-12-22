@@ -110,7 +110,7 @@ export default function HailPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-            <div className="bg-gray-50 py-4 sticky top-0 z-10 border-b border-gray-200">
+            <div className="bg-gray-50 py-4 sticky top-[117px] z-10 border-b border-gray-200">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
                     <div className="text-sm text-gray-600">
                         <Link href="/">Home</Link><span className="mx-2">/</span>

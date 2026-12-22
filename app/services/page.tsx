@@ -22,7 +22,7 @@ export default function ServicesIndexPage() {
     return (
         <div className="bg-white min-h-screen">
             {/* Hero */}
-            <div className="bg-brand-navy text-white pt-36 pb-12 md:pt-44 md:pb-20 px-4 text-center">
+            <div className="bg-brand-navy text-white py-12 md:py-20 px-4 text-center">
                 <h1 className="text-fluid-h1 font-bold mb-4 font-display">Saudi Arabia Taxi &amp; Chauffeur Services</h1>
                 <p className="text-xl opacity-90 max-w-2xl mx-auto font-light">
                     Airport transfers, Umrah & Hajj transport, Ziyarat tours, VIP chauffeur, and intercity routes —
@@ -32,7 +32,7 @@ export default function ServicesIndexPage() {
             </div>
 
             {/* Sticky Nav */}
-            <div className="bg-white border-b border-gray-100 sticky top-0 z-40 shadow-sm">
+            <div className="bg-white border-b border-gray-100 sticky top-[117px] z-40 shadow-sm">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
                     <nav className="flex flex-wrap items-center gap-4 text-sm">
                         <span className="font-bold text-gray-400 uppercase tracking-wider text-[10px]">Browse:</span>
