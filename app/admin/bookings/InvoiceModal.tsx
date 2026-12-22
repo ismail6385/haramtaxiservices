@@ -53,8 +53,8 @@ export default function InvoiceModal({ booking, open, onClose }: Props) {
 
     return (
         <Dialog open={open} onOpenChange={o => !o && onClose()}>
-            <DialogContent className="max-w-3xl bg-neutral-950 border-neutral-800 text-white max-h-[90vh] overflow-y-auto">
-                <DialogHeader className="flex flex-row items-center justify-between pr-8 shrink-0">
+            <DialogContent className="inset-0 left-0 top-0 translate-x-0 translate-y-0 w-screen max-w-none h-[100dvh] max-h-none rounded-none sm:rounded-none border-0 content-start overflow-auto bg-neutral-950 text-white p-4 sm:p-8 data-[state=open]:slide-in-from-left-0 data-[state=open]:slide-in-from-top-0 data-[state=closed]:slide-out-to-left-0 data-[state=closed]:slide-out-to-top-0">
+                <DialogHeader className="w-full max-w-[210mm] mx-auto flex flex-row items-center justify-between pr-8 shrink-0">
                     <div>
                         <DialogTitle className="text-white">Invoice</DialogTitle>
                         <p className="text-[11px] text-neutral-500 mt-0.5 font-mono">{filename}</p>
@@ -67,7 +67,7 @@ export default function InvoiceModal({ booking, open, onClose }: Props) {
                 </DialogHeader>
 
                 {/* A4 document */}
-                <div ref={ref} className="bg-white text-gray-900 rounded-lg"
+                <div ref={ref} className="mx-auto shrink-0 bg-white text-gray-900 rounded-lg"
                     style={{ fontFamily: '"Segoe UI", Arial, sans-serif', width: '210mm', padding: '16mm 18mm', position: 'relative' }}>
 
                     {/* Watermark */}
