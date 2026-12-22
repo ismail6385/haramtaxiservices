@@ -106,7 +106,7 @@ export default function ServicesIndexPage() {
     return (
         <div className="bg-white min-h-screen">
             {/* Hero */}
-            <div className="bg-brand-navy text-white py-12 md:py-20 px-4 text-center">
+            <div className="bg-brand-navy text-white pt-36 pb-12 md:pt-44 md:pb-20 px-4 text-center">
                 <h1 className="text-fluid-h1 font-bold mb-4 font-display">Saudi Arabia Taxi &amp; Chauffeur Services</h1>
                 <p className="text-xl opacity-90 max-w-2xl mx-auto font-light">
                     Airport transfers, Umrah & Hajj transport, Ziyarat tours, VIP chauffeur, and intercity routes —
