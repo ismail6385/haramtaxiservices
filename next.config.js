@@ -121,6 +121,21 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/routes/abha-to-jizan',
+        destination: '/routes/abha-to-jazan',
+        permanent: true,
+      },
+      {
+        source: '/routes/jizan-to-abha',
+        destination: '/routes/jazan-to-abha',
+        permanent: true,
+      },
+      {
+        source: '/routes/qassim-to-riyadh',
+        destination: '/routes/buraidah-to-riyadh',
+        permanent: true,
+      },
+      {
         source: '/routes/makkah-hotel-to-jeddah-airport',
         destination: '/routes/makkah-to-jeddah-airport',
         permanent: true,

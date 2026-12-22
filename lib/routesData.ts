@@ -840,33 +840,6 @@ export const routesData: RouteData[] = [
         ]
     },
     {
-        slug: "qassim-to-riyadh",
-        title: "Qassim to Riyadh Taxi Transfer",
-        description: "Travel from Buraidah/Qassim to Riyadh.",
-        h1: "Qassim to Riyadh Taxi Service",
-        distance: "350 km",
-        duration: "3.5 hours",
-        content: "Intercity transfer from Qassim region to Riyadh.",
-        pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
-        ],
-        faqs: [
-                  {
-                            "question": "How long is the drive from Qassim to Riyadh?",
-                            "answer": "The journey is approximately 350 km and takes around 3.5 hours by private taxi."
-                  },
-                  {
-                            "question": "Do you pick up from Qassim Airport?",
-                            "answer": "Yes, we pick up from Prince Nayef Airport in Qassim (ELQ) as well as Buraidah and Unaizah city centers."
-                  },
-                  {
-                            "question": "Can I be dropped off at Riyadh Airport?",
-                            "answer": "Yes, we drop off anywhere in Riyadh including King Khalid International Airport (RUH)."
-                  }
-        ]
-    },
-    {
         slug: "train-station-transfers-makkah",
         title: "Makkah Hotel to Haramain Train Station Taxi",
         description: "Taxi service from Makkah hotels to Haramain High Speed Railway Station. competitive rates.",
@@ -2430,6 +2403,1397 @@ export const routesData: RouteData[] = [
         ]
     },
     {
+        slug: "madinah-airport-to-makkah",
+        title: "Madinah Airport to Makkah Taxi | Meet & Greet Transfer",
+        description: "Private taxi from Prince Mohammad bin Abdulaziz International Airport to Makkah. Meet & greet in arrivals, flight tracking, fixed price. About 450 km.",
+        h1: "Madinah Airport to Makkah Taxi Service",
+        distance: "About 450 km",
+        duration: "4.5 - 5 hours",
+        content: "Arrive at Prince Mohammad bin Abdulaziz International Airport (MED) and travel straight to Makkah in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 450 km and usually takes 4.5 - 5 hours. Before Makkah the driver stops at the Miqat, Dhul Hulaifah (Abyar Ali), so you can enter Ihram.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "From 550 SAR", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Madinah Airport to Makkah?", answer: "The journey is about 450 km and usually takes 4.5 - 5 hours, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Will the driver stop at the Miqat?", answer: "Yes. On this route the driver stops at Dhul Hulaifah (Abyar Ali) so you can enter Ihram before Makkah." },
+            { question: "Do I need an Umrah permit?", answer: "Yes. Book your Umrah permit on the Nusuk app before travelling." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "madinah-airport-to-madinah-hotel",
+        title: "Madinah Airport to Madinah Hotel Taxi | Meet & Greet Transfer",
+        description: "Private taxi from Prince Mohammad bin Abdulaziz International Airport to Madinah Hotel. Meet & greet in arrivals, flight tracking, fixed price. About 20 km.",
+        h1: "Madinah Airport to Madinah Hotel Taxi Service",
+        distance: "About 20 km",
+        duration: "25 - 35 minutes",
+        content: "Arrive at Prince Mohammad bin Abdulaziz International Airport (MED) and travel straight to Madinah Hotel in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 20 km and usually takes 25 - 35 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "From 150 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Madinah Airport to Madinah Hotel?", answer: "The journey is about 20 km and usually takes 25 - 35 minutes, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-madinah-airport",
+        title: "Makkah to Madinah Airport Taxi | Transfer for Your Flight",
+        description: "Private taxi from Makkah to Prince Mohammad bin Abdulaziz International Airport, timed for your departure. Door to door, fixed price. About 440 km.",
+        h1: "Makkah to Madinah Airport Taxi Service",
+        distance: "About 440 km",
+        duration: "4.5 - 5 hours",
+        content: "Reach Prince Mohammad bin Abdulaziz International Airport (MED) on time in a private car. We pick you up from your hotel, home or office in Makkah and time the trip around your flight, with enough margin for check-in. The trip is about 440 km and usually takes 4.5 - 5 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "From 550 SAR", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Madinah Airport?", answer: "The journey is about 440 km and usually takes 4.5 - 5 hours, depending on traffic." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the 4.5 - 5 hours drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-airport-to-madinah",
+        title: "Jeddah Airport to Madinah Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Abdulaziz International Airport to Madinah. Meet & greet in arrivals, flight tracking, fixed price. About 410 km.",
+        h1: "Jeddah Airport to Madinah Taxi Service",
+        distance: "About 410 km",
+        duration: "4 - 4.5 hours",
+        content: "Arrive at King Abdulaziz International Airport (JED) and travel straight to Madinah in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 410 km and usually takes 4 - 4.5 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 800 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah Airport to Madinah?", answer: "The journey is about 410 km and usually takes 4 - 4.5 hours, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-airport-to-jeddah-hotel",
+        title: "Jeddah Airport to Jeddah Hotel Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Abdulaziz International Airport to Jeddah Hotel. Meet & greet in arrivals, flight tracking, fixed price. About 25 - 35 km.",
+        h1: "Jeddah Airport to Jeddah Hotel Taxi Service",
+        distance: "About 25 - 35 km",
+        duration: "30 - 45 minutes",
+        content: "Arrive at King Abdulaziz International Airport (JED) and travel straight to Jeddah Hotel in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 25 - 35 km and usually takes 30 - 45 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah Airport to Jeddah Hotel?", answer: "The journey is about 25 - 35 km and usually takes 30 - 45 minutes, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "taif-airport-to-makkah",
+        title: "Taif Airport to Makkah Taxi | Meet & Greet Transfer",
+        description: "Private taxi from Taif International Airport to Makkah. Meet & greet in arrivals, flight tracking, fixed price. About 100 km.",
+        h1: "Taif Airport to Makkah Taxi Service",
+        distance: "About 100 km",
+        duration: "1.5 - 2 hours",
+        content: "Arrive at Taif International Airport (TIF) and travel straight to Makkah in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 100 km and usually takes 1.5 - 2 hours. Before Makkah the driver stops at the Miqat, Qarn al-Manazil (As-Sayl al-Kabir), so you can enter Ihram.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Taif Airport to Makkah?", answer: "The journey is about 100 km and usually takes 1.5 - 2 hours, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Will the driver stop at the Miqat?", answer: "Yes. On this route the driver stops at Qarn al-Manazil (As-Sayl al-Kabir) so you can enter Ihram before Makkah." },
+            { question: "Do I need an Umrah permit?", answer: "Yes. Book your Umrah permit on the Nusuk app before travelling." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "riyadh-airport-to-riyadh-city",
+        title: "Riyadh Airport to Riyadh City Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Khalid International Airport to Riyadh City. Meet & greet in arrivals, flight tracking, fixed price. About 35 km.",
+        h1: "Riyadh Airport to Riyadh City Taxi Service",
+        distance: "About 35 km",
+        duration: "30 - 45 minutes",
+        content: "Arrive at King Khalid International Airport (RUH) and travel straight to Riyadh City in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 35 km and usually takes 30 - 45 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Riyadh Airport to Riyadh City?", answer: "The journey is about 35 km and usually takes 30 - 45 minutes, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "riyadh-airport-to-makkah",
+        title: "Riyadh Airport to Makkah Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Khalid International Airport to Makkah. Meet & greet in arrivals, flight tracking, fixed price. About 900 km.",
+        h1: "Riyadh Airport to Makkah Taxi Service",
+        distance: "About 900 km",
+        duration: "9 - 10 hours",
+        content: "Arrive at King Khalid International Airport (RUH) and travel straight to Makkah in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 900 km and usually takes 9 - 10 hours. Before Makkah the driver stops at the Miqat, Qarn al-Manazil (As-Sayl al-Kabir), so you can enter Ihram.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Riyadh Airport to Makkah?", answer: "The journey is about 900 km and usually takes 9 - 10 hours, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Will the driver stop at the Miqat?", answer: "Yes. On this route the driver stops at Qarn al-Manazil (As-Sayl al-Kabir) so you can enter Ihram before Makkah." },
+            { question: "Do I need an Umrah permit?", answer: "Yes. Book your Umrah permit on the Nusuk app before travelling." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "riyadh-airport-to-madinah",
+        title: "Riyadh Airport to Madinah Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Khalid International Airport to Madinah. Meet & greet in arrivals, flight tracking, fixed price. About 870 km.",
+        h1: "Riyadh Airport to Madinah Taxi Service",
+        distance: "About 870 km",
+        duration: "9 - 10 hours",
+        content: "Arrive at King Khalid International Airport (RUH) and travel straight to Madinah in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 870 km and usually takes 9 - 10 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Riyadh Airport to Madinah?", answer: "The journey is about 870 km and usually takes 9 - 10 hours, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "riyadh-airport-to-dammam",
+        title: "Riyadh Airport to Dammam Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Khalid International Airport to Dammam. Meet & greet in arrivals, flight tracking, fixed price. About 420 km.",
+        h1: "Riyadh Airport to Dammam Taxi Service",
+        distance: "About 420 km",
+        duration: "4 - 4.5 hours",
+        content: "Arrive at King Khalid International Airport (RUH) and travel straight to Dammam in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 420 km and usually takes 4 - 4.5 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "From 500 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Riyadh Airport to Dammam?", answer: "The journey is about 420 km and usually takes 4 - 4.5 hours, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "dammam-airport-to-dammam",
+        title: "Dammam Airport to Dammam Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Fahd International Airport to Dammam. Meet & greet in arrivals, flight tracking, fixed price. About 45 km.",
+        h1: "Dammam Airport to Dammam Taxi Service",
+        distance: "About 45 km",
+        duration: "35 - 45 minutes",
+        content: "Arrive at King Fahd International Airport (DMM) and travel straight to Dammam in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 45 km and usually takes 35 - 45 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dammam Airport to Dammam?", answer: "The journey is about 45 km and usually takes 35 - 45 minutes, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "dammam-airport-to-khobar",
+        title: "Dammam Airport to Khobar Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Fahd International Airport to Khobar. Meet & greet in arrivals, flight tracking, fixed price. About 50 km.",
+        h1: "Dammam Airport to Khobar Taxi Service",
+        distance: "About 50 km",
+        duration: "40 - 50 minutes",
+        content: "Arrive at King Fahd International Airport (DMM) and travel straight to Khobar in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 50 km and usually takes 40 - 50 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dammam Airport to Khobar?", answer: "The journey is about 50 km and usually takes 40 - 50 minutes, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "dammam-airport-to-jubail",
+        title: "Dammam Airport to Jubail Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Fahd International Airport to Jubail. Meet & greet in arrivals, flight tracking, fixed price. About 75 km.",
+        h1: "Dammam Airport to Jubail Taxi Service",
+        distance: "About 75 km",
+        duration: "50 - 60 minutes",
+        content: "Arrive at King Fahd International Airport (DMM) and travel straight to Jubail in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 75 km and usually takes 50 - 60 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dammam Airport to Jubail?", answer: "The journey is about 75 km and usually takes 50 - 60 minutes, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "dammam-airport-to-riyadh",
+        title: "Dammam Airport to Riyadh Taxi | Meet & Greet Transfer",
+        description: "Private taxi from King Fahd International Airport to Riyadh. Meet & greet in arrivals, flight tracking, fixed price. About 420 km.",
+        h1: "Dammam Airport to Riyadh Taxi Service",
+        distance: "About 420 km",
+        duration: "4 - 4.5 hours",
+        content: "Arrive at King Fahd International Airport (DMM) and travel straight to Riyadh in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 420 km and usually takes 4 - 4.5 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "From 500 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dammam Airport to Riyadh?", answer: "The journey is about 420 km and usually takes 4 - 4.5 hours, depending on traffic." },
+            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "Where will the driver meet me?", answer: "In the arrivals hall, holding a sign with your name. You receive the driver's contact on WhatsApp before you land." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "dammam-to-dammam-airport",
+        title: "Dammam to Dammam Airport Taxi | Transfer for Your Flight",
+        description: "Private taxi from Dammam to King Fahd International Airport, timed for your departure. Door to door, fixed price. About 45 km.",
+        h1: "Dammam to Dammam Airport Taxi Service",
+        distance: "About 45 km",
+        duration: "35 - 45 minutes",
+        content: "Reach King Fahd International Airport (DMM) on time in a private car. We pick you up from your hotel, home or office in Dammam and time the trip around your flight, with enough margin for check-in. The trip is about 45 km and usually takes 35 - 45 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dammam to Dammam Airport?", answer: "The journey is about 45 km and usually takes 35 - 45 minutes, depending on traffic." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the 35 - 45 minutes drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "khobar-to-dammam-airport",
+        title: "Khobar to Dammam Airport Taxi | Transfer for Your Flight",
+        description: "Private taxi from Khobar to King Fahd International Airport, timed for your departure. Door to door, fixed price. About 50 km.",
+        h1: "Khobar to Dammam Airport Taxi Service",
+        distance: "About 50 km",
+        duration: "40 - 50 minutes",
+        content: "Reach King Fahd International Airport (DMM) on time in a private car. We pick you up from your hotel, home or office in Khobar and time the trip around your flight, with enough margin for check-in. The trip is about 50 km and usually takes 40 - 50 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Khobar to Dammam Airport?", answer: "The journey is about 50 km and usually takes 40 - 50 minutes, depending on traffic." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the 40 - 50 minutes drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jubail-to-dammam-airport",
+        title: "Jubail to Dammam Airport Taxi | Transfer for Your Flight",
+        description: "Private taxi from Jubail to King Fahd International Airport, timed for your departure. Door to door, fixed price. About 75 km.",
+        h1: "Jubail to Dammam Airport Taxi Service",
+        distance: "About 75 km",
+        duration: "50 - 60 minutes",
+        content: "Reach King Fahd International Airport (DMM) on time in a private car. We pick you up from your hotel, home or office in Jubail and time the trip around your flight, with enough margin for check-in. The trip is about 75 km and usually takes 50 - 60 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jubail to Dammam Airport?", answer: "The journey is about 75 km and usually takes 50 - 60 minutes, depending on traffic." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the 50 - 60 minutes drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "riyadh-to-dammam-airport",
+        title: "Riyadh to Dammam Airport Taxi | Transfer for Your Flight",
+        description: "Private taxi from Riyadh to King Fahd International Airport, timed for your departure. Door to door, fixed price. About 420 km.",
+        h1: "Riyadh to Dammam Airport Taxi Service",
+        distance: "About 420 km",
+        duration: "4 - 4.5 hours",
+        content: "Reach King Fahd International Airport (DMM) on time in a private car. We pick you up from your hotel, home or office in Riyadh and time the trip around your flight, with enough margin for check-in. The trip is about 420 km and usually takes 4 - 4.5 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "From 500 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Riyadh to Dammam Airport?", answer: "The journey is about 420 km and usually takes 4 - 4.5 hours, depending on traffic." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the 4 - 4.5 hours drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "khobar-to-makkah",
+        title: "Khobar to Makkah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Khobar to Makkah, door to door with a professional driver. Fixed price, 24/7. About 1,300 km.",
+        h1: "Khobar to Makkah Taxi Service",
+        distance: "About 1,300 km",
+        duration: "13 - 14 hours",
+        content: "Travel from Khobar to Makkah in a private car with your own driver. We pick you up from your home, hotel or airport in Khobar and drive you directly to your address in Makkah, with no shared rides or changes. The trip is about 1,300 km and usually takes 13 - 14 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request. Before Makkah the driver stops at the Miqat, Qarn al-Manazil (As-Sayl al-Kabir), so you can enter Ihram.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Khobar to Makkah?", answer: "The journey is about 1,300 km and usually takes 13 - 14 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Will the driver stop at the Miqat?", answer: "Yes. On this route the driver stops at Qarn al-Manazil (As-Sayl al-Kabir) so you can enter Ihram before Makkah." },
+            { question: "Do I need an Umrah permit?", answer: "Yes. Book your Umrah permit on the Nusuk app before travelling." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-khobar",
+        title: "Makkah to Khobar Taxi | Private Intercity Transfer",
+        description: "Private taxi from Makkah to Khobar, door to door with a professional driver. Fixed price, 24/7. About 1,300 km.",
+        h1: "Makkah to Khobar Taxi Service",
+        distance: "About 1,300 km",
+        duration: "13 - 14 hours",
+        content: "Travel from Makkah to Khobar in a private car with your own driver. We pick you up from your home, hotel or airport in Makkah and drive you directly to your address in Khobar, with no shared rides or changes. The trip is about 1,300 km and usually takes 13 - 14 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Khobar?", answer: "The journey is about 1,300 km and usually takes 13 - 14 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "khobar-to-madinah",
+        title: "Khobar to Madinah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Khobar to Madinah, door to door with a professional driver. Fixed price, 24/7. About 1,280 km.",
+        h1: "Khobar to Madinah Taxi Service",
+        distance: "About 1,280 km",
+        duration: "12.5 - 13.5 hours",
+        content: "Travel from Khobar to Madinah in a private car with your own driver. We pick you up from your home, hotel or airport in Khobar and drive you directly to your address in Madinah, with no shared rides or changes. The trip is about 1,280 km and usually takes 12.5 - 13.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Khobar to Madinah?", answer: "The journey is about 1,280 km and usually takes 12.5 - 13.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "madinah-to-khobar",
+        title: "Madinah to Khobar Taxi | Private Intercity Transfer",
+        description: "Private taxi from Madinah to Khobar, door to door with a professional driver. Fixed price, 24/7. About 1,280 km.",
+        h1: "Madinah to Khobar Taxi Service",
+        distance: "About 1,280 km",
+        duration: "12.5 - 13.5 hours",
+        content: "Travel from Madinah to Khobar in a private car with your own driver. We pick you up from your home, hotel or airport in Madinah and drive you directly to your address in Khobar, with no shared rides or changes. The trip is about 1,280 km and usually takes 12.5 - 13.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Madinah to Khobar?", answer: "The journey is about 1,280 km and usually takes 12.5 - 13.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jubail-to-makkah",
+        title: "Jubail to Makkah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jubail to Makkah, door to door with a professional driver. Fixed price, 24/7. About 1,350 km.",
+        h1: "Jubail to Makkah Taxi Service",
+        distance: "About 1,350 km",
+        duration: "13.5 - 14.5 hours",
+        content: "Travel from Jubail to Makkah in a private car with your own driver. We pick you up from your home, hotel or airport in Jubail and drive you directly to your address in Makkah, with no shared rides or changes. The trip is about 1,350 km and usually takes 13.5 - 14.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request. Before Makkah the driver stops at the Miqat, Qarn al-Manazil (As-Sayl al-Kabir), so you can enter Ihram.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jubail to Makkah?", answer: "The journey is about 1,350 km and usually takes 13.5 - 14.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Will the driver stop at the Miqat?", answer: "Yes. On this route the driver stops at Qarn al-Manazil (As-Sayl al-Kabir) so you can enter Ihram before Makkah." },
+            { question: "Do I need an Umrah permit?", answer: "Yes. Book your Umrah permit on the Nusuk app before travelling." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-jubail",
+        title: "Makkah to Jubail Taxi | Private Intercity Transfer",
+        description: "Private taxi from Makkah to Jubail, door to door with a professional driver. Fixed price, 24/7. About 1,350 km.",
+        h1: "Makkah to Jubail Taxi Service",
+        distance: "About 1,350 km",
+        duration: "13.5 - 14.5 hours",
+        content: "Travel from Makkah to Jubail in a private car with your own driver. We pick you up from your home, hotel or airport in Makkah and drive you directly to your address in Jubail, with no shared rides or changes. The trip is about 1,350 km and usually takes 13.5 - 14.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Jubail?", answer: "The journey is about 1,350 km and usually takes 13.5 - 14.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jubail-to-madinah",
+        title: "Jubail to Madinah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jubail to Madinah, door to door with a professional driver. Fixed price, 24/7. About 1,250 km.",
+        h1: "Jubail to Madinah Taxi Service",
+        distance: "About 1,250 km",
+        duration: "12.5 - 13.5 hours",
+        content: "Travel from Jubail to Madinah in a private car with your own driver. We pick you up from your home, hotel or airport in Jubail and drive you directly to your address in Madinah, with no shared rides or changes. The trip is about 1,250 km and usually takes 12.5 - 13.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jubail to Madinah?", answer: "The journey is about 1,250 km and usually takes 12.5 - 13.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "madinah-to-jubail",
+        title: "Madinah to Jubail Taxi | Private Intercity Transfer",
+        description: "Private taxi from Madinah to Jubail, door to door with a professional driver. Fixed price, 24/7. About 1,250 km.",
+        h1: "Madinah to Jubail Taxi Service",
+        distance: "About 1,250 km",
+        duration: "12.5 - 13.5 hours",
+        content: "Travel from Madinah to Jubail in a private car with your own driver. We pick you up from your home, hotel or airport in Madinah and drive you directly to your address in Jubail, with no shared rides or changes. The trip is about 1,250 km and usually takes 12.5 - 13.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Madinah to Jubail?", answer: "The journey is about 1,250 km and usually takes 12.5 - 13.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jubail-to-jeddah",
+        title: "Jubail to Jeddah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jubail to Jeddah, door to door with a professional driver. Fixed price, 24/7. About 1,350 km.",
+        h1: "Jubail to Jeddah Taxi Service",
+        distance: "About 1,350 km",
+        duration: "13.5 - 14.5 hours",
+        content: "Travel from Jubail to Jeddah in a private car with your own driver. We pick you up from your home, hotel or airport in Jubail and drive you directly to your address in Jeddah, with no shared rides or changes. The trip is about 1,350 km and usually takes 13.5 - 14.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jubail to Jeddah?", answer: "The journey is about 1,350 km and usually takes 13.5 - 14.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-to-jubail",
+        title: "Jeddah to Jubail Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jeddah to Jubail, door to door with a professional driver. Fixed price, 24/7. About 1,350 km.",
+        h1: "Jeddah to Jubail Taxi Service",
+        distance: "About 1,350 km",
+        duration: "13.5 - 14.5 hours",
+        content: "Travel from Jeddah to Jubail in a private car with your own driver. We pick you up from your home, hotel or airport in Jeddah and drive you directly to your address in Jubail, with no shared rides or changes. The trip is about 1,350 km and usually takes 13.5 - 14.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah to Jubail?", answer: "The journey is about 1,350 km and usually takes 13.5 - 14.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "al-ahsa-to-makkah",
+        title: "Al Ahsa to Makkah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Al Ahsa to Makkah, door to door with a professional driver. Fixed price, 24/7. About 1,200 km.",
+        h1: "Al Ahsa to Makkah Taxi Service",
+        distance: "About 1,200 km",
+        duration: "12 - 13 hours",
+        content: "Travel from Al Ahsa to Makkah in a private car with your own driver. We pick you up from your home, hotel or airport in Al Ahsa and drive you directly to your address in Makkah, with no shared rides or changes. The trip is about 1,200 km and usually takes 12 - 13 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request. Before Makkah the driver stops at the Miqat, Qarn al-Manazil (As-Sayl al-Kabir), so you can enter Ihram.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Al Ahsa to Makkah?", answer: "The journey is about 1,200 km and usually takes 12 - 13 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Will the driver stop at the Miqat?", answer: "Yes. On this route the driver stops at Qarn al-Manazil (As-Sayl al-Kabir) so you can enter Ihram before Makkah." },
+            { question: "Do I need an Umrah permit?", answer: "Yes. Book your Umrah permit on the Nusuk app before travelling." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-al-ahsa",
+        title: "Makkah to Al Ahsa Taxi | Private Intercity Transfer",
+        description: "Private taxi from Makkah to Al Ahsa, door to door with a professional driver. Fixed price, 24/7. About 1,200 km.",
+        h1: "Makkah to Al Ahsa Taxi Service",
+        distance: "About 1,200 km",
+        duration: "12 - 13 hours",
+        content: "Travel from Makkah to Al Ahsa in a private car with your own driver. We pick you up from your home, hotel or airport in Makkah and drive you directly to your address in Al Ahsa, with no shared rides or changes. The trip is about 1,200 km and usually takes 12 - 13 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Al Ahsa?", answer: "The journey is about 1,200 km and usually takes 12 - 13 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "al-ahsa-to-madinah",
+        title: "Al Ahsa to Madinah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Al Ahsa to Madinah, door to door with a professional driver. Fixed price, 24/7. About 1,180 km.",
+        h1: "Al Ahsa to Madinah Taxi Service",
+        distance: "About 1,180 km",
+        duration: "12 - 13 hours",
+        content: "Travel from Al Ahsa to Madinah in a private car with your own driver. We pick you up from your home, hotel or airport in Al Ahsa and drive you directly to your address in Madinah, with no shared rides or changes. The trip is about 1,180 km and usually takes 12 - 13 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Al Ahsa to Madinah?", answer: "The journey is about 1,180 km and usually takes 12 - 13 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "madinah-to-al-ahsa",
+        title: "Madinah to Al Ahsa Taxi | Private Intercity Transfer",
+        description: "Private taxi from Madinah to Al Ahsa, door to door with a professional driver. Fixed price, 24/7. About 1,180 km.",
+        h1: "Madinah to Al Ahsa Taxi Service",
+        distance: "About 1,180 km",
+        duration: "12 - 13 hours",
+        content: "Travel from Madinah to Al Ahsa in a private car with your own driver. We pick you up from your home, hotel or airport in Madinah and drive you directly to your address in Al Ahsa, with no shared rides or changes. The trip is about 1,180 km and usually takes 12 - 13 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Madinah to Al Ahsa?", answer: "The journey is about 1,180 km and usually takes 12 - 13 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "al-ahsa-to-jeddah",
+        title: "Al Ahsa to Jeddah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Al Ahsa to Jeddah, door to door with a professional driver. Fixed price, 24/7. About 1,280 km.",
+        h1: "Al Ahsa to Jeddah Taxi Service",
+        distance: "About 1,280 km",
+        duration: "13 - 14 hours",
+        content: "Travel from Al Ahsa to Jeddah in a private car with your own driver. We pick you up from your home, hotel or airport in Al Ahsa and drive you directly to your address in Jeddah, with no shared rides or changes. The trip is about 1,280 km and usually takes 13 - 14 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Al Ahsa to Jeddah?", answer: "The journey is about 1,280 km and usually takes 13 - 14 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-to-al-ahsa",
+        title: "Jeddah to Al Ahsa Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jeddah to Al Ahsa, door to door with a professional driver. Fixed price, 24/7. About 1,280 km.",
+        h1: "Jeddah to Al Ahsa Taxi Service",
+        distance: "About 1,280 km",
+        duration: "13 - 14 hours",
+        content: "Travel from Jeddah to Al Ahsa in a private car with your own driver. We pick you up from your home, hotel or airport in Jeddah and drive you directly to your address in Al Ahsa, with no shared rides or changes. The trip is about 1,280 km and usually takes 13 - 14 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah to Al Ahsa?", answer: "The journey is about 1,280 km and usually takes 13 - 14 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "riyadh-to-jazan",
+        title: "Riyadh to Jazan Taxi | Private Intercity Transfer",
+        description: "Private taxi from Riyadh to Jazan, door to door with a professional driver. Fixed price, 24/7. About 1,100 km.",
+        h1: "Riyadh to Jazan Taxi Service",
+        distance: "About 1,100 km",
+        duration: "11 - 12 hours",
+        content: "Travel from Riyadh to Jazan in a private car with your own driver. We pick you up from your home, hotel or airport in Riyadh and drive you directly to your address in Jazan, with no shared rides or changes. The trip is about 1,100 km and usually takes 11 - 12 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Riyadh to Jazan?", answer: "The journey is about 1,100 km and usually takes 11 - 12 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jazan-to-riyadh",
+        title: "Jazan to Riyadh Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jazan to Riyadh, door to door with a professional driver. Fixed price, 24/7. About 1,100 km.",
+        h1: "Jazan to Riyadh Taxi Service",
+        distance: "About 1,100 km",
+        duration: "11 - 12 hours",
+        content: "Travel from Jazan to Riyadh in a private car with your own driver. We pick you up from your home, hotel or airport in Jazan and drive you directly to your address in Riyadh, with no shared rides or changes. The trip is about 1,100 km and usually takes 11 - 12 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jazan to Riyadh?", answer: "The journey is about 1,100 km and usually takes 11 - 12 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-to-jazan",
+        title: "Jeddah to Jazan Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jeddah to Jazan, door to door with a professional driver. Fixed price, 24/7. About 720 km.",
+        h1: "Jeddah to Jazan Taxi Service",
+        distance: "About 720 km",
+        duration: "7 - 8 hours",
+        content: "Travel from Jeddah to Jazan in a private car with your own driver. We pick you up from your home, hotel or airport in Jeddah and drive you directly to your address in Jazan, with no shared rides or changes. The trip is about 720 km and usually takes 7 - 8 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah to Jazan?", answer: "The journey is about 720 km and usually takes 7 - 8 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jazan-to-jeddah",
+        title: "Jazan to Jeddah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jazan to Jeddah, door to door with a professional driver. Fixed price, 24/7. About 720 km.",
+        h1: "Jazan to Jeddah Taxi Service",
+        distance: "About 720 km",
+        duration: "7 - 8 hours",
+        content: "Travel from Jazan to Jeddah in a private car with your own driver. We pick you up from your home, hotel or airport in Jazan and drive you directly to your address in Jeddah, with no shared rides or changes. The trip is about 720 km and usually takes 7 - 8 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jazan to Jeddah?", answer: "The journey is about 720 km and usually takes 7 - 8 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-jazan",
+        title: "Makkah to Jazan Taxi | Private Intercity Transfer",
+        description: "Private taxi from Makkah to Jazan, door to door with a professional driver. Fixed price, 24/7. About 680 km.",
+        h1: "Makkah to Jazan Taxi Service",
+        distance: "About 680 km",
+        duration: "7 - 7.5 hours",
+        content: "Travel from Makkah to Jazan in a private car with your own driver. We pick you up from your home, hotel or airport in Makkah and drive you directly to your address in Jazan, with no shared rides or changes. The trip is about 680 km and usually takes 7 - 7.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Jazan?", answer: "The journey is about 680 km and usually takes 7 - 7.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jazan-to-makkah",
+        title: "Jazan to Makkah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jazan to Makkah, door to door with a professional driver. Fixed price, 24/7. About 680 km.",
+        h1: "Jazan to Makkah Taxi Service",
+        distance: "About 680 km",
+        duration: "7 - 7.5 hours",
+        content: "Travel from Jazan to Makkah in a private car with your own driver. We pick you up from your home, hotel or airport in Jazan and drive you directly to your address in Makkah, with no shared rides or changes. The trip is about 680 km and usually takes 7 - 7.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request. Before Makkah the driver stops at the Miqat, Yalamlam (As-Sa'diyah), so you can enter Ihram.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jazan to Makkah?", answer: "The journey is about 680 km and usually takes 7 - 7.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Will the driver stop at the Miqat?", answer: "Yes. On this route the driver stops at Yalamlam (As-Sa'diyah) so you can enter Ihram before Makkah." },
+            { question: "Do I need an Umrah permit?", answer: "Yes. Book your Umrah permit on the Nusuk app before travelling." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "hail-to-makkah",
+        title: "Hail to Makkah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Hail to Makkah, door to door with a professional driver. Fixed price, 24/7. About 900 km.",
+        h1: "Hail to Makkah Taxi Service",
+        distance: "About 900 km",
+        duration: "9 - 10 hours",
+        content: "Travel from Hail to Makkah in a private car with your own driver. We pick you up from your home, hotel or airport in Hail and drive you directly to your address in Makkah, with no shared rides or changes. The trip is about 900 km and usually takes 9 - 10 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Hail to Makkah?", answer: "The journey is about 900 km and usually takes 9 - 10 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Do I need an Umrah permit?", answer: "Yes. Book your Umrah permit on the Nusuk app before travelling." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-hail",
+        title: "Makkah to Hail Taxi | Private Intercity Transfer",
+        description: "Private taxi from Makkah to Hail, door to door with a professional driver. Fixed price, 24/7. About 900 km.",
+        h1: "Makkah to Hail Taxi Service",
+        distance: "About 900 km",
+        duration: "9 - 10 hours",
+        content: "Travel from Makkah to Hail in a private car with your own driver. We pick you up from your home, hotel or airport in Makkah and drive you directly to your address in Hail, with no shared rides or changes. The trip is about 900 km and usually takes 9 - 10 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Hail?", answer: "The journey is about 900 km and usually takes 9 - 10 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "hail-to-jeddah",
+        title: "Hail to Jeddah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Hail to Jeddah, door to door with a professional driver. Fixed price, 24/7. About 900 km.",
+        h1: "Hail to Jeddah Taxi Service",
+        distance: "About 900 km",
+        duration: "9 - 10 hours",
+        content: "Travel from Hail to Jeddah in a private car with your own driver. We pick you up from your home, hotel or airport in Hail and drive you directly to your address in Jeddah, with no shared rides or changes. The trip is about 900 km and usually takes 9 - 10 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Hail to Jeddah?", answer: "The journey is about 900 km and usually takes 9 - 10 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-to-hail",
+        title: "Jeddah to Hail Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jeddah to Hail, door to door with a professional driver. Fixed price, 24/7. About 900 km.",
+        h1: "Jeddah to Hail Taxi Service",
+        distance: "About 900 km",
+        duration: "9 - 10 hours",
+        content: "Travel from Jeddah to Hail in a private car with your own driver. We pick you up from your home, hotel or airport in Jeddah and drive you directly to your address in Hail, with no shared rides or changes. The trip is about 900 km and usually takes 9 - 10 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah to Hail?", answer: "The journey is about 900 km and usually takes 9 - 10 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "buraidah-to-jeddah",
+        title: "Buraidah to Jeddah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Buraidah to Jeddah, door to door with a professional driver. Fixed price, 24/7. About 950 km.",
+        h1: "Buraidah to Jeddah Taxi Service",
+        distance: "About 950 km",
+        duration: "9.5 - 10.5 hours",
+        content: "Travel from Buraidah to Jeddah in a private car with your own driver. We pick you up from your home, hotel or airport in Buraidah and drive you directly to your address in Jeddah, with no shared rides or changes. The trip is about 950 km and usually takes 9.5 - 10.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Buraidah to Jeddah?", answer: "The journey is about 950 km and usually takes 9.5 - 10.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-to-buraidah",
+        title: "Jeddah to Buraidah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jeddah to Buraidah, door to door with a professional driver. Fixed price, 24/7. About 950 km.",
+        h1: "Jeddah to Buraidah Taxi Service",
+        distance: "About 950 km",
+        duration: "9.5 - 10.5 hours",
+        content: "Travel from Jeddah to Buraidah in a private car with your own driver. We pick you up from your home, hotel or airport in Jeddah and drive you directly to your address in Buraidah, with no shared rides or changes. The trip is about 950 km and usually takes 9.5 - 10.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah to Buraidah?", answer: "The journey is about 950 km and usually takes 9.5 - 10.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-to-najran",
+        title: "Jeddah to Najran Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jeddah to Najran, door to door with a professional driver. Fixed price, 24/7. About 900 km.",
+        h1: "Jeddah to Najran Taxi Service",
+        distance: "About 900 km",
+        duration: "9 - 10 hours",
+        content: "Travel from Jeddah to Najran in a private car with your own driver. We pick you up from your home, hotel or airport in Jeddah and drive you directly to your address in Najran, with no shared rides or changes. The trip is about 900 km and usually takes 9 - 10 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah to Najran?", answer: "The journey is about 900 km and usually takes 9 - 10 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "najran-to-jeddah",
+        title: "Najran to Jeddah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Najran to Jeddah, door to door with a professional driver. Fixed price, 24/7. About 900 km.",
+        h1: "Najran to Jeddah Taxi Service",
+        distance: "About 900 km",
+        duration: "9 - 10 hours",
+        content: "Travel from Najran to Jeddah in a private car with your own driver. We pick you up from your home, hotel or airport in Najran and drive you directly to your address in Jeddah, with no shared rides or changes. The trip is about 900 km and usually takes 9 - 10 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Najran to Jeddah?", answer: "The journey is about 900 km and usually takes 9 - 10 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jeddah-to-khamis-mushait",
+        title: "Jeddah to Khamis Mushait Taxi | Private Intercity Transfer",
+        description: "Private taxi from Jeddah to Khamis Mushait, door to door with a professional driver. Fixed price, 24/7. About 640 km.",
+        h1: "Jeddah to Khamis Mushait Taxi Service",
+        distance: "About 640 km",
+        duration: "7 - 7.5 hours",
+        content: "Travel from Jeddah to Khamis Mushait in a private car with your own driver. We pick you up from your home, hotel or airport in Jeddah and drive you directly to your address in Khamis Mushait, with no shared rides or changes. The trip is about 640 km and usually takes 7 - 7.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jeddah to Khamis Mushait?", answer: "The journey is about 640 km and usually takes 7 - 7.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "khamis-mushait-to-jeddah",
+        title: "Khamis Mushait to Jeddah Taxi | Private Intercity Transfer",
+        description: "Private taxi from Khamis Mushait to Jeddah, door to door with a professional driver. Fixed price, 24/7. About 640 km.",
+        h1: "Khamis Mushait to Jeddah Taxi Service",
+        distance: "About 640 km",
+        duration: "7 - 7.5 hours",
+        content: "Travel from Khamis Mushait to Jeddah in a private car with your own driver. We pick you up from your home, hotel or airport in Khamis Mushait and drive you directly to your address in Jeddah, with no shared rides or changes. The trip is about 640 km and usually takes 7 - 7.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Khamis Mushait to Jeddah?", answer: "The journey is about 640 km and usually takes 7 - 7.5 hours, depending on traffic." },
+            { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "tabuk-to-neom",
+        title: "Tabuk to NEOM Taxi | Private Intercity Transfer",
+        description: "Private taxi from Tabuk to NEOM, door to door with a professional driver. Fixed price, 24/7. About 220 km.",
+        h1: "Tabuk to NEOM Taxi Service",
+        distance: "About 220 km",
+        duration: "2.5 - 3 hours",
+        content: "Travel from Tabuk to NEOM in a private car with your own driver. We pick you up from your home, hotel or airport in Tabuk and drive you directly to your address in NEOM, with no shared rides or changes. The trip is about 220 km and usually takes 2.5 - 3 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Tabuk to NEOM?", answer: "The journey is about 220 km and usually takes 2.5 - 3 hours, depending on traffic." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "neom-to-tabuk",
+        title: "NEOM to Tabuk Taxi | Private Intercity Transfer",
+        description: "Private taxi from NEOM to Tabuk, door to door with a professional driver. Fixed price, 24/7. About 220 km.",
+        h1: "NEOM to Tabuk Taxi Service",
+        distance: "About 220 km",
+        duration: "2.5 - 3 hours",
+        content: "Travel from NEOM to Tabuk in a private car with your own driver. We pick you up from your home, hotel or airport in NEOM and drive you directly to your address in Tabuk, with no shared rides or changes. The trip is about 220 km and usually takes 2.5 - 3 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from NEOM to Tabuk?", answer: "The journey is about 220 km and usually takes 2.5 - 3 hours, depending on traffic." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-badr",
+        title: "Makkah to Badr Taxi | Ziyarat to the Battlefield of Badr",
+        description: "Private car from Makkah to Badr to visit the site of the Battle of Badr and the Martyrs of Badr. Return trip available. About 320 km.",
+        h1: "Makkah to Badr Ziyarat Taxi",
+        distance: "About 320 km",
+        duration: "3.5 - 4 hours",
+        content: "Visit Badr, the site of the first great battle of Islam in 2 AH, by private car from Makkah. Your driver takes you to the battlefield area, the graveyard of the martyrs of Badr and Masjid al-Areesh, and waits while you visit. The drive is about 320 km each way and takes 3.5 - 4 hours. Most guests book a return trip on the same day.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Badr?", answer: "The journey is about 320 km and usually takes 3.5 - 4 hours, depending on traffic." },
+            { question: "Can I book a return trip on the same day?", answer: "Yes. The driver waits at Badr while you visit and brings you back to your hotel." },
+            { question: "Which places do we visit in Badr?", answer: "The battlefield area, the graveyard of the martyrs of Badr and Masjid al-Areesh. The driver can suggest timings." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "madinah-to-badr",
+        title: "Madinah to Badr Taxi | Ziyarat to the Battlefield of Badr",
+        description: "Private car from Madinah to Badr to visit the site of the Battle of Badr and the Martyrs of Badr. Return trip available. About 150 km.",
+        h1: "Madinah to Badr Ziyarat Taxi",
+        distance: "About 150 km",
+        duration: "1.5 - 2 hours",
+        content: "Visit Badr, the site of the first great battle of Islam in 2 AH, by private car from Madinah. Your driver takes you to the battlefield area, the graveyard of the martyrs of Badr and Masjid al-Areesh, and waits while you visit. The drive is about 150 km each way and takes 1.5 - 2 hours. Most guests book a return trip on the same day.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Madinah to Badr?", answer: "The journey is about 150 km and usually takes 1.5 - 2 hours, depending on traffic." },
+            { question: "Can I book a return trip on the same day?", answer: "Yes. The driver waits at Badr while you visit and brings you back to your hotel." },
+            { question: "Which places do we visit in Badr?", answer: "The battlefield area, the graveyard of the martyrs of Badr and Masjid al-Areesh. The driver can suggest timings." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-qassim",
+        title: "Makkah to Qassim Taxi | Private Transfer",
+        description: "Private taxi from Makkah to Qassim. Door to door, fixed price, professional driver. 850 km.",
+        h1: "Makkah to Qassim Taxi Service",
+        distance: "850 km",
+        duration: "8 hours",
+        content: "Travel from Makkah to Qassim in a private car with your own driver. We pick you up from your hotel, home or office in Makkah and drive you directly to Qassim. The trip is about 850 km and usually takes 8 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Qassim?", answer: "The journey is about 850 km and usually takes 8 hours." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "riyadh-to-hafr",
+        title: "Riyadh to Hafr Al Batin Taxi | Private Transfer",
+        description: "Private taxi from Riyadh to Hafr Al Batin. Door to door, fixed price, professional driver. 500 km.",
+        h1: "Riyadh to Hafr Al Batin Taxi Service",
+        distance: "500 km",
+        duration: "5 hours",
+        content: "Travel from Riyadh to Hafr Al Batin in a private car with your own driver. We pick you up from your hotel, home or office in Riyadh and drive you directly to Hafr Al Batin. The trip is about 500 km and usually takes 5 hours.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Riyadh to Hafr Al Batin?", answer: "The journey is about 500 km and usually takes 5 hours." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "makkah-to-dammam-airport",
+        title: "Makkah to Dammam Airport Taxi | Private Transfer",
+        description: "Private taxi from Makkah to Dammam Airport. Door to door, fixed price, professional driver. 1,250 km.",
+        h1: "Makkah to Dammam Airport Taxi Service",
+        distance: "1,250 km",
+        duration: "12 - 13 hours",
+        content: "Travel from Makkah to Dammam Airport in a private car with your own driver. We pick you up from your hotel, home or office in Makkah and drive you directly to Dammam Airport. The trip is about 1,250 km and usually takes 12 - 13 hours. We time the pickup around your flight, with enough margin for check-in.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
+            { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Makkah to Dammam Airport?", answer: "The journey is about 1,250 km and usually takes 12 - 13 hours." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "madinah-to-dammam-airport",
+        title: "Madinah to Dammam Airport Taxi | Private Transfer",
+        description: "Private taxi from Madinah to Dammam Airport. Door to door, fixed price, professional driver. 1,200 km.",
+        h1: "Madinah to Dammam Airport Taxi Service",
+        distance: "1,200 km",
+        duration: "11 - 12 hours",
+        content: "Travel from Madinah to Dammam Airport in a private car with your own driver. We pick you up from your hotel, home or office in Madinah and drive you directly to Dammam Airport. The trip is about 1,200 km and usually takes 11 - 12 hours. We time the pickup around your flight, with enough margin for check-in.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Madinah to Dammam Airport?", answer: "The journey is about 1,200 km and usually takes 11 - 12 hours." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "yanbu-to-jeddah-airport",
+        title: "Yanbu to Jeddah Airport Taxi | Private Transfer",
+        description: "Private taxi from Yanbu to Jeddah Airport. Door to door, fixed price, professional driver. 330 km.",
+        h1: "Yanbu to Jeddah Airport Taxi Service",
+        distance: "330 km",
+        duration: "3.5 hours",
+        content: "Travel from Yanbu to Jeddah Airport in a private car with your own driver. We pick you up from your hotel, home or office in Yanbu and drive you directly to Jeddah Airport. The trip is about 330 km and usually takes 3.5 hours. We time the pickup around your flight, with enough margin for check-in.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Yanbu to Jeddah Airport?", answer: "The journey is about 330 km and usually takes 3.5 hours." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "yanbu-to-madinah-airport",
+        title: "Yanbu to Madinah Airport Taxi | Private Transfer",
+        description: "Private taxi from Yanbu to Madinah Airport. Door to door, fixed price, professional driver. 230 km.",
+        h1: "Yanbu to Madinah Airport Taxi Service",
+        distance: "230 km",
+        duration: "2.5 hours",
+        content: "Travel from Yanbu to Madinah Airport in a private car with your own driver. We pick you up from your hotel, home or office in Yanbu and drive you directly to Madinah Airport. The trip is about 230 km and usually takes 2.5 hours. We time the pickup around your flight, with enough margin for check-in.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Yanbu to Madinah Airport?", answer: "The journey is about 230 km and usually takes 2.5 hours." },
+            { question: "How early should I be picked up?", answer: "Share your flight time and we will suggest a pickup time that covers the drive plus check-in." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "doha-to-khobar",
+        title: "Doha to Khobar Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Doha to Khobar via Salwa (Saudi) / Abu Samra (Qatar) border. Door to door, fixed price, professional driver. About 390 km.",
+        h1: "Doha to Khobar Taxi Service",
+        distance: "About 390 km",
+        duration: "4.5 - 6 hours (incl. border)",
+        content: "Travel from Doha to Khobar in a private car with your own driver. We pick you up from your hotel, home or office in Doha and drive you directly to Khobar, crossing at the Salwa (Saudi) / Abu Samra (Qatar) border. The trip is about 390 km and usually takes 4.5 - 6 hours (incl. border). Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Doha to Khobar?", answer: "The journey is about 390 km and usually takes 4.5 - 6 hours (incl. border)." },
+            { question: "Which border do you cross?", answer: "We cross at the Salwa (Saudi) / Abu Samra (Qatar) border." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "dubai-to-khobar",
+        title: "Dubai to Khobar Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Dubai to Khobar via Al Batha (Saudi) / Ghuwaifat (UAE) border. Door to door, fixed price, professional driver. About 890 km.",
+        h1: "Dubai to Khobar Taxi Service",
+        distance: "About 890 km",
+        duration: "9 - 11 hours (incl. border)",
+        content: "Travel from Dubai to Khobar in a private car with your own driver. We pick you up from your hotel, home or office in Dubai and drive you directly to Khobar, crossing at the Al Batha (Saudi) / Ghuwaifat (UAE) border. The trip is about 890 km and usually takes 9 - 11 hours (incl. border). Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Dubai to Khobar?", answer: "The journey is about 890 km and usually takes 9 - 11 hours (incl. border)." },
+            { question: "Which border do you cross?", answer: "We cross at the Al Batha (Saudi) / Ghuwaifat (UAE) border." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "madinah-to-kuwait",
+        title: "Madinah to Kuwait Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Madinah to Kuwait via Al Raqai (Saudi) / Al Salmi (Kuwait) border. Door to door, fixed price, professional driver. About 1,150 km.",
+        h1: "Madinah to Kuwait Taxi Service",
+        distance: "About 1,150 km",
+        duration: "12 - 13 hours (incl. border)",
+        content: "Travel from Madinah to Kuwait in a private car with your own driver. We pick you up from your hotel, home or office in Madinah and drive you directly to Kuwait, crossing at the Al Raqai (Saudi) / Al Salmi (Kuwait) border. The trip is about 1,150 km and usually takes 12 - 13 hours (incl. border). Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Madinah to Kuwait?", answer: "The journey is about 1,150 km and usually takes 12 - 13 hours (incl. border)." },
+            { question: "Which border do you cross?", answer: "We cross at the Al Raqai (Saudi) / Al Salmi (Kuwait) border." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "bahrain-to-dhahran",
+        title: "Bahrain to Dhahran Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Bahrain to Dhahran via King Fahd Causeway. Door to door, fixed price, professional driver. About 55 km.",
+        h1: "Bahrain to Dhahran Taxi Service",
+        distance: "About 55 km",
+        duration: "1 - 1.5 hours (incl. causeway)",
+        content: "Travel from Bahrain to Dhahran in a private car with your own driver. We pick you up from your hotel, home or office in Bahrain and drive you directly to Dhahran, crossing at the King Fahd Causeway. The trip is about 55 km and usually takes 1 - 1.5 hours (incl. causeway). Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Bahrain to Dhahran?", answer: "The journey is about 55 km and usually takes 1 - 1.5 hours (incl. causeway)." },
+            { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "al-ain-to-riyadh",
+        title: "Al Ain to Riyadh Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Al Ain to Riyadh via Al Batha (Saudi) / Ghuwaifat (UAE) border. Door to door, fixed price, professional driver. About 950 km.",
+        h1: "Al Ain to Riyadh Taxi Service",
+        distance: "About 950 km",
+        duration: "10 - 11 hours (incl. border)",
+        content: "Travel from Al Ain to Riyadh in a private car with your own driver. We pick you up from your hotel, home or office in Al Ain and drive you directly to Riyadh, crossing at the Al Batha (Saudi) / Ghuwaifat (UAE) border. The trip is about 950 km and usually takes 10 - 11 hours (incl. border). Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Al Ain to Riyadh?", answer: "The journey is about 950 km and usually takes 10 - 11 hours (incl. border)." },
+            { question: "Which border do you cross?", answer: "We cross at the Al Batha (Saudi) / Ghuwaifat (UAE) border." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "ras-al-khaimah-to-riyadh",
+        title: "Ras Al Khaimah to Riyadh Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Ras Al Khaimah to Riyadh via Al Batha (Saudi) / Ghuwaifat (UAE) border. Door to door, fixed price, professional driver. About 1,100 km.",
+        h1: "Ras Al Khaimah to Riyadh Taxi Service",
+        distance: "About 1,100 km",
+        duration: "11 - 12 hours (incl. border)",
+        content: "Travel from Ras Al Khaimah to Riyadh in a private car with your own driver. We pick you up from your hotel, home or office in Ras Al Khaimah and drive you directly to Riyadh, crossing at the Al Batha (Saudi) / Ghuwaifat (UAE) border. The trip is about 1,100 km and usually takes 11 - 12 hours (incl. border). Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Ras Al Khaimah to Riyadh?", answer: "The journey is about 1,100 km and usually takes 11 - 12 hours (incl. border)." },
+            { question: "Which border do you cross?", answer: "We cross at the Al Batha (Saudi) / Ghuwaifat (UAE) border." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "ibri-to-riyadh",
+        title: "Ibri to Riyadh Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Ibri to Riyadh via Empty Quarter (Rub al Khali) crossing. Door to door, fixed price, professional driver. About 1,030 km.",
+        h1: "Ibri to Riyadh Taxi Service",
+        distance: "About 1,030 km",
+        duration: "11 - 12 hours (incl. border)",
+        content: "Travel from Ibri to Riyadh in a private car with your own driver. We pick you up from your hotel, home or office in Ibri and drive you directly to Riyadh, crossing at the Empty Quarter (Rub al Khali) crossing. The trip is about 1,030 km and usually takes 11 - 12 hours (incl. border). Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Ibri to Riyadh?", answer: "The journey is about 1,030 km and usually takes 11 - 12 hours (incl. border)." },
+            { question: "Which border do you cross?", answer: "We cross at the Empty Quarter (Rub al Khali) crossing." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "sohar-to-riyadh",
+        title: "Sohar to Riyadh Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Sohar to Riyadh via Empty Quarter (Rub al Khali) crossing. Door to door, fixed price, professional driver. About 1,200 km.",
+        h1: "Sohar to Riyadh Taxi Service",
+        distance: "About 1,200 km",
+        duration: "12 - 13 hours (incl. border)",
+        content: "Travel from Sohar to Riyadh in a private car with your own driver. We pick you up from your hotel, home or office in Sohar and drive you directly to Riyadh, crossing at the Empty Quarter (Rub al Khali) crossing. The trip is about 1,200 km and usually takes 12 - 13 hours (incl. border). Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Sohar to Riyadh?", answer: "The journey is about 1,200 km and usually takes 12 - 13 hours (incl. border)." },
+            { question: "Which border do you cross?", answer: "We cross at the Empty Quarter (Rub al Khali) crossing." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jordan-border-to-tabuk",
+        title: "Jordan Border to Tabuk Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Jordan Border to Tabuk via Halat Ammar border crossing. Door to door, fixed price, professional driver. 150 km.",
+        h1: "Jordan Border to Tabuk Taxi Service",
+        distance: "150 km",
+        duration: "1 hour 45 minutes",
+        content: "Travel from Jordan Border to Tabuk in a private car with your own driver. We pick you up from your hotel, home or office in Jordan Border and drive you directly to Tabuk, crossing at the Halat Ammar border crossing. The trip is about 150 km and usually takes 1 hour 45 minutes. Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jordan Border to Tabuk?", answer: "The journey is about 150 km and usually takes 1 hour 45 minutes." },
+            { question: "Which border do you cross?", answer: "We cross at the Halat Ammar border crossing." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "unayzah-to-buraidah",
+        title: "Unayzah to Buraidah Taxi | Private Transfer",
+        description: "Private taxi from Unayzah to Buraidah. Door to door, fixed price, professional driver. 30 km.",
+        h1: "Unayzah to Buraidah Taxi Service",
+        distance: "30 km",
+        duration: "30 minutes",
+        content: "Travel from Unayzah to Buraidah in a private car with your own driver. We pick you up from your hotel, home or office in Unayzah and drive you directly to Buraidah. The trip is about 30 km and usually takes 30 minutes.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Unayzah to Buraidah?", answer: "The journey is about 30 km and usually takes 30 minutes." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "jubbah-to-hail",
+        title: "Jubbah to Hail Taxi | Private Transfer",
+        description: "Private taxi from Jubbah to Hail. Door to door, fixed price, professional driver. 100 km.",
+        h1: "Jubbah to Hail Taxi Service",
+        distance: "100 km",
+        duration: "1 hour",
+        content: "Travel from Jubbah to Hail in a private car with your own driver. We pick you up from your hotel, home or office in Jubbah and drive you directly to Hail. The trip is about 100 km and usually takes 1 hour.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Jubbah to Hail?", answer: "The journey is about 100 km and usually takes 1 hour." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "kuwait-border-to-hafr",
+        title: "Kuwait Border to Hafr Al Batin Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Kuwait Border to Hafr Al Batin via Al Raqai (Saudi) / Al Salmi (Kuwait) border. Door to door, fixed price, professional driver. 100 km.",
+        h1: "Kuwait Border to Hafr Al Batin Taxi Service",
+        distance: "100 km",
+        duration: "1 hour",
+        content: "Travel from Kuwait Border to Hafr Al Batin in a private car with your own driver. We pick you up from your hotel, home or office in Kuwait Border and drive you directly to Hafr Al Batin, crossing at the Al Raqai (Saudi) / Al Salmi (Kuwait) border. The trip is about 100 km and usually takes 1 hour. Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Kuwait Border to Hafr Al Batin?", answer: "The journey is about 100 km and usually takes 1 hour." },
+            { question: "Which border do you cross?", answer: "We cross at the Al Raqai (Saudi) / Al Salmi (Kuwait) border." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
+        slug: "kuwait-to-khafji",
+        title: "Kuwait to Khafji Taxi | Private Cross-Border Transfer",
+        description: "Private taxi from Kuwait to Khafji via Al Khafji / Nuwaiseeb border. Door to door, fixed price, professional driver. 110 km.",
+        h1: "Kuwait to Khafji Taxi Service",
+        distance: "110 km",
+        duration: "1 hour 30 minutes",
+        content: "Travel from Kuwait to Khafji in a private car with your own driver. We pick you up from your hotel, home or office in Kuwait and drive you directly to Khafji, crossing at the Al Khafji / Nuwaiseeb border. The trip is about 110 km and usually takes 1 hour 30 minutes. Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+        ],
+        faqs: [
+            { question: "How long is the drive from Kuwait to Khafji?", answer: "The journey is about 110 km and usually takes 1 hour 30 minutes." },
+            { question: "Which border do you cross?", answer: "We cross at the Al Khafji / Nuwaiseeb border." },
+            { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
+            { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
+        ]
+    },
+    {
         slug: "jubail-to-riyadh",
         title: "Jubail to Riyadh Taxi | Corporate Long-Distance Transfer",
         description: "Direct taxi from Jubail Industrial City to Riyadh. Premium business transfers via secure private cars and SUVs.",
@@ -2844,23 +4208,6 @@ export const routesData: RouteData[] = [
         faqs: [
             { question: "What is the best vehicle for a Riyadh to Taif long trip?", answer: "We recommend the GMC Yukon XL or Hyundai Staria for 4+ passengers to ensure maximum comfort, luggage space, and a smooth highway experience." },
             { question: "Can I book a Riyadh to Taif taxi for a round trip?", answer: "Yes, we offer round-trip bookings with a discount. WhatsApp us to arrange a custom round-trip schedule." }
-        ]
-    },
-    {
-        slug: "riyadh-to-hail",
-        title: "Riyadh to Hail Taxi | Northern Region Intercity Transfer",
-        description: "Private taxi from Riyadh to Hail. Reliable and comfortable 6-7 hour road transfer for residents and business travelers.",
-        h1: "Riyadh to Hail Taxi Service",
-        distance: "650 km",
-        duration: "6 - 7 hours",
-        content: "Connecting the capital with the historic northern city of Hail. Our private taxi provides a direct, comfortable transfer for families, medical travelers, and business visitors heading to Hail. We pick you up from any Riyadh district or King Khalid Airport (RUH) and drop you off at any address in Hail.",
-        pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
-        ],
-        faqs: [
-            { question: "Is there a direct highway from Riyadh to Hail?", answer: "Yes, the route uses Highway 65 which is a well-maintained, fast highway. The drive takes approximately 6-7 hours." },
-            { question: "Do you offer airport pickup in Riyadh for Hail transfers?", answer: "Yes, we offer 24/7 meet and greet at King Khalid International Airport (RUH) for direct Hail transfers." }
         ]
     },
     {
@@ -3897,26 +5244,6 @@ export const routesData: RouteData[] = [
         ]
     },
     {
-        slug: "jeddah-to-al-baha",
-        title: "Jeddah to Al Baha Taxi | Red Sea City to Hejaz Highlands — 390km",
-        description: "Private taxi from Jeddah to Al Baha Province. 390km, approximately 4.5 hours via Route 15 south. Marble village Dhee Ayn, highland villages, and Baljurashi served. Fixed rate.",
-        h1: "Jeddah to Al Baha Taxi — 390km Hejaz Highlands Transfer",
-        distance: "390 km",
-        duration: "4.5 hours",
-        content: "Travel from Jeddah's Red Sea coast up into the cool Hejaz highlands of Al Baha Province — ascending from sea level to approximately 1,700m over 390km. The journey takes around 4.5 hours via Route 15 south through Lith and Al Qunfudhah before climbing the escarpment into Al Baha. A popular route for Jeddah families seeking a mountain summer break, visiting the famous marble village of Dhee Ayn, ancient stone settlements, Al Sarat forested highlands, or the vibrant markets of Al Aqiq and Baljurashi. We pick up from all Jeddah districts including KAIA airport, Al Hamra, North Jeddah, the Corniche, and all residential areas.",
-        pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
-            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
-            { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-        ],
-        faqs: [
-            { question: "How long is the drive from Jeddah to Al Baha?", answer: "Jeddah to Al Baha is approximately 390km and takes 4–4.5 hours via Route 15 south. The final 80km is a mountain ascent from the Red Sea coastal plain up to Al Baha's 1,700m highland plateau — particularly scenic with terraced agriculture and mountain villages." },
-            { question: "What are the main tourist attractions in Al Baha?", answer: "Al Baha's key attractions include Dhee Ayn (the white marble village), ancient stone villages, Al Sarat Nature Reserve cedar forests, Al Aqiq market town, Baljurashi agricultural markets, and the Hejaz highlands scenery. Best visited October–April for cooler temperatures." },
-            { question: "Can I combine Jeddah to Al Baha with a stop in Taif?", answer: "Taif and Al Baha are not on the same axis — Taif is east of Jeddah while Al Baha is south. A Jeddah → Taif → Al Baha multi-stop route is possible but adds distance. WhatsApp us with your itinerary for a custom combined route." }
-        ]
-    },
-    {
         slug: "riyadh-to-al-baha",
         title: "Riyadh to Al-Baha Taxi | Capital to Hejaz Highlands — 660km Private Transfer",
         description: "Private taxi from Riyadh to Al-Baha. 660km, approximately 7 hours via Taif and Route 15 south. Al-Baha highland destination: Dhee Ain marble village, Raghadan Forest, ABT Airport. Fixed rate.",
@@ -4368,38 +5695,6 @@ export const routesData: RouteData[] = [
         faqs: [
             { question: "How do I specify which gate or facility in Jubail?", answer: "Jubail Industrial City is vast — tell us the company name and gate number (or facility name) when booking. Our drivers know the major facilities: SABIC, SADAF, SAFCO, National Petrochemical Company, etc." },
             { question: "Do you offer group transport for shift rotations to Jubail?", answer: "Yes — Toyota Hiace (11 passengers) and GMC Yukon XL (7 passengers) are available for group shift transfers. Contact us with group size and shift schedule for a fixed monthly rate." }
-        ]
-    },
-    {
-        slug: "abha-to-jizan",
-        title: "Abha to Jizan Taxi | Asir Mountain to Red Sea Coast — 200km",
-        description: "Private taxi from Abha to Jizan (Jazan) — 200km, 2.5 hours. Mountain plateau to Red Sea coast. Fixed rate.",
-        h1: "Abha to Jizan Taxi — Asir Mountains to the Red Sea",
-        distance: "200 km",
-        duration: "2.5 hours",
-        content: "Private taxi from Abha to Jizan (Jazan) — the Red Sea port city at the southern tip of Saudi Arabia's Hejaz coast. The 200km journey descends from Abha's 2,200m plateau through the Asir escarpment to the hot, humid Tihama coastal plain and Jizan city. The drive offers dramatic scenery as the road drops from cool mountains to tropical coast. Jizan is known for its seafood, Farasan Islands, and as Saudi Arabia's most tropical city.",
-        pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
-        ],
-        faqs: [
-            { question: "What is the road like from Abha to Jizan?", answer: "The first 80km from Abha descends the Asir escarpment on a winding mountain road with dramatic views. The road then straightens as you reach the Tihama coastal plain. Total journey: 200km, approximately 2.5 hours." }
-        ]
-    },
-    {
-        slug: "jizan-to-abha",
-        title: "Jizan to Abha Taxi | Red Sea Coast to Asir Mountains — 200km",
-        description: "Private taxi from Jizan (Jazan) to Abha — 200km, 2.5 hours. Red Sea coast to cool Asir mountains. Fixed rate.",
-        h1: "Jizan to Abha Taxi — Red Sea to Asir Mountains",
-        distance: "200 km",
-        duration: "2.5 hours",
-        content: "Return taxi from Jizan on the Red Sea coast up to Abha in the Asir mountains. The road climbs from sea level to 2,200m over 80km of winding mountain road — one of the most dramatic elevation changes in Saudi Arabia. Jizan Airport (GIZ) pickups available with flight tracking.",
-        pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
-        ],
-        faqs: [
-            { question: "Can I be picked up at Jizan Airport (GIZ) for the Abha journey?", answer: "Yes — flight-tracked pickup at Jizan Airport with name board at arrivals. Direct to Abha city or Khamis Mushait. Confirm flight number when booking." }
         ]
     },
     {
