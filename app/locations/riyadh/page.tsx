@@ -61,7 +61,7 @@ export default function RiyadhLocationPage() {
         },
         {
             name: 'Riyadh to Makkah',
-            description: 'Umrah & Hajj 2026 transfer — 870km, Hajj-permitted vehicles, direct to Makkah hotel.',
+            description: 'Umrah & Hajj 2027 transfer — 870km, Hajj-permitted vehicles, direct to Makkah hotel.',
             icon: MapPin,
             href: '/routes/riyadh-to-makkah',
         },
@@ -104,8 +104,8 @@ export default function RiyadhLocationPage() {
             answer: "Uber and Careem both operate in Riyadh for short city rides. For KKIA airport pickups, long-distance intercity transfers (Jeddah, Madinah, Khobar), and corporate travel, a pre-booked private taxi provides: fixed pricing agreed in advance, a named driver with meet & greet, no cancellation risk, and vehicles suitable for heavy luggage. App-based taxis do not cover intercity routes reliably."
         },
         {
-            question: "Can I book a Riyadh to Makkah taxi for Umrah or Hajj 2026?",
-            answer: "Yes. Riyadh to Makkah is 870km (8–9 hours). We provide Hajj-permitted vehicles that can pass Makkah's security cordons — standard taxis and app-based rides cannot enter the Haram zone. Pre-booking is essential for Hajj 2026, especially for travel during 8th–13th Dhul Hijjah."
+            question: "Can I book a Riyadh to Makkah taxi for Umrah or Hajj 2027?",
+            answer: "Yes. Riyadh to Makkah is 870km (8–9 hours). We provide Hajj-permitted vehicles that can pass Makkah's security cordons — standard taxis and app-based rides cannot enter the Haram zone. Pre-booking is essential for Hajj 2027, especially for travel during 8th–13th Dhul Hijjah."
         },
         {
             question: "Do you serve the King Abdullah Financial District (KAFD) and Diplomatic Quarter?",
@@ -276,7 +276,7 @@ export default function RiyadhLocationPage() {
                 {/* Hajj / Ramadan Urgency Banner */}
                 <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
                     <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                    <span>Hajj 2026 & Ramadan Umrah transfers from Riyadh now booking — <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20from%20Riyadh%20for%20Hajj%202026" className="underline hover:no-underline">Reserve your seat via WhatsApp.</a></span>
+                    <span>Hajj 2027 & Ramadan Umrah transfers from Riyadh now booking — <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20from%20Riyadh%20for%20Hajj%202027" className="underline hover:no-underline">Reserve your seat via WhatsApp.</a></span>
                 </div>
 
                 {/* Quick Stats */}
@@ -638,7 +638,7 @@ export default function RiyadhLocationPage() {
                                 {
                                     name: 'Br. Khalid A.',
                                     country: 'Riyadh, Saudi Arabia',
-                                    review: 'Booked a Riyadh to Madinah taxi for our family Umrah. The GMC Yukon was spacious, cold, and the driver was respectful the entire 8-hour journey. No hidden charges, exactly what was quoted on WhatsApp. Will use again for Hajj 2026.'
+                                    review: 'Booked a Riyadh to Madinah taxi for our family Umrah. The GMC Yukon was spacious, cold, and the driver was respectful the entire 8-hour journey. No hidden charges, exactly what was quoted on WhatsApp. Will use again.'
                                 },
                                 {
                                     name: 'Ms. Jennifer T.',

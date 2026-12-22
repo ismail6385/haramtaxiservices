@@ -18,7 +18,7 @@ export default function DistanceTable() {
         <section className="py-24 bg-white border-t border-gray-100">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-12">
-                    <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-4">Distance & Duration Guide 2026</h2>
+                    <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-4">Distance & Duration Guide 2027</h2>
                     <p className="text-gray-500 font-light text-lg">Plan your trip accurately with our updated route data</p>
                 </div>
 

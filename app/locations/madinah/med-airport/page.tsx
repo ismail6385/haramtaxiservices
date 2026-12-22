@@ -10,7 +10,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/madinah/med-airport' },
     title: 'Madinah Airport Taxi (MED) | Prince Mohammad bin Abdulaziz Airport Transfer',
-    description: 'Pre-booked taxi from Madinah Airport (MED) — Prince Mohammad bin Abdulaziz Airport. Meet & greet, name board, 20-min to Markaziah hotels. Fixed rate, 24/7, Hajj 2026.',
+    description: 'Pre-booked taxi from Madinah Airport (MED) — Prince Mohammad bin Abdulaziz Airport. Meet & greet, name board, 20-min to Markaziah hotels. Fixed rate, 24/7, Hajj 2027.',
     keywords: ['Madinah airport taxi', 'MED airport transfer', 'Prince Mohammad airport taxi Madinah', 'Madinah airport to hotel', 'MED taxi Madinah'],
     openGraph: {
         images: DEFAULT_OG_IMAGES,
@@ -52,7 +52,7 @@ export default function MedAirportPage() {
 
             <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                <span>Hajj 2026 MED airport slots filling fast. <a href="https://wa.me/966575806733?text=I%20need%20a%20Madinah%20MED%20airport%20transfer%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer" className="underline">Book now.</a></span>
+                <span>Hajj 2027 MED airport slots filling fast. <a href="https://wa.me/966575806733?text=I%20need%20a%20Madinah%20MED%20airport%20transfer%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer" className="underline">Book now.</a></span>
             </div>
 
             <section className="bg-blue-900 text-white py-20">

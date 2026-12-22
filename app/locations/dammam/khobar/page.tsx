@@ -9,7 +9,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/dammam/khobar' },
-    title: 'Al Khobar Taxi | Bahrain Causeway, Corniche & Corporate Transfers 2026',
+    title: 'Al Khobar Taxi | Bahrain Causeway, Corniche & Corporate Transfers 2027',
     description: 'Taxi service in Al Khobar — Bahrain Causeway crossings, Gulf Corniche, Dhahran Aramco, and KFAC Airport. Fixed rates, 24/7. Closest Saudi city to Bahrain.',
     keywords: ['Al Khobar taxi', 'Khobar to Bahrain taxi', 'Khobar Corniche taxi', 'Khobar airport transfer', 'Khobar Dhahran taxi', 'taxi Khobar Saudi Arabia'],
     openGraph: {

@@ -9,9 +9,9 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah/muzdalifah' },
-    title: 'Muzdalifah Taxi Makkah | Hajj Overnight Site Transport Guide 2026',
+    title: 'Muzdalifah Taxi Makkah | Hajj Overnight Site Transport Guide 2027',
     description: 'Transport guide for Muzdalifah — the open-air Hajj overnight site between Arafat and Mina. Arafat to Muzdalifah transfer on 9 Dhul Hijjah, pebble collection, and Muzdalifah to Mina transport.',
-    keywords: ['Muzdalifah taxi Hajj', 'Arafat to Muzdalifah transport', 'Muzdalifah Mina transfer', 'Hajj overnight Muzdalifah', 'pebble collection Muzdalifah', 'Hajj 2026 transport Muzdalifah'],
+    keywords: ['Muzdalifah taxi Hajj', 'Arafat to Muzdalifah transport', 'Muzdalifah Mina transfer', 'Hajj overnight Muzdalifah', 'pebble collection Muzdalifah', 'Hajj 2027 transport Muzdalifah'],
     openGraph: {
         images: DEFAULT_OG_IMAGES,
         title: 'Muzdalifah Transport — Hajj Overnight Site Between Arafat and Mina',
@@ -50,7 +50,7 @@ export default function MuzdalifaPage() {
                         </div>
                         <h1 className="text-5xl font-bold mb-6">Muzdalifah Transport — Hajj Overnight Site & Pebble Collection</h1>
                         <p className="text-xl text-gray-200 mb-8 font-light">Private taxi for the <strong>Arafat → Muzdalifah → Mina</strong> Hajj journey. Muzdalifah is the open-air overnight Hajj site where pilgrims combine prayers, collect Jamarat pebbles, and sleep under the stars between the 9th and 10th Dhul Hijjah. Hajj-permitted vehicles required.</p>
-                        <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20Hajj%20transport%20for%20Muzdalifah%202026" target="_blank" rel="noopener noreferrer">
+                        <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20Hajj%20transport%20for%20Muzdalifah%202027" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white border-0 flex items-center gap-2">
                                 <WhatsAppIcon className="w-5 h-5" />Book Muzdalifah Hajj Transport
                             </Button>
@@ -137,9 +137,9 @@ export default function MuzdalifaPage() {
 
             <section className="py-16 bg-purple-900 text-white text-center">
                 <div className="max-w-2xl mx-auto px-4">
-                    <h2 className="text-3xl font-bold mb-4">Book Your Hajj 2026 Transport Circuit</h2>
+                    <h2 className="text-3xl font-bold mb-4">Book Your Hajj 2027 Transport Circuit</h2>
                     <p className="mb-8 opacity-90">Makkah → Mina → Arafat → Muzdalifah → Mina — full Hajj movement logistics, one pre-arranged booking.</p>
-                    <a href="https://wa.me/966575806733?text=I%20need%20full%20Hajj%20transport%20circuit%20Makkah%20Mina%20Arafat%20Muzdalifah%202026" target="_blank" rel="noopener noreferrer">
+                    <a href="https://wa.me/966575806733?text=I%20need%20full%20Hajj%20transport%20circuit%20Makkah%20Mina%20Arafat%20Muzdalifah%202027" target="_blank" rel="noopener noreferrer">
                         <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white border-0 px-8 py-6 text-lg flex items-center gap-2 mx-auto">
                             <WhatsAppIcon className="w-5 h-5" />Book Full Hajj Transport
                         </Button>

@@ -79,19 +79,19 @@ export default function MinaPage() {
                             <thead className="bg-amber-800 text-white">
                                 <tr>
                                     <th className="px-5 py-4 text-left font-semibold">Hajj Day</th>
-                                    <th className="px-5 py-4 text-left font-semibold">Date (Approx. 2026)</th>
+                                    <th className="px-5 py-4 text-left font-semibold">Date (Approx. 2027)</th>
                                     <th className="px-5 py-4 text-left font-semibold">Location</th>
                                     <th className="px-5 py-4 text-left font-semibold">Key Ritual</th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-gray-200">
                                 {[
-                                    { day: '8 Dhul Hijjah (Yawm Al-Tarwiyah)', date: 'Late May 2026', loc: 'Mina', ritual: 'Arrive and spend the night in Mina tents' },
-                                    { day: '9 Dhul Hijjah (Yawm Arafat)', date: 'Late May 2026', loc: 'Arafat (then Muzdalifah)', ritual: 'Wuquf at Arafat — the pillar of Hajj' },
-                                    { day: '10 Dhul Hijjah (Eid Al-Adha)', date: 'Late May 2026', loc: 'Mina', ritual: 'Stone Jamarat Al-Aqaba, Sacrifice, Halq/Taqsir, Tawaf Al-Ifadah' },
-                                    { day: '11 Dhul Hijjah', date: 'Late May 2026', loc: 'Mina', ritual: 'Stone all three Jamaras (after Zawwal/noon)' },
-                                    { day: '12 Dhul Hijjah', date: 'Late May 2026', loc: 'Mina (depart before sunset)', ritual: 'Stone all three Jamaras — Naffar Awwal (early departure) possible' },
-                                    { day: '13 Dhul Hijjah', date: 'Late May 2026', loc: 'Mina', ritual: 'Stone all three Jamaras — Naffar Thani (late departure)' },
+                                    { day: '8 Dhul Hijjah (Yawm Al-Tarwiyah)', date: 'Mid-May 2027', loc: 'Mina', ritual: 'Arrive and spend the night in Mina tents' },
+                                    { day: '9 Dhul Hijjah (Yawm Arafat)', date: 'Mid-May 2027', loc: 'Arafat (then Muzdalifah)', ritual: 'Wuquf at Arafat — the pillar of Hajj' },
+                                    { day: '10 Dhul Hijjah (Eid Al-Adha)', date: 'Mid-May 2027', loc: 'Mina', ritual: 'Stone Jamarat Al-Aqaba, Sacrifice, Halq/Taqsir, Tawaf Al-Ifadah' },
+                                    { day: '11 Dhul Hijjah', date: 'Mid-May 2027', loc: 'Mina', ritual: 'Stone all three Jamaras (after Zawwal/noon)' },
+                                    { day: '12 Dhul Hijjah', date: 'Mid-May 2027', loc: 'Mina (depart before sunset)', ritual: 'Stone all three Jamaras — Naffar Awwal (early departure) possible' },
+                                    { day: '13 Dhul Hijjah', date: 'Mid-May 2027', loc: 'Mina', ritual: 'Stone all three Jamaras — Naffar Thani (late departure)' },
                                 ].map((row, i) => (
                                     <tr key={i} className="bg-white hover:bg-amber-50">
                                         <td className="px-5 py-4 font-semibold text-gray-900 text-xs">{row.day}</td>
@@ -103,7 +103,7 @@ export default function MinaPage() {
                             </tbody>
                         </table>
                     </div>
-                    <p className="text-xs text-gray-400 mt-3 text-center">Exact 2026 Hajj dates depend on moon sighting — verify closer to the season.</p>
+                    <p className="text-xs text-gray-400 mt-3 text-center">Exact 2027 Hajj dates depend on moon sighting — verify closer to the season.</p>
                 </div>
             </section>
 

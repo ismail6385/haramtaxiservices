@@ -89,8 +89,8 @@ const faqSchema = {
         },
         {
             "@type": "Question",
-            "name": "Can I book a Miqat transfer from Al Hada to Makkah for Hajj 2026?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Al Hada is close to the Qarn al-Manazil Miqat (As-Sail Al-Kabir). We provide dedicated Miqat transfers from Al Hada for Hajj 2026 and Umrah pilgrims. Pre-booking is essential during Hajj season — WhatsApp us now to secure your date." }
+            "name": "Can I book a Miqat transfer from Al Hada to Makkah for Hajj 2027?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Al Hada is close to the Qarn al-Manazil Miqat (As-Sail Al-Kabir). We provide dedicated Miqat transfers from Al Hada for Hajj 2027 and Umrah pilgrims. Pre-booking is essential during Hajj season — WhatsApp us now to secure your date." }
         }
     ]
 };

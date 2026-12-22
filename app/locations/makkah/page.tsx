@@ -13,11 +13,11 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah' },
-    title: 'Taxi Service Makkah | Umrah Transfers, Ziyarat Tours & Hajj 2026 Permitted',
-    description: 'Trusted taxi service in Makkah Al-Mukarramah for Hajj 2026 & Umrah. KAIA Airport to Makkah hotel, Haram transfers, Ziyarat tours, Mina & Arafat transport. Fixed rates, 24/7 WhatsApp.',
-    keywords: ['Makkah taxi', 'Hajj 2026 taxi', 'KAIA airport to Makkah', 'Umrah taxi Makkah', 'Makkah Ziyarat tour', 'Mina Arafat transport', 'Haram hotel transfer', 'private taxi Makkah', 'Aziziyah taxi Makkah', 'Makkah Madinah taxi'],
+    title: 'Taxi Service Makkah | Umrah Transfers, Ziyarat Tours & Hajj 2027 Permitted',
+    description: 'Trusted taxi service in Makkah Al-Mukarramah for Hajj 2027 & Umrah. KAIA Airport to Makkah hotel, Haram transfers, Ziyarat tours, Mina & Arafat transport. Fixed rates, 24/7 WhatsApp.',
+    keywords: ['Makkah taxi', 'Hajj 2027 taxi', 'KAIA airport to Makkah', 'Umrah taxi Makkah', 'Makkah Ziyarat tour', 'Mina Arafat transport', 'Haram hotel transfer', 'private taxi Makkah', 'Aziziyah taxi Makkah', 'Makkah Madinah taxi'],
     openGraph: {
-        title: 'Makkah Taxi Service — Hajj 2026 Transport & Ziyarat Tours',
+        title: 'Makkah Taxi Service — Hajj 2027 Transport & Ziyarat Tours',
         description: 'Professional taxi service in Makkah for Hajj & Umrah. Airport transfers, Haram hotel transport, Mina/Arafat Hajj transfers, Ziyarat tours. Fixed rates 24/7.',
         url: 'https://haramtaxiservice.com/locations/makkah',
         type: 'website',
@@ -29,7 +29,7 @@ const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "TaxiService"],
     "name": "Haram Taxi Service — Makkah Al-Mukarramah",
-    "description": "Professional taxi and transport service in Makkah. Hajj 2026 permitted vehicles, KAIA airport transfers, Ziyarat tours, Haram hotel transport.",
+    "description": "Professional taxi and transport service in Makkah. Hajj 2027 permitted vehicles, KAIA airport transfers, Ziyarat tours, Haram hotel transport.",
     "@id": "https://haramtaxiservice.com/locations/makkah",
     "url": "https://haramtaxiservice.com/locations/makkah",
     "telephone": "+966575806733",
@@ -70,7 +70,7 @@ const localBusinessSchema = {
 
 const faqs = [
     { question: "How do I book a taxi from KAIA Jeddah Airport to my Makkah hotel?", answer: "WhatsApp us with your flight number, arrival date, and Makkah hotel name. We confirm instantly, assign a driver, and send you their details before you land. Your driver meets you at KAIA arrivals with a name board. Drive to Makkah takes 1.5–2 hours depending on checkpoint traffic." },
-    { question: "Do you have Hajj-permitted vehicles for 2026?", answer: "Yes. Our GMC Yukon XLs and Toyota Staria vans carry the required Ministry of Hajj permits to pass Makkah security cordons and reach inner hotel zones. Without these permits, taxis cannot enter the Haram zone — pre-booking with a licensed operator is essential for Hajj 2026." },
+    { question: "Do you have Hajj-permitted vehicles for 2027?", answer: "Yes. Our GMC Yukon XLs and Toyota Staria vans carry the required Ministry of Hajj permits to pass Makkah security cordons and reach inner hotel zones. Without these permits, taxis cannot enter the Haram zone — pre-booking with a licensed operator is essential for Hajj 2027." },
     { question: "How long does it take from KAIA Airport to Makkah?", answer: "1.5–2 hours via the Haramain Highway under normal conditions. During peak Hajj days (8th–13th Dhul Hijjah), allow 2.5–3 hours due to checkpoint queues. We account for this in all Hajj bookings and track your flight for delays." },
     { question: "What is the closest private taxi drop-off to Masjid Al-Haram?", answer: "Private vehicles cannot enter the immediate Haram pedestrian zone. We drop you at the nearest legally permitted checkpoint (Ajyad, Kudai, or the hotel's designated access point), which is a manageable walk to the Grand Mosque. We know which access points are open at each time during Hajj." },
     { question: "Can you arrange Mina, Arafat, and Muzdalifah transfers during Hajj?", answer: "Yes — but Hajj ritual site transfers (Mina, Arafat, Muzdalifah) during the 8th–13th Dhul Hijjah are strictly regulated. Only registered Hajj transport operators can provide these transfers and they must be booked as part of a Hajj package. Contact us well in advance to arrange Hajj movement logistics." },
@@ -119,10 +119,10 @@ export default function MakkahPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-            {/* Hajj 2026 urgency banner */}
+            {/* Hajj 2027 urgency banner */}
             <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                <span>Hajj 2026 — Hajj-permitted vehicles are booking fast. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Hajj%202026%20taxi%20in%20Makkah" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline ml-1">Reserve now via WhatsApp.</a></span>
+                <span>Hajj 2027 — Hajj-permitted vehicles are booking fast. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Hajj%202027%20taxi%20in%20Makkah" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline ml-1">Reserve now via WhatsApp.</a></span>
             </div>
 
             {/* Hero */}
@@ -137,12 +137,12 @@ export default function MakkahPage() {
                                 <span className="text-white text-sm font-semibold uppercase tracking-wider">Makkah Al-Mukarramah — The Holiest City</span>
                             </div>
                             <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
-                                Makkah Taxi Service — <span className="text-amber-400">Hajj 2026</span> & Umrah Transport
+                                Makkah Taxi Service — <span className="text-amber-400">Hajj 2027</span> & Umrah Transport
                             </h1>
                             <p className="text-xl text-gray-200 mb-8 leading-relaxed">
                                 Trusted private taxi in <strong>Makkah Al-Mukarramah</strong> — KAIA Airport transfers, Haram hotel transport, Ziyarat tours, Mina & Arafat Hajj transfers. Fixed rates, Hajj-permitted vehicles, 24/7 WhatsApp booking.
                             </p>
-                            <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Makkah%20taxi%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer">
+                            <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Makkah%20taxi%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer">
                                 <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-6 text-lg flex items-center gap-2 shadow-lg">
                                     <WhatsAppIcon className="w-5 h-5" />Book Makkah Taxi — WhatsApp
                                 </Button>
@@ -441,7 +441,7 @@ export default function MakkahPage() {
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {[
                             { name: 'Br. Tariq J.', country: 'London, UK', review: 'After a 12-hour flight from London to KAIA, the last thing my family wanted was to negotiate with taxi drivers. Our driver was waiting with a name board, the Yukon was cold, and we arrived at the Haram hotel within 90 minutes. The fixed price was confirmed before we even left London.' },
-                            { name: 'Sister Ayesha N.', country: 'Jakarta, Indonesia', review: 'Booked via WhatsApp — confirmed in 5 minutes. Driver knew exactly which Makkah drop-off point was closest to our Aziziyah hotel. Professional and respectful throughout. Will use again for Hajj 2026 without hesitation.' },
+                            { name: 'Sister Ayesha N.', country: 'Jakarta, Indonesia', review: 'Booked via WhatsApp — confirmed in 5 minutes. Driver knew exactly which Makkah drop-off point was closest to our Aziziyah hotel. Professional and respectful throughout. Will use again without hesitation.' },
                             { name: 'Br. Imran H.', country: 'Lahore, Pakistan', review: 'Five people and full Hajj luggage. The Yukon XL handled everything comfortably. Our driver cleared every Makkah checkpoint without delays. The fixed price meant no disputes on arrival. Pre-booking is the only sensible way to travel during Hajj.' },
                         ].map((r, i) => (
                             <div key={i} className="bg-white p-8 rounded-2xl border border-gray-100 flex flex-col">
@@ -488,10 +488,10 @@ export default function MakkahPage() {
             {/* Final CTA */}
             <section className="py-20 bg-emerald-900 text-white text-center">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-4xl font-bold mb-4">Book Your Makkah Taxi for Hajj 2026</h2>
+                    <h2 className="text-4xl font-bold mb-4">Book Your Makkah Taxi for Hajj 2027</h2>
                     <p className="text-xl mb-2 opacity-90">Hajj-permitted vehicles. Fixed rates. 24/7 WhatsApp. No pre-payment required.</p>
                     <p className="text-sm mb-8 opacity-70">Trusted by pilgrims from 50+ countries. Instant WhatsApp confirmation.</p>
-                    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Makkah%20taxi%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer">
+                    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Makkah%20taxi%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer">
                         <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-10 py-6 text-lg flex items-center gap-2 mx-auto shadow-lg">
                             <WhatsAppIcon className="w-5 h-5" />Book Makkah Taxi — WhatsApp
                         </Button>

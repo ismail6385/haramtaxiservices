@@ -345,9 +345,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "taif-miqat-transfer",
         title: "Taif Miqat Transfer | Qarn al-Manazil Ihram Stop for Hajj & Umrah",
-        description: "Dedicated Miqat transfer from Taif to Qarn al-Manazil (As-Sail Al-Kabir) for Hajj 2026 and Umrah. Fixed rate, driver waits at Miqat, 24/7 service.",
-        content: "For pilgrims in Taif preparing for Hajj or Umrah, the Miqat point is Qarn al-Manazil (also called As-Sail Al-Kabir), located en route to Makkah approximately 45 minutes from Taif city center. Our dedicated Miqat transfer service picks you up from any Taif hotel or resort, drives you to the Miqat facilities where you can shower, wear your Ihram, and make your intention (niyyah), then continues directly to your Makkah hotel. For Hajj 2026, this service is in extremely high demand — pre-booking weeks in advance is essential. We are available 24/7 and can accommodate early Fajr departures for those planning to arrive in Makkah for morning prayers.",
-        features: ["Miqat Stop Included", "Driver Waits at Miqat", "Direct to Makkah Hotel", "Hajj 2026 Permitted Vehicles", "24/7 Availability", "Pre-Booking Available"],
+        description: "Dedicated Miqat transfer from Taif to Qarn al-Manazil (As-Sail Al-Kabir) for Hajj 2027 and Umrah. Fixed rate, driver waits at Miqat, 24/7 service.",
+        content: "For pilgrims in Taif preparing for Hajj or Umrah, the Miqat point is Qarn al-Manazil (also called As-Sail Al-Kabir), located en route to Makkah approximately 45 minutes from Taif city center. Our dedicated Miqat transfer service picks you up from any Taif hotel or resort, drives you to the Miqat facilities where you can shower, wear your Ihram, and make your intention (niyyah), then continues directly to your Makkah hotel. For Hajj 2027, this service is in extremely high demand — pre-booking weeks in advance is essential. We are available 24/7 and can accommodate early Fajr departures for those planning to arrive in Makkah for morning prayers.",
+        features: ["Miqat Stop Included", "Driver Waits at Miqat", "Direct to Makkah Hotel", "Hajj 2027 Permitted Vehicles", "24/7 Availability", "Pre-Booking Available"],
         pricing: [
             { title: "Taif to Miqat + Makkah (Camry)", price: "Get Quote" },
             { title: "Taif to Miqat + Makkah (Yukon XL)", price: "Get Quote" },
@@ -356,7 +356,7 @@ export const servicesData: ServiceData[] = [
         faqs: [
             { question: "Which Miqat do pilgrims from Taif use?", answer: "Pilgrims from Taif use the Miqat of Qarn al-Manazil (As-Sail Al-Kabir), located approximately 75km east of Makkah on Route 15. For pilgrims already in Taif, this Miqat is passed naturally on the way down to Makkah via the Al Hada mountain road." },
             { question: "Does the driver wait while we put on Ihram?", answer: "Yes. Your driver stops at the Qarn al-Manazil Miqat facilities, which include ablution areas, prayer spaces, and changing rooms. He will wait as long as needed and then continue to Makkah once you are ready." },
-            { question: "Do I need to pre-book my Hajj 2026 Miqat transfer?", answer: "Yes — strongly recommended. During Hajj 2026 (June 2026), demand for Miqat transfers from Taif surges dramatically and ad-hoc taxis become unavailable. We advise booking at least 3–4 weeks before your Hajj travel dates." },
+            { question: "Do I need to pre-book my Hajj 2027 Miqat transfer?", answer: "Yes — strongly recommended. During Hajj 2027 (expected around mid-May 2027), demand for Miqat transfers from Taif surges dramatically and ad-hoc taxis become unavailable. We advise booking at least 3–4 weeks before your Hajj travel dates." },
             { question: "Can the same driver take me back from Makkah to Taif after Hajj?", answer: "Yes. We offer round-trip Hajj packages: Taif to Makkah before Hajj and Makkah back to Taif after. Contact us on WhatsApp with your Hajj dates for a combined package." }
         ]
     },
@@ -607,9 +607,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "luxury-chauffeur",
         title: "VIP Luxury Chauffeur Service | Lexus & Mercedes Umrah Transfers",
-        description: "Elite VIP chauffeur service in KSA. Featuring 2025/2026 Mercedes V-Class, S-Class, and Lexus ES 300 for premium Umrah transfers.",
-        content: "Experience true 5-Star travel with our Elite VIP Limousine service. We offer the latest 2025/2026 models of Lexus ES 300, Mercedes-Benz V-Class, and GMC Yukon Denali. Enjoy a whisper-quiet ride, English/Urdu speaking professional chauffeurs, complimentary chilled water, and premium tissues. Perfect for high-net-worth pilgrims, corporate executives, and VIP Makkah to Madinah transfers.",
-        features: ["2025/2026 Fleet", "Mercedes V-Class / Lexus", "Meet & Greet Service", "Free Water & Tissues"],
+        description: "Elite VIP chauffeur service in KSA. Featuring late-model Mercedes V-Class, S-Class, and Lexus ES 300 for premium Umrah transfers.",
+        content: "Experience true 5-Star travel with our Elite VIP Limousine service. We offer the latest models of Lexus ES 300, Mercedes-Benz V-Class, and GMC Yukon Denali. Enjoy a whisper-quiet ride, English/Urdu speaking professional chauffeurs, complimentary chilled water, and premium tissues. Perfect for high-net-worth pilgrims, corporate executives, and VIP Makkah to Madinah transfers.",
+        features: ["Late-Model Fleet", "Mercedes V-Class / Lexus", "Meet & Greet Service", "Free Water & Tissues"],
         pricing: [{ title: "Lexus ES 300 (JED to Makkah)", price: "Get Quote" }, { title: "V-Class 6-Seater", price: "Get Quote" }],
         faqs: [
             { question: "Do you have the Mercedes V-Class available?", answer: "Yes, our VIP fleet includes the latest Mercedes V-Class luxury vans with captain chairs." },
@@ -1901,18 +1901,18 @@ export const servicesData: ServiceData[] = [
     },
     {
         slug: "riyadh-hajj-2026-transfer",
-        title: "Riyadh Hajj 2026 Transfer — Hajj-Permitted Private Taxi to Makkah & Mina",
-        description: "Official Hajj 2026 transfer from Riyadh to Makkah and Mina. Hajj-permitted vehicles, fixed rate, KKIA airport pickup for Hajj pilgrims — pre-booking essential.",
-        content: "Hajj 2026 falls in late May/early June. Pilgrims travelling from Riyadh or arriving at KKIA need Hajj-permitted vehicles to pass the Makkah and Mina security cordons — unauthorised vehicles are turned back at checkpoints. Our fleet carries full Hajj permits issued by the Saudi Ministry of Hajj and Umrah. Pre-booking is essential — Hajj period capacity fills weeks in advance. We transfer from KKIA Airport, central Riyadh, KAFD, and all Riyadh hotels directly to your Makkah hotel or Mina camp.",
+        title: "Riyadh Hajj 2027 Transfer — Hajj-Permitted Private Taxi to Makkah & Mina",
+        description: "Official Hajj 2027 transfer from Riyadh to Makkah and Mina. Hajj-permitted vehicles, fixed rate, KKIA airport pickup for Hajj pilgrims — pre-booking essential.",
+        content: "Hajj 2027 is expected around mid-May 2027 (8–13 Dhul Hijjah 1448, subject to moon sighting). Pilgrims travelling from Riyadh or arriving at KKIA need Hajj-permitted vehicles to pass the Makkah and Mina security cordons — unauthorised vehicles are turned back at checkpoints. Our fleet carries full Hajj permits issued by the Saudi Ministry of Hajj and Umrah. Pre-booking is essential — Hajj period capacity fills weeks in advance. We transfer from KKIA Airport, central Riyadh, KAFD, and all Riyadh hotels directly to your Makkah hotel or Mina camp.",
         features: ["Ministry Hajj Permit", "KKIA Airport Pickup", "Makkah Hotel Drop", "Mina Camp Transfer", "Pre-Book Required", "24/7 Hajj Season"],
         pricing: [
-            { title: "KKIA to Makkah Hotel (Hajj 2026)", price: "Get Quote" },
-            { title: "Riyadh City to Makkah (Hajj 2026)", price: "Get Quote" },
+            { title: "KKIA to Makkah Hotel (Hajj 2027)", price: "Get Quote" },
+            { title: "Riyadh City to Makkah (Hajj 2027)", price: "Get Quote" },
             { title: "Makkah to Mina (Hajj Days)", price: "Get Quote" }
         ],
         faqs: [
-            { question: "Why do I need a Hajj-permitted taxi to get to Makkah during Hajj 2026?", answer: "During Hajj season (Dhul Hijja 1–15), Saudi authorities operate strict vehicle checkpoints on all routes into Makkah and Mina. Only vehicles with Ministry of Hajj-issued permits can pass. Unlicensed taxis and rideshare apps are turned back. Our fleet carries full permits." },
-            { question: "When should I pre-book my Riyadh to Makkah Hajj 2026 transfer?", answer: "Pre-book as early as possible — ideally 4–8 weeks before your Hajj travel date. Hajj capacity is limited by permit allocation. Contact us via WhatsApp with your flight arrival details and Makkah accommodation." }
+            { question: "Why do I need a Hajj-permitted taxi to get to Makkah during Hajj 2027?", answer: "During Hajj season (Dhul Hijja 1–15), Saudi authorities operate strict vehicle checkpoints on all routes into Makkah and Mina. Only vehicles with Ministry of Hajj-issued permits can pass. Unlicensed taxis and rideshare apps are turned back. Our fleet carries full permits." },
+            { question: "When should I pre-book my Riyadh to Makkah Hajj 2027 transfer?", answer: "Pre-book as early as possible — ideally 4–8 weeks before your Hajj travel date. Hajj capacity is limited by permit allocation. Contact us via WhatsApp with your flight arrival details and Makkah accommodation." }
         ]
     },
     {
@@ -2032,8 +2032,8 @@ export const servicesData: ServiceData[] = [
     {
         slug: "makkah-hajj-airport-transfer",
         title: "Makkah Hajj Airport Transfer — KAIA to Makkah Hotel with Hajj Permits",
-        description: "Hajj 2026 airport transfer from KAIA Jeddah Airport to Makkah hotel. Hajj-permitted vehicles with Ministry clearance, meet & greet, flight tracking, fixed rate. 24/7 WhatsApp booking.",
-        content: "The KAIA Jeddah Airport to Makkah hotel transfer for Hajj 2026 is the most critical transport arrangement for every Hajj pilgrim. After a long international flight — often 10–20 hours — arriving at KAIA and having to negotiate with unregistered taxis, deal with checkpoint issues, or wait for group coaches is the worst possible start to the most important journey of your life. Our Hajj Airport Transfer service solves every problem: your driver is waiting at arrivals with a name board before you clear customs; your vehicle has the required Ministry of Hajj permits to pass all Makkah security cordons; your luggage is loaded and you are en route to your hotel within 20–30 minutes of collecting bags. The KAIA to Makkah journey takes 1.5–2 hours via the Haramain Highway under normal conditions. During peak Hajj arrival days, allow 2.5–3 hours due to checkpoint queues — we account for this in scheduling. We operate GMC Yukon XLs for families (7 passengers, all Hajj luggage), Toyota Camry for smaller groups, and Toyota Hiace for larger delegations. All vehicles are 2022–2025 model, fully air-conditioned, and fitted for long-distance passenger comfort. After confirming your booking on WhatsApp, you receive your driver's name, mobile number, and vehicle plate before your flight departs. Your driver tracks your flight and adjusts pickup timing automatically for delays.",
+        description: "Hajj 2027 airport transfer from KAIA Jeddah Airport to Makkah hotel. Hajj-permitted vehicles with Ministry clearance, meet & greet, flight tracking, fixed rate. 24/7 WhatsApp booking.",
+        content: "The KAIA Jeddah Airport to Makkah hotel transfer for Hajj 2027 is the most critical transport arrangement for every Hajj pilgrim. After a long international flight — often 10–20 hours — arriving at KAIA and having to negotiate with unregistered taxis, deal with checkpoint issues, or wait for group coaches is the worst possible start to the most important journey of your life. Our Hajj Airport Transfer service solves every problem: your driver is waiting at arrivals with a name board before you clear customs; your vehicle has the required Ministry of Hajj permits to pass all Makkah security cordons; your luggage is loaded and you are en route to your hotel within 20–30 minutes of collecting bags. The KAIA to Makkah journey takes 1.5–2 hours via the Haramain Highway under normal conditions. During peak Hajj arrival days, allow 2.5–3 hours due to checkpoint queues — we account for this in scheduling. We operate GMC Yukon XLs for families (7 passengers, all Hajj luggage), Toyota Camry for smaller groups, and Toyota Hiace for larger delegations. All vehicles are 2022–2025 model, fully air-conditioned, and fitted for long-distance passenger comfort. After confirming your booking on WhatsApp, you receive your driver's name, mobile number, and vehicle plate before your flight departs. Your driver tracks your flight and adjusts pickup timing automatically for delays.",
         features: ["Ministry-permitted Hajj vehicles", "Meet & greet at KAIA arrivals", "Flight tracking — delays covered", "All Makkah hotel zones served", "GMC Yukon XL for families", "Fixed rate — no surprises"],
         pricing: [
             { title: "Toyota Camry (1–3 passengers)", price: "Get Quote" },

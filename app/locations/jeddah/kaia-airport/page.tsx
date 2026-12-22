@@ -9,8 +9,8 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/kaia-airport' },
-    title: 'KAIA Airport Taxi Jeddah | King Abdulaziz International Airport Transfer 2026',
-    description: 'Pre-booked KAIA airport taxi — Terminal 1 and Hajj Terminal. Fixed-rate transfers to Makkah (75 min), Madinah (4 hrs), and all Jeddah hotels. Hajj 2026 permitted.',
+    title: 'KAIA Airport Taxi Jeddah | King Abdulaziz International Airport Transfer 2027',
+    description: 'Pre-booked KAIA airport taxi — Terminal 1 and Hajj Terminal. Fixed-rate transfers to Makkah (75 min), Madinah (4 hrs), and all Jeddah hotels. Hajj 2027 permitted.',
     keywords: ['KAIA airport taxi', 'Jeddah airport transfer', 'KAIA to Makkah taxi', 'King Abdulaziz airport taxi', 'Jeddah airport Makkah', 'Hajj terminal taxi Jeddah', 'KAIA T1 taxi'],
     openGraph: {
         images: DEFAULT_OG_IMAGES,
@@ -52,7 +52,7 @@ export default function KaiaAirportPage() {
 
             <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                <span>Hajj 2026: KAIA Hajj Terminal transfers filling fast. <a href="https://wa.me/966575806733?text=I%20need%20a%20KAIA%20Hajj%20Terminal%20transfer%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer" className="underline">Book via WhatsApp.</a></span>
+                <span>Hajj 2027: KAIA Hajj Terminal transfers filling fast. <a href="https://wa.me/966575806733?text=I%20need%20a%20KAIA%20Hajj%20Terminal%20transfer%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer" className="underline">Book via WhatsApp.</a></span>
             </div>
 
             <section className="bg-brand-navy text-white py-20">
@@ -63,7 +63,7 @@ export default function KaiaAirportPage() {
                             <span className="text-sm font-semibold uppercase tracking-wider">King Abdulaziz International Airport</span>
                         </div>
                         <h1 className="text-5xl font-bold mb-6">KAIA Airport Taxi — Terminal 1 &amp; Hajj Terminal</h1>
-                        <p className="text-xl text-gray-200 mb-8 font-light">Pre-booked, fixed-rate taxi from <strong>King Abdulaziz International Airport (KAIA)</strong> Jeddah to Makkah, Madinah, Taif, and all Jeddah hotels. Meet &amp; greet service. Hajj 2026 Ministry permits. 24/7.</p>
+                        <p className="text-xl text-gray-200 mb-8 font-light">Pre-booked, fixed-rate taxi from <strong>King Abdulaziz International Airport (KAIA)</strong> Jeddah to Makkah, Madinah, Taif, and all Jeddah hotels. Meet &amp; greet service. Hajj 2027 Ministry permits. 24/7.</p>
                         <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20KAIA%20airport%20transfer" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white border-0 flex items-center gap-2">
                                 <WhatsAppIcon className="w-5 h-5" />Book KAIA Transfer

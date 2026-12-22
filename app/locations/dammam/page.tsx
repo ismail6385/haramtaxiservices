@@ -13,7 +13,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/dammam' },
-    title: 'Dammam Taxi Service 2026 | KFAC Airport, Bahrain Causeway & Eastern Province',
+    title: 'Dammam Taxi Service 2027 | KFAC Airport, Bahrain Causeway & Eastern Province',
     description: 'Trusted taxi in Dammam — King Fahd Airport transfers, Bahrain Causeway crossings, Dhahran/Aramco trips, Jubail Industrial City, and intercity routes to Riyadh, Kuwait & Jeddah. Fixed rates, 24/7.',
     keywords: ['Dammam taxi', 'KFAC airport taxi Dammam', 'Bahrain Causeway taxi', 'Dammam to Bahrain taxi', 'Dhahran Aramco taxi', 'Jubail taxi', 'Khobar taxi service', 'Dammam airport transfer DMM'],
     openGraph: {

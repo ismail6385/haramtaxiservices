@@ -20,12 +20,12 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://haramtaxiservice.com/locations/taif',
     },
-    title: 'Taif Taxi Service | Miqat Transfer, Mountain Tours & Hajj 2026',
+    title: 'Taif Taxi Service | Miqat Transfer, Mountain Tours & Hajj 2027',
     description: 'Trusted Taif taxi 24/7. Miqat transfers to Makkah (90 min), Al Hada & Shafa mountain tours, rose farm visits, airport transfers — fixed fares, no surge pricing.',
-    keywords: ['Taif taxi', 'Taif to Makkah taxi', 'Taif Miqat taxi Hajj 2026', 'Hajj 2026 Taif transport', 'Taif taxi service', 'Taif mountain tour taxi', 'Taif Al Hada Shafa tour', 'Al Hada taxi', 'Shafa taxi', 'Taif rose farm tour', 'Taif airport taxi', 'Taif chauffeur service'],
+    keywords: ['Taif taxi', 'Taif to Makkah taxi', 'Taif Miqat taxi Hajj 2027', 'Hajj 2027 Taif transport', 'Taif taxi service', 'Taif mountain tour taxi', 'Taif Al Hada Shafa tour', 'Al Hada taxi', 'Shafa taxi', 'Taif rose farm tour', 'Taif airport taxi', 'Taif chauffeur service'],
     openGraph: {
         images: DEFAULT_OG_IMAGES,
-        title: 'Taif Taxi Service | Miqat, Mountain Tours & Hajj 2026',
+        title: 'Taif Taxi Service | Miqat, Mountain Tours & Hajj 2027',
         description: 'Professional taxi in Taif. Miqat transfers for Hajj/Umrah, Al Hada mountain tours, rose farm visits. Book 24/7 via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/taif',
         type: 'website',
@@ -57,8 +57,8 @@ export default function TaifPage() {
             answer: "The taxi journey from Taif to Makkah takes approximately 1.5 to 2 hours depending on traffic and the chosen route — scenic Al Hada mountain road (Route 15) or the faster As Sail Al Kabir highway. All fares are fixed and confirmed before departure."
         },
         {
-            question: "Do you offer Miqat transfers for Hajj 2026 and Umrah?",
-            answer: "Yes. We provide direct transfers from any Taif hotel or resort to the Miqat at Qarn al-Manazil (As-Sail Al-Kabir) and onwards to Makkah for Hajj 2026 and Umrah pilgrims. Our drivers know the Miqat facilities and can wait while you prepare your Ihram."
+            question: "Do you offer Miqat transfers for Hajj 2027 and Umrah?",
+            answer: "Yes. We provide direct transfers from any Taif hotel or resort to the Miqat at Qarn al-Manazil (As-Sail Al-Kabir) and onwards to Makkah for Hajj 2027 and Umrah pilgrims. Our drivers know the Miqat facilities and can wait while you prepare your Ihram."
         },
         {
             question: "Do you provide mountain tour services in Al Hada and Shafa?",
@@ -98,7 +98,7 @@ export default function TaifPage() {
         },
         {
             question: "Can I get a taxi from Taif for Hajj without pre-booking?",
-            answer: "During Hajj 2026, demand surges dramatically and ad-hoc taxis become unavailable or unreliable. We strongly recommend pre-booking at least 2–4 weeks before your Hajj departure. WhatsApp us now to lock in your Miqat transfer date and vehicle."
+            answer: "During Hajj 2027, demand surges dramatically and ad-hoc taxis become unavailable or unreliable. We strongly recommend pre-booking at least 2–4 weeks before your Hajj departure. WhatsApp us now to lock in your Miqat transfer date and vehicle."
         }
     ];
 
@@ -171,10 +171,10 @@ export default function TaifPage() {
                     </div>
                 </div>
 
-                {/* Hajj 2026 Urgency Banner */}
+                {/* Hajj 2027 Urgency Banner */}
                 <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
                     <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                    <span>Hajj 2026 Miqat transfers from Taif are booking fast. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Taif%20to%20Makkah%20Miqat%20transfer%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Secure your seat via WhatsApp now.</a></span>
+                    <span>Hajj 2027 Miqat transfers from Taif are booking fast. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Taif%20to%20Makkah%20Miqat%20transfer%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Secure your seat via WhatsApp now.</a></span>
                 </div>
 
                 {/* Hero */}
@@ -197,7 +197,7 @@ export default function TaifPage() {
                                     <span className="text-white text-sm font-semibold uppercase tracking-wider">City of Roses · Taif, Saudi Arabia</span>
                                 </div>
                                 <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 font-display">
-                                    Taif Taxi — Miqat, Mountains &amp; <span className="text-brand-gold">Hajj 2026</span>
+                                    Taif Taxi — Miqat, Mountains &amp; <span className="text-brand-gold">Hajj 2027</span>
                                 </h1>
                                 <p className="text-xl text-gray-200 mb-6 font-light leading-relaxed">
                                     Trusted 24/7 taxi in <strong>Taif, Saudi Arabia</strong>. Fixed-rate <Link href="/routes/taif-to-makkah" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Miqat transfers to Makkah</Link> (90 min), <Link href="/locations/taif/al-hada" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Al Hada mountain tours</Link>, rose farm visits, and reliable airport pickups — no surge pricing.
@@ -320,7 +320,7 @@ export default function TaifPage() {
                                     <AlertCircle className="w-6 h-6 text-red-500" />
                                 </div>
                                 <h3 className="text-xl font-bold text-gray-900 mb-4">Hajj Season Availability</h3>
-                                <p className="text-gray-600 mb-4 text-sm leading-relaxed">During Hajj 2026, demand for Miqat transfers surges dramatically. Ad-hoc taxis disappear, prices triple, and pilgrims are left stranded during the most critical days of their journey.</p>
+                                <p className="text-gray-600 mb-4 text-sm leading-relaxed">During Hajj 2027, demand for Miqat transfers surges dramatically. Ad-hoc taxis disappear, prices triple, and pilgrims are left stranded during the most critical days of their journey.</p>
                                 <div className="flex items-center text-brand-navy-dark font-medium">
                                     <CheckCircle2 className="w-5 h-5 mr-2 flex-shrink-0" />
                                     <span className="text-sm">Guaranteed pre-booked Hajj transfers</span>
@@ -413,7 +413,7 @@ export default function TaifPage() {
                             <div className="bg-slate-700 p-8 rounded-2xl text-white flex flex-col justify-center shadow-lg">
                                 <h3 className="text-2xl font-bold mb-6">No Summer or Hajj Surcharges</h3>
                                 <p className="mb-6 opacity-95 text-lg font-light leading-relaxed">
-                                    Taif&apos;s summer peak and Hajj 2026 season see many drivers double or triple fares. Haram Taxi maintains ethical fixed pricing year-round — your Miqat transfer quote is the same in Rajab as it is in Dhul Hijjah.
+                                    Taif&apos;s summer peak and Hajj 2027 season see many drivers double or triple fares. Haram Taxi maintains ethical fixed pricing year-round — your Miqat transfer quote is the same in Rajab as it is in Dhul Hijjah.
                                 </p>
                                 <Link href="/booking">
                                     <Button className="bg-white text-brand-navy-dark hover:bg-gray-100 w-full text-lg h-12 border-0 shadow-md">

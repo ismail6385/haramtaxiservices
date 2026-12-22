@@ -12,7 +12,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk' },
-    title: 'Tabuk Taxi Service 2026 | NEOM, AlUla, Airport & Jordan Border Transfers',
+    title: 'Tabuk Taxi Service 2027 | NEOM, AlUla, Airport & Jordan Border Transfers',
     description: 'Trusted taxi service in Tabuk — NEOM Bay transfers, AlUla day trips, Prince Sultan Airport pickups, Haql Red Sea, and Jordan border crossings. Fixed rates, 24/7 WhatsApp.',
     keywords: ['Tabuk taxi', 'NEOM taxi Tabuk', 'Tabuk airport transfer', 'AlUla taxi from Tabuk', 'Haql taxi Tabuk', 'Jordan border taxi Tabuk', 'Wadi Disah tour Tabuk', 'The Line NEOM taxi'],
     openGraph: {

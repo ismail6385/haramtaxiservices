@@ -9,7 +9,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk/neom' },
-    title: 'NEOM Taxi from Tabuk | The Line, NEOM Bay & Sindalah Transfer Guide 2026',
+    title: 'NEOM Taxi from Tabuk | The Line, NEOM Bay & Sindalah Transfer Guide 2027',
     description: 'Taxi from Tabuk to NEOM (The Line, NEOM Bay, Sindalah, Gayal, Trojena). 200km northwest, 2.5 hours. NEOM workers and visitors: checkpoint-familiar drivers, fixed rates, 24/7.',
     keywords: ['NEOM taxi Tabuk', 'The Line NEOM transfer', 'NEOM Bay transport', 'Sindalah taxi', 'Tabuk to NEOM taxi', 'NEOM worker transport', 'Gayal NEOM taxi'],
     openGraph: {

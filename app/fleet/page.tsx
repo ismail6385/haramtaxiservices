@@ -131,8 +131,8 @@ export default function FleetPage() {
                             <div className="text-sm text-gray-600">Vehicle Types</div>
                         </div>
                         <div className="text-center p-6 bg-white rounded-xl shadow-sm">
-                            <div className="text-3xl font-bold text-brand-gold mb-2">2024</div>
-                            <div className="text-sm text-gray-600">Latest Models</div>
+                            <div className="text-3xl font-bold text-brand-gold mb-2">24/7</div>
+                            <div className="text-sm text-gray-600">Availability</div>
                         </div>
                         <div className="text-center p-6 bg-white rounded-xl shadow-sm">
                             <div className="text-3xl font-bold text-brand-gold mb-2">100%</div>

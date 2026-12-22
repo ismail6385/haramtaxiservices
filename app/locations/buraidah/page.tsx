@@ -11,7 +11,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/buraidah' },
-    title: 'Buraidah Taxi Service 2026 | Qassim Airport, Dates Market & Unaizah',
+    title: 'Buraidah Taxi Service 2027 | Qassim Airport, Dates Market & Unaizah',
     description: 'Taxi in Buraidah — Prince Naif Airport (ELQ), Buraidah Dates Market (world\'s largest), Unaizah, Ar Rass, Al Asyah. Capital of Qassim Region. Fixed rates, 24/7.',
     keywords: ['Buraidah taxi', 'Buraydah taxi', 'Qassim taxi', 'Buraidah airport taxi', 'ELQ airport taxi', 'Buraidah dates market taxi', 'Unaizah taxi', 'Riyadh to Buraidah taxi'],
     openGraph: {

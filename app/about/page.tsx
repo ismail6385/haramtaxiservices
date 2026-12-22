@@ -68,7 +68,7 @@ export default function AboutPage() {
         {
             icon: Car,
             title: 'Premium Fleet',
-            description: 'From GMC Yukons to spacious Coasters, all our vehicles are 2024 models maintained to showroom standards.'
+            description: 'From GMC Yukons to spacious Coasters, all our vehicles are late-model maintained to showroom standards.'
         },
         {
             icon: MapPin,

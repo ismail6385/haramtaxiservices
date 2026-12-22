@@ -9,7 +9,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/tabuk/alula' },
-    title: 'AlUla Taxi from Tabuk | Hegra, Madain Saleh & Nabataean Heritage Day Trip 2026',
+    title: 'AlUla Taxi from Tabuk | Hegra, Madain Saleh & Nabataean Heritage Day Trip 2027',
     description: 'Taxi from Tabuk to AlUla — 340km south, 3.5 hours. Hegra (Madain Saleh) Nabataean tombs, Dadan, Jabal Ikmah, AlUla Old Town. Day trips and overnight transfers from Tabuk.',
     keywords: ['AlUla taxi Tabuk', 'Hegra taxi from Tabuk', 'Madain Saleh taxi Tabuk', 'AlUla day trip Tabuk', 'Nabataean heritage tour', 'Dadan AlUla transport', 'Jabal Ikmah taxi'],
     openGraph: {

@@ -256,9 +256,9 @@ export default function BathaLocationPage() {
                                     With over a decade of experience on Saudi highways, Haram Taxi is the preferred choice for cross-country border runs. We prioritize passenger comfort and safety on the 500km journey to Batha.
                                 </p>
                                 <div className="flex gap-4 text-sm font-semibold text-purple-700">
-                                    <span>âœ“ GPS Tracking</span>
-                                    <span>âœ“ 24/7 Support</span>
-                                    <span>âœ“ Comfortable Sedans</span>
+                                    <span>✓ GPS Tracking</span>
+                                    <span>✓ 24/7 Support</span>
+                                    <span>✓ Comfortable Sedans</span>
                                 </div>
                             </div>
 

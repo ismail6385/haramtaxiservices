@@ -48,12 +48,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "jeddah-to-madinah",
-        title: "Taxi Jeddah to Madinah | 2026 Rates",
+        title: "Taxi Jeddah to Madinah | 2027 Rates",
         description: "Book a taxi from Jeddah City/Airport to Madinah. Direct transfer, comfortable vehicles. competitive quotes competitive quotes - WhatsApp for Quote.",
         h1: "Jeddah to Madinah Taxi Service",
         distance: "400 km",
         duration: "4 hours",
-        content: "Travel seamlessly from Jeddah to the Prophet's City of Madinah with our private door-to-door taxi. Whether departing from a Jeddah hotel or King Abdulaziz International Airport (KAIA), we deliver you directly to any Madinah hotel near Masjid Nabawi via the fast Hijrah Highway in approximately 4 hours. No shared rides, no detours â€” just you, your family, and a professional driver.",
+        content: "Travel seamlessly from Jeddah to the Prophet's City of Madinah with our private door-to-door taxi. Whether departing from a Jeddah hotel or King Abdulaziz International Airport (KAIA), we deliver you directly to any Madinah hotel near Masjid Nabawi via the fast Hijrah Highway in approximately 4 hours. No shared rides, no detours — just you, your family, and a professional driver.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
@@ -148,7 +148,7 @@ export const routesData: RouteData[] = [
         faqs: [
                   {
                             "question": "How far is Madinah city from Madinah Airport?",
-                            "answer": "Most Madinah hotels are 20â€“30 km from Prince Mohammad Bin Abdulaziz Airport, approximately 25 minutes by taxi."
+                            "answer": "Most Madinah hotels are 20–30 km from Prince Mohammad Bin Abdulaziz Airport, approximately 25 minutes by taxi."
                   },
                   {
                             "question": "How early should I leave my hotel for my flight?",
@@ -175,7 +175,7 @@ export const routesData: RouteData[] = [
         faqs: [
                   {
                             "question": "How long is the drive from Dammam to Makkah?",
-                            "answer": "The journey is approximately 1,250 km and takes 12â€“13 hours by private taxi."
+                            "answer": "The journey is approximately 1,250 km and takes 12–13 hours by private taxi."
                   },
                   {
                             "question": "Is a rest stop included on this long journey?",
@@ -202,7 +202,7 @@ export const routesData: RouteData[] = [
         faqs: [
                   {
                             "question": "How long is the drive from Riyadh to Makkah?",
-                            "answer": "The journey is approximately 870 km and takes 8â€“9 hours by private taxi via the Makkahâ€“Madinah highway."
+                            "answer": "The journey is approximately 870 km and takes 8–9 hours by private taxi via the Makkah–Madinah highway."
                   },
                   {
                             "question": "Can I book a Riyadh to Makkah taxi for Umrah?",
@@ -237,7 +237,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "How long does the border crossing take?",
-                            "answer": "Border processing usually takes 30â€“60 minutes depending on traffic. We account for this in our quoted journey time."
+                            "answer": "Border processing usually takes 30–60 minutes depending on traffic. We account for this in our quoted journey time."
                   }
         ]
     },
@@ -756,7 +756,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "Can I book a return trip?",
-                            "answer": "Yes, we offer flexible return trip bookings for the Buraidahâ€“Unayzah route."
+                            "answer": "Yes, we offer flexible return trip bookings for the Buraidah–Unayzah route."
                   }
         ]
     },
@@ -917,7 +917,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "Is the Makkah Ziyarat tour a private service?",
-                            "answer": "Yes, the tour is 100% private â€” just you and your family with your dedicated driver and vehicle."
+                            "answer": "Yes, the tour is 100% private — just you and your family with your dedicated driver and vehicle."
                   }
         ]
     },
@@ -978,7 +978,7 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "hajj-travel-agency",
-        title: "Hajj Travel Agency Transport | Hajj 2026/1447",
+        title: "Hajj Travel Agency Transport | Hajj 2027/1448",
         description: "Expert Hajj travel agency transport services. We manage logistics for Hajj pilgrims between Mina, Arafat, and Muzdalifah.",
         h1: "Hajj Travel Agency Transport Solutions",
         distance: "Mashaer",
@@ -999,7 +999,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "How far in advance should I book Hajj transport?",
-                            "answer": "We strongly recommend booking Hajj transport at least 3â€“4 months in advance as demand is very high during Hajj season."
+                            "answer": "We strongly recommend booking Hajj transport at least 3–4 months in advance as demand is very high during Hajj season."
                   }
         ]
     },
@@ -1058,7 +1058,7 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "madinah-to-makkah",
-        title: "Madinah to Makkah Taxi | Private Transfer 2026",
+        title: "Madinah to Makkah Taxi | Private Transfer 2027",
         description: "Book a private taxi from Madinah to Makkah. Comfortable ride via Hijrah Highway. competitive quotes competitive quotes - WhatsApp for Quote. Stop at Meeqat included.",
         h1: "Madinah to Makkah Taxi Service",
         distance: "450 km",
@@ -1091,7 +1091,7 @@ export const routesData: RouteData[] = [
         faqs: [
                   {
                             "question": "How long does it take from Aziziyah to the Haram by taxi?",
-                            "answer": "From Aziziyah, the drive to the Clock Tower area near Masjid Al-Haram takes approximately 15â€“20 minutes."
+                            "answer": "From Aziziyah, the drive to the Clock Tower area near Masjid Al-Haram takes approximately 15–20 minutes."
                   },
                   {
                             "question": "Can I book daily hotel to Haram transfers?",
@@ -1237,7 +1237,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "Is this a private taxi or shared?",
-                            "answer": "This is a completely private transfer â€” no other passengers."
+                            "answer": "This is a completely private transfer — no other passengers."
                   }
         ]
     },
@@ -1264,7 +1264,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "Is this a private cross-border taxi?",
-                            "answer": "Yes, all our Kuwaitâ€“Saudi transfers are 100% private door-to-door services."
+                            "answer": "Yes, all our Kuwait–Saudi transfers are 100% private door-to-door services."
                   }
         ]
     },
@@ -1415,7 +1415,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "Can I book a return trip from Al Ahsa to Riyadh?",
-                            "answer": "Yes, we offer both one-way and round-trip transfers on the Riyadhâ€“Al Ahsa route."
+                            "answer": "Yes, we offer both one-way and round-trip transfers on the Riyadh–Al Ahsa route."
                   }
         ]
     },
@@ -4454,7 +4454,7 @@ export const routesData: RouteData[] = [
         faqs: [
                   {
                             "question": "How long is the drive from Jeddah to Riyadh?",
-                            "answer": "The journey is approximately 950 km and takes 9â€“10 hours by private taxi."
+                            "answer": "The journey is approximately 950 km and takes 9–10 hours by private taxi."
                   },
                   {
                             "question": "Why choose a taxi over flying from Jeddah to Riyadh?",
@@ -4481,11 +4481,11 @@ export const routesData: RouteData[] = [
         faqs: [
                   {
                             "question": "How long is the drive from Riyadh to Abha?",
-                            "answer": "The journey is approximately 1,050 km and takes 10â€“11 hours, including the scenic mountain ascent to Abha."
+                            "answer": "The journey is approximately 1,050 km and takes 10–11 hours, including the scenic mountain ascent to Abha."
                   },
                   {
                             "question": "What is the best vehicle for Riyadh to Abha?",
-                            "answer": "We recommend the GMC Yukon XL for this long-haul mountain route â€” maximum comfort and space."
+                            "answer": "We recommend the GMC Yukon XL for this long-haul mountain route — maximum comfort and space."
                   },
                   {
                             "question": "Does the Riyadh to Abha taxi make stops along the way?",
@@ -4589,7 +4589,7 @@ export const routesData: RouteData[] = [
         faqs: [
                   {
                             "question": "How long is the drive from Riyadh to NEOM?",
-                            "answer": "The journey is approximately 1,500 km and takes 14â€“15 hours. We recommend an overnight rest stop for VIP passengers."
+                            "answer": "The journey is approximately 1,500 km and takes 14–15 hours. We recommend an overnight rest stop for VIP passengers."
                   },
                   {
                             "question": "What vehicle is used for the Riyadh to NEOM transfer?",
@@ -4608,7 +4608,7 @@ export const routesData: RouteData[] = [
         h1: "Dammam Airport to Makkah Taxi Transfer",
         distance: "1,250 km",
         duration: "12 - 13 hours",
-        content: "Arriving at King Fahd International Airport (DMM) and heading directly to Makkah for Umrah? We provide dedicated private taxi transfers from Dammam Airport all the way to your hotel in Makkah â€” whether that's the Clock Tower, Ajyad, or Aziziyah area. Our experienced long-haul drivers ensure maximum comfort throughout the 12+ hour journey with modern, spacious vehicles. Avoid connecting flights and go straight to the Holy City from the moment you land. Stops for prayer, meals, and rest are accommodated at your request.",
+        content: "Arriving at King Fahd International Airport (DMM) and heading directly to Makkah for Umrah? We provide dedicated private taxi transfers from Dammam Airport all the way to your hotel in Makkah — whether that's the Clock Tower, Ajyad, or Aziziyah area. Our experienced long-haul drivers ensure maximum comfort throughout the 12+ hour journey with modern, spacious vehicles. Avoid connecting flights and go straight to the Holy City from the moment you land. Stops for prayer, meals, and rest are accommodated at your request.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -4628,14 +4628,14 @@ export const routesData: RouteData[] = [
         h1: "Dammam Airport to Madinah Taxi Service",
         distance: "1,200 km",
         duration: "11 - 12 hours",
-        content: "Starting your Umrah or Ziyarat journey from Dammam Airport and heading to the City of the Prophet? We offer a premium direct taxi service from King Fahd International Airport (DMM) straight to your hotel in Madinah, near Masjid Nabawi. Our long-distance fleet consists of spacious, well-maintained vehicles that ensure a comfortable overnight or daytime journey. No transfers, no waiting â€” just direct, private, door-to-door service.",
+        content: "Starting your Umrah or Ziyarat journey from Dammam Airport and heading to the City of the Prophet? We offer a premium direct taxi service from King Fahd International Airport (DMM) straight to your hotel in Madinah, near Masjid Nabawi. Our long-distance fleet consists of spacious, well-maintained vehicles that ensure a comfortable overnight or daytime journey. No transfers, no waiting — just direct, private, door-to-door service.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
-            { question: "Is this a direct route from Dammam to Madinah?", answer: "Yes, this is a fully private, non-stop transfer. There are no shared passengers or detours â€” only prayer and meal breaks you request." },
+            { question: "Is this a direct route from Dammam to Madinah?", answer: "Yes, this is a fully private, non-stop transfer. There are no shared passengers or detours — only prayer and meal breaks you request." },
             { question: "How do I book a taxi from Dammam Airport to Madinah?", answer: "Simply WhatsApp us your flight details and hotel address in Madinah. We confirm your booking and have your driver ready at arrivals." }
         ]
     },
@@ -4671,7 +4671,7 @@ export const routesData: RouteData[] = [
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
-            { question: "Can you pick me up from my Madinah hotel?", answer: "Yes, we pick up directly from your hotel lobby in Madinah â€” including hotels near Masjid Nabawi â€” at your schedule time." },
+            { question: "Can you pick me up from my Madinah hotel?", answer: "Yes, we pick up directly from your hotel lobby in Madinah — including hotels near Masjid Nabawi — at your schedule time." },
             { question: "Do you serve Dhahran and Jubail as well?", answer: "Yes, our Eastern Province drop-off covers Dammam, Al Khobar, Dhahran, Jubail, and surrounding areas." }
         ]
     },
@@ -4700,7 +4700,7 @@ export const routesData: RouteData[] = [
         h1: "Taif to Jeddah Airport Taxi Transfer",
         distance: "250 km",
         duration: "2.5 hours",
-        content: "Don't miss your flight from Jeddah! Book our reliable taxi from anywhere in Taif â€” including Al-Hawiya, Al-Shafa, or central Taif â€” directly to King Abdulaziz International Airport. We recommend departing at least 4-5 hours before your flight to account for mountain traffic. Our vehicles are punctual, clean, and equipped for family-sized luggage.",
+        content: "Don't miss your flight from Jeddah! Book our reliable taxi from anywhere in Taif — including Al-Hawiya, Al-Shafa, or central Taif — directly to King Abdulaziz International Airport. We recommend departing at least 4-5 hours before your flight to account for mountain traffic. Our vehicles are punctual, clean, and equipped for family-sized luggage.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -4806,7 +4806,7 @@ export const routesData: RouteData[] = [
         h1: "Madinah to Riyadh Taxi Service",
         distance: "870 km",
         duration: "8 - 9 hours",
-        content: "Returning to Riyadh from the Prophet's City of Madinah? We provide a seamless direct private taxi covering the 870km route. Your driver will pick you up from any Madinah hotel â€” from those near Masjid Nabawi to those in the Al-Wurood district â€” and drop you off at any Riyadh destination, including KAFD, Olaya, or RUH Airport.",
+        content: "Returning to Riyadh from the Prophet's City of Madinah? We provide a seamless direct private taxi covering the 870km route. Your driver will pick you up from any Madinah hotel — from those near Masjid Nabawi to those in the Al-Wurood district — and drop you off at any Riyadh destination, including KAFD, Olaya, or RUH Airport.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -4875,7 +4875,7 @@ export const routesData: RouteData[] = [
         h1: "Bahrain to Makkah Taxi Service",
         distance: "1,350 km",
         duration: "13 hours",
-        content: "Embarking on Umrah from Bahrain? We offer the most convenient travel option â€” a private door-to-door taxi from anywhere in Bahrain, crossing the King Fahd Causeway, straight to your Makkah hotel. No airline connections, no airport queues. Our experienced cross-border drivers make the journey safe and spiritually focused.",
+        content: "Embarking on Umrah from Bahrain? We offer the most convenient travel option — a private door-to-door taxi from anywhere in Bahrain, crossing the King Fahd Causeway, straight to your Makkah hotel. No airline connections, no airport queues. Our experienced cross-border drivers make the journey safe and spiritually focused.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -4964,7 +4964,7 @@ export const routesData: RouteData[] = [
         h1: "Taif to Makkah Taxi Service",
         distance: "90 km",
         duration: "1.5 hours",
-        content: "Heading from the cool heights of Taif to Makkah for Umrah or Hajj? Our experienced mountain-route drivers provide a safe and smooth 1.5-hour transfer from any location in Taif â€” including Al-Shafa, Al-Hawiya, or central Taif â€” directly to your Makkah hotel. 24/7 availability for your Miqat-timing needs.",
+        content: "Heading from the cool heights of Taif to Makkah for Umrah or Hajj? Our experienced mountain-route drivers provide a safe and smooth 1.5-hour transfer from any location in Taif — including Al-Shafa, Al-Hawiya, or central Taif — directly to your Makkah hotel. 24/7 availability for your Miqat-timing needs.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -4977,12 +4977,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "riyadh-to-jeddah",
-        title: "Riyadh to Jeddah Taxi | Private Car Service â€” 950km Direct Transfer",
-        description: "Book a private taxi from Riyadh to Jeddah. 950km direct transfer via King Abdulaziz Highway â€” fixed rate, no stops, door-to-door. Ideal for business travel and families. 24/7 WhatsApp booking.",
-        h1: "Riyadh to Jeddah Private Taxi â€” 950km Direct Transfer",
+        title: "Riyadh to Jeddah Taxi | Private Car Service — 950km Direct Transfer",
+        description: "Book a private taxi from Riyadh to Jeddah. 950km direct transfer via King Abdulaziz Highway — fixed rate, no stops, door-to-door. Ideal for business travel and families. 24/7 WhatsApp booking.",
+        h1: "Riyadh to Jeddah Private Taxi — 950km Direct Transfer",
         distance: "950 km",
-        duration: "9â€“10 hours",
-        content: "The Riyadh to Jeddah corridor is one of Saudi Arabia's most-travelled intercity routes, connecting the Kingdom's capital to its commercial and cultural gateway on the Red Sea. Our private taxi covers the full 950km via King Abdulaziz Highway (Route 40), passing through the Taif highlands, with a comfortable rest and prayer stop at a well-lit service station mid-route. Whether you are travelling for business to Jeddah's Al-Hamdaniyah district, catching a flight from King Abdulaziz International Airport (KAIA), or visiting family in North Jeddah, we offer a door-to-door, fixed-rate service that eliminates the hassle of stopovers and schedule uncertainty. Choose from a premium Camry for solo or couple travel, a GMC Yukon XL for families with heavy luggage, or a Toyota Staria for groups. All vehicles are 2022â€“2025 model year, fully air-conditioned, and equipped for long-distance comfort. Departure from anywhere in Riyadh â€” King Abdullah Financial District (KAFD), Olaya, Diplomatic Quarter, or directly from King Khalid International Airport (KKIA/RUH) for connecting passengers.",
+        duration: "9–10 hours",
+        content: "The Riyadh to Jeddah corridor is one of Saudi Arabia's most-travelled intercity routes, connecting the Kingdom's capital to its commercial and cultural gateway on the Red Sea. Our private taxi covers the full 950km via King Abdulaziz Highway (Route 40), passing through the Taif highlands, with a comfortable rest and prayer stop at a well-lit service station mid-route. Whether you are travelling for business to Jeddah's Al-Hamdaniyah district, catching a flight from King Abdulaziz International Airport (KAIA), or visiting family in North Jeddah, we offer a door-to-door, fixed-rate service that eliminates the hassle of stopovers and schedule uncertainty. Choose from a premium Camry for solo or couple travel, a GMC Yukon XL for families with heavy luggage, or a Toyota Staria for groups. All vehicles are 2022–2025 model year, fully air-conditioned, and equipped for long-distance comfort. Departure from anywhere in Riyadh — King Abdullah Financial District (KAFD), Olaya, Diplomatic Quarter, or directly from King Khalid International Airport (KKIA/RUH) for connecting passengers.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 1,500 SAR", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "From 2,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
@@ -4990,23 +4990,23 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long does the Riyadh to Jeddah drive take by private taxi?", answer: "The Riyadh to Jeddah journey is approximately 950km and takes 9â€“10 hours via King Abdulaziz Highway (Route 40). We include one scheduled rest and prayer stop. Departure time and traffic conditions can affect the arrival window by 30â€“60 minutes." },
-            { question: "What is the price of a taxi from Riyadh to Jeddah?", answer: "We provide fixed-rate quotes agreed in full before you travel â€” the price on WhatsApp is the exact amount you pay. Fares depend on the vehicle type (Camry, Yukon XL, or Hiace) and your specific pickup and drop-off addresses. Message us on WhatsApp for an instant quote." },
+            { question: "How long does the Riyadh to Jeddah drive take by private taxi?", answer: "The Riyadh to Jeddah journey is approximately 950km and takes 9–10 hours via King Abdulaziz Highway (Route 40). We include one scheduled rest and prayer stop. Departure time and traffic conditions can affect the arrival window by 30–60 minutes." },
+            { question: "What is the price of a taxi from Riyadh to Jeddah?", answer: "We provide fixed-rate quotes agreed in full before you travel — the price on WhatsApp is the exact amount you pay. Fares depend on the vehicle type (Camry, Yukon XL, or Hiace) and your specific pickup and drop-off addresses. Message us on WhatsApp for an instant quote." },
             { question: "Can I book a taxi from Riyadh Airport (KKIA) to Jeddah Airport (KAIA)?", answer: "Yes. We provide airport-to-airport transfers from King Khalid International Airport in Riyadh directly to King Abdulaziz International Airport in Jeddah. This is popular for passengers with connecting journeys or whose schedules don't align with flight times. Provide both flight numbers and we coordinate both pickups." },
             { question: "Which highway connects Riyadh to Jeddah?", answer: "The primary route is King Abdulaziz Highway (Route 40), which runs west from Riyadh to Jeddah via the Taif bypass. The total distance is approximately 950km. Our drivers are experienced on this long-haul corridor and know the best rest stop locations." },
             { question: "Is the Riyadh to Jeddah road safe at night?", answer: "Yes. Route 40 is a modern dual carriageway with lighting and petrol station facilities throughout. Our drivers are specifically selected for long-distance intercity routes and are not permitted to drive more than their regulated hours without a rest stop." },
             { question: "Can I book a Riyadh to Jeddah taxi for a large group?", answer: "Yes. For groups of 8 or more, we can arrange multiple vehicles or a Toyota Hiace (11 seats). We can coordinate convoy-style travel so the group arrives together. Contact us on WhatsApp for multi-vehicle group quotes." },
-            { question: "Is there a faster way from Riyadh to Jeddah than a taxi?", answer: "Riyadh to Jeddah flights take approximately 1.5 hours, but when you add airport check-in (2hrs early), baggage claim, and transfers to/from both airports, the total door-to-door time for short-notice travel is often comparable to a private taxi â€” especially for families. A taxi also offers no luggage restrictions and no schedule dependency." }
+            { question: "Is there a faster way from Riyadh to Jeddah than a taxi?", answer: "Riyadh to Jeddah flights take approximately 1.5 hours, but when you add airport check-in (2hrs early), baggage claim, and transfers to/from both airports, the total door-to-door time for short-notice travel is often comparable to a private taxi — especially for families. A taxi also offers no luggage restrictions and no schedule dependency." }
         ]
     },
     {
         slug: "riyadh-to-madinah",
-        title: "Riyadh to Madinah Taxi | Private Umrah & Ziyarat Transfer â€” 840km",
-        description: "Book a trusted private taxi from Riyadh to Madinah (Al Madinah Al Munawwarah). 840km door-to-door transfer for Umrah pilgrims and Ziyarat visits â€” fixed rate, 24/7, WhatsApp booking. No pre-payment.",
-        h1: "Riyadh to Madinah Private Taxi â€” Umrah & Ziyarat Transfer",
+        title: "Riyadh to Madinah Taxi | Private Umrah & Ziyarat Transfer — 840km",
+        description: "Book a trusted private taxi from Riyadh to Madinah (Al Madinah Al Munawwarah). 840km door-to-door transfer for Umrah pilgrims and Ziyarat visits — fixed rate, 24/7, WhatsApp booking. No pre-payment.",
+        h1: "Riyadh to Madinah Private Taxi — Umrah & Ziyarat Transfer",
         distance: "840 km",
-        duration: "8â€“9 hours",
-        content: "Travelling from Riyadh to the Prophet's City â€” Al Madinah Al Munawwarah â€” is a journey of faith and intention. Our private taxi covers the 840km route via the Riyadhâ€“Madinah Expressway (Route 60/65), passing through the central Najd plateau and into the Hejaz region. This is the preferred mode of travel for families and Umrah groups from Riyadh who want to arrive directly at their Madinah hotel â€” whether in the Central Area (Al Markaziyah), near Masjid Al-Nabawi, or in the outer residential zones â€” without transfers or shared schedules. We include scheduled prayer and rest stops on this long-distance route, and all drivers are trained for overnight intercity travel. Departures available from any Riyadh district: King Abdullah Financial District (KAFD), Olaya, Diplomatic Quarter, King Khalid International Airport (RUH), or any hotel. Drop-off at all Madinah hotels, Prince Mohammad Bin Abdulaziz Airport (MED), or the Haramain High Speed Railway Station.",
+        duration: "8–9 hours",
+        content: "Travelling from Riyadh to the Prophet's City — Al Madinah Al Munawwarah — is a journey of faith and intention. Our private taxi covers the 840km route via the Riyadh–Madinah Expressway (Route 60/65), passing through the central Najd plateau and into the Hejaz region. This is the preferred mode of travel for families and Umrah groups from Riyadh who want to arrive directly at their Madinah hotel — whether in the Central Area (Al Markaziyah), near Masjid Al-Nabawi, or in the outer residential zones — without transfers or shared schedules. We include scheduled prayer and rest stops on this long-distance route, and all drivers are trained for overnight intercity travel. Departures available from any Riyadh district: King Abdullah Financial District (KAFD), Olaya, Diplomatic Quarter, King Khalid International Airport (RUH), or any hotel. Drop-off at all Madinah hotels, Prince Mohammad Bin Abdulaziz Airport (MED), or the Haramain High Speed Railway Station.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -5014,35 +5014,35 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Riyadh to Madinah by private taxi?", answer: "The Riyadh to Madinah journey is approximately 840km and takes 8â€“9 hours via Route 65. We include scheduled prayer and rest stops. For overnight travel (recommended to avoid daytime heat), we recommend departing after Isha prayer and arriving in Madinah before Fajr." },
-            { question: "Can I book a Riyadh to Madinah taxi for Umrah?", answer: "Yes â€” this is one of our most requested routes for Riyadh-based pilgrims performing Umrah. We provide direct, door-to-door transfer from your Riyadh address to your Madinah hotel. Families with children, elderly pilgrims, and those with heavy luggage find a private taxi far more comfortable than the bus or train alternatives." },
-            { question: "What is the cheapest way to travel from Riyadh to Madinah?", answer: "The SAPTCO bus is the cheapest option at approximately SAR 100â€“150 per person. The Haramain Train from Riyadh's King Abdulaziz Station connects via Qassim but is not a direct Riyadhâ€“Madinah service. A private taxi is priced per vehicle, making it cost-effective for families of 4â€“7 when split per head." },
+            { question: "How long is the drive from Riyadh to Madinah by private taxi?", answer: "The Riyadh to Madinah journey is approximately 840km and takes 8–9 hours via Route 65. We include scheduled prayer and rest stops. For overnight travel (recommended to avoid daytime heat), we recommend departing after Isha prayer and arriving in Madinah before Fajr." },
+            { question: "Can I book a Riyadh to Madinah taxi for Umrah?", answer: "Yes — this is one of our most requested routes for Riyadh-based pilgrims performing Umrah. We provide direct, door-to-door transfer from your Riyadh address to your Madinah hotel. Families with children, elderly pilgrims, and those with heavy luggage find a private taxi far more comfortable than the bus or train alternatives." },
+            { question: "What is the cheapest way to travel from Riyadh to Madinah?", answer: "The SAPTCO bus is the cheapest option at approximately SAR 100–150 per person. The Haramain Train from Riyadh's King Abdulaziz Station connects via Qassim but is not a direct Riyadh–Madinah service. A private taxi is priced per vehicle, making it cost-effective for families of 4–7 when split per head." },
             { question: "Can I be dropped off directly at Masjid Al-Nabawi in Madinah?", answer: "Our drivers drop you at the closest permitted vehicle access point to your specific hotel in Madinah. If your hotel is within the Markaziyah zone near the Prophet's Mosque, you will be within a very short walk of the mosque entrance." },
-            { question: "Is there a Riyadh to Madinah train?", answer: "There is no direct train from Riyadh to Madinah currently. The Haramain High Speed Rail connects Madinah to Makkah, Jeddah, and KAEC â€” but not directly to Riyadh. A private taxi remains the most direct, flexible door-to-door option from Riyadh." },
+            { question: "Is there a Riyadh to Madinah train?", answer: "There is no direct train from Riyadh to Madinah currently. The Haramain High Speed Rail connects Madinah to Makkah, Jeddah, and KAEC — but not directly to Riyadh. A private taxi remains the most direct, flexible door-to-door option from Riyadh." },
             { question: "Can you pick me up from King Khalid Airport (KKIA) and drop me at Madinah Airport (MED)?", answer: "Yes. We provide airport-to-airport transfers between KKIA (RUH) in Riyadh and Prince Mohammad Bin Abdulaziz Airport (MED) in Madinah. We track both flights and coordinate departure timing accordingly." },
-            { question: "What time should I depart Riyadh to reach Madinah before Fajr?", answer: "For Fajr timing in Madinah, we recommend departing Riyadh no later than 10pm. A 9-hour drive with one rest stop brings you to Madinah around 7am. For overnight Umrah departures, many pilgrims choose to leave after Isha prayer (approx. 9:30â€“10pm) to arrive fresh for morning prayers at Masjid Al-Nabawi." }
+            { question: "What time should I depart Riyadh to reach Madinah before Fajr?", answer: "For Fajr timing in Madinah, we recommend departing Riyadh no later than 10pm. A 9-hour drive with one rest stop brings you to Madinah around 7am. For overnight Umrah departures, many pilgrims choose to leave after Isha prayer (approx. 9:30–10pm) to arrive fresh for morning prayers at Masjid Al-Nabawi." }
         ]
     },
     {
         slug: "riyadh-to-khobar",
-        title: "Riyadh to Al Khobar Taxi | Private Transfer to Eastern Province â€” 400km",
-        description: "Book a private taxi from Riyadh to Al Khobar, Saudi Arabia. 400km direct transfer via Route 40 â€” Aramco HQ, Al Khobar Corniche, King Fahad Causeway access. Fixed rate, 24/7, WhatsApp booking.",
-        h1: "Riyadh to Al Khobar Private Taxi â€” Eastern Province Transfer",
+        title: "Riyadh to Al Khobar Taxi | Private Transfer to Eastern Province — 400km",
+        description: "Book a private taxi from Riyadh to Al Khobar, Saudi Arabia. 400km direct transfer via Route 40 — Aramco HQ, Al Khobar Corniche, King Fahad Causeway access. Fixed rate, 24/7, WhatsApp booking.",
+        h1: "Riyadh to Al Khobar Private Taxi — Eastern Province Transfer",
         distance: "400 km",
-        duration: "4â€“4.5 hours",
-        content: "The Riyadh to Al Khobar route is one of the Kingdom's primary business corridors, connecting the capital to the heart of the Eastern Province â€” home to Saudi Aramco, the King Fahad Causeway gateway to Bahrain, the Al Khobar Corniche, and the twin city of Dammam. Our private taxi covers the full 400km via King Abdulaziz Highway (Route 40), with no stops required. This route is popular among business travellers commuting between Riyadh's KAFD or King Fahad Road and Al Khobar's Aramco compound, Half Moon Bay, Prince Turki Road, and Thuqbah district. For families, the Al Khobar area is the Eastern Province's most vibrant commercial hub â€” and a private taxi with no luggage limits is far more comfortable than the SAPTCO bus. We can also extend any Al Khobar transfer to Dammam, Dhahran, Bahrain (King Fahad Causeway), Jubail, or Ras Tanura at no extra coordination cost â€” simply message us your final destination.",
+        duration: "4–4.5 hours",
+        content: "The Riyadh to Al Khobar route is one of the Kingdom's primary business corridors, connecting the capital to the heart of the Eastern Province — home to Saudi Aramco, the King Fahad Causeway gateway to Bahrain, the Al Khobar Corniche, and the twin city of Dammam. Our private taxi covers the full 400km via King Abdulaziz Highway (Route 40), with no stops required. This route is popular among business travellers commuting between Riyadh's KAFD or King Fahad Road and Al Khobar's Aramco compound, Half Moon Bay, Prince Turki Road, and Thuqbah district. For families, the Al Khobar area is the Eastern Province's most vibrant commercial hub — and a private taxi with no luggage limits is far more comfortable than the SAPTCO bus. We can also extend any Al Khobar transfer to Dammam, Dhahran, Bahrain (King Fahad Causeway), Jubail, or Ras Tanura at no extra coordination cost — simply message us your final destination.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
         ],
         faqs: [
-            { question: "How long does it take to drive from Riyadh to Al Khobar?", answer: "The Riyadh to Al Khobar drive is approximately 400km and takes 4â€“4.5 hours via King Abdulaziz Highway (Route 40) under normal traffic conditions. No rest stop is required on this route, though we can make a brief fuel stop if needed." },
-            { question: "What is the price of a Riyadh to Al Khobar taxi?", answer: "We provide fixed-rate quotes via WhatsApp before you travel. The fare depends on your vehicle choice (Camry or Yukon XL) and exact pickup/drop-off addresses in Riyadh and Al Khobar. Message us for an instant quote â€” the number you receive is the exact amount you pay." },
+            { question: "How long does it take to drive from Riyadh to Al Khobar?", answer: "The Riyadh to Al Khobar drive is approximately 400km and takes 4–4.5 hours via King Abdulaziz Highway (Route 40) under normal traffic conditions. No rest stop is required on this route, though we can make a brief fuel stop if needed." },
+            { question: "What is the price of a Riyadh to Al Khobar taxi?", answer: "We provide fixed-rate quotes via WhatsApp before you travel. The fare depends on your vehicle choice (Camry or Yukon XL) and exact pickup/drop-off addresses in Riyadh and Al Khobar. Message us for an instant quote — the number you receive is the exact amount you pay." },
             { question: "Can I book a Riyadh to Al Khobar taxi for Aramco business travel?", answer: "Yes. We have significant experience serving corporate clients travelling between Riyadh and the Saudi Aramco compound in Dhahran/Al Khobar. We provide meet & greet at KKIA, professional drivers, and can arrange corporate account billing for regular routes." },
-            { question: "Is Al Khobar the same as Dammam?", answer: "Al Khobar and Dammam are separate cities located approximately 20km apart in the Eastern Province. We serve both â€” if your final destination is Dammam, Dhahran, or anywhere in the Eastern Province including Jubail, we can route your transfer accordingly. Simply mention your exact address when booking." },
-            { question: "Can the Riyadh to Al Khobar taxi continue to Bahrain?", answer: "Yes. Many passengers request a Riyadhâ€“Al Khobarâ€“Bahrain transfer in a single booking. We can take you across the King Fahad Causeway to Manama, Bahrain. Cross-border passengers need a valid Saudi exit permit and Bahraini entry visa. We handle the crossing paperwork coordination." },
-            { question: "Is there an alternative to a taxi for Riyadh to Al Khobar?", answer: "Saudi Railways (SAR) operates a Riyadhâ€“Dammam train that stops near Al Khobar (Hadiqa Station). The journey takes 3.5 hours but requires transit to/from both stations. A private taxi provides door-to-door service with no station transfers, no luggage restrictions, and 24/7 departure flexibility â€” making it the preferred option for business travel and families." }
+            { question: "Is Al Khobar the same as Dammam?", answer: "Al Khobar and Dammam are separate cities located approximately 20km apart in the Eastern Province. We serve both — if your final destination is Dammam, Dhahran, or anywhere in the Eastern Province including Jubail, we can route your transfer accordingly. Simply mention your exact address when booking." },
+            { question: "Can the Riyadh to Al Khobar taxi continue to Bahrain?", answer: "Yes. Many passengers request a Riyadh–Al Khobar–Bahrain transfer in a single booking. We can take you across the King Fahad Causeway to Manama, Bahrain. Cross-border passengers need a valid Saudi exit permit and Bahraini entry visa. We handle the crossing paperwork coordination." },
+            { question: "Is there an alternative to a taxi for Riyadh to Al Khobar?", answer: "Saudi Railways (SAR) operates a Riyadh–Dammam train that stops near Al Khobar (Hadiqa Station). The journey takes 3.5 hours but requires transit to/from both stations. A private taxi provides door-to-door service with no station transfers, no luggage restrictions, and 24/7 departure flexibility — making it the preferred option for business travel and families." }
         ]
     }
 ,
@@ -6330,7 +6330,7 @@ export const routesData: RouteData[] = [
         ],
         faqs: [
             { question: "Where do we stop on the Tabuk to Makkah road?", answer: "Scheduled rest stops approximately every 3–4 hours — typically at Yanbu (midpoint) for a 30-minute break with prayers, plus fuel stops at Al Wajh and near Jeddah." },
-            { question: "Can pilgrims from Tabuk use this service for Hajj 2026?", answer: "Yes. The Miqat for pilgrims from the direction of Tabuk is Al-Juhfah (Rabigh) — approximately 187km north of Makkah on the Red Sea coast. We include a Miqat stop at Rabigh mosque on request." }
+            { question: "Can pilgrims from Tabuk use this service for Hajj 2027?", answer: "Yes. The Miqat for pilgrims from the direction of Tabuk is Al-Juhfah (Rabigh) — approximately 187km north of Makkah on the Red Sea coast. We include a Miqat stop at Rabigh mosque on request." }
         ]
     },
     {

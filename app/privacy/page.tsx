@@ -19,7 +19,7 @@ export default function PrivacyPage() {
                 <div className="text-center mb-12">
                     <Shield className="w-16 h-16 text-slate-600 mx-auto mb-6" />
                     <h1 className="text-5xl font-bold text-gray-900 mb-4">Privacy Policy</h1>
-                    <p className="text-xl text-gray-600">Last Updated: December 19, 2024</p>
+                    <p className="text-xl text-gray-600">Last Updated: December 22, 2026</p>
                     <p className="text-gray-600 mt-4">
                         At Haram Taxi Service, we respect your privacy and are committed to protecting your personal information.
                     </p>

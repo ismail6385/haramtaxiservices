@@ -11,7 +11,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/hail' },
-    title: 'Hail Taxi Service 2026 | Jubbah UNESCO Rock Art, Airport & Desert Tours',
+    title: 'Hail Taxi Service 2027 | Jubbah UNESCO Rock Art, Airport & Desert Tours',
     description: "Taxi service in Hail — Ha'il Airport (HAS), Jubbah UNESCO petroglyphs, Qasr Barzan, Jabal Aja, A'arif Fort. City of Chivalry, northern Saudi Arabia. Fixed rates, 24/7.",
     keywords: ['Hail taxi', 'Ha\'il taxi', 'Hail airport transfer', 'Jubbah rock art taxi', 'Qasr Barzan taxi', 'Jabal Aja taxi', "A'arif Fort taxi", 'taxi Hail Saudi Arabia', 'Hail desert tour'],
     openGraph: {

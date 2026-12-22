@@ -11,7 +11,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jazan' },
-    title: 'Jazan Taxi Service 2026 | Farasan Islands, Airport & Red Sea Coast',
+    title: 'Jazan Taxi Service 2027 | Farasan Islands, Airport & Red Sea Coast',
     description: 'Taxi in Jazan — Jazan Airport (GIZ), Farasan Islands ferry, Jizan Corniche, Sabya, Abu Arish, Al Dayer. Tropical coast, khareef greenery, Red Sea fishing. Fixed rates, 24/7.',
     keywords: ['Jazan taxi', 'Jizan taxi', 'Jazan airport taxi', 'Farasan Islands taxi', 'Jizan corniche taxi', 'Sabya taxi', 'Jazan to Abha taxi', 'Jazan Red Sea taxi'],
     openGraph: {

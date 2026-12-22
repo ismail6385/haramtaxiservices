@@ -59,7 +59,7 @@ const faqs = [
     },
     {
         question: "Do you have Hajj-permitted vehicles for Makkah Region?",
-        answer: "Yes. Our GMC Yukon XLs and Toyota Staria vans hold the required Ministry of Hajj permits to enter Makkah's security cordons during Hajj 2026. These vehicles can serve all inner Makkah hotel zones and the Haram area access points."
+        answer: "Yes. Our GMC Yukon XLs and Toyota Staria vans hold the required Ministry of Hajj permits to enter Makkah's security cordons during Hajj 2027. These vehicles can serve all inner Makkah hotel zones and the Haram area access points."
     },
     {
         question: "How far is Taif from Jeddah?",
@@ -78,7 +78,7 @@ const cities = [
         desc: 'Haram hotel transfers, Ziyarat tours, Hajj logistics, KAIA airport transfer',
         emoji: '🕌',
         color: 'bg-emerald-700',
-        tags: ['Hajj 2026', 'Airport', 'Haram Transfer'],
+        tags: ['Hajj 2027', 'Airport', 'Haram Transfer'],
     },
     {
         name: 'Jeddah',

@@ -22,11 +22,11 @@ export const metadata: Metadata = {
         canonical: 'https://haramtaxiservice.com/locations/jeddah',
     },
     title: 'Taxi Service Jeddah | KAIA Airport Transfer to Makkah 24/7',
-    description: 'Trusted Jeddah taxi 24/7. KAIA airport to Makkah (75 min), Al Balad city tours, Corniche transfers, Hajj 2026 permits — fixed fares, no surge. Book via WhatsApp.',
-    keywords: ['Jeddah taxi', 'Jeddah airport taxi', 'KAIA taxi to Makkah', 'Jeddah to Makkah taxi', 'Hajj 2026 Jeddah transfer', 'Al Balad taxi Jeddah', 'Jeddah city tour taxi', 'Jeddah Corniche taxi', 'Jeddah intercity taxi', 'KAIA transfer Makkah Madinah'],
+    description: 'Trusted Jeddah taxi 24/7. KAIA airport to Makkah (75 min), Al Balad city tours, Corniche transfers, Hajj 2027 permits — fixed fares, no surge. Book via WhatsApp.',
+    keywords: ['Jeddah taxi', 'Jeddah airport taxi', 'KAIA taxi to Makkah', 'Jeddah to Makkah taxi', 'Hajj 2027 Jeddah transfer', 'Al Balad taxi Jeddah', 'Jeddah city tour taxi', 'Jeddah Corniche taxi', 'Jeddah intercity taxi', 'KAIA transfer Makkah Madinah'],
     openGraph: {
         images: DEFAULT_OG_IMAGES,
-        title: 'Jeddah Taxi Service | KAIA Airport, Al Balad & Hajj 2026',
+        title: 'Jeddah Taxi Service | KAIA Airport, Al Balad & Hajj 2027',
         description: 'Professional taxi in Jeddah. KAIA airport transfers, Al Balad city tours, Corniche transfers, Makkah & Madinah routes. Book 24/7 via WhatsApp.',
         url: 'https://haramtaxiservice.com/locations/jeddah',
         type: 'website',
@@ -58,8 +58,8 @@ export default function JeddahPage() {
             answer: "The drive from King Abdulaziz International Airport (KAIA) to Makkah hotels takes approximately 75–90 minutes via the Haramain Expressway. During peak Umrah/Hajj periods, allow 90–120 minutes. All fares are fixed and confirmed before departure."
         },
         {
-            question: "Do you offer Hajj 2026 transfers from Jeddah Airport?",
-            answer: "Yes. We provide Hajj-permitted KAIA airport transfers to Makkah for Hajj 2026. Our vehicles carry Ministry of Hajj permits allowing entry into Makkah through the security checkpoints. Pre-booking at least 2–4 weeks before your Hajj travel is strongly recommended as slots fill fast during Dhul Hijjah."
+            question: "Do you offer Hajj 2027 transfers from Jeddah Airport?",
+            answer: "Yes. We provide Hajj-permitted KAIA airport transfers to Makkah for Hajj 2027. Our vehicles carry Ministry of Hajj permits allowing entry into Makkah through the security checkpoints. Pre-booking at least 2–4 weeks before your Hajj travel is strongly recommended as slots fill fast during Dhul Hijjah."
         },
         {
             question: "Which terminals does Jeddah Airport (KAIA) have?",
@@ -118,7 +118,7 @@ export default function JeddahPage() {
         "@context": "https://schema.org",
         "@type": ["LocalBusiness", "TaxiService"],
         "name": "Haram Taxi Service — Jeddah",
-        "description": "Trusted taxi service in Jeddah. KAIA airport to Makkah transfers, Al Balad tours, Corniche, Hajj 2026 transport. Fixed rates, 24/7 WhatsApp booking.",
+        "description": "Trusted taxi service in Jeddah. KAIA airport to Makkah transfers, Al Balad tours, Corniche, Hajj 2027 transport. Fixed rates, 24/7 WhatsApp booking.",
         "image": "https://haramtaxiservice.com/images/locations/jeddah-corniche-view.webp",
         "@id": "https://haramtaxiservice.com/locations/jeddah",
         "url": "https://haramtaxiservice.com/locations/jeddah",
@@ -195,10 +195,10 @@ export default function JeddahPage() {
                     </div>
                 </div>
 
-                {/* Hajj 2026 Urgency Banner */}
+                {/* Hajj 2027 Urgency Banner */}
                 <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
                     <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                    <span>Hajj 2026 KAIA transfers are booking fast. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Jeddah%20Airport%20KAIA%20transfer%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Reserve your Hajj-permitted seat via WhatsApp.</a></span>
+                    <span>Hajj 2027 KAIA transfers are booking fast. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Jeddah%20Airport%20KAIA%20transfer%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Reserve your Hajj-permitted seat via WhatsApp.</a></span>
                 </div>
 
                 {/* Hero */}
@@ -221,7 +221,7 @@ export default function JeddahPage() {
                                     <span className="text-white text-sm font-semibold uppercase tracking-wider">Gateway to the Haramain · Jeddah, Saudi Arabia</span>
                                 </div>
                                 <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 font-display">
-                                    Jeddah Taxi — KAIA, Al Balad &amp; <span className="text-brand-gold">Hajj 2026</span>
+                                    Jeddah Taxi — KAIA, Al Balad &amp; <span className="text-brand-gold">Hajj 2027</span>
                                 </h1>
                                 <p className="text-xl text-gray-200 mb-6 font-light leading-relaxed">
                                     Trusted 24/7 taxi in <strong>Jeddah, Saudi Arabia</strong>. Fixed-rate <Link href="/routes/jeddah-airport-to-makkah" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">KAIA airport transfers to Makkah</Link> (75 min), <Link href="/locations/jeddah/al-balad" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Al Balad city tours</Link>, Corniche transfers, and intercity routes — no surge pricing.
@@ -437,7 +437,7 @@ export default function JeddahPage() {
                             <div className="bg-slate-700 p-8 rounded-2xl text-white flex flex-col justify-center shadow-lg">
                                 <h3 className="text-2xl font-bold mb-6">No Hajj or Ramadan Surcharges</h3>
                                 <p className="mb-6 opacity-95 text-lg font-light leading-relaxed">
-                                    During Hajj 2026 and Ramadan, unlicensed taxis triple their fares at KAIA. Our fixed pricing is the same year-round — the quote you receive on WhatsApp is exactly what you pay, whether it&apos;s the 1st of Muharram or the 10th of Dhul Hijjah.
+                                    During Hajj 2027 and Ramadan, unlicensed taxis triple their fares at KAIA. Our fixed pricing is the same year-round — the quote you receive on WhatsApp is exactly what you pay, whether it&apos;s the 1st of Muharram or the 10th of Dhul Hijjah.
                                 </p>
                                 <Link href="/booking">
                                     <Button className="bg-white text-brand-navy-dark hover:bg-gray-100 w-full text-lg h-12 border-0 shadow-md">

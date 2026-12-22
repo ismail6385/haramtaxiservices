@@ -22,11 +22,11 @@ export const metadata: Metadata = {
         canonical: 'https://haramtaxiservice.com/locations/madinah',
     },
     title: 'Taxi Service Madinah | Airport Transfers & Umrah Taxi',
-    description: 'Trusted 24/7 taxi in Madinah. MED airport transfers, Quba & Uhud Ziyarat tours, Madinah to Makkah (4.5 hrs), Wadi Al-Jinn, and Hajj 2026 — fixed fares, no surge.',
-    keywords: ['Madinah taxi', 'Madinah airport taxi', 'MED airport transfer Madinah', 'Madinah Ziyarat taxi', 'Madinah to Makkah taxi', 'Hajj 2026 taxi Madinah', 'Quba Mosque taxi', 'Mount Uhud taxi Madinah', 'Wadi Al-Jinn taxi', 'Madinah intercity taxi'],
+    description: 'Trusted 24/7 taxi in Madinah. MED airport transfers, Quba & Uhud Ziyarat tours, Madinah to Makkah (4.5 hrs), Wadi Al-Jinn, and Hajj 2027 — fixed fares, no surge.',
+    keywords: ['Madinah taxi', 'Madinah airport taxi', 'MED airport transfer Madinah', 'Madinah Ziyarat taxi', 'Madinah to Makkah taxi', 'Hajj 2027 taxi Madinah', 'Quba Mosque taxi', 'Mount Uhud taxi Madinah', 'Wadi Al-Jinn taxi', 'Madinah intercity taxi'],
     openGraph: {
         images: DEFAULT_OG_IMAGES,
-        title: 'Madinah Taxi — MED Airport, Ziyarat & Hajj 2026',
+        title: 'Madinah Taxi — MED Airport, Ziyarat & Hajj 2027',
         description: 'Professional taxi in Madinah, City of the Prophet ﷺ. Airport transfers, Ziyarat tours, Makkah connections, Wadi Al-Jinn. 24/7 fixed rates.',
         url: 'https://haramtaxiservice.com/locations/madinah',
         type: 'website',
@@ -66,7 +66,7 @@ export default function MadinahPage() {
             answer: "Our half-day and full-day Ziyarat tours cover all major sites: Quba Mosque (the first mosque in Islam), Mount Uhud (Battle of Uhud site and martyrs' graveyard), Masjid Al-Qiblatain (the mosque of two Qiblas), the Seven Mosques (Sab'a Masajid), Jannat Al-Baqi cemetery, Masjid Al-Ijabah, and Wadi Al-Jinn (Magnetic Hill) as an optional add-on."
         },
         {
-            question: "Are you offering Hajj 2026 transport from Madinah?",
+            question: "Are you offering Hajj 2027 transport from Madinah?",
             answer: "Yes. We handle the full Madinah leg of your Hajj journey — MED airport arrival, hotel pickups, Ziyarat tours, and the Madinah to Makkah intercity transfer (4.5 hrs). Hajj slots fill fast — we recommend booking at least 3–4 weeks before your travel dates."
         },
         {
@@ -196,10 +196,10 @@ export default function MadinahPage() {
                     </div>
                 </div>
 
-                {/* Hajj 2026 Urgency Banner */}
+                {/* Hajj 2027 Urgency Banner */}
                 <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
                     <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                    <span>Hajj 2026 Madinah transport booking is now open — limited slots. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20in%20Madinah%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Reserve via WhatsApp.</a></span>
+                    <span>Hajj 2027 Madinah transport booking is now open — limited slots. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20in%20Madinah%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Reserve via WhatsApp.</a></span>
                 </div>
 
                 {/* Hero */}
@@ -222,7 +222,7 @@ export default function MadinahPage() {
                                     <span className="text-white text-sm font-semibold uppercase tracking-wider">Al Madinah Al Munawwarah · Saudi Arabia</span>
                                 </div>
                                 <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 font-display">
-                                    Madinah Taxi — MED Airport, <span className="text-brand-gold">Ziyarat</span> &amp; Hajj 2026
+                                    Madinah Taxi — MED Airport, <span className="text-brand-gold">Ziyarat</span> &amp; Hajj 2027
                                 </h1>
                                 <p className="text-xl text-gray-200 mb-6 font-light leading-relaxed">
                                     Trusted 24/7 taxi in <strong>Madinah Al Munawwarah</strong>. <Link href="/services/madinah-airport-transfer" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">MED airport transfers</Link>, <Link href="/services/madinah-ziyarat" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Quba &amp; Uhud Ziyarat tours</Link>, <Link href="/routes/madinah-to-makkah" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Makkah transfers</Link>, Wadi Al-Jinn — fixed fares, no surge.
@@ -544,7 +544,7 @@ export default function MadinahPage() {
                             </div>
                             <div className="bg-brand-navy p-8 rounded-2xl text-white flex flex-col justify-center shadow-lg">
                                 <h3 className="text-2xl font-bold mb-6">No Hajj or Ramadan Surcharges</h3>
-                                <p className="mb-6 opacity-95 text-lg font-light leading-relaxed">During Hajj 2026 and Ramadan, unlicensed taxis around the Haram in Madinah charge 3–5× standard rates. Our fixed pricing is year-round — the same rate whether it is Muharram or Dhul Hijjah.</p>
+                                <p className="mb-6 opacity-95 text-lg font-light leading-relaxed">During Hajj 2027 and Ramadan, unlicensed taxis around the Haram in Madinah charge 3–5× standard rates. Our fixed pricing is year-round — the same rate whether it is Muharram or Dhul Hijjah.</p>
                                 <Link href="/booking">
                                     <Button className="bg-white text-brand-navy-dark hover:bg-gray-100 w-full text-lg h-12 border-0 shadow-md">
                                         Get Your Fixed Quote
@@ -632,11 +632,11 @@ export default function MadinahPage() {
                 {/* Final CTA */}
                 <section className="py-20 bg-brand-navy text-white">
                     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                        <h2 className="text-4xl font-bold mb-4">Book Your Madinah Taxi for Hajj 2026</h2>
+                        <h2 className="text-4xl font-bold mb-4">Book Your Madinah Taxi for Hajj 2027</h2>
                         <p className="text-xl mb-2 opacity-95 font-light">MED airport transfers, Ziyarat tours, Makkah intercity &amp; more — all fixed-rate.</p>
                         <p className="text-sm mb-8 opacity-80">No pre-payment. Instant WhatsApp confirmation. 24/7 across all Madinah districts.</p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                            <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Madinah%20taxi%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer">
+                            <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Madinah%20taxi%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer">
                                 <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-6 text-lg border-0 shadow-lg flex items-center gap-2">
                                     <WhatsAppIcon className="w-5 h-5" />
                                     Book via WhatsApp Now

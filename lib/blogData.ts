@@ -21,9 +21,9 @@ export const blogData: BlogPost[] = [
 <p>The <strong>King Abdulaziz International Airport (KAIA) Hajj Terminal</strong> in Jeddah is one of the busiest passenger terminals in the world during the pilgrimage season. For Hajj 2026, millions of pilgrims will pass through its gates. Waiting until you land to figure out your <a href="/routes/jeddah-airport-to-makkah">transportation to Makkah</a> is a recipe for delays, exhaustion, and frustration — pre-booking through our dedicated <a href="/services/hajj-transport">Hajj transportation service</a> avoids all of it.</p>
 
 <div class="cta-box">
-    <h3>Hajj 2026 Slots Are Filling Fast â€” Book Your KAIA Transfer Now</h3>
+    <h3>Hajj 2026 Slots Are Filling Fast — Book Your KAIA Transfer Now</h3>
     <p>Skip the terminal chaos. Your Hajj-permitted driver waits at the exact exit with your name board.</p>
-    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20KAIA%20Hajj%20Terminal%20transfer%20to%20Makkah%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer" class="inline-cta">Book via WhatsApp â€” Instant Confirmation</a>
+    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20KAIA%20Hajj%20Terminal%20transfer%20to%20Makkah%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer" class="inline-cta">Book via WhatsApp — Instant Confirmation</a>
 </div>
 
 <h3>Why Pre-Booking is Critical for Hajj 2026</h3>
@@ -44,7 +44,7 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "I made the mistake of not pre-booking my transport during Hajj 2024. My family waited 4 hours in the Jeddah heat. For Hajj 2026, we are absolutely booking our GMC Yukon in advance."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Dr. Salman Q., USA</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Dr. Salman Q., USA</span>
 </blockquote>
 
 <div class="tip-box">
@@ -72,7 +72,7 @@ export const blogData: BlogPost[] = [
 <p>If you are traveling to Makkah for Hajj 2026, you must understand that the city's transport infrastructure operates under emergency-level protocols. Standard taxi services collapse, and the areas surrounding the Masjid al-Haram are completely pedestrianized.</p>
 
 <div class="cta-box">
-    <h3>Hajj-Permitted VIP Transport â€” Makkah Intercity & Hotel Transfers</h3>
+    <h3>Hajj-Permitted VIP Transport — Makkah Intercity & Hotel Transfers</h3>
     <p>Need reliable transport before or after Hajj? Our vehicles carry Ministry of Hajj permits and know every checkpoint by name.</p>
     <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20Makkah%20transport%20for%20Hajj%202026" target="_blank" rel="noopener noreferrer" class="inline-cta">WhatsApp Us for Instant Booking</a>
 </div>
@@ -95,11 +95,11 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "Understanding the Makkah ring roads during Hajj is impossible for a foreigner. Haram Taxi's driver knew exactly which outer checkpoint to drop us at so we could access our hotel easily."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Yusuf M., South Africa</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Yusuf M., South Africa</span>
 </blockquote>
 
 <div class="warning-box">
-    <strong>âš ï¸ Important Hajj Rule</strong>
+    <strong>⚠️ Important Hajj Rule</strong>
     Do not attempt to hire unlicensed drivers offering to "sneak" you into Makkah during Hajj. The checkpoints use biometric scanners, and illegal transport results in severe fines and deportation.
 </div>
         `,
@@ -123,8 +123,8 @@ export const blogData: BlogPost[] = [
 
 <div class="cta-box">
     <h3>Book Your KAIA to Makkah Umrah Transfer Now</h3>
-    <p>Skip the airport taxi queues. Your private chauffeur waits at arrivals with your name board â€” clean vehicle, fixed rate, no stress.</p>
-    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Jeddah%20Airport%20to%20Makkah%20transfer%20for%20Umrah" target="_blank" rel="noopener noreferrer" class="inline-cta">Book via WhatsApp â€” 2 Minutes to Confirm</a>
+    <p>Skip the airport taxi queues. Your private chauffeur waits at arrivals with your name board — clean vehicle, fixed rate, no stress.</p>
+    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Jeddah%20Airport%20to%20Makkah%20transfer%20for%20Umrah" target="_blank" rel="noopener noreferrer" class="inline-cta">Book via WhatsApp — 2 Minutes to Confirm</a>
 </div>
 
 <h3>Why Choose Our Private Airport Transfer?</h3>
@@ -137,7 +137,7 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "After a 12-hour flight, the last thing my family wanted to do was negotiate with taxi drivers in Jeddah. Haram Taxi's driver was waiting for us with a smile. The GMC Yukon was beautifully cold, and we arrived in Makkah relaxed."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Tariq J., UK</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Tariq J., UK</span>
 </blockquote>
 `,
         date: "2026-04-07",
@@ -147,7 +147,7 @@ export const blogData: BlogPost[] = [
         faqs: [
             { question: "How far is Makkah from Jeddah Airport?", answer: "It is roughly a 90 km drive, taking approximately 60 to 90 minutes depending on Haram area traffic." },
             { question: "Will the driver meet me inside the terminal?", answer: "Yes, our meet-and-greet service means the driver will be waiting right at the arrivals hall exit." },
-            { question: "What happens if my flight is delayed?", answer: "We monitor all incoming flight statuses in real-time. If your flight is delayed, our driver automatically adjusts their arrival timeâ€”no extra charges." },
+            { question: "What happens if my flight is delayed?", answer: "We monitor all incoming flight statuses in real-time. If your flight is delayed, our driver automatically adjusts their arrival time—no extra charges." },
             { question: "Can we fit Zemzem water on the return trip?", answer: "Absolutely. Our vehicles, especially the SUVs, have ample space for luggage and your officially packed Zemzem water bottles." },
             { question: "Do you play Quran during the ride?", answer: "Yes, our drivers maintain a peaceful atmosphere. Quran recitation or Nasheeds can be played upon your request." }
         ]
@@ -249,7 +249,7 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "I was skeptical about driving 12 hours from Khobar to Makkah. However, the Ford Taurus we booked was incredibly smooth. I worked on my laptop, slept for 5 hours, and woke up just as we approached Taif."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Zain I., Dhahran</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Zain I., Dhahran</span>
 </blockquote>
 `,
         date: "2026-04-07",
@@ -319,7 +319,7 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "I visit my relatives in Khobar every month from Kuwait City. Flying takes 5 hours total with airport waits. This taxi service gets me from my front door to my uncle's house in 4.5 hours in a cold, quiet GMC Yukon. It's brilliant."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Fahad A., Kuwait City</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Fahad A., Kuwait City</span>
 </blockquote>
 
 <h3>Premium Fleet Tailored for Families</h3>
@@ -520,7 +520,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <h3>The Executive Sedan: Your Mobile Corporate Suite</h3>
-<p>When you book an executive sedan or a premium SUV for your travel to Riyadh, you aren't just booking a rideâ€”you are securing a mobile office.</p>
+<p>When you book an executive sedan or a premium SUV for your travel to Riyadh, you aren't just booking a ride—you are securing a mobile office.</p>
 <ul>
     <li><strong>Unbroken Connectivity:</strong> Skip the 'airplane mode'. Take Zoom calls, respond to urgent emails, and review contracts while hurtling across the desert at 120 km/h in absolute silence.</li>
     <li><strong>Absolute Discretion:</strong> Conduct private business discussions with colleagues in the backseat. Our professional drivers are trained strictly in privacy and confidentiality.</li>
@@ -529,7 +529,7 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "I used to fly in for meetings in Riyadh, but dealing with airport security ruined my focus. Now, I have my driver pick me up in Kuwait, and the 6.5 hours of silent, uninterrupted focus time in the backseat allows me to prepare my pitches perfectly."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” CEO, Kuwait Logistics Firm</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— CEO, Kuwait Logistics Firm</span>
 </blockquote>
 `,
         date: "2026-04-07",
@@ -592,7 +592,7 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "I booked a ride from Dammam to Kuwait for my family. The fact that I didn't have to pre-pay online gave me huge peace of mind. Arriving in Kuwait and paying directly in Saudi Riyals made the whole trip incredibly smooth."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Umar T., Verified Customer</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Umar T., Verified Customer</span>
 </blockquote>
 
 <h3>Ready to Secure Your Date?</h3>
@@ -647,7 +647,7 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "I was worried about the car-switching process at first, but it was incredibly smooth. The moment I cleared my passport stamp, the Saudi driver was there waving at me. It actually felt refreshing to stretch my legs and step into a brand new, cold car for the rest of the journey!"
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Fahad M., Frequent Traveler</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Fahad M., Frequent Traveler</span>
 </blockquote>
 
 <h3>Experience VIP Comfort Throughout</h3>
@@ -684,7 +684,7 @@ export const blogData: BlogPost[] = [
         excerpt: "Planning a road trip from Riyadh to Kuwait? Learn about the distance, travel time, and how to enjoy a luxurious, hassle-free journey across the border.",
         content: `
 <h2>Taking a Private Taxi from Riyadh to Kuwait</h2>
-<p>Traveling between Saudi Arabiaâ€™s capital, <strong>Riyadh</strong>, and <strong>Kuwait City</strong> is a highly demanded route for both business and leisure travelers. While flying is an option, taking a private, premium taxi offers unmatched convenience, door-to-door comfort, and luggage flexibility.</p>
+<p>Traveling between Saudi Arabia’s capital, <strong>Riyadh</strong>, and <strong>Kuwait City</strong> is a highly demanded route for both business and leisure travelers. While flying is an option, taking a private, premium taxi offers unmatched convenience, door-to-door comfort, and luggage flexibility.</p>
 
 <div class="cta-box">
     <h3>Book Your Premium Ride Today</h3>
@@ -712,7 +712,7 @@ export const blogData: BlogPost[] = [
 
 <blockquote>
     "I travel from Riyadh to Kuwait every month for business. Booking a private GMC Yukon through Haram Taxi Service saves me the stress of airports. I just work on my laptop in the back seat until we reach Kuwait."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Ahmad S., Corporate Client</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Ahmad S., Corporate Client</span>
 </blockquote>
 
 <h3>Select Your Premium Vehicle</h3>
@@ -804,18 +804,18 @@ export const blogData: BlogPost[] = [
         excerpt: "Choosing between a Sedan and an SUV for your Umrah travel can be confusing. This complete local guide compares luggage capacity, comfort, and passenger limits to help you decide.",
         content: `
 <h2>Planning Your Umrah Transport</h2>
-<p>Arriving in Saudi Arabia for Umrah is a deeply spiritual experience. But choosing between a standard <strong>Sedan</strong> and a spacious <strong>SUV</strong> can significantly impact your journey's comfort â€” especially when traveling from <a href="/services/jeddah-airport-transfer" class="inline-cta">Jeddah Airport to Makkah â†’</a> with family and luggage.</p>
+<p>Arriving in Saudi Arabia for Umrah is a deeply spiritual experience. But choosing between a standard <strong>Sedan</strong> and a spacious <strong>SUV</strong> can significantly impact your journey's comfort — especially when traveling from <a href="/services/jeddah-airport-transfer" class="inline-cta">Jeddah Airport to Makkah →</a> with family and luggage.</p>
 
 <div class="soft-cta">
     <span>Need a quick quote?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>The Sedan: Perfect for Solo & Couples</h3>
 <p>Sedans like the <strong>Toyota Camry</strong> or <strong>Ford Taurus</strong> are ideal when you're traveling light. Here's what you get:</p>
 <ul>
     <li><strong>Passenger Capacity:</strong> Ideal for 1 to 3 passengers</li>
-    <li><strong>Luggage Space:</strong> Fits 2â€“3 standard suitcases comfortably</li>
+    <li><strong>Luggage Space:</strong> Fits 2–3 standard suitcases comfortably</li>
     <li><strong>Cost:</strong> Most economical private option without sacrificing comfort</li>
 </ul>
 
@@ -827,22 +827,22 @@ export const blogData: BlogPost[] = [
 <hr/>
 
 <h3>The SUV: Built for Families</h3>
-<p>Traveling with 4+ people? The <strong>GMC Yukon XL</strong> or <strong>Chevrolet Suburban</strong> is almost mandatory for a smooth journey. You can <a href="/fleet" class="inline-cta">explore our full fleet here â†’</a>.</p>
+<p>Traveling with 4+ people? The <strong>GMC Yukon XL</strong> or <strong>Chevrolet Suburban</strong> is almost mandatory for a smooth journey. You can <a href="/fleet" class="inline-cta">explore our full fleet here →</a>.</p>
 <ul>
     <li><strong>Passenger Capacity:</strong> Comfortably seats up to 7 passengers</li>
-    <li><strong>Luggage Space:</strong> Handles 7â€“8 large bags â€” crucial during Umrah</li>
+    <li><strong>Luggage Space:</strong> Handles 7–8 large bags — crucial during Umrah</li>
     <li><strong>Comfort:</strong> Superior legroom, higher suspension, and dual-zone AC for Saudi heat</li>
 </ul>
 
 <blockquote>
     "We booked a GMC Yukon for our family of 6. The space and pure comfort on the highway to Makkah was worth every penny. We arrived refreshed and ready for our rituals."
-    <br/><span class="text-sm font-bold mt-2 block not-italic">â€” Pilgrim from United Kingdom</span>
+    <br/><span class="text-sm font-bold mt-2 block not-italic">— Pilgrim from United Kingdom</span>
 </blockquote>
 
 <h3>Pros & Cons at a Glance</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Why Choose an SUV</strong>
+        <strong>✅ Why Choose an SUV</strong>
         <ul>
             <li>Fits 7 passengers + 8 bags</li>
             <li>Dual-zone AC for Saudi heat</li>
@@ -851,10 +851,10 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ When to Skip the SUV</strong>
+        <strong>❌ When to Skip the SUV</strong>
         <ul>
             <li>Traveling solo or as a couple</li>
-            <li>Light luggage (1â€“2 bags only)</li>
+            <li>Light luggage (1–2 bags only)</li>
             <li>Budget is your top priority</li>
             <li>Short city transfers only</li>
         </ul>
@@ -862,7 +862,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="warning-box">
-    <strong>âš ï¸ Important Warning</strong>
+    <strong>⚠️ Important Warning</strong>
     During peak Umrah season (Ramadan), vehicle availability drops fast. We strongly recommend booking at least 7 days in advance.
 </div>
 
@@ -880,12 +880,12 @@ export const blogData: BlogPost[] = [
             <tr>
                 <td><strong>Best For</strong></td>
                 <td>Couples, Solo Travelers</td>
-                <td class="best-choice">Large Families (4â€“7 Pax)</td>
+                <td class="best-choice">Large Families (4–7 Pax)</td>
             </tr>
             <tr>
                 <td><strong>Luggage</strong></td>
-                <td>2â€“3 Bags</td>
-                <td class="best-choice">7â€“8 Bags</td>
+                <td>2–3 Bags</td>
+                <td class="best-choice">7–8 Bags</td>
             </tr>
             <tr>
                 <td><strong>Ride Comfort</strong></td>
@@ -899,8 +899,8 @@ export const blogData: BlogPost[] = [
             </tr>
             <tr>
                 <td><strong>Price Range</strong></td>
-                <td>SAR 250â€“400</td>
-                <td class="best-choice">SAR 500â€“900</td>
+                <td>SAR 250–400</td>
+                <td class="best-choice">SAR 500–900</td>
             </tr>
         </tbody>
     </table>
@@ -908,24 +908,24 @@ export const blogData: BlogPost[] = [
 
 <div class="key-takeaway">
     <strong>ðŸ”‘ Key Takeaway</strong>
-    <p>If you're 1â€“3 people with light luggage, pick a Sedan. If you're 4+ or have heavy Umrah luggage (Zamzam, gifts), an SUV is non-negotiable for comfort.</p>
+    <p>If you're 1–3 people with light luggage, pick a Sedan. If you're 4+ or have heavy Umrah luggage (Zamzam, gifts), an SUV is non-negotiable for comfort.</p>
 </div>
 
 <hr/>
 
 <div class="urgency-box">
-    <strong>ðŸ”¥ Limited Availability:</strong> Only 3 GMC Yukons left for this weekend. <a href="https://wa.me/966575806733" class="inline-cta">Book now before they're gone â†’</a>
+    <strong>ðŸ”¥ Limited Availability:</strong> Only 3 GMC Yukons left for this weekend. <a href="https://wa.me/966575806733" class="inline-cta">Book now before they're gone →</a>
 </div>
 
 <div class="cta-box">
     <h4>Ready to Book Your Vehicle?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/services/jeddah-airport-transfer">Reserve Your Ride Now â†’</a>
+    <a href="/services/jeddah-airport-transfer">Reserve Your Ride Now →</a>
 </div>
 
 <h2>Conclusion</h2>
 <p>Your vehicle choice depends entirely on your group size and luggage. Solo travelers and couples save money with a comfortable Sedan. Families with children and multiple bags should always opt for an SUV.</p>
-<p>Whichever you choose, <strong>pre-booking with a trusted chauffeur service</strong> ensures your spiritual journey begins with absolute peace of mind â€” no airport hassle, no price negotiation, just comfort. <a href="/booking" class="inline-cta">Start your booking now â†’</a></p>
+<p>Whichever you choose, <strong>pre-booking with a trusted chauffeur service</strong> ensures your spiritual journey begins with absolute peace of mind — no airport hassle, no price negotiation, just comfort. <a href="/booking" class="inline-cta">Start your booking now →</a></p>
         `,
         date: "2024-04-06",
         author: "Haram Chauffeur Team",
@@ -984,8 +984,8 @@ export const blogData: BlogPost[] = [
 <p>Arriving at <strong>King Abdulaziz International Airport (JED)</strong> can be overwhelming, especially for first-time pilgrims. This guide breaks down exactly how to secure reliable, comfortable transport to Makkah.</p>
 
 <div class="soft-cta">
-    <span>Skip the guide â€” book instantly</span>
-    <a href="https://wa.me/966575806733">WhatsApp Booking â†’</a>
+    <span>Skip the guide — book instantly</span>
+    <a href="https://wa.me/966575806733">WhatsApp Booking →</a>
 </div>
 
 <h3>1. Pre-Book Your Ride</h3>
@@ -996,19 +996,19 @@ export const blogData: BlogPost[] = [
 
 <h3>3. Choose the Right Vehicle</h3>
 <ul>
-    <li><strong>Solo/Couple:</strong> Toyota Camry â€” cost-effective and executive</li>
-    <li><strong>Family (5â€“7 pax):</strong> GMC Yukon or Hyundai Staria for luggage space</li>
+    <li><strong>Solo/Couple:</strong> Toyota Camry — cost-effective and executive</li>
+    <li><strong>Family (5–7 pax):</strong> GMC Yukon or Hyundai Staria for luggage space</li>
 </ul>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Airport Tip</strong>
-    Share your flight number when booking. We track your flight live and adjust pickup time automatically â€” even if your flight is delayed.
+    Share your flight number when booking. We track your flight live and adjust pickup time automatically — even if your flight is delayed.
 </div>
 
 <div class="cta-box">
     <h4>Book Your Airport Transfer</h4>
     <p>Fixed rates. Meet & Greet. Flight tracking included.</p>
-    <a href="/services/jeddah-airport-transfer">Reserve Now â†’</a>
+    <a href="/services/jeddah-airport-transfer">Reserve Now →</a>
 </div>
         `,
         date: "2024-03-10",
@@ -1062,18 +1062,18 @@ export const blogData: BlogPost[] = [
     {
         slug: "top-5-reasons-to-choose-gmc-yukon-for-family-umrah",
         title: "Top 5 Reasons to Choose GMC Yukon for Family Umrah",
-        excerpt: "Discover why the GMC Yukon XL is the ultimate VIP choice for families performing Umrah. From massive luggage capacity to luxury suspension, learn why itâ€™s our most requested vehicle.",
+        excerpt: "Discover why the GMC Yukon XL is the ultimate VIP choice for families performing Umrah. From massive luggage capacity to luxury suspension, learn why it’s our most requested vehicle.",
         content: `
 <h2>The Ultimate Family Vehicle for Umrah</h2>
-<p>Traveling to Makkah with your family should be a peaceful, spiritual journeyâ€”not a stressful struggle with luggage and cramped seating. For groups of 4 to 7 people arriving at <a href="/services/jeddah-airport-transfer" class="inline-cta">Jeddah Airport â†’</a>, the <strong>GMC Yukon XL</strong> has become the gold standard.</p>
+<p>Traveling to Makkah with your family should be a peaceful, spiritual journey—not a stressful struggle with luggage and cramped seating. For groups of 4 to 7 people arriving at <a href="/services/jeddah-airport-transfer" class="inline-cta">Jeddah Airport →</a>, the <strong>GMC Yukon XL</strong> has become the gold standard.</p>
 
 <div class="soft-cta">
     <span>Ready to secure your Yukon?</span>
-    <a href="https://wa.me/966575806733">Check Availability on WhatsApp â†’</a>
+    <a href="https://wa.me/966575806733">Check Availability on WhatsApp →</a>
 </div>
 
 <h3>1. Unmatched Luggage Capacity</h3>
-<p>One of the biggest mistakes families make is underestimating their luggage. Between standard suitcases, carry-ons, and eventually Zamzam water and gifts, a standard sedan simply wonâ€™t cut it.</p>
+<p>One of the biggest mistakes families make is underestimating their luggage. Between standard suitcases, carry-ons, and eventually Zamzam water and gifts, a standard sedan simply won’t cut it.</p>
 <p>The extended wheelbase of the <strong>Yukon XL</strong> means you don't have to choose between passenger space and trunk space. It comfortably holds up to <strong>8 large suitcases</strong> without compromising third-row legroom.</p>
 
 <div class="tip-box">
@@ -1085,11 +1085,11 @@ export const blogData: BlogPost[] = [
 <p>The journey from Madinah to Makkah takes about 4.5 hours. In the GMC Yukon, the premium adaptive suspension absorbs highway bumps effortlessly, ensuring elderly family members travel in complete comfort.</p>
 
 <h3>3. Dual-Zone Climate Control for Saudi Heat</h3>
-<p>Saudi Arabiaâ€™s heat can be intense. The Yukon features powerful, independent climate zones for the front and rear cabins. No more passengers in the back complaining about the heat while the driver freezes!</p>
+<p>Saudi Arabia’s heat can be intense. The Yukon features powerful, independent climate zones for the front and rear cabins. No more passengers in the back complaining about the heat while the driver freezes!</p>
 
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… The GMC Yukon Advantage</strong>
+        <strong>✅ The GMC Yukon Advantage</strong>
         <ul>
             <li>Massive 8-bag capacity</li>
             <li>Real legroom in the 3rd row</li>
@@ -1098,7 +1098,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ Minor Considerations</strong>
+        <strong>❌ Minor Considerations</strong>
         <ul>
             <li>Higher cost than sedans</li>
             <li>High demand (books out quickly)</li>
@@ -1110,11 +1110,11 @@ export const blogData: BlogPost[] = [
 <p>With a heavy frame, advanced airbag systems, and our strict maintenance protocols, the GMC Yukon offers peace of mind when navigating the busy highways of the Kingdom.</p>
 
 <div class="urgency-box">
-    <strong>ðŸ”¥ High Demand Alert:</strong> The GMC Yukon XL is our most popular family vehicle. Available slots for the upcoming weekend are nearly full. <a href="https://wa.me/966575806733" class="inline-cta">Reserve yours today â†’</a>
+    <strong>ðŸ”¥ High Demand Alert:</strong> The GMC Yukon XL is our most popular family vehicle. Available slots for the upcoming weekend are nearly full. <a href="https://wa.me/966575806733" class="inline-cta">Reserve yours today →</a>
 </div>
 
 <h3>5. The Prestige Factor</h3>
-<p>Arriving at your luxury hotel in a pristine, black GMC Yukon sets the tone for a dignified Umrah trip. Itâ€™s not just a taxi; itâ€™s an executive chauffeur experience.</p>
+<p>Arriving at your luxury hotel in a pristine, black GMC Yukon sets the tone for a dignified Umrah trip. It’s not just a taxi; it’s an executive chauffeur experience.</p>
 
 <div class="key-takeaway">
     <strong>ðŸ”‘ Key Takeaway</strong>
@@ -1124,7 +1124,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Book Your GMC Yukon XL Today</h4>
     <p>Secure the best family vehicle for your spiritual journey. Fixed VIP rates.</p>
-    <a href="/booking">Book Your Ride Now â†’</a>
+    <a href="/booking">Book Your Ride Now →</a>
 </div>
         `,
         date: "2024-03-25",
@@ -1181,11 +1181,11 @@ export const blogData: BlogPost[] = [
         excerpt: "Traveling with a large group? Discover why the futuristic Hyundai Staria minivan is the most cost-effective and spacious VIP transport for Umrah groups.",
         content: `
 <h2>Modern Transport for Umrah Groups</h2>
-<p>When traveling with an extended family or a group of friends for Umrah, coordinating multiple small taxis is a nightmare. The solution? The modern, spacious, and highly comfortable <strong>Hyundai Staria</strong>, perfect for <a href="/services/makkah-to-madinah" class="inline-cta">long intercity transfers like Makkah to Madinah â†’</a>.</p>
+<p>When traveling with an extended family or a group of friends for Umrah, coordinating multiple small taxis is a nightmare. The solution? The modern, spacious, and highly comfortable <strong>Hyundai Staria</strong>, perfect for <a href="/services/makkah-to-madinah" class="inline-cta">long intercity transfers like Makkah to Madinah →</a>.</p>
 
 <div class="soft-cta">
     <span>Need a van for your group?</span>
-    <a href="https://wa.me/966575806733">Get a WhatsApp Quote â†’</a>
+    <a href="https://wa.me/966575806733">Get a WhatsApp Quote →</a>
 </div>
 
 <h3>A Spaceship on Wheels</h3>
@@ -1201,7 +1201,7 @@ export const blogData: BlogPost[] = [
 
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Why Pick the Staria</strong>
+        <strong>✅ Why Pick the Staria</strong>
         <ul>
             <li>Seats up to 7-8 people easily</li>
             <li>Very easy to enter/exit (sliding doors)</li>
@@ -1210,7 +1210,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ When to Pick an SUV Instead</strong>
+        <strong>❌ When to Pick an SUV Instead</strong>
         <ul>
             <li>If you require ultra-luxury leather seats</li>
             <li>If you have 8+ XL heavy suitcases (space becomes tight)</li>
@@ -1249,7 +1249,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="warning-box">
-    <strong>âš ï¸ Luggage Warning</strong>
+    <strong>⚠️ Luggage Warning</strong>
     While the Staria fits 7 people perfectly, if every person has 2 large bags, you will need a luggage vehicle or an upgrade. Always confirm your exact luggage count with our support team!
 </div>
 
@@ -1261,7 +1261,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Book the Hyundai Staria</h4>
     <p>Keep your group together. Travel in spacious comfort with fixed pricing.</p>
-    <a href="/booking">Reserve Your Van Now â†’</a>
+    <a href="/booking">Reserve Your Van Now →</a>
 </div>
         `,
         date: "2024-04-03",
@@ -1318,15 +1318,15 @@ export const blogData: BlogPost[] = [
         excerpt: "Learn why the executive Toyota Camry is the perfect blend of reliability, comfort, and affordability for solo pilgrims and couples arriving in Jeddah.",
         content: `
 <h2>The Trusty Workhorse of Executive Travel</h2>
-<p>If you've just landed in Saudi Arabia and are heading directly to your hotel, reliability is your topmost concern. The <strong>Toyota Camry</strong> has earned its reputation as the ultimate <a href="/services/jeddah-airport-transfer" class="inline-cta">Jeddah Airport Transfer vehicle â†’</a> for small groups.</p>
+<p>If you've just landed in Saudi Arabia and are heading directly to your hotel, reliability is your topmost concern. The <strong>Toyota Camry</strong> has earned its reputation as the ultimate <a href="/services/jeddah-airport-transfer" class="inline-cta">Jeddah Airport Transfer vehicle →</a> for small groups.</p>
 
 <div class="soft-cta">
     <span>Need a Camry from the airport?</span>
-    <a href="https://wa.me/966575806733">Book via WhatsApp â†’</a>
+    <a href="https://wa.me/966575806733">Book via WhatsApp →</a>
 </div>
 
 <h3>Perfect for the Solo Traveler or Couple</h3>
-<p>Not everyone needs a huge SUV. If itâ€™s just one or two passengers, a standard sedan is the most logical and economical choice. However, a standard sedan shouldn't mean a compromise on comfort.</p>
+<p>Not everyone needs a huge SUV. If it’s just one or two passengers, a standard sedan is the most logical and economical choice. However, a standard sedan shouldn't mean a compromise on comfort.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Booking Tip</strong>
@@ -1342,7 +1342,7 @@ export const blogData: BlogPost[] = [
 
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Executive Sedan Benefits</strong>
+        <strong>✅ Executive Sedan Benefits</strong>
         <ul>
             <li>Highly affordable fixed rate</li>
             <li>Excellent icy-cold AC</li>
@@ -1350,7 +1350,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ Limitations</strong>
+        <strong>❌ Limitations</strong>
         <ul>
             <li>Fits a maximum of 3 typical check-in bags</li>
             <li>Only holds 1-3 passengers comfortably</li>
@@ -1359,7 +1359,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> Need a ride right now? Camry vehicles are often available for instant dispatch in Jeddah. <a href="https://wa.me/966575806733" class="inline-cta">Check live dispatch â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> Need a ride right now? Camry vehicles are often available for instant dispatch in Jeddah. <a href="https://wa.me/966575806733" class="inline-cta">Check live dispatch →</a>
 </div>
 
 <div class="key-takeaway">
@@ -1370,7 +1370,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Secure Your Airport Transfer</h4>
     <p>Stop worrying about taxi queues. Have a chauffeur wait for you with a Camry.</p>
-    <a href="/services/jeddah-airport-transfer">Book Now â†’</a>
+    <a href="/services/jeddah-airport-transfer">Book Now →</a>
 </div>
         `,
         date: "2024-04-01",
@@ -1432,11 +1432,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -1446,7 +1446,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -1454,7 +1454,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -1463,7 +1463,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -1474,7 +1474,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-01",
@@ -1536,11 +1536,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -1550,7 +1550,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -1558,7 +1558,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -1567,7 +1567,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -1578,7 +1578,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-03",
@@ -1640,11 +1640,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -1654,7 +1654,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -1662,7 +1662,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -1671,7 +1671,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -1682,7 +1682,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-04",
@@ -1744,11 +1744,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need executive transport?</span>
-    <a href="https://wa.me/966575806733">Request a Corporate Quote â†’</a>
+    <a href="https://wa.me/966575806733">Request a Corporate Quote →</a>
 </div>
 
 <h3>1. Professionalism Inside and Out</h3>
-<p>The Ford Taurus boasts an incredibly sleek exterior that commands respect at hotel lobbies and corporate headquarters. Inside, it offers expansive legroom â€” far superior to standard mid-size sedans â€” giving you ample space to open a laptop or stretch out after a long flight from Europe or Asia.</p>
+<p>The Ford Taurus boasts an incredibly sleek exterior that commands respect at hotel lobbies and corporate headquarters. Inside, it offers expansive legroom — far superior to standard mid-size sedans — giving you ample space to open a laptop or stretch out after a long flight from Europe or Asia.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Executive Tip</strong>
@@ -1758,7 +1758,7 @@ export const blogData: BlogPost[] = [
 <h3>2. The Edge Over Standard Taxis</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… The Taurus Executive Edge</strong>
+        <strong>✅ The Taurus Executive Edge</strong>
         <ul>
             <li>Supremely quiet insulated cabin</li>
             <li>Extended legroom for tall passengers</li>
@@ -1766,7 +1766,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ When to Choose an SUV Instead</strong>
+        <strong>❌ When to Choose an SUV Instead</strong>
         <ul>
             <li>Traveling with a corporate team of 4+</li>
             <li>Bringing large trade-show luggage</li>
@@ -1775,7 +1775,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Priority Chauffeur Available:</strong> Ensure your executive arrives on time. Pre-book our top-tier bilingual chauffeurs with a Ford Taurus. <a href="https://wa.me/966575806733" class="inline-cta">Check Priority Slots â†’</a>
+    <strong>⏱️ Priority Chauffeur Available:</strong> Ensure your executive arrives on time. Pre-book our top-tier bilingual chauffeurs with a Ford Taurus. <a href="https://wa.me/966575806733" class="inline-cta">Check Priority Slots →</a>
 </div>
 
 <div class="key-takeaway">
@@ -1786,7 +1786,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Reserve Your Executive Ford Taurus</h4>
     <p>Corporate billing and priority VIP meeting services available.</p>
-    <a href="/services/jeddah-airport-transfer">Book Your Executive Ride â†’</a>
+    <a href="/services/jeddah-airport-transfer">Book Your Executive Ride →</a>
 </div>
 `,
         date: "2024-04-05",
@@ -1844,11 +1844,11 @@ export const blogData: BlogPost[] = [
         excerpt: "For massive luggage requirements and large family road trips across Makkah and Madinah, the Chevrolet Suburban provides unparalleled V8 power and cabin luxury.",
         content: `
 <h2>Conquer the Highways of the Kingdom</h2>
-<p>There are long drives, and then there are Saudi road trips. Whether you are traveling the 4.5 hours from <a href="/services/makkah-to-madinah" class="inline-cta">Makkah to Madinah â†’</a> or embarking on a long cross-country tour, nothing eats miles with as much authority and comfort as the <strong>Chevrolet Suburban</strong>.</p>
+<p>There are long drives, and then there are Saudi road trips. Whether you are traveling the 4.5 hours from <a href="/services/makkah-to-madinah" class="inline-cta">Makkah to Madinah →</a> or embarking on a long cross-country tour, nothing eats miles with as much authority and comfort as the <strong>Chevrolet Suburban</strong>.</p>
 
 <div class="soft-cta">
     <span>Ready for the ultimate road trip?</span>
-    <a href="https://wa.me/966575806733">Check Suburban Rates â†’</a>
+    <a href="https://wa.me/966575806733">Check Suburban Rates →</a>
 </div>
 
 <h3>1. Unrivaled Cargo Configuration</h3>
@@ -1862,7 +1862,7 @@ export const blogData: BlogPost[] = [
 <h3>2. The Premium SUV Comparison</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… The Suburban Advantage</strong>
+        <strong>✅ The Suburban Advantage</strong>
         <ul>
             <li>Absolute maximum trunk space</li>
             <li>Heavy-duty highway stability</li>
@@ -1870,7 +1870,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ Considerations</strong>
+        <strong>❌ Considerations</strong>
         <ul>
             <li>Requires a premium VIP budget</li>
             <li>Large size means we only drop off at major hotel entrances</li>
@@ -1879,7 +1879,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ High Season Alert:</strong> Suburbans are our rarest and most requested VIP family vehicles. <a href="https://wa.me/966575806733" class="inline-cta">Secure yours weeks in advance â†’</a>
+    <strong>⏱️ High Season Alert:</strong> Suburbans are our rarest and most requested VIP family vehicles. <a href="https://wa.me/966575806733" class="inline-cta">Secure yours weeks in advance →</a>
 </div>
 
 <div class="key-takeaway">
@@ -1890,7 +1890,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Book the Ultimate Family SUV</h4>
     <p>Do not compromise on the longest legs of your spiritual journey.</p>
-    <a href="/booking">Reserve the Suburban Now â†’</a>
+    <a href="/booking">Reserve the Suburban Now →</a>
 </div>
 `,
         date: "2024-04-06",
@@ -1948,15 +1948,15 @@ export const blogData: BlogPost[] = [
         excerpt: "The 90-minute drive from Jeddah airport to your Makkah hotel sets the tone for your Umrah. Learn how to choose between Sedans, Minivans, and Luxury SUVs.",
         content: `
 <h2>Starting Your Umrah Right</h2>
-<p>The journey from <a href="/services/jeddah-airport-transfer" class="inline-cta">King Abdulaziz Airport (JED) to Makkah â†’</a> is the final leg of your journey. You are tired, you are in Ihram, and you need zero friction. Picking the correct vehicle for this 90-minute transfer is the most critical logistical decision of your trip.</p>
+<p>The journey from <a href="/services/jeddah-airport-transfer" class="inline-cta">King Abdulaziz Airport (JED) to Makkah →</a> is the final leg of your journey. You are tired, you are in Ihram, and you need zero friction. Picking the correct vehicle for this 90-minute transfer is the most critical logistical decision of your trip.</p>
 
 <div class="soft-cta">
     <span>Need advice on vehicles?</span>
-    <a href="https://wa.me/966575806733">Chat with our Dispatch Team â†’</a>
+    <a href="https://wa.me/966575806733">Chat with our Dispatch Team →</a>
 </div>
 
 <h3>1. Matching the Vehicle to the Group</h3>
-<p>Many pilgrims try to squeeze 4 people and 4 bags into a Camry to save a few Riyals. This almost always results in luggage being stacked on passenger's lapsâ€”a terrible way to begin Umrah. Always scale your vehicle up.</p>
+<p>Many pilgrims try to squeeze 4 people and 4 bags into a Camry to save a few Riyals. This almost always results in luggage being stacked on passenger's laps—a terrible way to begin Umrah. Always scale your vehicle up.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Booking Tip</strong>
@@ -1966,7 +1966,7 @@ export const blogData: BlogPost[] = [
 <h3>2. The Vehicle Matrix</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Right Choices</strong>
+        <strong>✅ Right Choices</strong>
         <ul>
             <li>Solo/Couple (1-3 Pax + 2 Bags): Toyota Camry / Taurus</li>
             <li>Medium Family (4-7 Pax + 6 Bags): GMC Yukon / Suburban</li>
@@ -1974,7 +1974,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ Wrong Approaches</strong>
+        <strong>❌ Wrong Approaches</strong>
         <ul>
             <li>Hiring tiny local hatchbacks for highway travel</li>
             <li>Assuming a 7-seater SUV holds 7 people AND 14 bags</li>
@@ -1983,7 +1983,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ 24/7 Availability:</strong> Flights land at odd hours. We dispatch the right vehicle for you, whether it's 2 PM or 3 AM. <a href="https://wa.me/966575806733" class="inline-cta">Check our live fleet â†’</a>
+    <strong>⏱️ 24/7 Availability:</strong> Flights land at odd hours. We dispatch the right vehicle for you, whether it's 2 PM or 3 AM. <a href="https://wa.me/966575806733" class="inline-cta">Check our live fleet →</a>
 </div>
 
 <div class="key-takeaway">
@@ -1994,7 +1994,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Let Us Handle the Airport Transfer</h4>
     <p>Provide your flight details and passenger count, and we will dispatch the perfect vehicle.</p>
-    <a href="/booking">Book Your Transfer Today â†’</a>
+    <a href="/booking">Book Your Transfer Today →</a>
 </div>
 `,
         date: "2024-04-07",
@@ -2052,11 +2052,11 @@ export const blogData: BlogPost[] = [
         excerpt: "The 4.5-hour highway drive between Makkah and Madinah requires ultimate comfort and safety. Discover the top VIP vehicles perfect for this intercity Umrah journey.",
         content: `
 <h2>Mastering the Intercity VIP Journey</h2>
-<p>The journey from <a href="/services/makkah-to-madinah" class="inline-cta">Makkah to Madinah â†’</a> is a significant segment of your Umrah trip. Covering over 400 kilometers of desert highway, this 4.5-hour drive demands a vehicle that prioritizes both high-speed stability and supreme interior comfort. You are not just getting a taxiâ€”you are booking a VIP moving lounge.</p>
+<p>The journey from <a href="/services/makkah-to-madinah" class="inline-cta">Makkah to Madinah →</a> is a significant segment of your Umrah trip. Covering over 400 kilometers of desert highway, this 4.5-hour drive demands a vehicle that prioritizes both high-speed stability and supreme interior comfort. You are not just getting a taxi—you are booking a VIP moving lounge.</p>
 
 <div class="soft-cta">
     <span>Ready for a seamless intercity transfer?</span>
-    <a href="https://wa.me/966575806733">Get Your VIP Quote â†’</a>
+    <a href="https://wa.me/966575806733">Get Your VIP Quote →</a>
 </div>
 
 <h3>1. Top VIP Vehicle Choices</h3>
@@ -2070,7 +2070,7 @@ export const blogData: BlogPost[] = [
 <h3>2. The Premium Breakdown</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Top VIP Picks</strong>
+        <strong>✅ Top VIP Picks</strong>
         <ul>
             <li>GMC Yukon: The gold standard for families. Unmatched suspension and AC.</li>
             <li>Hyundai Staria: Perfect for larger VIP groups wanting panoramic views.</li>
@@ -2078,7 +2078,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ Vehicles to Avoid</strong>
+        <strong>❌ Vehicles to Avoid</strong>
         <ul>
             <li>Small economy cars (uncomfortable on long journeys).</li>
             <li>Older model Hiace vans without proper rear AC vents.</li>
@@ -2087,7 +2087,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Peak Season Demand:</strong> Premium SUVs for intercity travel sell out fast during Ramadan and Hajj seasons. <a href="https://wa.me/966575806733" class="inline-cta">Secure your VIP vehicle now â†’</a>
+    <strong>⏱️ Peak Season Demand:</strong> Premium SUVs for intercity travel sell out fast during Ramadan and Hajj seasons. <a href="https://wa.me/966575806733" class="inline-cta">Secure your VIP vehicle now →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2098,7 +2098,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Reserve Your VIP Intercity Transfer</h4>
     <p>We provide complimentary water, Wi-Fi equipped vehicles (on request), and highly experienced highway chauffeurs.</p>
-    <a href="/services/makkah-to-madinah">Book Your Madinah Trip â†’</a>
+    <a href="/services/makkah-to-madinah">Book Your Madinah Trip →</a>
 </div>
 `,
         date: "2024-04-08",
@@ -2156,11 +2156,11 @@ export const blogData: BlogPost[] = [
         excerpt: "Saudi Arabia's extreme summer heat demands top-tier vehicular climate control. Here's why you should never book a cheap transfer that cuts corners on air conditioning.",
         content: `
 <h2>Beating the Extreme Saudi Heat</h2>
-<p>If there is one absolute rule when traveling in Saudi Arabia, it is this: <strong>Never compromise on air conditioning.</strong> With summer temperatures easily exceeding 45Â°C (113Â°F) in Makkah, the AC quality in your <a href="/services/jeddah-airport-transfer" class="inline-cta">Umrah taxi â†’</a> can make the difference between a joyful arrival and a miserable ordeal.</p>
+<p>If there is one absolute rule when traveling in Saudi Arabia, it is this: <strong>Never compromise on air conditioning.</strong> With summer temperatures easily exceeding 45°C (113°F) in Makkah, the AC quality in your <a href="/services/jeddah-airport-transfer" class="inline-cta">Umrah taxi →</a> can make the difference between a joyful arrival and a miserable ordeal.</p>
 
 <div class="soft-cta">
     <span>Looking for guaranteed icy-cold rides?</span>
-    <a href="https://wa.me/966575806733">Message Us on WhatsApp â†’</a>
+    <a href="https://wa.me/966575806733">Message Us on WhatsApp →</a>
 </div>
 
 <h3>1. Standard AC vs. Dual-Zone Climate</h3>
@@ -2174,7 +2174,7 @@ export const blogData: BlogPost[] = [
 <h3>2. The Cost of Cheap Transport</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Haram Taxi's AC Guarantee</strong>
+        <strong>✅ Haram Taxi's AC Guarantee</strong>
         <ul>
             <li>Modern, late-model fleet ensuring optimal compressor health.</li>
             <li>Vehicles equipped with dual-zone or rear AC controls.</li>
@@ -2182,7 +2182,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ The "Budget" Taxi Risk</strong>
+        <strong>❌ The "Budget" Taxi Risk</strong>
         <ul>
             <li>Old compressors that fail during highway idling.</li>
             <li>No rear vents in crowded 7-seater vans.</li>
@@ -2192,7 +2192,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Summer Advisory:</strong> During June-August, our premium AC-equipped GMC Yukons are heavily requested. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Summer Advisory:</strong> During June-August, our premium AC-equipped GMC Yukons are heavily requested. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2203,7 +2203,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Travel in Absolute Comfort</h4>
     <p>Our fleet undergoes strict AC maintenance checks every single month.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-09",
@@ -2261,15 +2261,15 @@ export const blogData: BlogPost[] = [
         excerpt: "When traveling for Umrah, should you save money with a standard street taxi or invest in a luxury chauffeur service? We break down the true costs and benefits.",
         content: `
 <h2>Making the Right Transport Choice in KSA</h2>
-<p>Every pilgrim faces the same dilemma upon arrival: Do you grab a standard taxi from the airport queue, or do you pre-book a <a href="/fleet" class="inline-cta">luxury VIP chauffeur service â†’</a>? The right choice depends heavily on your budget, luggage, and tolerance for stress.</p>
+<p>Every pilgrim faces the same dilemma upon arrival: Do you grab a standard taxi from the airport queue, or do you pre-book a <a href="/fleet" class="inline-cta">luxury VIP chauffeur service →</a>? The right choice depends heavily on your budget, luggage, and tolerance for stress.</p>
 
 <div class="soft-cta">
     <span>Skip the queue. Go VIP.</span>
-    <a href="https://wa.me/966575806733">Get a WhatsApp Quote â†’</a>
+    <a href="https://wa.me/966575806733">Get a WhatsApp Quote →</a>
 </div>
 
 <h3>1. The Reality of Standard Taxis</h3>
-<p>Standard green or airport taxis are readily available, but they operate on meters or haggled prices. You are subjected to whatever vehicle is next in lineâ€”regardless of whether it smells of smoke, has poor AC, or lacks enough trunk space for your Zamzam water and luggage.</p>
+<p>Standard green or airport taxis are readily available, but they operate on meters or haggled prices. You are subjected to whatever vehicle is next in line—regardless of whether it smells of smoke, has poor AC, or lacks enough trunk space for your Zamzam water and luggage.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Budget Tip</strong>
@@ -2279,7 +2279,7 @@ export const blogData: BlogPost[] = [
 <h3>2. The Luxury Chauffeur Advantage</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Booking Luxury / VIP</strong>
+        <strong>✅ Booking Luxury / VIP</strong>
         <ul>
             <li>Fixed transparent pricing (no surge, no haggling).</li>
             <li>Meet & greet inside the arrivals hall terminal with a name board.</li>
@@ -2287,7 +2287,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ Sticking to Standard Taxis</strong>
+        <strong>❌ Sticking to Standard Taxis</strong>
         <ul>
             <li>Standing in long queues after a tiring flight.</li>
             <li>Risk of surge pricing during prayer times or peak seasons.</li>
@@ -2297,7 +2297,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Peak Season Reality:</strong> During Ramadan, standard taxi lines at Jeddah airport can take 1-2 hours to navigate. Pre-book to bypass the chaos. <a href="https://wa.me/966575806733" class="inline-cta">Secure your fast-track pickup â†’</a>
+    <strong>⏱️ Peak Season Reality:</strong> During Ramadan, standard taxi lines at Jeddah airport can take 1-2 hours to navigate. Pre-book to bypass the chaos. <a href="https://wa.me/966575806733" class="inline-cta">Secure your fast-track pickup →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2308,7 +2308,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Experience the VIP Difference</h4>
     <p>Start your spiritual journey with dignity and absolute comfort.</p>
-    <a href="/booking">Reserve Your Chauffeur Now â†’</a>
+    <a href="/booking">Reserve Your Chauffeur Now →</a>
 </div>
 `,
         date: "2024-04-10",
@@ -2366,11 +2366,11 @@ export const blogData: BlogPost[] = [
         excerpt: "Packing for a long Umrah trip with extended family? Find out exactly how many suitcases, Zamzam boxes, and carry-ons fit inside a luxury GMC Yukon XL.",
         content: `
 <h2>The Ultimate Solution for Zamzam & Family Luggage</h2>
-<p>When packing for Umrah, especially for a family of 5 or 6, the biggest source of transport anxiety is luggage capacity. "Will everything fit?" is the most common question our dispatchers hear. The answer for large families arriving at King Abdulaziz Airport is almost always the <a href="/fleet" class="inline-cta">GMC Yukon XL â†’</a>.</p>
+<p>When packing for Umrah, especially for a family of 5 or 6, the biggest source of transport anxiety is luggage capacity. "Will everything fit?" is the most common question our dispatchers hear. The answer for large families arriving at King Abdulaziz Airport is almost always the <a href="/fleet" class="inline-cta">GMC Yukon XL →</a>.</p>
 
 <div class="soft-cta">
     <span>Unsure if your bags will fit?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Your Bag Count â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Your Bag Count →</a>
 </div>
 
 <h3>1. Real-World Cargo Capacity</h3>
@@ -2384,7 +2384,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Passenger vs. Luggage Dynamics</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… The Yukon XL Capacity</strong>
+        <strong>✅ The Yukon XL Capacity</strong>
         <ul>
             <li>Seats 7 adults comfortably.</li>
             <li>Holds 6-7 large suitcases without folding seats.</li>
@@ -2392,7 +2392,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ When You Need a Minivan Instead</strong>
+        <strong>❌ When You Need a Minivan Instead</strong>
         <ul>
             <li>Traveling with 7 adults AND 10+ large bags.</li>
             <li>Transporting multiple un-collapsible wheelchairs.</li>
@@ -2401,7 +2401,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ High Demand Alert:</strong> VIP SUVs like the Yukon XL are typically booked weeks in advance by large families during peak Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Lock in your Yukon XL today â†’</a>
+    <strong>⏱️ High Demand Alert:</strong> VIP SUVs like the Yukon XL are typically booked weeks in advance by large families during peak Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Lock in your Yukon XL today →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2412,7 +2412,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Reserve Your VIP Yukon XL</h4>
     <p>Perfect for large families prioritizing comfort and cargo space.</p>
-    <a href="/booking">Book Your XL Transport Now â†’</a>
+    <a href="/booking">Book Your XL Transport Now →</a>
 </div>
 `,
         date: "2024-04-11",
@@ -2470,11 +2470,11 @@ export const blogData: BlogPost[] = [
         excerpt: "Highway driving between Makkah and Madinah demands rigorous safety standards. Learn how Haram Taxi ensures your family's safety through modern fleet choices and strict maintenance.",
         content: `
 <h2>Prioritizing Your Family's Safety on Saudi Highways</h2>
-<p>When traveling at 120 km/h on the desert highways between <a href="/services/makkah-to-madinah" class="inline-cta">Makkah and Madinah â†’</a>, safety cannot be an afterthought. While budget taxis focus purely on price, we aggressively prioritize vehicle integrity, tire health, and chauffeur alertness.</p>
+<p>When traveling at 120 km/h on the desert highways between <a href="/services/makkah-to-madinah" class="inline-cta">Makkah and Madinah →</a>, safety cannot be an afterthought. While budget taxis focus purely on price, we aggressively prioritize vehicle integrity, tire health, and chauffeur alertness.</p>
 
 <div class="soft-cta">
     <span>Focus on your spiritual journey, leave the driving to us.</span>
-    <a href="https://wa.me/966575806733">Book a Certified Chauffeur â†’</a>
+    <a href="https://wa.me/966575806733">Book a Certified Chauffeur →</a>
 </div>
 
 <h3>1. Vehicle Standards and Inspections</h3>
@@ -2488,7 +2488,7 @@ export const blogData: BlogPost[] = [
 <h3>2. The Driver Equation</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Our Safety Protocols</strong>
+        <strong>✅ Our Safety Protocols</strong>
         <ul>
             <li>Monthly tread-depth and brake-pad inspections.</li>
             <li>Rest mandates for chauffeurs between long drives.</li>
@@ -2496,7 +2496,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ Risks of Random Street Taxis</strong>
+        <strong>❌ Risks of Random Street Taxis</strong>
         <ul>
             <li>Tired drivers working 16-hour shifts.</li>
             <li>Bald tires operating on hot asphalt.</li>
@@ -2506,7 +2506,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Night Travel:</strong> Driving the Haramain highway at night requires extreme focus. We exclusively dispatch our most experienced senior chauffeurs for post-midnight runs. <a href="https://wa.me/966575806733" class="inline-cta">Secure a night transfer safely â†’</a>
+    <strong>⏱️ Night Travel:</strong> Driving the Haramain highway at night requires extreme focus. We exclusively dispatch our most experienced senior chauffeurs for post-midnight runs. <a href="https://wa.me/966575806733" class="inline-cta">Secure a night transfer safely →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2517,7 +2517,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Travel With Absolute Peace of Mind</h4>
     <p>Don't roll the dice with your family's safety on the highway.</p>
-    <a href="/booking">Reserve a Safe Transport Option â†’</a>
+    <a href="/booking">Reserve a Safe Transport Option →</a>
 </div>
 `,
         date: "2024-04-12",
@@ -2575,11 +2575,11 @@ export const blogData: BlogPost[] = [
         excerpt: "Performing Umrah with young children can be exhausting. Discover the best vehicle choices that offer extra space, entertainment, and safety for your little ones.",
         content: `
 <h2>Making Umrah Easier for the Little Ones</h2>
-<p>Taking children on Umrah is incredibly rewarding, but the logistical hurdles of long flights, Ihram, and high temperatures can make kids cranky. The key to a smooth start lies in booking the right <a href="/fleet" class="inline-cta">family-friendly vehicle â†’</a> from the airport straight to your hotel.</p>
+<p>Taking children on Umrah is incredibly rewarding, but the logistical hurdles of long flights, Ihram, and high temperatures can make kids cranky. The key to a smooth start lies in booking the right <a href="/fleet" class="inline-cta">family-friendly vehicle →</a> from the airport straight to your hotel.</p>
 
 <div class="soft-cta">
     <span>Need stress-free transport for your family?</span>
-    <a href="https://wa.me/966575806733">Chat with Us Now â†’</a>
+    <a href="https://wa.me/966575806733">Chat with Us Now →</a>
 </div>
 
 <h3>1. Space to Stretch and Sleep</h3>
@@ -2593,7 +2593,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Essential Features for Families</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Top Family Vehicle Perks</strong>
+        <strong>✅ Top Family Vehicle Perks</strong>
         <ul>
             <li>Rear USB charging ports for iPads / devices.</li>
             <li>Tinted windows to block harsh glare during naps.</li>
@@ -2601,7 +2601,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ Poor Choices for Kids</strong>
+        <strong>❌ Poor Choices for Kids</strong>
         <ul>
             <li>Small Sedans (cramped, no rear USB).</li>
             <li>Public buses (long waits, noisy, frequent stops).</li>
@@ -2610,7 +2610,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Request Car Seats Early:</strong> Child seats are in extremely high demand and must be configured before the driver leaves the facility. <a href="https://wa.me/966575806733" class="inline-cta">Reserve your child seat today â†’</a>
+    <strong>⏱️ Request Car Seats Early:</strong> Child seats are in extremely high demand and must be configured before the driver leaves the facility. <a href="https://wa.me/966575806733" class="inline-cta">Reserve your child seat today →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2621,7 +2621,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Book the Ultimate Family Transport</h4>
     <p>Tell us the ages of your children, and we'll recommend the perfect vehicle setup.</p>
-    <a href="/booking">Reserve Your Family Ride â†’</a>
+    <a href="/booking">Reserve Your Family Ride →</a>
 </div>
 `,
         date: "2024-04-13",
@@ -2683,11 +2683,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -2697,7 +2697,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -2705,7 +2705,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -2714,7 +2714,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2725,7 +2725,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-14",
@@ -2787,11 +2787,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -2801,7 +2801,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -2809,7 +2809,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -2818,7 +2818,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2829,7 +2829,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-15",
@@ -2891,11 +2891,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -2905,7 +2905,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -2913,7 +2913,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -2922,7 +2922,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -2933,7 +2933,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-16",
@@ -2995,11 +2995,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3009,7 +3009,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3017,7 +3017,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3026,7 +3026,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3037,7 +3037,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-17",
@@ -3099,11 +3099,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3113,7 +3113,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3121,7 +3121,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3130,7 +3130,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3141,7 +3141,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-18",
@@ -3203,11 +3203,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3217,7 +3217,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3225,7 +3225,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3234,7 +3234,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3245,7 +3245,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-19",
@@ -3307,11 +3307,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3321,7 +3321,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3329,7 +3329,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3338,7 +3338,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3349,7 +3349,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-20",
@@ -3411,11 +3411,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3425,7 +3425,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3433,7 +3433,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3442,7 +3442,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3453,7 +3453,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-21",
@@ -3515,11 +3515,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3529,7 +3529,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3537,7 +3537,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3546,7 +3546,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3557,7 +3557,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-22",
@@ -3619,11 +3619,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3633,7 +3633,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3641,7 +3641,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3650,7 +3650,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3661,7 +3661,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-23",
@@ -3723,11 +3723,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3737,7 +3737,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3745,7 +3745,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3754,7 +3754,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3765,7 +3765,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-24",
@@ -3827,11 +3827,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3841,7 +3841,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3849,7 +3849,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3858,7 +3858,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3869,7 +3869,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-25",
@@ -3931,11 +3931,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -3945,7 +3945,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -3953,7 +3953,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -3962,7 +3962,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -3973,7 +3973,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-26",
@@ -4035,11 +4035,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4049,7 +4049,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4057,7 +4057,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4066,7 +4066,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4077,7 +4077,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-27",
@@ -4139,11 +4139,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4153,7 +4153,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4161,7 +4161,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4170,7 +4170,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4181,7 +4181,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-28",
@@ -4243,11 +4243,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4257,7 +4257,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4265,7 +4265,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4274,7 +4274,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4285,7 +4285,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-01",
@@ -4347,11 +4347,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4361,7 +4361,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4369,7 +4369,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4378,7 +4378,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4389,7 +4389,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-02",
@@ -4451,11 +4451,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4465,7 +4465,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4473,7 +4473,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4482,7 +4482,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4493,7 +4493,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-03",
@@ -4555,11 +4555,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4569,7 +4569,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4577,7 +4577,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4586,7 +4586,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4597,7 +4597,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-04",
@@ -4659,11 +4659,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4673,7 +4673,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4681,7 +4681,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4690,7 +4690,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4701,7 +4701,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-05",
@@ -4763,11 +4763,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4777,7 +4777,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4785,7 +4785,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4794,7 +4794,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4805,7 +4805,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-06",
@@ -4867,11 +4867,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4881,7 +4881,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4889,7 +4889,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -4898,7 +4898,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -4909,7 +4909,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-07",
@@ -4971,11 +4971,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -4985,7 +4985,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -4993,7 +4993,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5002,7 +5002,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5013,7 +5013,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-08",
@@ -5075,11 +5075,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5089,7 +5089,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5097,7 +5097,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5106,7 +5106,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5117,7 +5117,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-09",
@@ -5179,11 +5179,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5193,7 +5193,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5201,7 +5201,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5210,7 +5210,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5221,7 +5221,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-10",
@@ -5283,11 +5283,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5297,7 +5297,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5305,7 +5305,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5314,7 +5314,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5325,7 +5325,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-11",
@@ -5387,11 +5387,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5401,7 +5401,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5409,7 +5409,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5418,7 +5418,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5429,7 +5429,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-12",
@@ -5491,11 +5491,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5505,7 +5505,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5513,7 +5513,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5522,7 +5522,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5533,7 +5533,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-13",
@@ -5595,11 +5595,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5609,7 +5609,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5617,7 +5617,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5626,7 +5626,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5637,7 +5637,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-14",
@@ -5699,11 +5699,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5713,7 +5713,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5721,7 +5721,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5730,7 +5730,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5741,7 +5741,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-15",
@@ -5803,11 +5803,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5817,7 +5817,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5825,7 +5825,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5834,7 +5834,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5845,7 +5845,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-16",
@@ -5907,11 +5907,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -5921,7 +5921,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -5929,7 +5929,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -5938,7 +5938,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -5949,7 +5949,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-17",
@@ -6011,11 +6011,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6025,7 +6025,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6033,7 +6033,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6042,7 +6042,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6053,7 +6053,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-18",
@@ -6115,11 +6115,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6129,7 +6129,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6137,7 +6137,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6146,7 +6146,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6157,7 +6157,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-19",
@@ -6219,11 +6219,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6233,7 +6233,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6241,7 +6241,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6250,7 +6250,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6261,7 +6261,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-20",
@@ -6323,11 +6323,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6337,7 +6337,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6345,7 +6345,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6354,7 +6354,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6365,7 +6365,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-21",
@@ -6427,11 +6427,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6441,7 +6441,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6449,7 +6449,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6458,7 +6458,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6469,7 +6469,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-22",
@@ -6531,11 +6531,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6545,7 +6545,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6553,7 +6553,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6562,7 +6562,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6573,7 +6573,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-23",
@@ -6635,11 +6635,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6649,7 +6649,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6657,7 +6657,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6666,7 +6666,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6677,7 +6677,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-24",
@@ -6739,11 +6739,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6753,7 +6753,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6761,7 +6761,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6770,7 +6770,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6781,7 +6781,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-25",
@@ -6843,11 +6843,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6857,7 +6857,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6865,7 +6865,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6874,7 +6874,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6885,7 +6885,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-26",
@@ -6947,11 +6947,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -6961,7 +6961,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -6969,7 +6969,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -6978,7 +6978,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -6989,7 +6989,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-27",
@@ -7051,11 +7051,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7065,7 +7065,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7073,7 +7073,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7082,7 +7082,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7093,7 +7093,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-28",
@@ -7155,11 +7155,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7169,7 +7169,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7177,7 +7177,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7186,7 +7186,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7197,7 +7197,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-01",
@@ -7259,11 +7259,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7273,7 +7273,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7281,7 +7281,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7290,7 +7290,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7301,7 +7301,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-02",
@@ -7363,11 +7363,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7377,7 +7377,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7385,7 +7385,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7394,7 +7394,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7405,7 +7405,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-03",
@@ -7467,11 +7467,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7481,7 +7481,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7489,7 +7489,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7498,7 +7498,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7509,7 +7509,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-04",
@@ -7571,11 +7571,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7585,7 +7585,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7593,7 +7593,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7602,7 +7602,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7613,7 +7613,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-05",
@@ -7675,11 +7675,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7689,7 +7689,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7697,7 +7697,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7706,7 +7706,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7717,7 +7717,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-06",
@@ -7779,11 +7779,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7793,7 +7793,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7801,7 +7801,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7810,7 +7810,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7821,7 +7821,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-07",
@@ -7883,11 +7883,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -7897,7 +7897,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -7905,7 +7905,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -7914,7 +7914,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -7925,7 +7925,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-08",
@@ -7987,11 +7987,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8001,7 +8001,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8009,7 +8009,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8018,7 +8018,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8029,7 +8029,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-09",
@@ -8091,11 +8091,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8105,7 +8105,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8113,7 +8113,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8122,7 +8122,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8133,7 +8133,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-10",
@@ -8195,11 +8195,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8209,7 +8209,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8217,7 +8217,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8226,7 +8226,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8237,7 +8237,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-11",
@@ -8299,11 +8299,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8313,7 +8313,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8321,7 +8321,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8330,7 +8330,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8341,7 +8341,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-12",
@@ -8403,11 +8403,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8417,7 +8417,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8425,7 +8425,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8434,7 +8434,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8445,7 +8445,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-13",
@@ -8507,11 +8507,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8521,7 +8521,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8529,7 +8529,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8538,7 +8538,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8549,7 +8549,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-14",
@@ -8611,11 +8611,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8625,7 +8625,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8633,7 +8633,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8642,7 +8642,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8653,7 +8653,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-15",
@@ -8715,11 +8715,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8729,7 +8729,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8737,7 +8737,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8746,7 +8746,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8757,7 +8757,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-16",
@@ -8819,11 +8819,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8833,7 +8833,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8841,7 +8841,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8850,7 +8850,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8861,7 +8861,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-17",
@@ -8923,11 +8923,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -8937,7 +8937,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -8945,7 +8945,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -8954,7 +8954,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -8965,7 +8965,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-18",
@@ -9027,11 +9027,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9041,7 +9041,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9049,7 +9049,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9058,7 +9058,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9069,7 +9069,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-19",
@@ -9131,11 +9131,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9145,7 +9145,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9153,7 +9153,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9162,7 +9162,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9173,7 +9173,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-20",
@@ -9235,11 +9235,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9249,7 +9249,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9257,7 +9257,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9266,7 +9266,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9277,7 +9277,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-21",
@@ -9339,11 +9339,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9353,7 +9353,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9361,7 +9361,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9370,7 +9370,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9381,7 +9381,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-22",
@@ -9443,11 +9443,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9457,7 +9457,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9465,7 +9465,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9474,7 +9474,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9485,7 +9485,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-23",
@@ -9547,11 +9547,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9561,7 +9561,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9569,7 +9569,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9578,7 +9578,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9589,7 +9589,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-24",
@@ -9651,11 +9651,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9665,7 +9665,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9673,7 +9673,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9682,7 +9682,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9693,7 +9693,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-25",
@@ -9755,11 +9755,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9769,7 +9769,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9777,7 +9777,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9786,7 +9786,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9797,7 +9797,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-26",
@@ -9859,11 +9859,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9873,7 +9873,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9881,7 +9881,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9890,7 +9890,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -9901,7 +9901,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-27",
@@ -9963,11 +9963,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -9977,7 +9977,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -9985,7 +9985,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -9994,7 +9994,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10005,7 +10005,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-28",
@@ -10067,11 +10067,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10081,7 +10081,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10089,7 +10089,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10098,7 +10098,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10109,7 +10109,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-01",
@@ -10171,11 +10171,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10185,7 +10185,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10193,7 +10193,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10202,7 +10202,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10213,7 +10213,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-02",
@@ -10275,11 +10275,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10289,7 +10289,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10297,7 +10297,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10306,7 +10306,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10317,7 +10317,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-03",
@@ -10379,11 +10379,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10393,7 +10393,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10401,7 +10401,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10410,7 +10410,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10421,7 +10421,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-04",
@@ -10483,11 +10483,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10497,7 +10497,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10505,7 +10505,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10514,7 +10514,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10525,7 +10525,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-05",
@@ -10587,11 +10587,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10601,7 +10601,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10609,7 +10609,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10618,7 +10618,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10629,7 +10629,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-06",
@@ -10691,11 +10691,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10705,7 +10705,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10713,7 +10713,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10722,7 +10722,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10733,7 +10733,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-07",
@@ -10795,11 +10795,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10809,7 +10809,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10817,7 +10817,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10826,7 +10826,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10837,7 +10837,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-08",
@@ -10899,11 +10899,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -10913,7 +10913,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -10921,7 +10921,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -10930,7 +10930,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -10941,7 +10941,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-09",
@@ -11003,11 +11003,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -11017,7 +11017,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -11025,7 +11025,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -11034,7 +11034,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -11045,7 +11045,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-10",
@@ -11107,11 +11107,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -11121,7 +11121,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -11129,7 +11129,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -11138,7 +11138,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -11149,7 +11149,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-11",
@@ -11211,11 +11211,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -11225,7 +11225,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -11233,7 +11233,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -11242,7 +11242,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -11253,7 +11253,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-12",
@@ -11315,11 +11315,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -11329,7 +11329,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -11337,7 +11337,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -11346,7 +11346,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -11357,7 +11357,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-13",
@@ -11419,11 +11419,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -11433,7 +11433,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -11441,7 +11441,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -11450,7 +11450,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -11461,7 +11461,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-14",
@@ -11523,11 +11523,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -11537,7 +11537,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -11545,7 +11545,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -11554,7 +11554,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -11565,7 +11565,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-15",
@@ -11627,11 +11627,11 @@ export const blogData: BlogPost[] = [
 
 <div class="soft-cta">
     <span>Need quick premium transport?</span>
-    <a href="https://wa.me/966575806733">WhatsApp Us Now â†’</a>
+    <a href="https://wa.me/966575806733">WhatsApp Us Now →</a>
 </div>
 
 <h3>1. Understanding the Options</h3>
-<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice â†’</a> makes all the difference when traveling between holy cities.</p>
+<p>When looking at this topic, it is important to consider your group size, luggage, and timing. The <a href="/fleet" class="inline-cta">right vehicle choice →</a> makes all the difference when traveling between holy cities.</p>
 
 <div class="tip-box">
     <strong>ðŸ’¡ Pro Tip</strong>
@@ -11641,7 +11641,7 @@ export const blogData: BlogPost[] = [
 <h3>2. Key Benefits and Considerations</h3>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Best Practices</strong>
+        <strong>✅ Best Practices</strong>
         <ul>
             <li>Pre-booking with fixed pricing</li>
             <li>Using licensed VIP chauffeurs</li>
@@ -11649,7 +11649,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="cons-card">
-        <strong>âŒ What to Avoid</strong>
+        <strong>❌ What to Avoid</strong>
         <ul>
             <li>Unlicensed street taxis near Haram</li>
             <li>Haggling over prices late at night</li>
@@ -11658,7 +11658,7 @@ export const blogData: BlogPost[] = [
 </div>
 
 <div class="urgency-box">
-    <strong>â±ï¸ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability â†’</a>
+    <strong>⏱️ Flash Bookings:</strong> VIP vehicles are currently in extremely high demand due to Umrah season. <a href="https://wa.me/966575806733" class="inline-cta">Check live availability →</a>
 </div>
 
 <div class="key-takeaway">
@@ -11669,7 +11669,7 @@ export const blogData: BlogPost[] = [
 <div class="cta-box">
     <h4>Ready to Secure Your VIP Transport?</h4>
     <p>Get a fixed-price quote in seconds. No haggling. No hidden fees.</p>
-    <a href="/booking">Reserve Your Ride Now â†’</a>
+    <a href="/booking">Reserve Your Ride Now →</a>
 </div>
 `,
         date: "2024-04-16",
@@ -11826,7 +11826,7 @@ export const blogData: BlogPost[] = [
 
 <div class="pros-cons">
     <div class="cons-card">
-        <strong>âŒ The App Taxi Risk</strong>
+        <strong>❌ The App Taxi Risk</strong>
         <ul>
             <li>Driver might cancel when they see your destination.</li>
             <li>Massive surge pricing at midnight.</li>
@@ -11834,7 +11834,7 @@ export const blogData: BlogPost[] = [
         </ul>
     </div>
     <div class="pros-card">
-        <strong>âœ… The Private VIP Chauffeur</strong>
+        <strong>✅ The Private VIP Chauffeur</strong>
         <ul>
             <li>Meet & Greet: Driver holds a sign with your name inside the terminal.</li>
             <li>Flight tracking ensures driver waits even if you are delayed.</li>
@@ -11952,7 +11952,7 @@ export const blogData: BlogPost[] = [
 <p>A journey taking <strong>12 to 14 hours</strong> requires a specific class of vehicle. The <strong>GMC Yukon XL</strong> is our flagship vehicle for the Kuwait-Makkah route.</p>
 <div class="pros-cons">
     <div class="pros-card">
-        <strong>âœ… Ultimate Cabin Comfort</strong>
+        <strong>✅ Ultimate Cabin Comfort</strong>
         <ul>
             <li>Tri-Zone climate control (everyone controls their own AC)</li>
             <li>Reclining rear seats allowing children and adults to sleep horizontally</li>
@@ -12016,7 +12016,7 @@ export const blogData: BlogPost[] = [
 <p>The journey from Makkah to Madinah spans approximately 450 kilometers and typically takes around 4.5 hours depending on traffic and stops at the Miqat. By booking a premium <strong>GMC Yukon XL</strong>, you eliminate the fatigue associated with long road trips. The Yukon features plush, theater-style leather seating, tri-zone climate control (essential for the Saudi heat), and active noise cancellation so you can rest peacefully or recite Durood without highway noise.</p>
 
 <h3>Luggage Capacity: No Compromises</h3>
-<p>Unlike standard 7-seater vans where utilizing all the seats leaves zero room for bags, the GMC Yukon XL provides massive cargo space. You can comfortably seat 7 adults while storing up to 6 large suitcases and several Zamzam water gallons in the rearâ€”meaning there is no need to hire a secondary vehicle just for your baggage.</p>
+<p>Unlike standard 7-seater vans where utilizing all the seats leaves zero room for bags, the GMC Yukon XL provides massive cargo space. You can comfortably seat 7 adults while storing up to 6 large suitcases and several Zamzam water gallons in the rear—meaning there is no need to hire a secondary vehicle just for your baggage.</p>
 
 <div class="cta-box">
     <h4>Book Your GMC VIP Transfer Today</h4>
@@ -12113,7 +12113,7 @@ export const blogData: BlogPost[] = [
 <p>If you are traveling as a small group, booking a massive van is simply a waste of your budget. The Toyota Camry provides a premium sedan experience that is specifically designed to handle the long stretches of Saudi highways.</p>
 <ul>
     <li><strong>Exceptional Suspension:</strong> The modern Camry provides a buttery-smooth ride. The 4-hour drive between Makkah and Madinah feels completely effortless.</li>
-    <li><strong>Superb Air Conditioning:</strong> Toyota's AC systems are legendary in the Middle East. Even if it is 45Â°C outside in July, the cabin of your Camry will remain freezing cold.</li>
+    <li><strong>Superb Air Conditioning:</strong> Toyota's AC systems are legendary in the Middle East. Even if it is 45°C outside in July, the cabin of your Camry will remain freezing cold.</li>
     <li><strong>Discreet and Fast:</strong> A sedan can navigate through the heavily congested streets of Aziziyah or central Makkah far easier than a massive 15-seater Coaster. This means you reach your hotel faster.</li>
 </ul>
 
@@ -12158,7 +12158,7 @@ export const blogData: BlogPost[] = [
         excerpt: "Planning Umrah with an extended family of 8 to 12 people? Learn why booking a Toyota Hiace 10 Seater is the most cost-effective and comfortable way to travel between Jeddah, Makkah, and Madinah.",
         content: `
 <h2>Why the Umrah Taxi Hiace 10 Seater is the Choice for Extended Families</h2>
-<p>When traveling for Umrah with an extended familyâ€”grandparents, parents, and grandchildrenâ€”logistics can become a nightmare. Renting two separate sedans splits the family up and doubles your transport costs. Booking a full-sized 50-seater bus is unnecessary and overly expensive. This is exactly where the <strong>Umrah taxi Hiace 10 seater</strong> shines. The Toyota Hiace has been the backbone of reliable group transport in Saudi Arabia for decades.</p>
+<p>When traveling for Umrah with an extended family—grandparents, parents, and grandchildren—logistics can become a nightmare. Renting two separate sedans splits the family up and doubles your transport costs. Booking a full-sized 50-seater bus is unnecessary and overly expensive. This is exactly where the <strong>Umrah taxi Hiace 10 seater</strong> shines. The Toyota Hiace has been the backbone of reliable group transport in Saudi Arabia for decades.</p>
 
 <h3>Cost-Effective Group Travel from Jeddah to Makkah</h3>
 <p>The journey from King Abdulaziz International Airport (KAIA) to your hotel in Makkah is your first major logistical step. A standard Toyota Hiace comfortably seats up to 10 or 12 passengers while leaving ample room in the rear for check-in luggage and Zamzam water. By keeping the entire family in one vehicle, you significantly reduce your per-person transport cost compared to booking multiple smaller cars.</p>
@@ -12303,7 +12303,7 @@ export const blogData: BlogPost[] = [
         excerpt: "Escape the Makkah heat with a day trip to Taif. Book a private Makkah to Taif taxi and enjoy the cooler mountain climate, rose gardens, and local fruit markets.",
         content: `
 <h2>Makkah to Taif Taxi: A Must-Do Day Trip During Umrah</h2>
-<p>One of the best-kept secrets among experienced Umrah travelers is the <strong>Makkah to Taif taxi day trip</strong>. Taif, known as the "City of Roses," sits at an elevation of 1,800 meters in the Hejaz Mountains â€” just 90 minutes from Makkah. The temperature difference can be a staggering 15 to 20 degrees cooler. For families spending a week in Makkah during the summer months, a day trip to Taif is not just recommended â€” it is essential for your well-being.</p>
+<p>One of the best-kept secrets among experienced Umrah travelers is the <strong>Makkah to Taif taxi day trip</strong>. Taif, known as the "City of Roses," sits at an elevation of 1,800 meters in the Hejaz Mountains — just 90 minutes from Makkah. The temperature difference can be a staggering 15 to 20 degrees cooler. For families spending a week in Makkah during the summer months, a day trip to Taif is not just recommended — it is essential for your well-being.</p>
 
 <h3>What to See in Taif</h3>
 <p>Your driver will take you along the stunning Al-Hada Mountain road (also known as the "Zig-Zag Road"), which features over 30 switchback turns through dramatic mountain scenery. In Taif, popular stops include:</p>
@@ -12316,7 +12316,7 @@ export const blogData: BlogPost[] = [
 </ul>
 
 <h3>Return Trip Options</h3>
-<p>Most families book a full-day return trip. Your driver waits for you throughout the day in Taif, giving you complete flexibility. You can depart Makkah after Fajr prayer and return before Isha â€” giving you a solid 8 to 10 hours to explore the cool mountain city. Alternatively, some pilgrims choose to stay overnight in Taif and return the next morning.</p>
+<p>Most families book a full-day return trip. Your driver waits for you throughout the day in Taif, giving you complete flexibility. You can depart Makkah after Fajr prayer and return before Isha — giving you a solid 8 to 10 hours to explore the cool mountain city. Alternatively, some pilgrims choose to stay overnight in Taif and return the next morning.</p>
 
 <div class="cta-box">
     <h4>Book Your Makkah to Taif Day Trip</h4>
@@ -12628,7 +12628,7 @@ export const blogData: BlogPost[] = [
     <h4>Get Your Exact Fare Quote</h4>
     <p>No guesswork. No hidden fees. Just a transparent, fixed price for your journey.</p>
     <ul>
-        <li><strong>All-Inclusive Pricing</strong>: Fuel, tolls, driver, parking â€” everything included.</li>
+        <li><strong>All-Inclusive Pricing</strong>: Fuel, tolls, driver, parking — everything included.</li>
         <li><strong>Pay After Arrival</strong>: Settle directly with the driver after reaching Makkah.</li>
     </ul>
     <a href="https://wa.me/966575806733" target="_blank" rel="noopener noreferrer">Get Your Fare Quote via WhatsApp</a>
@@ -12791,7 +12791,7 @@ export const blogData: BlogPost[] = [
 </ul>
 
 <h3>Innova vs Staria: Which Should You Pick?</h3>
-<p>Both are 7-seaters, but the difference lies in luxury level. The Hyundai Staria offers captain seats, sliding doors, and a more premium interior â€” ideal for VIP travelers. The Innova offers practical, reliable transport at a lower price point â€” ideal for budget-conscious families who still need 7 seats. If your priority is affordability first and comfort second, the Innova is the smarter choice.</p>
+<p>Both are 7-seaters, but the difference lies in luxury level. The Hyundai Staria offers captain seats, sliding doors, and a more premium interior — ideal for VIP travelers. The Innova offers practical, reliable transport at a lower price point — ideal for budget-conscious families who still need 7 seats. If your priority is affordability first and comfort second, the Innova is the smarter choice.</p>
 
 <div class="cta-box">
     <h4>Book Your Innova 7-Seater Today</h4>
@@ -12832,9 +12832,9 @@ export const blogData: BlogPost[] = [
 
 <h3>What Makes the H1 Special?</h3>
 <ul>
-    <li><strong>Wide Sliding Doors:</strong> Unlike SUVs with narrow doors, the H1's wide sliding side doors make boarding effortless â€” especially critical for elderly family members, passengers in wheelchairs, or those wearing Ihram.</li>
+    <li><strong>Wide Sliding Doors:</strong> Unlike SUVs with narrow doors, the H1's wide sliding side doors make boarding effortless — especially critical for elderly family members, passengers in wheelchairs, or those wearing Ihram.</li>
     <li><strong>Flat Floor Design:</strong> The van's flat floor (no central tunnel) means all passengers have equal foot space. No one is compromised.</li>
-    <li><strong>8 Luggage Bags:</strong> The rear cargo area accommodates up to 8 standard suitcases â€” far more than a sedan but without the bulk of a Hiace.</li>
+    <li><strong>8 Luggage Bags:</strong> The rear cargo area accommodates up to 8 standard suitcases — far more than a sedan but without the bulk of a Hiace.</li>
     <li><strong>Captain Seats:</strong> Most H1 configurations feature individual captain seats rather than bench seating, providing a more comfortable journey on long intercity trips.</li>
 </ul>
 
@@ -12884,7 +12884,7 @@ export const blogData: BlogPost[] = [
 <p><strong>Wadi-e-Jinn</strong> (also spelled Wadi Al-Jinn, Wadiya Jin, or "Valley of the Jinn") is one of the most fascinating and mysterious tourist attractions near Madinah. Located approximately 30 km northwest of the Prophet's City, this valley has become an essential stop on the Madinah Ziyarat itinerary for pilgrims from around the world.</p>
 
 <h3>What Makes Wadi-e-Jinn Special?</h3>
-<p>The valley is famous for a bizarre phenomenon: objects placed on the road appear to roll uphill on their own. Cars in neutral gear seem to be pulled forward against gravity. Water poured on the ground appears to flow uphill. While science explains this as an optical illusion created by the surrounding terrain and magnetic geology, local folklore attributes the phenomenon to the Jinn â€” supernatural beings mentioned in the Quran.</p>
+<p>The valley is famous for a bizarre phenomenon: objects placed on the road appear to roll uphill on their own. Cars in neutral gear seem to be pulled forward against gravity. Water poured on the ground appears to flow uphill. While science explains this as an optical illusion created by the surrounding terrain and magnetic geology, local folklore attributes the phenomenon to the Jinn — supernatural beings mentioned in the Quran.</p>
 
 <h3>What to Expect on the Tour</h3>
 <ol>
@@ -12895,7 +12895,7 @@ export const blogData: BlogPost[] = [
 </ol>
 
 <h3>Best Time to Visit</h3>
-<p>The ideal time to visit Wadi-e-Jinn is early morning (after Fajr) or late afternoon (before Maghrib). The lighting is best for photography, and the desert temperature is more bearable. Avoid midday visits during summer months when temperatures can exceed 45Â°C.</p>
+<p>The ideal time to visit Wadi-e-Jinn is early morning (after Fajr) or late afternoon (before Maghrib). The lighting is best for photography, and the desert temperature is more bearable. Avoid midday visits during summer months when temperatures can exceed 45°C.</p>
 
 <div class="cta-box">
     <h4>Book Your Wadi-e-Jinn Tour</h4>
@@ -12932,7 +12932,7 @@ export const blogData: BlogPost[] = [
         excerpt: "Need a taxi for shopping, sightseeing, or errands? Hire an hourly taxi in Makkah, Madinah, or Jeddah. Your driver waits while you shop and drives you to the next stop.",
         content: `
 <h2>Hourly Taxi Hire: Shopping & City Tours in the Holy Cities</h2>
-<p>Not every taxi ride is an airport transfer or intercity journey. Sometimes you need a vehicle for a few hours to go shopping, visit a mall, buy Zamzam water in bulk, or run errands. Our <strong>hourly city tour taxi service</strong> in Makkah, Madinah, and Jeddah provides exactly that â€” a private car and driver at your disposal, billed by the hour.</p>
+<p>Not every taxi ride is an airport transfer or intercity journey. Sometimes you need a vehicle for a few hours to go shopping, visit a mall, buy Zamzam water in bulk, or run errands. Our <strong>hourly city tour taxi service</strong> in Makkah, Madinah, and Jeddah provides exactly that — a private car and driver at your disposal, billed by the hour.</p>
 
 <h3>How Hourly Hire Works</h3>
 <ol>
@@ -12971,7 +12971,7 @@ export const blogData: BlogPost[] = [
 
 <div class="cta-box">
     <h4>Book Your City Tour Taxi</h4>
-    <p>Shopping, sightseeing, or errands â€” your driver at your disposal, by the hour.</p>
+    <p>Shopping, sightseeing, or errands — your driver at your disposal, by the hour.</p>
     <ul>
         <li><strong>Simple Hourly Rate</strong>: No per-km charges or hidden fees.</li>
         <li><strong>Driver Waits For You</strong>: Shop at your own pace.</li>
@@ -13001,7 +13001,7 @@ export const blogData: BlogPost[] = [
     {
         slug: "best-jeddah-taxi-service-2026-guide",
         title: "Best Jeddah Taxi Service 2026: Airport, Hotels, Makkah & Madinah",
-        excerpt: "The definitive guide to Jeddah taxi services in 2026. Airport pickups, hotel transfers, intercity travel, and city tours â€” all with WhatsApp booking and pay-after-journey.",
+        excerpt: "The definitive guide to Jeddah taxi services in 2026. Airport pickups, hotel transfers, intercity travel, and city tours — all with WhatsApp booking and pay-after-journey.",
         content: `
 <h2>Jeddah Taxi Service: Your Complete 2026 Guide</h2>
 <p>Jeddah is the gateway to Umrah and Hajj. Every year, millions of pilgrims pass through King Abdulaziz International Airport (KAIA), making <strong>Jeddah taxi service</strong> one of the most searched terms in Saudi transportation. Whether you need a ride from the airport to your hotel, a transfer to Makkah, or a city tour of Jeddah's historic Al Balad district, this guide covers everything you need to know in 2026.</p>
@@ -13278,7 +13278,7 @@ export const blogData: BlogPost[] = [
         excerpt: "Planning Umrah in Ramadan 2026? Learn about peak season taxi fares, Tafweej regulations, and why pre-booking your airport transfer is critical during the last 10 days.",
         content: `
 <h2>Ramadan 2026 Umrah Taxi Guide: Fares, Traffic & Tafweej</h2>
-<p>Ramadan is the absolute peak season for Umrah, with the spiritual reward of performing Umrah during this month equating to Hajj. However, the sheer volume of pilgrims in 2026 means extraordinary pressure on Saudi Arabia's transport infrastructure. If you are traveling during Ramadan â€” especially the last 10 days â€” standard taxi rules, fares, and travel times do not apply.</p>
+<p>Ramadan is the absolute peak season for Umrah, with the spiritual reward of performing Umrah during this month equating to Hajj. However, the sheer volume of pilgrims in 2026 means extraordinary pressure on Saudi Arabia's transport infrastructure. If you are traveling during Ramadan — especially the last 10 days — standard taxi rules, fares, and travel times do not apply.</p>
 
 <h3>Ramadan 2026 Taxi Fares & Surge Pricing</h3>
 <p>During the last two weeks of Ramadan, standard transport economics change drastically. Because the journey from Jeddah Airport to Makkah can take 3-4 hours instead of the usual 1 hour (due to massive traffic at checkpoints), drivers can only perform one trip per day instead of three.</p>
@@ -13289,7 +13289,7 @@ export const blogData: BlogPost[] = [
 <p>During Ramadan, Saudi Traffic Police aggressively lock down the central Haram area to manage pedestrian flow. Standard taxis cannot drop you at the door of the Clock Tower or Hilton. They must drop you at designated remote parking zones (like Kudai parking) where you take shuttle buses to the Haram courtyard. Our experienced drivers know all the legal drop-off points and will get you as close as legally permitted.</p>
 
 <h3>Tafweej and Nusuk Compliance</h3>
-<p>Tafweej (group management) rules are strictly enforced during Ramadan. If landing at the Jeddah Hajj Terminal, mandatory parking fees and clearance regulations apply. Do not hire illegal/unlicensed taxis outside the airport â€” they will be stopped at the Shumaisi checkpoint and you will be heavily delayed or turned back.</p>
+<p>Tafweej (group management) rules are strictly enforced during Ramadan. If landing at the Jeddah Hajj Terminal, mandatory parking fees and clearance regulations apply. Do not hire illegal/unlicensed taxis outside the airport — they will be stopped at the Shumaisi checkpoint and you will be heavily delayed or turned back.</p>
 
 <div class="cta-box">
     <h4>Pre-Book Your Ramadan 2026 Transfers</h4>
@@ -13326,7 +13326,7 @@ export const blogData: BlogPost[] = [
         excerpt: "Thinking of taking the Haramain High-Speed Railway? Read this comparison first to avoid luggage rejections, last-mile fatigue, and hidden station transfer costs.",
         content: `
 <h2>The Truth About the Haramain Train for Umrah Pilgrims</h2>
-<p>The Haramain High-Speed Railway (HHR) is a fantastic technological marvel, covering the distance between Makkah and Madinah in about 2.5 hours. However, when it comes to the logistical realities of performing Umrahâ€”especially with a familyâ€”the train might actually be your most stressful and expensive option.</p>
+<p>The Haramain High-Speed Railway (HHR) is a fantastic technological marvel, covering the distance between Makkah and Madinah in about 2.5 hours. However, when it comes to the logistical realities of performing Umrah—especially with a family—the train might actually be your most stressful and expensive option.</p>
 
 <h3>1. The "Extra Bag Nightmare" (Strict Luggage Policies)</h3>
 <p>This is the #1 complaint of pilgrims using the train. The HHR enforces a strict airline-style luggage policy: <strong>Only 1 large bag (max 25kg) and 1 small hand carry per person.</strong></p>
@@ -13345,7 +13345,7 @@ export const blogData: BlogPost[] = [
 <p>Families pay <em>more</em> for the train and end up doing <em>more</em> heavy lifting!</p>
 
 <h3>4. The 2-Hour Security Wait</h3>
-<p>You must arrive at the Haramain station 45-60 minutes before departure for security screening. Add the travel time to the station, and your "2-hour journey" actually becomes a 5-hour ordeal. With a taxi, we start the engine whenever you are readyâ€”no waiting halls, no security lines.</p>
+<p>You must arrive at the Haramain station 45-60 minutes before departure for security screening. Add the travel time to the station, and your "2-hour journey" actually becomes a 5-hour ordeal. With a taxi, we start the engine whenever you are ready—no waiting halls, no security lines.</p>
 
 <div class="cta-box">
     <h4>Skip the Train. Book a Door-to-Door Taxi.</h4>
@@ -13502,7 +13502,7 @@ export const blogData: BlogPost[] = [
 </ul>
 
 <h3>Book Directly with the Business Owner</h3>
-<p>At Haram Taxi Service, we believe in transparency. When you book a luxury vehicle like the Lexus, you deal directly with our operations teamâ€”not a third-party app with hidden surge pricing.</p>
+<p>At Haram Taxi Service, we believe in transparency. When you book a luxury vehicle like the Lexus, you deal directly with our operations team—not a third-party app with hidden surge pricing.</p>
 
 <div class="cta-box">
     <h4>Secure Your Lexus ES 300 Chauffeur</h4>
@@ -13782,7 +13782,7 @@ export const blogData: BlogPost[] = [
     title: "Jeddah Airport directly to Madinah: The Non-Stop VIP Transfer",
     excerpt: "Flying into Jeddah but your hotel is in Madinah? Skip the layovers and domestic flights. Find out why a direct luxury taxi from Jeddah Airport to Madinah is the best kept secret.",
     content: `
-<h2>Arriving in Jeddah? Head Straight to Madinah âœˆï¸âž¡ï¸ðŸ•Œ</h2>
+<h2>Arriving in Jeddah? Head Straight to Madinah ✈️➡️ðŸ•Œ</h2>
 <p>Millions of pilgrims land at King Abdulaziz International Airport (JED) in Jeddah every year. While most immediately head to Makkah, an increasing number of travelers prefer to start their spiritual journey in the peaceful city of Madinah (Al-Masjid an-Nabawi) before returning to Makkah for Umrah.</p>
 
 <h3>Your Transfer Options: Train, Flight, or Taxi?</h3>
@@ -13913,12 +13913,12 @@ export const blogData: BlogPost[] = [
 <h3>Why Pilgrims Choose Haram Taxi Service</h3>
 <p><strong>Haram Taxi Service</strong> checks every single box above. We are not a middleman app. We are a <strong>locally-operated, Makkah-based transport company</strong> with our own fleet of 5-star vehicles and professional chauffeurs dedicated to delivering exceptional service from start to finish.</p>
 <ul>
-    <li>âœ… Flat fixed rates â€” no hidden costs, no booking fees</li>
-    <li>âœ… Fleet: Toyota Camry, Hyundai Staria, GMC Yukon, Toyota Hiace (all 2022-2024 models)</li>
-    <li>âœ… English, Urdu, and Arabic speaking drivers</li>
-    <li>âœ… 24/7 dispatch â€” we never close</li>
-    <li>âœ… Pay After Arrival â€” your money stays safe until you reach your destination</li>
-    <li>âœ… Full Ziyarat packages: Makkah, Madinah, Taif, and historical heritage tours</li>
+    <li>✅ Flat fixed rates — no hidden costs, no booking fees</li>
+    <li>✅ Fleet: Toyota Camry, Hyundai Staria, GMC Yukon, Toyota Hiace (all 2022-2024 models)</li>
+    <li>✅ English, Urdu, and Arabic speaking drivers</li>
+    <li>✅ 24/7 dispatch — we never close</li>
+    <li>✅ Pay After Arrival — your money stays safe until you reach your destination</li>
+    <li>✅ Full Ziyarat packages: Makkah, Madinah, Taif, and historical heritage tours</li>
 </ul>
 
 <div class="cta-box">
@@ -13945,7 +13945,7 @@ export const blogData: BlogPost[] = [
   {
     slug: "umrah-taxi-airport-transfer-jeddah-makkah-madinah",
     title: "Umrah Taxi Airport Transfers: Jeddah, Makkah & Madinah (Complete 2024 Guide)",
-    excerpt: "Everything about airport pickup taxis for Umrah pilgrims. From King Abdulaziz Airport to your hotel in Makkah or Madinah â€” hassle-free, affordable, no booking fees.",
+    excerpt: "Everything about airport pickup taxis for Umrah pilgrims. From King Abdulaziz Airport to your hotel in Makkah or Madinah — hassle-free, affordable, no booking fees.",
     content: `
 <h2>Your Complete Airport Transfer Guide for Umrah</h2>
 <p>The moment you land at <strong>King Abdulaziz International Airport (JED)</strong> in Jeddah, your Umrah journey begins. The single most important decision you'll make is how you get from the airport to your hotel. A bad transfer can ruin your first impression of the Holy Land.</p>
@@ -13953,16 +13953,16 @@ export const blogData: BlogPost[] = [
 <h3>The Airport Transfer Options (Ranked)</h3>
 <table>
     <tr><th>Option</th><th>Cost (Est.)</th><th>Comfort</th><th>Reliability</th></tr>
-    <tr><td>Random Airport Taxi</td><td>Negotiable (often inflated)</td><td>â­â­</td><td>â­â­</td></tr>
-    <tr><td>Ride-hailing App (Uber/Careem)</td><td>Moderate</td><td>â­â­â­</td><td>â­â­â­</td></tr>
-    <tr><td>Pre-booked Private Taxi</td><td>Fixed Price</td><td>â­â­â­â­â­</td><td>â­â­â­â­â­</td></tr>
+    <tr><td>Random Airport Taxi</td><td>Negotiable (often inflated)</td><td>⭐⭐</td><td>⭐⭐</td></tr>
+    <tr><td>Ride-hailing App (Uber/Careem)</td><td>Moderate</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td></tr>
+    <tr><td>Pre-booked Private Taxi</td><td>Fixed Price</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td></tr>
 </table>
 
 <h3>Why Pre-Booking Wins Every Time</h3>
 <p>When you pre-book with <strong>Haram Taxi Service</strong>, here's exactly what happens:</p>
 <ol>
     <li>You share your flight number on WhatsApp.</li>
-    <li>We track your flight in real-time. If it's delayed, we adjust â€” <strong>no extra charge</strong>.</li>
+    <li>We track your flight in real-time. If it's delayed, we adjust — <strong>no extra charge</strong>.</li>
     <li>Your driver waits at the arrivals gate holding a name board.</li>
     <li>He loads your luggage into a clean, air-conditioned <strong>VIP vehicle</strong>.</li>
     <li>Direct transfer to your Makkah or Madinah hotel lobby.</li>
@@ -13971,11 +13971,11 @@ export const blogData: BlogPost[] = [
 
 <h3>Seamless Transfers Between All Holy Cities</h3>
 <ul>
-    <li><strong>Jeddah Airport â†’ Makkah Hotel</strong> (85 km, ~1.5 hours)</li>
-    <li><strong>Jeddah Airport â†’ Madinah Hotel</strong> (420 km, ~4.5 hours direct highway)</li>
-    <li><strong>Makkah Hotel â†’ Madinah Hotel</strong> (450 km, Miqat stop included)</li>
-    <li><strong>Madinah Airport â†’ Madinah Hotel</strong> (15 km, ~20 minutes)</li>
-    <li><strong>Any Hotel â†’ Jeddah Airport</strong> (return transfer for departure)</li>
+    <li><strong>Jeddah Airport → Makkah Hotel</strong> (85 km, ~1.5 hours)</li>
+    <li><strong>Jeddah Airport → Madinah Hotel</strong> (420 km, ~4.5 hours direct highway)</li>
+    <li><strong>Makkah Hotel → Madinah Hotel</strong> (450 km, Miqat stop included)</li>
+    <li><strong>Madinah Airport → Madinah Hotel</strong> (15 km, ~20 minutes)</li>
+    <li><strong>Any Hotel → Jeddah Airport</strong> (return transfer for departure)</li>
 </ul>
 
 <div class="cta-box">
@@ -13991,7 +13991,7 @@ export const blogData: BlogPost[] = [
     faqs: [
       {
         question: "Do you charge extra if my flight is delayed?",
-        answer: "Absolutely not. We track your flight in real-time and adjust the pickup accordingly. There is never an extra charge for delays â€” it is part of our hassle-free service commitment."
+        answer: "Absolutely not. We track your flight in real-time and adjust the pickup accordingly. There is never an extra charge for delays — it is part of our hassle-free service commitment."
       },
       {
         question: "Can I book a taxi from Jeddah Airport to Madinah directly?",
@@ -14002,10 +14002,10 @@ export const blogData: BlogPost[] = [
   {
     slug: "makkah-ziyarat-tour-complete-guide",
     title: "Makkah Ziyarat Tour: Complete Guide to All Historical & Islamic Sites (2024)",
-    excerpt: "Discover every Ziyarat spot in Makkah with a private taxi and expert guide. From Jabal Al-Noor to Masjid Al-Jinn â€” the complete historical heritage tour for Umrah pilgrims.",
+    excerpt: "Discover every Ziyarat spot in Makkah with a private taxi and expert guide. From Jabal Al-Noor to Masjid Al-Jinn — the complete historical heritage tour for Umrah pilgrims.",
     content: `
 <h2>The Ultimate Makkah Ziyarat Experience</h2>
-<p>Beyond the Tawaf and Sa'i, Makkah is home to dozens of <strong>historical and heritage sites</strong> that connect you deeper to Islamic history. A proper Makkah Ziyarat tour is not just sightseeing â€” it is a spiritual journey through the footsteps of the Prophet (PBUH).</p>
+<p>Beyond the Tawaf and Sa'i, Makkah is home to dozens of <strong>historical and heritage sites</strong> that connect you deeper to Islamic history. A proper Makkah Ziyarat tour is not just sightseeing — it is a spiritual journey through the footsteps of the Prophet (PBUH).</p>
 
 <h3>Must-Visit Makkah Ziyarat Sites</h3>
 <ul>
@@ -14019,7 +14019,7 @@ export const blogData: BlogPost[] = [
 
 <h3>Why You Need a Private Taxi for Ziyarat</h3>
 <p>These sites are spread across Makkah, some in remote mountainous areas with no public transport. Walking between them is physically impossible, especially in the Saudi heat. A <strong>private city tour with a knowledgeable driver</strong> who speaks your language transforms the experience.</p>
-<p>Our chauffeurs don't just drive â€” they narrate the Islamic history of each site in <strong>English, Urdu, or Arabic</strong>, making the journey educational and deeply spiritual for your entire family.</p>
+<p>Our chauffeurs don't just drive — they narrate the Islamic history of each site in <strong>English, Urdu, or Arabic</strong>, making the journey educational and deeply spiritual for your entire family.</p>
 
 <h3>Haram Taxi Ziyarat Packages</h3>
 <ul>
@@ -14045,7 +14045,7 @@ export const blogData: BlogPost[] = [
       },
       {
         question: "Do the drivers provide guided commentary?",
-        answer: "Yes! Our drivers are trained to provide historical and Islamic context at each Ziyarat site in English, Urdu, and Arabic. They are not just drivers â€” they are knowledgeable guides."
+        answer: "Yes! Our drivers are trained to provide historical and Islamic context at each Ziyarat site in English, Urdu, and Arabic. They are not just drivers — they are knowledgeable guides."
       }
     ]
   },
@@ -14071,7 +14071,7 @@ export const blogData: BlogPost[] = [
 <p>Group Ziyarat buses are cramped, follow rigid schedules, and rush through sites. With a <strong>private chauffeur from Haram Taxi Service</strong>, you control the pace. Spend extra time at Uhud if it moves you. Take a leisurely lunch at a local restaurant. Pray at Masjid Quba without being rushed back to the bus.</p>
 
 <div class="cta-box">
-    <h4>Private Madinah Ziyarat â€” Your Schedule, Your Pace</h4>
+    <h4>Private Madinah Ziyarat — Your Schedule, Your Pace</h4>
     <p>Full-day and half-day packages available. English, Urdu & Arabic guides.</p>
     <a href="https://wa.me/966575806733" target="_blank" rel="noopener noreferrer">Book Madinah Ziyarat on WhatsApp</a>
 </div>
@@ -14094,7 +14094,7 @@ export const blogData: BlogPost[] = [
   {
     slug: "luxury-hajj-transportation-vip-packages-2024",
     title: "Luxury Hajj Transportation: VIP Packages with 5-Star Vehicles (2024)",
-    excerpt: "Premium Hajj transport for families and groups. Private GMC Yukon or Hyundai Staria with dedicated chauffeur for all Hajj rituals â€” Mina, Arafat, Muzdalifah transfers.",
+    excerpt: "Premium Hajj transport for families and groups. Private GMC Yukon or Hyundai Staria with dedicated chauffeur for all Hajj rituals — Mina, Arafat, Muzdalifah transfers.",
     content: `
 <h2>Hajj Transportation That Matches the Magnitude of Your Journey</h2>
 <p>Hajj is the journey of a lifetime. You prepare for months, sometimes years. The last thing you need is transportation stress during the most sacred days. <strong>Luxury Hajj transportation</strong> with a private vehicle and dedicated chauffeur ensures you focus entirely on your ibadah.</p>
@@ -14115,8 +14115,8 @@ export const blogData: BlogPost[] = [
 <ol>
     <li>Dedicated chauffeur assigned exclusively to your family for all 5 days.</li>
     <li>Airport pickup and hotel transfer on arrival/departure.</li>
-    <li>All Hajj ritual transfers: Hotel â†’ Mina â†’ Arafat â†’ Muzdalifah â†’ Mina â†’ Makkah.</li>
-    <li>Flexible scheduling â€” the driver moves when YOU are ready.</li>
+    <li>All Hajj ritual transfers: Hotel → Mina → Arafat → Muzdalifah → Mina → Makkah.</li>
+    <li>Flexible scheduling — the driver moves when YOU are ready.</li>
     <li>24/7 WhatsApp coordination with our dispatch team.</li>
     <li>Cold water and basic amenities kept in the vehicle.</li>
 </ol>
@@ -14147,16 +14147,16 @@ export const blogData: BlogPost[] = [
     title: "Madinah to Makkah by Car: How Long, Cost & Best Travel Options (2024)",
     excerpt: "Everything you need to know about traveling from Madinah to Makkah by car. Drive time, cost, Miqat stop, private car with driver options, and the cheapest way to travel.",
     content: `
-<h2>Madinah to Makkah by Car â€” The Complete Pilgrim's Guide</h2>
+<h2>Madinah to Makkah by Car — The Complete Pilgrim's Guide</h2>
 <p>The journey from <strong>Madinah to Makkah by car</strong> is one of the most travelled routes in Saudi Arabia. Whether you are on Umrah, visiting for Ziyarat, or simply transferring between the two Holy Cities, this guide covers every detail: how long it takes, how much it costs, where to stop for Ihram, and why a <strong>private car with driver</strong> is the smartest choice for families.</p>
 
 <h3>How Long Does It Take from Madinah to Makkah by Car?</h3>
 <p>The distance from <strong>Madinah to Makkah is approximately 450 km</strong> via the modern highway. Under normal traffic conditions:</p>
 <ul>
-    <li><strong>Sedan (Toyota Camry):</strong> 4â€“4.5 hours</li>
-    <li><strong>Van (Hyundai Staria/Starex):</strong> 4.5â€“5 hours</li>
-    <li><strong>SUV (GMC Yukon XL):</strong> 4â€“4.5 hours</li>
-    <li><strong>Coaster Bus:</strong> 5â€“5.5 hours</li>
+    <li><strong>Sedan (Toyota Camry):</strong> 4–4.5 hours</li>
+    <li><strong>Van (Hyundai Staria/Starex):</strong> 4.5–5 hours</li>
+    <li><strong>SUV (GMC Yukon XL):</strong> 4–4.5 hours</li>
+    <li><strong>Coaster Bus:</strong> 5–5.5 hours</li>
 </ul>
 <p><strong>Important:</strong> Add 30-45 minutes for the <strong>Miqat stop at Dhul Hulayfah (Abyar Ali)</strong> if you are putting on Ihram for Umrah. Our drivers always include this stop at no extra charge.</p>
 
@@ -14170,20 +14170,20 @@ export const blogData: BlogPost[] = [
     <tr><td>Toyota Hiace</td><td>10-14 passengers</td><td>Groups, large families</td><td>Most economical per person</td></tr>
     <tr><td>Toyota Coaster</td><td>22-30 passengers</td><td>Group Umrah packages</td><td>Best for agencies</td></tr>
 </table>
-<p>Contact us on WhatsApp for an <strong>exact fixed price</strong> â€” no hidden costs, no toll surprises, no luggage surcharges.</p>
+<p>Contact us on WhatsApp for an <strong>exact fixed price</strong> — no hidden costs, no toll surprises, no luggage surcharges.</p>
 
 <h3>Madinah to Makkah Travel Options Compared</h3>
 <table>
     <tr><th>Option</th><th>Time</th><th>Comfort</th><th>Cost</th><th>Miqat Stop?</th></tr>
-    <tr><td>Private car with driver</td><td>4-5 hrs</td><td>â­â­â­â­â­</td><td>Fixed</td><td>âœ… Yes, included</td></tr>
-    <tr><td>Haramain Train</td><td>2.5 hrs</td><td>â­â­â­â­</td><td>Moderate</td><td>âŒ No stop</td></tr>
-    <tr><td>SAPTCO Bus</td><td>6-7 hrs</td><td>â­â­</td><td>Cheapest</td><td>âŒ No stop</td></tr>
-    <tr><td>Careem/Uber</td><td>4-5 hrs</td><td>â­â­â­</td><td>Variable</td><td>Maybe</td></tr>
+    <tr><td>Private car with driver</td><td>4-5 hrs</td><td>⭐⭐⭐⭐⭐</td><td>Fixed</td><td>✅ Yes, included</td></tr>
+    <tr><td>Haramain Train</td><td>2.5 hrs</td><td>⭐⭐⭐⭐</td><td>Moderate</td><td>❌ No stop</td></tr>
+    <tr><td>SAPTCO Bus</td><td>6-7 hrs</td><td>⭐⭐</td><td>Cheapest</td><td>❌ No stop</td></tr>
+    <tr><td>Careem/Uber</td><td>4-5 hrs</td><td>⭐⭐⭐</td><td>Variable</td><td>Maybe</td></tr>
 </table>
 
-<h3>The Miqat Stop â€” Why Private Taxis Win</h3>
+<h3>The Miqat Stop — Why Private Taxis Win</h3>
 <p>If you are performing Umrah, you <strong>must</strong> enter Ihram before crossing the Miqat boundary. The Madinah Miqat is at <strong>Dhul Hulayfah (Abyar Ali), also known as Masjid Ash-Shajarah</strong>. This is approximately 9 km from Masjid An-Nabawi.</p>
-<p>The Haramain Train does not stop at the Miqat. Buses may not stop. But with a <strong>private car from Haram Taxi Service</strong>, we always stop at the Miqat, wait while you shower, change, make your niyyah, and pray 2 rakaat â€” with zero rush.</p>
+<p>The Haramain Train does not stop at the Miqat. Buses may not stop. But with a <strong>private car from Haram Taxi Service</strong>, we always stop at the Miqat, wait while you shower, change, make your niyyah, and pray 2 rakaat — with zero rush.</p>
 
 <h3>What to Expect on the Madinah to Makkah Drive</h3>
 <ol>
@@ -14236,7 +14236,7 @@ export const blogData: BlogPost[] = [
     title: "Hyundai Staria & Starex Taxi Rental in Saudi Arabia: 7-Seater Family Van Hire",
     excerpt: "Rent a Hyundai Staria or Starex 7-seater van with professional driver in Makkah, Madinah, Jeddah. Perfect for families, airport transfers, Umrah trips, and Ziyarat tours.",
     content: `
-<h2>Hyundai Staria & Starex â€” The #1 Family Vehicle for Umrah</h2>
+<h2>Hyundai Staria & Starex — The #1 Family Vehicle for Umrah</h2>
 <p>The <strong>Hyundai Staria</strong> has become the most popular family transport vehicle in Saudi Arabia. With its futuristic design, sliding doors, captain seats, and powerful air conditioning, it is the perfect choice for <strong>families of 5-7 traveling for Umrah or Ziyarat</strong>.</p>
 
 <h3>Hyundai Staria vs Starex: What's the Difference?</h3>
@@ -14249,7 +14249,7 @@ export const blogData: BlogPost[] = [
     <tr><td>AC Power</td><td>Dual zone</td><td>Tri-zone with rear vents</td></tr>
     <tr><td>USB Charging</td><td>Front only</td><td>All seats</td></tr>
     <tr><td>Luggage Space</td><td>Good</td><td>Excellent (flat floor)</td></tr>
-    <tr><td>Ride Comfort</td><td>â­â­â­</td><td>â­â­â­â­â­</td></tr>
+    <tr><td>Ride Comfort</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td></tr>
 </table>
 
 <h3>Why Families Love the Staria for Umrah</h3>
@@ -14257,24 +14257,24 @@ export const blogData: BlogPost[] = [
     <li><strong>Sliding doors:</strong> Easy entry for elderly passengers and children. No fighting with heavy car doors in tight parking.</li>
     <li><strong>7 individual seats:</strong> Everyone gets their own comfortable seat with armrest and headrest. No cramped bench seating.</li>
     <li><strong>Massive luggage space:</strong> Fits 7 full-size suitcases plus carry-ons. Essential for Umrah families carrying Zamzam water home.</li>
-    <li><strong>Cool AC in Saudi heat:</strong> Triple-zone climate control keeps every passenger comfortable, even in 45Â°C summer heat.</li>
+    <li><strong>Cool AC in Saudi heat:</strong> Triple-zone climate control keeps every passenger comfortable, even in 45°C summer heat.</li>
     <li><strong>Privacy:</strong> Tinted windows for family privacy, especially important for families with women and children.</li>
 </ul>
 
 <h3>Available Routes & Services</h3>
 <ul>
-    <li>âœ… <strong>Jeddah Airport â†’ Makkah Hotel</strong> (Staria airport transfer)</li>
-    <li>âœ… <strong>Madinah â†’ Makkah</strong> (with Miqat stop)</li>
-    <li>âœ… <strong>Makkah â†’ Madinah</strong> (direct highway transfer)</li>
-    <li>âœ… <strong>Makkah Ziyarat Tour</strong> (half-day/full-day)</li>
-    <li>âœ… <strong>Madinah Ziyarat Tour</strong> (Quba, Uhud, 7 Mosques)</li>
-    <li>âœ… <strong>Taif Day Trip</strong> from Makkah</li>
-    <li>âœ… <strong>Jeddah to Madinah</strong> (direct)</li>
-    <li>âœ… <strong>Hotel to Haram shuttle</strong> (hourly/daily hire)</li>
+    <li>✅ <strong>Jeddah Airport → Makkah Hotel</strong> (Staria airport transfer)</li>
+    <li>✅ <strong>Madinah → Makkah</strong> (with Miqat stop)</li>
+    <li>✅ <strong>Makkah → Madinah</strong> (direct highway transfer)</li>
+    <li>✅ <strong>Makkah Ziyarat Tour</strong> (half-day/full-day)</li>
+    <li>✅ <strong>Madinah Ziyarat Tour</strong> (Quba, Uhud, 7 Mosques)</li>
+    <li>✅ <strong>Taif Day Trip</strong> from Makkah</li>
+    <li>✅ <strong>Jeddah to Madinah</strong> (direct)</li>
+    <li>✅ <strong>Hotel to Haram shuttle</strong> (hourly/daily hire)</li>
 </ul>
 
 <h3>Staria Rental Pricing</h3>
-<p>We offer the Hyundai Staria with a <strong>professional driver</strong> at flat fixed rates. Unlike ride-hailing apps with surge pricing, our rates are locked in at booking â€” no surprises even during Ramadan or Hajj peak periods.</p>
+<p>We offer the Hyundai Staria with a <strong>professional driver</strong> at flat fixed rates. Unlike ride-hailing apps with surge pricing, our rates are locked in at booking — no surprises even during Ramadan or Hajj peak periods.</p>
 <ul>
     <li>ðŸš <strong>Airport Transfer:</strong> Fixed one-way price</li>
     <li>ðŸš <strong>Intercity Transfer:</strong> Fixed per-route price</li>
@@ -14303,7 +14303,7 @@ export const blogData: BlogPost[] = [
       },
       {
         question: "Is the Hyundai Staria better than the Starex for Umrah?",
-        answer: "The Staria is the newer model with superior comfort â€” electric sliding doors, premium captain seats, tri-zone AC, and USB charging at every seat. It is the upgraded version of the Starex and our most recommended vehicle for families."
+        answer: "The Staria is the newer model with superior comfort — electric sliding doors, premium captain seats, tri-zone AC, and USB charging at every seat. It is the upgraded version of the Starex and our most recommended vehicle for families."
       },
       {
         question: "How much luggage can a Hyundai Staria carry?",
@@ -14317,7 +14317,7 @@ export const blogData: BlogPost[] = [
     excerpt: "Complete guide to hiring a car with driver in KSA. Professional chauffeur services in Makkah, Madinah, Jeddah, Riyadh, Dammam. Airport transfers, daily hire, long-distance trips.",
     content: `
 <h2>The Complete Guide to Renting a Car with Driver in Saudi Arabia</h2>
-<p>Whether you are visiting for <strong>Umrah, Hajj, business, or tourism</strong>, renting a <strong>car with a professional driver in Saudi Arabia</strong> is the smartest way to travel. No navigation stress, no parking hassles, no language barriers â€” just comfortable, door-to-door service.</p>
+<p>Whether you are visiting for <strong>Umrah, Hajj, business, or tourism</strong>, renting a <strong>car with a professional driver in Saudi Arabia</strong> is the smartest way to travel. No navigation stress, no parking hassles, no language barriers — just comfortable, door-to-door service.</p>
 
 <h3>Why Rent a Car with Driver (Not Self-Drive)?</h3>
 <ul>
@@ -14339,9 +14339,9 @@ export const blogData: BlogPost[] = [
 
 <h3>Services We Offer</h3>
 <ol>
-    <li><strong>Airport Transfers:</strong> Jeddah (JED), Madinah (MED), Riyadh (RUH), Dammam (DMM), Taif, AlUla â€” all airports covered.</li>
-    <li><strong>Intercity Transfers:</strong> Makkah â†” Madinah, Jeddah â†” Makkah, Jeddah â†” Madinah, Taif â†” Makkah, and all Saudi routes.</li>
-    <li><strong>Daily Hire (At Disposal):</strong> Car + driver for 8-10 hours. Go wherever you want â€” Ziyarat, shopping, meetings.</li>
+    <li><strong>Airport Transfers:</strong> Jeddah (JED), Madinah (MED), Riyadh (RUH), Dammam (DMM), Taif, AlUla — all airports covered.</li>
+    <li><strong>Intercity Transfers:</strong> Makkah ↔ Madinah, Jeddah ↔ Makkah, Jeddah ↔ Madinah, Taif ↔ Makkah, and all Saudi routes.</li>
+    <li><strong>Daily Hire (At Disposal):</strong> Car + driver for 8-10 hours. Go wherever you want — Ziyarat, shopping, meetings.</li>
     <li><strong>Multi-Day Packages:</strong> 3, 5, 7, or 14-day packages with dedicated driver. Popular for full Umrah trips.</li>
     <li><strong>Point-to-Point Transfers:</strong> Hotel to Haram, hotel to train station, hotel to hotel.</li>
     <li><strong>Pick & Drop Service:</strong> School runs, office commutes, and regular expat transfers in Jeddah, Riyadh, Dammam.</li>
@@ -14349,26 +14349,26 @@ export const blogData: BlogPost[] = [
 
 <h3>Cities We Serve</h3>
 <ul>
-    <li>ðŸ•‹ <strong>Makkah</strong> â€” Hotel transfers, Haram drop-off, Ziyarat tours</li>
-    <li>ðŸ•Œ <strong>Madinah</strong> â€” Airport pickup, Ziyarat, intercity transfers</li>
-    <li>âœˆï¸ <strong>Jeddah</strong> â€” Airport transfers, city rides, intercity</li>
-    <li>ðŸ™ï¸ <strong>Riyadh</strong> â€” Business chauffeur, airport transfers, daily hire</li>
-    <li>ðŸ–ï¸ <strong>Dammam/Khobar</strong> â€” Expat pick & drop, airport transfers</li>
-    <li>ðŸ”ï¸ <strong>Taif</strong> â€” Tours, airport transfers, Makkah connections</li>
-    <li>ðŸœï¸ <strong>AlUla</strong> â€” Airport transfers, heritage site tours</li>
+    <li>ðŸ•‹ <strong>Makkah</strong> — Hotel transfers, Haram drop-off, Ziyarat tours</li>
+    <li>ðŸ•Œ <strong>Madinah</strong> — Airport pickup, Ziyarat, intercity transfers</li>
+    <li>✈️ <strong>Jeddah</strong> — Airport transfers, city rides, intercity</li>
+    <li>ðŸ™️ <strong>Riyadh</strong> — Business chauffeur, airport transfers, daily hire</li>
+    <li>ðŸ–️ <strong>Dammam/Khobar</strong> — Expat pick & drop, airport transfers</li>
+    <li>ðŸ”️ <strong>Taif</strong> — Tours, airport transfers, Makkah connections</li>
+    <li>ðŸœ️ <strong>AlUla</strong> — Airport transfers, heritage site tours</li>
 </ul>
 
 <h3>How to Book</h3>
 <ol>
     <li>Message us on WhatsApp with your pickup date, location, and destination.</li>
     <li>We reply within 2 minutes with a fixed price quote.</li>
-    <li>Confirm the booking â€” no upfront payment needed.</li>
+    <li>Confirm the booking — no upfront payment needed.</li>
     <li>Driver arrives at your door on the scheduled date.</li>
     <li>Pay only after you arrive safely at your destination.</li>
 </ol>
 
 <div class="cta-box">
-    <h4>Hire a Car with Driver â€” Any City, Any Vehicle</h4>
+    <h4>Hire a Car with Driver — Any City, Any Vehicle</h4>
     <p>Professional chauffeurs. Fixed prices. 24/7 service. Pay after arrival.</p>
     <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20want%20to%20rent%20a%20car%20with%20driver%20in%20Saudi%20Arabia.%20Details%20please." target="_blank" rel="noopener noreferrer">Book on WhatsApp Now</a>
 </div>
@@ -14401,15 +14401,15 @@ export const blogData: BlogPost[] = [
     title: "Taif to Makkah Taxi: How to Get There, Cost & Transport Options (2024)",
     excerpt: "Complete guide for Taif to Makkah taxi service. Airport transfers from Taif Regional Airport, scenic mountain drive, private car hire, and bus alternatives compared.",
     content: `
-<h2>Getting from Taif to Makkah â€” Every Option Explained</h2>
-<p>Taif, the "City of Roses," sits high in the Al-Hada mountains just <strong>88 km from Makkah</strong>. Many pilgrims fly into <strong>Taif Regional Airport</strong> as a cheaper alternative to Jeddah, then transfer to Makkah by road. The scenic mountain drive through the Al-Hada pass is breathtaking â€” but you need the right transport to enjoy it safely.</p>
+<h2>Getting from Taif to Makkah — Every Option Explained</h2>
+<p>Taif, the "City of Roses," sits high in the Al-Hada mountains just <strong>88 km from Makkah</strong>. Many pilgrims fly into <strong>Taif Regional Airport</strong> as a cheaper alternative to Jeddah, then transfer to Makkah by road. The scenic mountain drive through the Al-Hada pass is breathtaking — but you need the right transport to enjoy it safely.</p>
 
 <h3>Taif to Makkah: Distance & Drive Time</h3>
 <ul>
     <li><strong>Distance:</strong> 88 km via the Al-Hada mountain road</li>
     <li><strong>Drive Time:</strong> 1.5 to 2 hours (winding mountain descent)</li>
     <li><strong>Altitude Drop:</strong> From 1,879m to 277m (1,600m descent!)</li>
-    <li><strong>Road Type:</strong> Well-maintained but winding â€” not for nervous drivers</li>
+    <li><strong>Road Type:</strong> Well-maintained but winding — not for nervous drivers</li>
 </ul>
 
 <h3>Why the Taif-Makkah Road Needs a Professional Driver</h3>
@@ -14425,19 +14425,19 @@ export const blogData: BlogPost[] = [
 <h3>Transport Options Compared</h3>
 <table>
     <tr><th>Option</th><th>Time</th><th>Comfort</th><th>Safety</th><th>Miqat Stop?</th></tr>
-    <tr><td>Private taxi (Haram Taxi)</td><td>1.5-2 hrs</td><td>â­â­â­â­â­</td><td>â­â­â­â­â­</td><td>âœ… Yes</td></tr>
-    <tr><td>Self-drive rental</td><td>1.5-2 hrs</td><td>â­â­â­</td><td>â­â­</td><td>Self</td></tr>
-    <tr><td>SAPTCO Bus</td><td>2.5-3 hrs</td><td>â­â­</td><td>â­â­â­</td><td>âŒ No</td></tr>
+    <tr><td>Private taxi (Haram Taxi)</td><td>1.5-2 hrs</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td>✅ Yes</td></tr>
+    <tr><td>Self-drive rental</td><td>1.5-2 hrs</td><td>⭐⭐⭐</td><td>⭐⭐</td><td>Self</td></tr>
+    <tr><td>SAPTCO Bus</td><td>2.5-3 hrs</td><td>⭐⭐</td><td>⭐⭐⭐</td><td>❌ No</td></tr>
 </table>
 
 <h3>Taif Airport to Makkah Direct Transfer</h3>
-<p>If you are flying into <strong>Taif Regional Airport (TIF)</strong>, we offer direct airport pickup and transfer to your Makkah hotel. Your driver will be waiting at arrivals with a name board, load your luggage, and drive you directly to Makkah â€” approximately 1.5-2 hours.</p>
+<p>If you are flying into <strong>Taif Regional Airport (TIF)</strong>, we offer direct airport pickup and transfer to your Makkah hotel. Your driver will be waiting at arrivals with a name board, load your luggage, and drive you directly to Makkah — approximately 1.5-2 hours.</p>
 
 <h3>Taif Day Trip from Makkah</h3>
 <p>Taif is also a popular day-trip from Makkah. Visit the famous rose farms, the historic Shubra Palace, and the Al-Hada viewpoint. We offer <strong>full-day Taif excursions</strong> with pickup from your Makkah hotel and return the same evening.</p>
 
 <div class="cta-box">
-    <h4>Book Taif â†” Makkah Private Transfer</h4>
+    <h4>Book Taif ↔ Makkah Private Transfer</h4>
     <p>Professional mountain road drivers. Air-conditioned vehicles. Door-to-door service.</p>
     <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20from%20Taif%20to%20Makkah.%20Please%20send%20price." target="_blank" rel="noopener noreferrer">Get Taif Transfer Quote</a>
 </div>
@@ -14466,15 +14466,15 @@ export const blogData: BlogPost[] = [
     title: "AlUla Private Taxi: Airport Transfers, Heritage Tours & Transport Guide (2024)",
     excerpt: "Private taxi and chauffeur services in AlUla, Saudi Arabia. Airport pickup, Hegra tours, Elephant Rock, Maraya Concert Hall transfers. The only way to explore AlUla comfortably.",
     content: `
-<h2>AlUla Private Taxi & Transport â€” Your Complete Guide</h2>
-<p><strong>AlUla</strong> is Saudi Arabia's crown jewel of tourism â€” a UNESCO World Heritage Site home to the ancient Nabataean tombs of <strong>Hegra (Mada'in Saleh)</strong>, the stunning Elephant Rock, and the futuristic Maraya Concert Hall. But getting around AlUla is a challenge: public transport is virtually non-existent, and ride-hailing apps have limited coverage.</p>
+<h2>AlUla Private Taxi & Transport — Your Complete Guide</h2>
+<p><strong>AlUla</strong> is Saudi Arabia's crown jewel of tourism — a UNESCO World Heritage Site home to the ancient Nabataean tombs of <strong>Hegra (Mada'in Saleh)</strong>, the stunning Elephant Rock, and the futuristic Maraya Concert Hall. But getting around AlUla is a challenge: public transport is virtually non-existent, and ride-hailing apps have limited coverage.</p>
 
 <h3>AlUla Airport Transfers</h3>
 <p><strong>AlUla Airport (ULH)</strong> is a small regional airport with limited taxi services. Pre-booking a private transfer is essential:</p>
 <ul>
-    <li><strong>Airport â†’ Hotel:</strong> 15-30 minutes depending on your resort</li>
-    <li><strong>Airport â†’ Old Town:</strong> 20 minutes</li>
-    <li><strong>Airport â†’ Hegra:</strong> 35 minutes</li>
+    <li><strong>Airport → Hotel:</strong> 15-30 minutes depending on your resort</li>
+    <li><strong>Airport → Old Town:</strong> 20 minutes</li>
+    <li><strong>Airport → Hegra:</strong> 35 minutes</li>
 </ul>
 <p>We provide meet-and-greet pickup at AlUla Airport with a name board, luggage assistance, and direct transfer to your accommodation.</p>
 
@@ -14494,10 +14494,10 @@ export const blogData: BlogPost[] = [
 
 <h3>Why AlUla Needs Pre-Booked Transport</h3>
 <ul>
-    <li>âŒ Uber/Careem have minimal coverage in AlUla</li>
-    <li>âŒ No public buses between attractions</li>
-    <li>âŒ Random taxis are unreliable and overpriced</li>
-    <li>âœ… Pre-booked private car = guaranteed, comfortable, fixed price</li>
+    <li>❌ Uber/Careem have minimal coverage in AlUla</li>
+    <li>❌ No public buses between attractions</li>
+    <li>❌ Random taxis are unreliable and overpriced</li>
+    <li>✅ Pre-booked private car = guaranteed, comfortable, fixed price</li>
 </ul>
 
 <div class="cta-box">
@@ -14794,7 +14794,7 @@ export const blogData: BlogPost[] = [
     slug: "riyadh-hajj-2026-complete-guide",
     title: "Riyadh Hajj 2026 Complete Transport Guide — KKIA, Makkah & Mina Transfers",
     excerpt: "Everything Riyadh-based Hajj pilgrims need to know about 2026 transport — KKIA airport coordination, permitted taxis to Makkah, Mina transfers, and pre-booking timelines.",
-    content: `<h2>Riyadh Hajj 2026 — Complete Transport Guide</h2><p>Hajj 2026 falls during Dhul Hijja 1446H — approximately late May to early June 2026. For pilgrims departing from Riyadh or arriving at King Khalid International Airport (KKIA), transport planning is critical. This guide covers every stage.</p><h3>Stage 1 — KKIA Airport to Makkah</h3><p>Many international pilgrims fly into KKIA (Riyadh) rather than KAIA (Jeddah) due to cheaper fares. From KKIA to Makkah is approximately 870km — 8–9 hours by private taxi.</p><p><strong>Critical:</strong> Only vehicles holding <strong>Ministry of Hajj and Umrah permits</strong> can pass Makkah checkpoints during Dhul Hijja. Rideshare apps and unlicensed taxis are turned back. Our fleet carries full Hajj permits. <a href="/services/riyadh-hajj-2026-transfer">See our Hajj 2026 transfer service.</a></p><h3>Stage 2 — Riyadh City to Makkah</h3><p>Pilgrims residing in Riyadh (expats, residents, long-term visitors) book a direct Riyadh–Makkah private taxi. Pickup from your home, compound, or hotel — door to your Makkah accommodation. The Miqat for Riyadh residents is Qarn Al-Manazil (also called Al-Sayl Al-Kabeer) on the Route 15 approach — your driver stops there for Ihram.</p><h3>Stage 3 — Makkah to Mina (Hajj Days 8–13 Dhul Hijja)</h3><p>Movement between Makkah, Mina, Muzdalifah, and Arafat during Hajj days requires Hajj-permitted transport. We coordinate transfers for the key Hajj day movements with pre-booked fixed rates.</p><h3>Pre-Booking Timeline</h3><ul><li><strong>4–8 weeks before Hajj:</strong> Ideal booking window for KKIA–Makkah transfers</li><li><strong>2 weeks before:</strong> Last comfortable booking window</li><li><strong>Less than 1 week:</strong> Limited availability — book immediately if not done</li></ul>`,
+    content: `<h2>Riyadh Hajj 2026 — Complete Transport Guide</h2><p>Hajj 2026 falls during Dhul Hijjah 1447H — approximately late May to early June 2026. For pilgrims departing from Riyadh or arriving at King Khalid International Airport (KKIA), transport planning is critical. This guide covers every stage.</p><h3>Stage 1 — KKIA Airport to Makkah</h3><p>Many international pilgrims fly into KKIA (Riyadh) rather than KAIA (Jeddah) due to cheaper fares. From KKIA to Makkah is approximately 870km — 8–9 hours by private taxi.</p><p><strong>Critical:</strong> Only vehicles holding <strong>Ministry of Hajj and Umrah permits</strong> can pass Makkah checkpoints during Dhul Hijja. Rideshare apps and unlicensed taxis are turned back. Our fleet carries full Hajj permits. <a href="/services/riyadh-hajj-2026-transfer">See our Hajj 2026 transfer service.</a></p><h3>Stage 2 — Riyadh City to Makkah</h3><p>Pilgrims residing in Riyadh (expats, residents, long-term visitors) book a direct Riyadh–Makkah private taxi. Pickup from your home, compound, or hotel — door to your Makkah accommodation. The Miqat for Riyadh residents is Qarn Al-Manazil (also called Al-Sayl Al-Kabeer) on the Route 15 approach — your driver stops there for Ihram.</p><h3>Stage 3 — Makkah to Mina (Hajj Days 8–13 Dhul Hijja)</h3><p>Movement between Makkah, Mina, Muzdalifah, and Arafat during Hajj days requires Hajj-permitted transport. We coordinate transfers for the key Hajj day movements with pre-booked fixed rates.</p><h3>Pre-Booking Timeline</h3><ul><li><strong>4–8 weeks before Hajj:</strong> Ideal booking window for KKIA–Makkah transfers</li><li><strong>2 weeks before:</strong> Last comfortable booking window</li><li><strong>Less than 1 week:</strong> Limited availability — book immediately if not done</li></ul>`,
     date: "2026-06-08",
     author: "Haram Taxi Team",
     category: "Riyadh",

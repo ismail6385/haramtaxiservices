@@ -19,7 +19,7 @@ export default function TermsPage() {
                 <div className="text-center mb-12">
                     <FileText className="w-16 h-16 text-slate-600 mx-auto mb-6" />
                     <h1 className="text-5xl font-bold text-gray-900 mb-4">Terms & Conditions</h1>
-                    <p className="text-xl text-gray-600">Last Updated: December 19, 2024</p>
+                    <p className="text-xl text-gray-600">Last Updated: December 22, 2026</p>
                     <p className="text-gray-600 mt-4">
                         Please read these terms carefully before using our taxi services.
                     </p>

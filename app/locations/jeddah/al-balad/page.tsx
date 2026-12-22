@@ -9,7 +9,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: 'https://haramtaxiservice.com/locations/jeddah/al-balad' },
-    title: 'Al Balad Jeddah Taxi | UNESCO Historic Jeddah City Tour 2026',
+    title: 'Al Balad Jeddah Taxi | UNESCO Historic Jeddah City Tour 2027',
     description: 'Private taxi for Al Balad (Historic Jeddah). UNESCO World Heritage coral houses, Naseef House, Al-Shafi\'i Mosque & old souq. Half-day and full-day city tours — fixed rate.',
     keywords: ['Al Balad taxi Jeddah', 'Historic Jeddah taxi', 'Al Balad city tour', 'UNESCO Jeddah taxi', 'Naseef House Jeddah taxi', 'Al Balad tour car', 'Jeddah old town taxi'],
     openGraph: {

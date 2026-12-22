@@ -249,7 +249,7 @@ export default async function RoutePage({ params }: Props) {
                         {/* Pricing Table */}
                         <div id="pricing" className="bg-white rounded-2xl shadow-sm overflow-hidden scroll-mt-24">
                             <div className="bg-gray-900 text-white p-6">
-                                <h2 className="text-2xl font-bold">{route.h1} Taxi Rates 2026</h2>
+                                <h2 className="text-2xl font-bold">{route.h1} Taxi Rates 2027</h2>
                                 <p className="opacity-80">Competitive quotes for {route.h1}</p>
                             </div>
                             <div className="p-6">

@@ -132,9 +132,9 @@ export default function ArafatPage() {
 
             <section className="py-16 bg-orange-800 text-white text-center">
                 <div className="max-w-2xl mx-auto px-4">
-                    <h2 className="text-3xl font-bold mb-4">Book Arafat Hajj Transport for 2026</h2>
+                    <h2 className="text-3xl font-bold mb-4">Book Arafat Hajj Transport for 2027</h2>
                     <p className="mb-8 opacity-90">WhatsApp your hotel, group size, and Hajj permit details — arrange your Arafat transfer well in advance.</p>
-                    <a href="https://wa.me/966575806733?text=I%20need%20Hajj%20transport%20to%20the%20Plain%20of%20Arafat%202026" target="_blank" rel="noopener noreferrer">
+                    <a href="https://wa.me/966575806733?text=I%20need%20Hajj%20transport%20to%20the%20Plain%20of%20Arafat%202027" target="_blank" rel="noopener noreferrer">
                         <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white border-0 px-8 py-6 text-lg flex items-center gap-2 mx-auto">
                             <WhatsAppIcon className="w-5 h-5" />Book Arafat Transport
                         </Button>

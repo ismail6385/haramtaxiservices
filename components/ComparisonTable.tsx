@@ -19,7 +19,7 @@ export default function ComparisonTable() {
                     </tr>
                     <tr className="border-b border-gray-100 last:border-0 hover:bg-gray-50/50 transition-colors">
                         <td className="p-4 font-medium text-gray-700">Vehicle Type</td>
-                        <td className="p-4 bg-brand-navy-pale/20 text-brand-navy-dark font-bold border-l border-r border-brand-navy-pale/30"><Check className="w-5 h-5 inline mr-2 text-brand-navy" /> GMC, Staria, Camry (2025)</td>
+                        <td className="p-4 bg-brand-navy-pale/20 text-brand-navy-dark font-bold border-l border-r border-brand-navy-pale/30"><Check className="w-5 h-5 inline mr-2 text-brand-navy" /> GMC, Staria, Camry (Late Model)</td>
                         <td className="p-4 text-gray-500"><X className="w-5 h-5 inline mr-2 text-red-400" /> Random / Old Models</td>
                     </tr>
                     <tr className="border-b border-gray-100 last:border-0 hover:bg-gray-50/50 transition-colors">

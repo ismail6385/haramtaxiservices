@@ -145,7 +145,7 @@ export default function AlQunfudhahLocationPage() {
                             <span className="text-sm font-semibold uppercase tracking-wide">Pearl of the Coast</span>
                         </div>
                         <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-                            Al Qunfudhahâ€™s Reliable Taxi Service
+                            Al Qunfudhah’s Reliable Taxi Service
                         </h1>
                         <p className="text-xl md:text-2xl opacity-95 mb-8 leading-relaxed font-light text-cyan-50">
                             Rely on Haram Taxi for smooth, punctual rides to Jeddah, Abha, and local landmarks. Comfort you can count on.
@@ -196,7 +196,7 @@ export default function AlQunfudhahLocationPage() {
                                     </li>
                                     <li className="flex gap-3">
                                         <CheckCircle2 className="w-6 h-6 text-cyan-600 shrink-0" />
-                                        <span><strong>No Hidden Fees:</strong> The price you see is the price you payâ€”no surprises at the end of your ride.</span>
+                                        <span><strong>No Hidden Fees:</strong> The price you see is the price you pay—no surprises at the end of your ride.</span>
                                     </li>
                                     <li className="flex gap-3">
                                         <CheckCircle2 className="w-6 h-6 text-cyan-600 shrink-0" />
@@ -234,7 +234,7 @@ export default function AlQunfudhahLocationPage() {
                                             <tr className="border-b border-gray-200 bg-gray-50">
                                                 <th className="p-4 font-semibold text-gray-900">Service Type</th>
                                                 <th className="p-4 font-semibold text-gray-900">Price Range</th>
-                                                <th className="p-4 font-semibold text-gray-900">Whatâ€™s Included</th>
+                                                <th className="p-4 font-semibold text-gray-900">What’s Included</th>
                                             </tr>
                                         </thead>
                                         <tbody className="divide-y divide-gray-100">
@@ -285,7 +285,7 @@ export default function AlQunfudhahLocationPage() {
                             <div>
                                 <h2 className="text-2xl font-bold text-gray-900 mb-4">Coverage & Localization</h2>
                                 <p className="text-gray-700 mb-4 leading-relaxed">
-                                    We serve many parts of Al Qunfudhah, including Al Khalidiya and Al Aziziyah neighborhoods. Youâ€™ll often find our vehicles near landmarks like the <strong>Historical Castle</strong>, <strong>Palm Beach</strong>, and the <strong>Civil Affairs Office</strong>. We regularly pick up and drop off in postal areas like <strong>28821</strong> and <strong>28822</strong>, ensuring fast access whether youâ€™re by the sea or in the city center.
+                                    We serve many parts of Al Qunfudhah, including Al Khalidiya and Al Aziziyah neighborhoods. You’ll often find our vehicles near landmarks like the <strong>Historical Castle</strong>, <strong>Palm Beach</strong>, and the <strong>Civil Affairs Office</strong>. We regularly pick up and drop off in postal areas like <strong>28821</strong> and <strong>28822</strong>, ensuring fast access whether you’re by the sea or in the city center.
                                 </p>
                                 <p className="text-gray-700 font-medium">Also serving Al Layth, Mahayil Asir, and Al Birk.</p>
                             </div>
@@ -307,7 +307,7 @@ export default function AlQunfudhahLocationPage() {
                             <div className="border-t border-gray-200 pt-8">
                                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Trusted Local Experience</h3>
                                 <p className="text-gray-700 mb-6">
-                                    For years, Haram Taxi has served Al Qunfudhah and the Tihama coast with safe, professional rides. As a fully licensed service, weâ€™ve completed thousands of airport transfers with a 99% on-time record. Our drivers are ID-verified and provide clear, written estimates to protect you from surprises.
+                                    For years, Haram Taxi has served Al Qunfudhah and the Tihama coast with safe, professional rides. As a fully licensed service, we’ve completed thousands of airport transfers with a 99% on-time record. Our drivers are ID-verified and provide clear, written estimates to protect you from surprises.
                                 </p>
                                 <div className="flex gap-4">
                                     <span className="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full text-sm font-semibold">Licensed</span>
@@ -349,11 +349,11 @@ export default function AlQunfudhahLocationPage() {
                                 <div className="space-y-4">
                                     <blockquote className="text-sm italic text-gray-600">
                                         &quot;Super clean AC car and the driver was right on time for my Jeddah trip. Made the long drive very smooth.&quot;
-                                        <footer className="text-xs font-bold text-gray-900 mt-2">â€” Ahmed, Al Khalidiya</footer>
+                                        <footer className="text-xs font-bold text-gray-900 mt-2">— Ahmed, Al Khalidiya</footer>
                                     </blockquote>
                                     <blockquote className="text-sm italic text-gray-600">
                                         &quot;Professional service to the hospital. No stress, just comfort.&quot;
-                                        <footer className="text-xs font-bold text-gray-900 mt-2">â€” Sarah, 28821</footer>
+                                        <footer className="text-xs font-bold text-gray-900 mt-2">— Sarah, 28821</footer>
                                     </blockquote>
                                 </div>
                                 <div className="mt-6 pt-6 border-t border-gray-100">

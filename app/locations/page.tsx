@@ -44,9 +44,9 @@ const provinces = [
         hoverBorder: 'hover:border-emerald-500',
         hoverBg: 'hover:bg-emerald-50',
         textColor: 'group-hover:text-emerald-700',
-        desc: 'The holiest region — Hajj 2026 permitted vehicles, KAIA airport, Haram transfers',
+        desc: 'The holiest region — Hajj 2027 permitted vehicles, KAIA airport, Haram transfers',
         cities: ['Makkah', 'Jeddah', 'Taif', 'Rabigh', 'KAEC', 'Al Qunfudhah'],
-        highlight: 'Hajj 2026 Priority',
+        highlight: 'Hajj 2027 Priority',
     },
     {
         name: 'Madinah Region',

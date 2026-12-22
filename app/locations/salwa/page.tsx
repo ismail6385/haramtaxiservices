@@ -256,9 +256,9 @@ export default function SalwaLocationPage() {
                                     For over 5 years, we have facilitated thousands of border crossings at Salwa. Our drivers are licensed, background-checked, and carry valid permits for border zones. We ensure you reach the passport control safely and comfortably.
                                 </p>
                                 <div className="flex gap-4 text-sm font-semibold text-emerald-700">
-                                    <span>âœ“ Licensed</span>
-                                    <span>âœ“ Insured</span>
-                                    <span>âœ“ Background-checked</span>
+                                    <span>✓ Licensed</span>
+                                    <span>✓ Insured</span>
+                                    <span>✓ Background-checked</span>
                                 </div>
                             </div>
 
