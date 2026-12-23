@@ -96,6 +96,12 @@ export default async function ServiceCategoryPage({ params }: Props) {
                             </Button>
                         </Link>
                     </div>
+                    {cat.slug === 'intercity-gcc-border' && (
+                        <p className="mt-6 text-sm text-white/80">
+                            Planning a trip to Bahrain, Qatar, the UAE, Kuwait or Oman?{' '}
+                            <Link href="/gcc-cross-border-taxi" className="text-brand-gold underline">See every cross-border route with distances and prices</Link>
+                        </p>
+                    )}
                     <HeroBookingForm className="mt-8" />
                 </div>
             </div>

@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         '/terms',
         '/services', // The main services page
         '/routes',   // The main routes page
+        '/gcc-cross-border-taxi',
         '/blog',     // The main blog page
     ].map((route) => ({
         url: `${baseUrl}${route}`,

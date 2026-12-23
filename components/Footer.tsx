@@ -39,6 +39,7 @@ export default function Footer() {
 
     const popularRoutes = [
         { name: 'Routes Index', href: '/routes' },
+        { name: 'GCC Cross-Border Taxi', href: '/gcc-cross-border-taxi' },
         { name: 'Riyadh to Bahrain', href: '/routes/riyadh-to-bahrain' },
         { name: 'Jeddah to Riyadh', href: '/routes/jeddah-to-riyadh' },
         { name: 'Dammam to Madinah', href: '/routes/dammam-to-madinah' },
