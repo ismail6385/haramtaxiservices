@@ -5,7 +5,7 @@ import HeroBookingForm from '@/components/HeroBookingForm';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/tools/taxi-fare-calculator' },
-    title: 'Taxi Fare Calculator Saudi Arabia | Estimates for Makkah, Madinah',
+    title: 'Saudi Taxi Fare Calculator | Makkah, Madinah, Jeddah, Riyadh & GCC',
     description: 'Calculate taxi fares instantly for Jeddah to Makkah, Madinah, and other cities. Get accurate price estimates for Sedan, GMC Yukon, and Hiace based on current market rates.',
     keywords: ['taxi fare calculator Saudi Arabia', 'Jeddah to Makkah taxi price', 'Madinah taxi rates', 'taxi cost calculator', 'Haram taxi prices'],
 };

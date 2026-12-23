@@ -90,7 +90,8 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Makkah to Madinah?", answer: "It typically takes around a competitive rate.5 hours by private taxi." },
+            { question: "How much is a taxi from Makkah to Madinah?", answer: "From 450 SAR in a Toyota Camry, 550 SAR in a Hyundai Staria and 1,000 SAR in a GMC Yukon XL, for the whole vehicle (not per person)." },
+            { question: "How long is the drive from Makkah to Madinah?", answer: "About 450 km, which takes around 4.5 hours by private taxi, plus any stop at Badr or the Miqat." },
             { question: "Can we stop at Meeqat?", answer: "Yes, our drivers are happy to stop at Meeqat for Ihram." }
         ]
     },
@@ -710,29 +711,32 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "al-ahsa-to-qatar",
-        title: "Al Ahsa to Qatar Border (Salwa) Taxi",
-        description: "Taxi from Al Ahsa to Salwa border (Qatar).",
-        h1: "Al Ahsa to Qatar Border Transfer",
+        title: "Al Ahsa to Qatar Border (Salwa) Taxi | Distance 150 km, 1.5 Hours",
+        description: "Private taxi from Al Ahsa (Hofuf, Mubarraz) to the Salwa border with Qatar. About 150 km and 1.5 hours. Fixed price for the whole car, card or cash, WhatsApp booking.",
+        h1: "Al Ahsa to Qatar Border (Salwa) Taxi",
         distance: "150 km",
         duration: "1.5 hours",
-        content: "Quick transfer to the Qatar border.",
+        content: "The Al Ahsa to Qatar border distance is about 150 km. From Hofuf or Mubarraz the drive to the Salwa crossing takes around 1.5 hours on the Salwa road (Route 95 / Route 10). Salwa is the Saudi side of the only land border with Qatar; the Qatari side is Abu Samra, and Doha is roughly another 95 km (about 1 hour) beyond the border. We pick you up from your home, hotel or Al Ahsa Airport, drive you to the Salwa border, and can continue to Doha when your trip and documents allow. Private vehicle only, no sharing, fixed price agreed on WhatsApp before you travel.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
         ],
         faqs: [
-                  {
-                            "question": "How long is the drive from Al Ahsa to Qatar border?",
-                            "answer": "The Al Ahsa to Salwa border crossing is approximately 150 km and takes around 1.5 hours."
-                  },
-                  {
-                            "question": "Which border crossing is used for Al Ahsa to Qatar?",
-                            "answer": "We use the Salwa border crossing, which is the main entry point into Qatar from Saudi Arabia."
-                  },
-                  {
-                            "question": "Do I need a visa for Qatar from Saudi Arabia?",
-                            "answer": "GCC nationals can enter Qatar without a visa. Other nationalities should check Qatar's entry requirements in advance."
-                  }
-        ]
+            { question: "What is the distance from Al Ahsa to the Qatar border?", answer: "About 150 km from Hofuf city centre to the Salwa border crossing. From Mubarraz it is slightly further. The drive takes around 1.5 hours." },
+            { question: "How far is Doha from Al Ahsa?", answer: "Roughly 245 km in total: about 150 km to the Salwa border, then around 95 km from Abu Samra (Qatar side) to Doha. Allow 3 to 3.5 hours including the border formalities." },
+            { question: "Which border crossing is used for Al Ahsa to Qatar?", answer: "Salwa on the Saudi side and Abu Samra on the Qatari side. It is the only land border between Saudi Arabia and Qatar." },
+            { question: "How long does the border crossing take?", answer: "Usually 30 to 60 minutes, and longer on weekends, holidays and during major events in Qatar. We plan your pickup time around this." },
+            { question: "Do I need a visa for Qatar?", answer: "GCC nationals can enter with their national ID. Other nationalities need a valid Qatar visa or visa waiver. Share your nationality when booking and we will advise, but please confirm the latest rules with the Qatari authorities." },
+            { question: "Can you pick me up from Al Ahsa Airport?", answer: "Yes. We pick up from Al Ahsa International Airport, hotels in Hofuf and Mubarraz, and any address in the Al Ahsa governorate." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash (SAR)." },
+        ],
+        showPilgrimTips: false,
+        contextualLinks: [
+            { label: "Salwa Border Guide", href: "/locations/salwa" },
+            { label: "Al Ahsa to Dammam", href: "/routes/al-ahsa-to-dammam" },
+            { label: "Riyadh to Doha", href: "/routes/riyadh-to-doha" },
+        ],
     },
     {
         slug: "buraidah-to-unayzah",
@@ -4313,6 +4317,117 @@ export const routesData: RouteData[] = [
         ]
     },
     {
+        slug: "haram-to-masjid-aisha",
+        title: "Taxi from Haram to Masjid Aisha (Taneem) | Umrah Miqat Fare & Return",
+        description: "Private taxi from Masjid al-Haram to Masjid Aisha (Al Taneem) for Ihram, with the driver waiting and returning you to the Haram. About 7.5 km, 15–25 minutes. Fixed fare on WhatsApp.",
+        h1: "Haram to Masjid Aisha (Taneem) Taxi",
+        distance: "About 7.5 km",
+        duration: "15–25 minutes",
+        content: "Masjid Aisha, also called Masjid al-Taneem, is the nearest Miqat point for people already in Makkah who want to perform another Umrah. It is about 7.5 km north of Masjid al-Haram, and the drive takes 15 to 25 minutes depending on traffic. Our driver picks you up from your hotel near the Haram, takes you to Masjid Aisha, waits while you change into Ihram and pray, then brings you back to the Haram to perform your Umrah. Book one-way or return, for yourself or the whole family. The fare is fixed and confirmed on WhatsApp before the trip.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "What is the taxi fare from the Haram to Masjid Aisha?", answer: "Fares depend on the vehicle and whether you want one-way or return with waiting. Send us your hotel name and group size on WhatsApp and we confirm a fixed fare straight away. Card and cash are accepted." },
+            { question: "How far is Masjid Aisha from Masjid al-Haram?", answer: "About 7.5 km. The drive takes 15 to 25 minutes, and longer at peak times such as after Isha, Fridays and Ramadan." },
+            { question: "Will the driver wait while I put on Ihram?", answer: "Yes. With a return booking the driver waits at Masjid Aisha while you change, make your intention and pray, then drives you back to the Haram." },
+            { question: "Who uses Masjid Aisha as a Miqat?", answer: "People who are already inside Makkah (residents and visitors staying in the city) and want to perform an additional Umrah go outside the Haram boundary to Al Taneem to enter Ihram." },
+            { question: "Can you pick up from any Makkah hotel?", answer: "Yes. We pick up from hotels around the Haram, Aziziyah, Al Awali and other Makkah districts." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash (SAR)." },
+        ],
+        showPilgrimTips: false,
+        contextualLinks: [
+            { label: "Taxi to Ji'ranah Miqat", href: "/routes/haram-to-jiranah" },
+            { label: "Makkah Taxi Service", href: "/locations/makkah" },
+            { label: "Masjid al-Haram Guide", href: "/locations/makkah/masjid-al-haram" },
+            { label: "Makkah Ziyarat Tour", href: "/routes/makkah-ziyarat-tour" },
+        ],
+    },
+    {
+        slug: "haram-to-jiranah",
+        title: "Taxi from Haram to Masjid Ji'ranah | Umrah Miqat Fare & Return",
+        description: "Private taxi from Masjid al-Haram to Masjid al-Ji'ranah for Ihram, with waiting and return to the Haram. About 25 km, 30–40 minutes. Fixed fare confirmed on WhatsApp.",
+        h1: "Haram to Masjid Ji'ranah Taxi",
+        distance: "About 25 km",
+        duration: "30–40 minutes",
+        content: "Masjid al-Ji'ranah is a historic Miqat northeast of Makkah, where the Prophet ﷺ entered Ihram for Umrah after the Battle of Hunayn. Many pilgrims staying in Makkah choose it for an additional Umrah. It is about 25 km from Masjid al-Haram, and the drive takes 30 to 40 minutes depending on traffic. Our driver collects you from your hotel, waits at Ji'ranah while you change into Ihram and pray, then brings you back to the Haram. You can also combine it with a Makkah Ziyarat tour. The fare is fixed and agreed on WhatsApp before you travel.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+        ],
+        faqs: [
+            { question: "What is the taxi fare from the Haram to Masjid Ji'ranah?", answer: "Fares depend on the vehicle and whether you book one-way or return with waiting. Share your hotel and group size on WhatsApp for an instant fixed fare. Card and cash are accepted." },
+            { question: "How far is Ji'ranah from Masjid al-Haram?", answer: "About 25 km, which takes 30 to 40 minutes by car. Allow extra time on Fridays and during Ramadan." },
+            { question: "Will the driver wait for me at Ji'ranah?", answer: "Yes. On a return booking the driver waits while you enter Ihram and pray, then takes you straight back to the Haram for your Umrah." },
+            { question: "Is Ji'ranah or Masjid Aisha better for Umrah from Makkah?", answer: "Both are valid Miqat points for people already in Makkah. Masjid Aisha (Taneem) is closer, about 7.5 km. Ji'ranah is further but quieter and has historic significance." },
+            { question: "Can I combine Ji'ranah with Ziyarat?", answer: "Yes. Ask for a Ziyarat plus Ji'ranah package and the driver will plan the stops around your Umrah." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash (SAR)." },
+        ],
+        showPilgrimTips: false,
+        contextualLinks: [
+            { label: "Taxi to Masjid Aisha (Taneem)", href: "/routes/haram-to-masjid-aisha" },
+            { label: "Makkah Taxi Service", href: "/locations/makkah" },
+            { label: "Makkah Ziyarat Tour", href: "/routes/makkah-ziyarat-tour" },
+        ],
+    },
+    {
+        slug: "jazan-to-dammam",
+        title: "Jazan to Dammam Taxi | ~1,500 km, 15–16 Hours by Car",
+        description: "Private long-distance taxi from Jazan to Dammam and Al Khobar. About 1,500 km, 15 to 16 hours by car via Riyadh. Two drivers on request, fixed price, card or cash.",
+        h1: "Jazan to Dammam Taxi",
+        distance: "About 1,500 km",
+        duration: "15–16 hours",
+        content: "How many hours is it from Jazan to Dammam by car? The drive is about 1,500 km and takes 15 to 16 hours with rest stops, usually via Abha or Bisha and then Riyadh before the final stretch to the Eastern Province. Our private taxi picks you up anywhere in Jazan and drives you door to door to Dammam, Al Khobar or Dhahran. For a trip this long we can provide two drivers who take turns, so you can travel overnight safely. Choose a Camry, Staria or GMC Yukon XL for families and luggage. The price is fixed and agreed on WhatsApp before you travel.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+        ],
+        faqs: [
+            { question: "How many hours is Jazan to Dammam by car?", answer: "About 15 to 16 hours, including stops for prayer, fuel and food. The distance is roughly 1,500 km." },
+            { question: "Which way does the driver go?", answer: "Usually inland via Abha or Bisha and then Riyadh, joining the Riyadh–Dammam highway. Your driver picks the fastest safe route on the day." },
+            { question: "Can you provide two drivers?", answer: "Yes. For this route we recommend two drivers who share the driving, especially for overnight trips." },
+            { question: "Can we break the journey in Riyadh?", answer: "Yes. You can stop overnight in Riyadh and continue the next day. Ask for a two-day quote." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash (SAR)." },
+        ],
+        showPilgrimTips: false,
+        contextualLinks: [
+            { label: "Jazan to Riyadh", href: "/routes/jazan-to-riyadh" },
+            { label: "Riyadh to Dammam", href: "/routes/riyadh-to-dammam" },
+            { label: "Jazan Taxi", href: "/locations/jazan" },
+            { label: "Dammam Taxi", href: "/locations/dammam" },
+        ],
+    },
+    {
+        slug: "haradh-to-dammam",
+        title: "Haradh to Dammam Taxi | Distance ~300 km, About 3 Hours",
+        description: "Private taxi from Haradh to Dammam, Al Khobar and King Fahd Airport. About 300 km and 3 hours via Al Ahsa. Fixed price for the whole car, card or cash.",
+        h1: "Haradh to Dammam Taxi",
+        distance: "About 300 km",
+        duration: "About 3 hours",
+        content: "The Haradh to Dammam distance is about 300 km, and the drive takes around 3 hours via Al Ahsa (Hofuf) on the main Eastern Province highways. We pick up from Haradh town, camps and work sites and drive you directly to Dammam, Al Khobar, Dhahran or King Fahd International Airport. The route is popular with oil and gas workers on rotation and families visiting the Eastern Province. Private vehicle only, fixed price agreed on WhatsApp before you travel.",
+        pricing: [
+            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
+        ],
+        faqs: [
+            { question: "What is the distance from Haradh to Dammam?", answer: "About 300 km. The drive takes roughly 3 hours with a short stop." },
+            { question: "Can you pick up from a camp or work site in Haradh?", answer: "Yes. Share the site location pin on WhatsApp. If the site needs a gate pass, please arrange it before pickup." },
+            { question: "Do you go to King Fahd International Airport?", answer: "Yes. We can drive you from Haradh straight to King Fahd International Airport (DMM). Share your flight time and we plan the pickup." },
+            { question: "Can I book a crew transfer for a group?", answer: "Yes. A Toyota Hiace carries up to 11 passengers with luggage. Regular rotation bookings can be arranged." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash (SAR)." },
+        ],
+        showPilgrimTips: false,
+        contextualLinks: [
+            { label: "Al Ahsa to Dammam", href: "/routes/al-ahsa-to-dammam" },
+            { label: "Dammam Taxi", href: "/locations/dammam" },
+        ],
+    },
+    {
         slug: "jubail-to-riyadh",
         title: "Jubail to Riyadh Taxi | Corporate Long-Distance Transfer",
         description: "Direct taxi from Jubail Industrial City to Riyadh. Premium business transfers via secure private cars and SUVs.",
@@ -4523,30 +4638,32 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "qassim-to-makkah",
-        title: "Qassim to Makkah Taxi | Umrah Transfer Service",
-        description: "Private taxi from Qassim (Buraidah/Unaizah) to Makkah. Premium Umrah vehicle bookings.",
+        title: "Qassim to Makkah Taxi | Buraidah & Unaizah Umrah Transfer, ~900 km",
+        description: "Private taxi from Al Qassim (Buraidah, Unaizah, Ar Rass) to your Makkah hotel. About 850–950 km, 8–9 hours, Miqat stop for Ihram. Fixed price, card or cash.",
         h1: "Qassim to Makkah Taxi Service",
-        distance: "850 km",
-        duration: "8 hours",
-        content: "Traveling from Al-Qassim for Umrah? We provide seamless direct transfers from Buraidah and Unaizah straight to your hotel in Makkah via the fast Makkah highway. Comfortable vehicles for families aiming for peace-of-mind travel.",
+        distance: "850–950 km",
+        duration: "8–9 hours",
+        content: "Travelling from Al Qassim for Umrah? We drive you from Buraidah, Unaizah, Ar Rass or any Qassim town straight to your hotel in Makkah. The distance is about 850 to 950 km depending on your pickup city and the road taken, and the drive takes 8 to 9 hours with prayer and rest stops. Your driver stops at the Miqat on your route so you can enter Ihram before reaching the Haram. Choose a Camry for up to 4 passengers, or a GMC Yukon XL or Hyundai Staria for families with luggage. Long overnight trips can be arranged with two drivers on request.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
+            { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-                  {
-                            "question": "How long is the drive from Qassim to Makkah?",
-                            "answer": "The journey is approximately 850 km and takes around 8 hours by private taxi via the Makkah highway."
-                  },
-                  {
-                            "question": "Is this taxi suitable for Umrah from Qassim?",
-                            "answer": "Yes, this is one of our most popular Umrah departure routes from the Qassim region."
-                  },
-                  {
-                            "question": "Can I stop at Meeqat on the way to Makkah?",
-                            "answer": "Yes, we can stop at the appropriate Meeqat point for Ihram before entering Makkah."
-                  }
-        ]
+            { question: "How far is Qassim from Makkah?", answer: "About 850 to 950 km depending on whether you start in Buraidah, Unaizah or Ar Rass and which highway is used. Your exact route is confirmed when you book." },
+            { question: "How long is the drive from Qassim to Makkah?", answer: "Around 8 to 9 hours by private car, including short stops for prayer, fuel and food." },
+            { question: "Will the driver stop at the Miqat?", answer: "Yes. The driver stops at the Miqat on your route so you can change into Ihram and pray before continuing to Makkah. Tell us when booking if you are travelling for Umrah." },
+            { question: "Can I book a return trip or a Makkah to Madinah leg?", answer: "Yes. Many Qassim families book Qassim to Makkah, then Makkah to Madinah, and back to Qassim. Ask for a multi-leg quote on WhatsApp." },
+            { question: "Can you pick up from Qassim Airport?", answer: "Yes. We pick up from Prince Naif bin Abdulaziz Airport (ELQ) in Buraidah as well as homes and hotels anywhere in Al Qassim." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash (SAR)." },
+        ],
+        showPilgrimTips: true,
+        contextualLinks: [
+            { label: "Buraidah Taxi", href: "/locations/buraidah" },
+            { label: "Makkah to Madinah", href: "/routes/makkah-to-madinah" },
+            { label: "Umrah Taxi Service", href: "/services/umrah-taxi" },
+        ],
     },
     {
         slug: "dammam-to-riyadh",

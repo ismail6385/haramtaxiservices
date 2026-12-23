@@ -57,7 +57,7 @@ export default function SalwaLocationPage() {
     const faqs = [
         {
             question: "How much is a taxi to Salwa border?",
-            answer: "Fares depend on pickup location. From Al Ahsa, it's typically Get Quote From Dammam, a competitive rate."
+            answer: "Fares depend on your pickup city and vehicle. Salwa is about 150 km from Al Ahsa and about 300 km from Dammam. Message us on WhatsApp for a fixed quote."
         },
         {
             question: "Do you cross into Qatar?",

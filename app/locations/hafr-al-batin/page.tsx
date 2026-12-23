@@ -65,7 +65,7 @@ export default function HafrLocationPage() {
         },
         {
             question: "How much is a taxi to the Kuwait border?",
-            answer: "A standard sedan trip to the Al Raqi border typically costs a competitive rate."
+            answer: "Fares depend on your pickup point and vehicle. Message us on WhatsApp for a fixed quote for the trip to the Al Raqai border."
         },
         {
             question: "Do you serve King Khalid Military City (KKMC)?",
