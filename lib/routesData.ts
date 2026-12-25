@@ -76,23 +76,23 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "makkah-to-madinah",
-        title: "Makkah to Madinah Taxi Service | VIP Transport",
-        description: "Comfortable private taxi from Makkah Hotel to Madinah. Stop at Badr Ziyarat included. GMC, Staria, and Camry available. Book now for a spiritual journey.",
-        h1: "Makkah to Madinah Taxi Transfer",
-        distance: "450 km",
-        duration: "4 hours 30 minutes",
-        content: "Travel between the Holy Cities via the Hijrah Highway. Our service includes optional stops at Meeqat or Badr Ziyarat upon request. Enjoy a smooth ride in our modern, air-conditioned vehicles.",
+        title: "Makkah to Madinah Taxi | Private Umrah Transfer",
+        description: "Private taxi from your Makkah hotel to Madinah. Camry, Staria, GMC Yukon XL, Hiace or Coaster. About 435–450 km, 4–5 hours. Optional stops on request.",
+        h1: "Makkah to Madinah Private Taxi Transfer",
+        distance: "About 435–450 km",
+        duration: "4 - 5 hours",
+        content: "A private transfer from your hotel or address in Makkah to your destination in Madinah, usually on the Hijrah Highway. The drive is about 435–450 km and takes around 4–5 hours, plus any breaks. Optional stops, such as a Badr detour or a Miqat stop, can be requested when you book; the time and any change to the fare are confirmed before booking.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "From 550 SAR", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         faqs: [
             { question: "How much is a taxi from Makkah to Madinah?", answer: "From 450 SAR in a Toyota Camry, 550 SAR in a Hyundai Staria and 1,000 SAR in a GMC Yukon XL, for the whole vehicle (not per person)." },
-            { question: "How long is the drive from Makkah to Madinah?", answer: "About 450 km, which takes around 4.5 hours by private taxi, plus any stop at Badr or the Miqat." },
-            { question: "Can we stop at Meeqat?", answer: "Yes, our drivers are happy to stop at Meeqat for Ihram." }
+            { question: "How long is the drive from Makkah to Madinah?", answer: "About 435–450 km, which takes around 4–5 hours of driving, plus any breaks or optional detour." },
+            { question: "Can we arrange a Miqat stop?", answer: "Tell us before booking if your plans include a Miqat stop, so the route, timing and any extra cost can be confirmed. Our drivers do not give religious rulings." }
         ]
     },
     {
