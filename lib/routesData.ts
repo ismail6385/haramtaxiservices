@@ -2800,18 +2800,18 @@ export const routesData: RouteData[] = [
     {
         slug: "khobar-to-madinah",
         title: "Khobar to Madinah Taxi | Private Intercity Transfer",
-        description: "Private taxi from Khobar to Madinah, door to door with a professional driver. Fixed price, 24/7. About 1,280 km.",
+        description: "Private taxi from Al Khobar to Madinah, door to door. About 1,240 km and 10–12 hours of driving. Camry, Staria or GMC Yukon XL, fixed quote on WhatsApp.",
         h1: "Khobar to Madinah Taxi Service",
-        distance: "About 1,280 km",
-        duration: "12.5 - 13.5 hours",
-        content: "Travel from Khobar to Madinah in a private car with your own driver. We pick you up from your home, hotel or airport in Khobar and drive you directly to your address in Madinah, with no shared rides or changes. The trip is about 1,280 km and usually takes 12.5 - 13.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        distance: "About 1,240 km",
+        duration: "10 - 12 hours (driving)",
+        content: "Travel from Khobar to Madinah in a private car with your own driver. We pick you up from your home, hotel or airport in Khobar and drive you directly to your address in Madinah, with no shared rides or changes. The trip is about 1,240 km, with about 10 to 12 hours of driving before stops. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Khobar to Madinah?", answer: "The journey is about 1,280 km and usually takes 12.5 - 13.5 hours, depending on traffic." },
+            { question: "How long is the drive from Khobar to Madinah?", answer: "The journey is about 1,240 km, with about 10 to 12 hours of driving. Allow extra time for rest, meal and prayer stops, traffic and road conditions." },
             { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
             { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
         ]
@@ -2819,18 +2819,18 @@ export const routesData: RouteData[] = [
     {
         slug: "madinah-to-khobar",
         title: "Madinah to Khobar Taxi | Private Intercity Transfer",
-        description: "Private taxi from Madinah to Khobar, door to door with a professional driver. Fixed price, 24/7. About 1,280 km.",
+        description: "Private taxi from Madinah to Al Khobar, door to door. About 1,240 km and 10–12 hours of driving. Camry, Staria or GMC Yukon XL, fixed quote on WhatsApp.",
         h1: "Madinah to Khobar Taxi Service",
-        distance: "About 1,280 km",
-        duration: "12.5 - 13.5 hours",
-        content: "Travel from Madinah to Khobar in a private car with your own driver. We pick you up from your home, hotel or airport in Madinah and drive you directly to your address in Khobar, with no shared rides or changes. The trip is about 1,280 km and usually takes 12.5 - 13.5 hours. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
+        distance: "About 1,240 km",
+        duration: "10 - 12 hours (driving)",
+        content: "Travel from Madinah to Khobar in a private car with your own driver. We pick you up from your home, hotel or airport in Madinah and drive you directly to your address in Khobar, with no shared rides or changes. The trip is about 1,240 km, with about 10 to 12 hours of driving before stops. On this long journey we plan rest, meal and prayer stops, and an overnight stop can be arranged on request.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Madinah to Khobar?", answer: "The journey is about 1,280 km and usually takes 12.5 - 13.5 hours, depending on traffic." },
+            { question: "How long is the drive from Madinah to Khobar?", answer: "The journey is about 1,240 km, with about 10 to 12 hours of driving. Allow extra time for rest, meal and prayer stops, traffic and road conditions." },
             { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops are planned into the trip, and we can arrange an overnight stop on request." },
             { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
         ]

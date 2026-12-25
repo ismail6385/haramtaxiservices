@@ -54,18 +54,25 @@ function kmToMiles(kmStr: string): string {
 }
 
 function durationToMinutes(duration: string): string {
+    // Ranges ("12.5 - 13.5 hours") have no single minute value; showing one would be misleading.
+    if (/\d\s*[-–]\s*\d/.test(duration)) return '';
     let total = 0;
-    const h = duration.match(/(\d+)\s*hour/i);
+    const h = duration.match(/(\d+(?:\.\d+)?)\s*hour/i);
     const m = duration.match(/(\d+)\s*min/i);
-    if (h) total += parseInt(h[1]) * 60;
+    if (h) total += Math.round(parseFloat(h[1]) * 60);
     if (m) total += parseInt(m[1]);
     return total ? `${total} min` : '';
 }
 
+// Routes with their own dedicated page under app/routes/<slug>/
+const DEDICATED_ROUTE_PAGES = new Set(['khobar-to-madinah']);
+
 export async function generateStaticParams() {
-    return routesData.map((route) => ({
-        slug: route.slug,
-    }));
+    return routesData
+        .filter((route) => !DEDICATED_ROUTE_PAGES.has(route.slug))
+        .map((route) => ({
+            slug: route.slug,
+        }));
 }
 
 export default async function RoutePage({ params }: Props) {
