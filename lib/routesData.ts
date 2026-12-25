@@ -5779,40 +5779,40 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "taif-to-khobar",
-        title: "Taif to Al Khobar Taxi | Eastern Province Transfer — 900km",
-        description: "Private taxi from Taif to Al Khobar. Door-to-door long-haul transfer via Route 65 and Route 40. Fixed rate, approximately 9 hours, one rest stop.",
-        h1: "Taif to Al Khobar Private Taxi — 900km Eastern Province",
-        distance: "900 km",
-        duration: "9 hours",
-        content: "Taif to Al Khobar is one of the longer intercity routes in Saudi Arabia, connecting the Hejaz highland city with the Aramco hub and Eastern Province coastal strip. The journey follows Route 15 north to the Taif–Riyadh highway (Route 65), then Route 40 east to Al Khobar — approximately 9 hours with one scheduled prayer and rest stop. Popular with Eastern Province residents who holiday in Taif or with expats connecting to Aramco Dhahran Compound after pilgrimage travel. We also serve Dammam, Dhahran, and Jubail on this corridor.",
+        title: "Taif to Al Khobar Taxi | Private Long-Distance Transfer",
+        description: "Private taxi from Taif to Al Khobar, Dhahran or Dammam. About 1,200 km and 11–12 hours of driving, with stops planned around you. Quote per vehicle.",
+        h1: "Taif to Al Khobar Private Taxi Service",
+        distance: "About 1,200 km",
+        duration: "11 - 12 hours (driving)",
+        content: "Taif to Al Khobar is one of the longest intercity journeys in Saudi Arabia, crossing from the Hejaz mountains to the Gulf coast. The drive is about 1,200 km; the usual road route passes Riyadh roughly two-thirds of the way, and driving time is around 11–12 hours before stops. Prayer, meal and rest breaks are planned with you when you book, so total travel time is usually a full day. We can drop you in Al Khobar, Dhahran or Dammam, with Jubail quoted separately.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
         ],
         faqs: [
-            { question: "How long is the Taif to Al Khobar drive?", answer: "Taif to Al Khobar is approximately 900km and takes 9 hours with one scheduled rest stop. The route goes via the Taif–Riyadh highway then east on Route 40 to the Eastern Province." },
-            { question: "Can the taxi continue to Dammam or Dhahran from Khobar?", answer: "Yes. Al Khobar, Dammam, and Dhahran are all on the same Eastern Province corridor — approximately 30 minutes apart. We deliver to your specific address anywhere in the Eastern Province." },
-            { question: "Is this a good route for Aramco employees?", answer: "Yes. We regularly serve Aramco compound residents travelling to/from Taif and Makkah for Umrah or holidays. We can arrange pickup from the Aramco residential compound gate." }
+            { question: "How long is the Taif to Al Khobar drive?", answer: "About 1,200 km, or around 11–12 hours of driving before stops. With prayer, meal and rest breaks, expect a full day on the road." },
+            { question: "Can the taxi continue to Dammam or Dhahran?", answer: "Yes. Dhahran and Dammam are next to Al Khobar. Give us the exact address and the fare is quoted for that destination." },
+            { question: "Can I be picked up or dropped at a residential compound?", answer: "Compounds control their own access. Tell us when you book; access must be arranged in advance, otherwise the pickup or drop-off is at the gate." }
         ]
     },
     {
         slug: "khobar-to-taif",
-        title: "Al Khobar to Taif Taxi | Eastern Province to Highland Transfer — 900km",
-        description: "Private taxi from Al Khobar to Taif. Door-to-door intercity transfer via Route 40 and Route 65. Fixed rate, approximately 9 hours.",
-        h1: "Al Khobar to Taif Private Taxi — 900km Direct Transfer",
-        distance: "900 km",
-        duration: "9 hours",
-        content: "Travel from Al Khobar and the Eastern Province to the cool mountain city of Taif. Popular for Eastern Province families escaping the summer humidity for Taif's highland resorts, and for Aramco employees connecting to the Hejaz for Umrah. The 900km journey follows Route 40 west to Route 65, then Route 15 south to Taif. One prayer and rest stop included. We also pick up from Dammam, Dhahran, Jubail, and all Eastern Province locations.",
+        title: "Al Khobar to Taif Taxi | Private Long-Distance Transfer",
+        description: "Private taxi from Al Khobar, Dhahran or Dammam to Taif. About 1,200 km and 11–12 hours of driving, with stops planned around you. Quote per vehicle.",
+        h1: "Al Khobar to Taif Private Taxi Service",
+        distance: "About 1,200 km",
+        duration: "11 - 12 hours (driving)",
+        content: "Travel from Al Khobar and the Eastern Province to the mountain city of Taif, popular with families escaping the summer humidity of the coast. The drive is about 1,200 km; the usual road route passes Riyadh roughly a third of the way, and driving time is around 11–12 hours before stops. Prayer, meal and rest breaks are planned with you when you book. Pickup can also be arranged from Dhahran, Dammam or Jubail, each quoted for the actual address.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
         ],
         faqs: [
-            { question: "How long is the Al Khobar to Taif drive?", answer: "Al Khobar to Taif is approximately 900km and takes 9 hours with one rest stop. The route goes west on Route 40 then south on Route 65 toward Taif." },
-            { question: "Can I be dropped at Al Hada or Shafa resort?", answer: "Yes. We deliver to any Taif location including Al Hada mountain resort, Shafa highlands, Al Hawiya, and all Taif city hotels. Provide your exact accommodation when booking." },
-            { question: "Do you serve Dammam and Jubail for this route?", answer: "Yes. We pick up from Al Khobar, Dammam, Dhahran Aramco compound, and Jubail for the Taif transfer. All Eastern Province locations are served." }
+            { question: "How long is the Al Khobar to Taif drive?", answer: "About 1,200 km, or around 11–12 hours of driving before stops. With prayer, meal and rest breaks, expect a full day on the road." },
+            { question: "Can I be dropped at Al Hada or Al Shafa?", answer: "Yes. Give us your exact accommodation in Taif, Al Hada or Al Shafa and the drop-off is arranged there." },
+            { question: "Can I be picked up in Dammam, Dhahran or Jubail?", answer: "Yes, subject to confirmation. Each pickup address is quoted separately. If you are inside a residential compound, access must be arranged in advance." }
         ]
     },
     {

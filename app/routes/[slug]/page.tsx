@@ -65,7 +65,7 @@ function durationToMinutes(duration: string): string {
 }
 
 // Routes with their own dedicated page under app/routes/<slug>/
-const DEDICATED_ROUTE_PAGES = new Set(['khobar-to-madinah', 'qassim-to-makkah', 'madinah-airport-to-alula']);
+const DEDICATED_ROUTE_PAGES = new Set(['khobar-to-madinah', 'qassim-to-makkah', 'madinah-airport-to-alula', 'taif-to-khobar']);
 
 export async function generateStaticParams() {
     return routesData
