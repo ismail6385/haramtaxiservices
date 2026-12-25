@@ -4849,21 +4849,21 @@ export const routesData: RouteData[] = [
         title: "Riyadh to Abha Taxi | Premium Mountain Transfer",
         description: "Book a direct taxi from Riyadh to the beautiful mountains of Abha. Safe and reliable chauffeurs.",
         h1: "Riyadh to Abha Taxi Service",
-        distance: "1,050 km",
-        duration: "10 - 11 hours",
+        distance: "950–970 km",
+        duration: "10 - 12 hours",
         content: "Escape the heat of the capital and travel to the cool mountain heights of Abha. Our drivers are highly experienced in long-haul driving and mountain terrain, making your 1000+ kilometer journey safe, smooth, and incredibly relaxing.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
                   {
                             "question": "How long is the drive from Riyadh to Abha?",
-                            "answer": "The journey is approximately 1,050 km and takes 10–11 hours, including the scenic mountain ascent to Abha."
+                            "answer": "The journey is approximately 950–970 km and takes 10–12 hours, including the scenic mountain ascent to Abha."
                   },
                   {
                             "question": "What is the best vehicle for Riyadh to Abha?",
-                            "answer": "We recommend the GMC Yukon XL for this long-haul mountain route — maximum comfort and space."
+                            "answer": "We recommend the GMC Yukon for this long-haul mountain route — maximum comfort and space."
                   },
                   {
                             "question": "Does the Riyadh to Abha taxi make stops along the way?",
@@ -5471,20 +5471,20 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "abha-to-riyadh",
-        title: "Abha to Riyadh Taxi | Private Transfer from Asir to Capital — 850km",
-        description: "Book a private Abha to Riyadh taxi. Fixed rate, door-to-door, approximately 8–9 hours via Route 15 and Route 10 through the Asir highlands.",
-        h1: "Abha to Riyadh Private Taxi — 850km Direct Transfer",
-        distance: "850 km",
-        duration: "8–9 hours",
-        content: "Abha, the capital of the Asir Region and one of Saudi Arabia's top domestic tourism destinations, sits at 2,200m elevation in the Asir Mountains. The Abha to Riyadh route covers approximately 850km via Route 15 north through the highlands before descending to the Najd plateau. This journey is one of Saudi Arabia's most scenic road routes — passing terraced mountains, ancient villages, and the Asir National Park. The drive is popular with Asiri families travelling to Riyadh for business, education, and medical appointments.",
+        title: "Abha to Riyadh Taxi | Private Transfer from Asir to Capital — 950–970 km",
+        description: "Book a private Abha to Riyadh taxi. Fixed rate, door-to-door, approximately 10–12 hours via Route 15 and Route 10 through the Asir highlands.",
+        h1: "Abha to Riyadh Private Taxi — 950–970 km Direct Transfer",
+        distance: "950–970 km",
+        duration: "10 - 12 hours",
+        content: "Abha, the capital of the Asir Region and one of Saudi Arabia's top domestic tourism destinations, sits at 2,200m elevation in the Asir Mountains. The Abha to Riyadh route covers approximately 950–970 km via Route 15 north through the highlands before descending to the Najd plateau. This journey is one of Saudi Arabia's most scenic road routes — passing terraced mountains, ancient villages, and the Asir National Park. The drive is popular with Asiri families travelling to Riyadh for business, education, and medical appointments.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long does it take to drive from Abha to Riyadh?", answer: "The Abha to Riyadh drive is approximately 850km and takes 8–9 hours via Route 15 and Route 10. One scheduled rest stop is included. The Asir mountain section requires careful driving and an experienced driver." },
+            { question: "How long does it take to drive from Abha to Riyadh?", answer: "The Abha to Riyadh drive is approximately 950–970 km and takes 10–12 hours via Route 15 and Route 10. One scheduled rest stop is included. The Asir mountain section requires careful driving and an experienced driver." },
             { question: "Is the Abha to Riyadh road safe?", answer: "Yes. Route 15 through the Asir highlands is a well-maintained dual carriageway. The mountain section between Abha and Khamis Mushait requires an experienced driver familiar with the gradient and curves — all our Asir-route drivers are." },
             { question: "What is the cheapest way to get from Abha to Riyadh?", answer: "Saudi Airlines and flynas both operate Abha–Riyadh flights in under 2 hours. A private taxi is better for groups of 4+ splitting the cost, families with significant luggage, or travellers with flexible departure times and no airport transfer hassle." },
             { question: "Can we make a stop in Khamis Mushait on the way to Riyadh?", answer: "Yes. Khamis Mushait is immediately adjacent to Abha. If you need a pickup or stop in Khamis Mushait, simply mention it when booking — no extra charge for the short diversion." },
@@ -5855,20 +5855,20 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "taif-to-abha",
-        title: "Taif to Abha Taxi | Mountain Highway Transfer — 470km",
-        description: "Private taxi from Taif to Abha. Scenic mountain highway Route 15 south through the Hejaz and Asir highlands. Fixed rate, door-to-door, approximately 5 hours.",
-        h1: "Taif to Abha Private Taxi — 470km Mountain Highway",
-        distance: "470 km",
-        duration: "5 hours",
+        title: "Taif to Abha Taxi | Mountain Highway Transfer — 530–560 km",
+        description: "Private taxi from Taif to Abha. Scenic mountain highway Route 15 south through the Hejaz and Asir highlands. Fixed rate, door-to-door, approximately 6–7 hours.",
+        h1: "Taif to Abha Private Taxi — 530–560 km Mountain Highway",
+        distance: "530–560 km",
+        duration: "6 - 7 hours",
         content: "The Taif to Abha corridor follows Route 15 south through the dramatic Hejaz and Asir mountain ranges — one of the most scenic intercity drives in Saudi Arabia. From the rose city of Taif at 1,800m elevation, the road descends and climbs through mountain passes before reaching Abha, the capital of Asir Province at 2,270m. This is a popular route for families connecting between the two highland resort cities, and for visitors combining Taif's rose season with Abha's cultural festivals. One scheduled prayer stop is included. Allow extra time during summer peak season when the mountain road attracts high traffic.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Taif to Abha?", answer: "Taif to Abha is approximately 470km via Route 15 south and takes around 5 hours. The mountain highway is well-maintained but involves winding sections — our drivers are experienced on this route." },
+            { question: "How long is the drive from Taif to Abha?", answer: "Taif to Abha is approximately 530–560 km via Route 15 south and takes around 6–7 hours. The mountain highway is well-maintained but involves winding sections — our drivers are experienced on this route." },
             { question: "Which route does the Taif to Abha taxi use?", answer: "We use Route 15 south (the Hejaz-Asir highland highway), passing through Al Baha and continuing south to Abha. This is the most direct and scenic mountain route connecting the two highland cities." },
             { question: "Can I stop in Al Baha on the way from Taif to Abha?", answer: "Yes. Al Baha is approximately 220km south of Taif — roughly halfway to Abha. We can include a stop in Al Baha for a meal or sightseeing. Inform us when booking and we will plan the schedule accordingly." },
             { question: "Do you pick up from Al Hada or Shafa for the Taif to Abha route?", answer: "Yes. We pick up from any Taif location including Al Hada mountain resort, Shafa, Al Hawiya, and all city center hotels." }
@@ -5915,20 +5915,20 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "abha-to-taif",
-        title: "Abha to Taif Taxi | Mountain Highway Transfer — 470km",
-        description: "Private taxi from Abha to Taif. Scenic Route 15 north through the Asir and Hejaz highlands. Fixed rate, approximately 5 hours, all Abha areas served.",
-        h1: "Abha to Taif Private Taxi — 470km Mountain Highway",
-        distance: "470 km",
-        duration: "5 hours",
-        content: "Travel from Abha, Asir Province's highland capital, north to the rose city of Taif along Route 15. The reverse of one of Saudi Arabia's most scenic mountain highway routes, this 470km corridor connects two of the Kingdom's premier highland resort destinations. Popular for families and visitors connecting mountain holiday areas. One prayer stop is included. We pick up from all Abha areas including Abha city, Khamis Mushait, and Soudah.",
+        title: "Abha to Taif Taxi | Mountain Highway Transfer — 530–560 km",
+        description: "Private taxi from Abha to Taif. Scenic Route 15 north through the Asir and Hejaz highlands. Fixed rate, approximately 6–7 hours, all Abha areas served.",
+        h1: "Abha to Taif Private Taxi — 530–560 km Mountain Highway",
+        distance: "530–560 km",
+        duration: "6 - 7 hours",
+        content: "Travel from Abha, Asir Province's highland capital, north to the rose city of Taif along Route 15. The reverse of one of Saudi Arabia's most scenic mountain highway routes, this 530–560 km corridor connects two of the Kingdom's premier highland resort destinations. Popular for families and visitors connecting mountain holiday areas. One prayer stop is included. We pick up from all Abha areas including Abha city, Khamis Mushait, and Soudah.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the Abha to Taif drive?", answer: "Abha to Taif is approximately 470km via Route 15 north and takes around 5 hours with one prayer stop. Mountain conditions and seasonal traffic may add time during summer peak season." },
+            { question: "How long is the Abha to Taif drive?", answer: "Abha to Taif is approximately 530–560 km via Route 15 north and takes around 6–7 hours with one prayer stop. Mountain conditions and seasonal traffic may add time during summer peak season." },
             { question: "Do you serve Khamis Mushait and Soudah?", answer: "Yes. We pick up from Abha city, Khamis Mushait, Soudah Peak area, and all Asir Province locations for the Taif transfer." },
             { question: "Can I continue from Taif to Makkah?", answer: "Yes. We offer seamless transfers from Abha through Taif and onward to Makkah for one fixed price. The total journey Abha to Makkah via Taif is approximately 6.5–7 hours." }
         ]
@@ -6019,20 +6019,20 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "jeddah-to-abha",
-        title: "Jeddah to Abha Taxi | Red Sea to Asir Mountains Transfer — 550km",
-        description: "Private taxi from Jeddah to Abha, capital of Asir Province. Scenic Hejaz to Asir highlands transfer — 550km, approximately 5.5 hours. Fixed rate, all Jeddah and Abha areas.",
-        h1: "Jeddah to Abha Taxi — 550km Highland Transfer",
-        distance: "550 km",
-        duration: "5.5 hours",
-        content: "Travel from Jeddah's Red Sea coast deep into the Asir highlands to Abha — Saudi Arabia's highland garden city sitting at 2,200m above sea level. The 550km journey follows Route 15 south through Lith, Al Qunfudhah, and the dramatic Asir escarpment before arriving in Abha. Abha is one of Saudi Arabia's most visited domestic tourism destinations, known for its cool climate, Al Soudah cable car, Habala village, Asir National Park, and vibrant weekend markets. A popular route for Jeddah families seeking a highland escape during the summer months. We pick up from all Jeddah districts including KAIA airport, Al Hamra, Al Rawdah, North Jeddah, and the Corniche. We deliver to all Abha areas including city center, Green Mountain (Jabal Al Akhdar), Al Soudah, Khamis Mushait, and all Asir tourism sites.",
+        title: "Jeddah to Abha Taxi | Red Sea to Asir Mountains Transfer — 610–650 km",
+        description: "Private taxi from Jeddah to Abha, capital of Asir Province. Scenic Hejaz to Asir highlands transfer — 610–650 km, approximately 7–8.5 hours. Fixed rate, all Jeddah and Abha areas.",
+        h1: "Jeddah to Abha Taxi — 610–650 km Highland Transfer",
+        distance: "610–650 km",
+        duration: "7 - 8.5 hours",
+        content: "Travel from Jeddah's Red Sea coast deep into the Asir highlands to Abha — Saudi Arabia's highland garden city sitting at 2,200m above sea level. The 610–650 km journey usually follows the coastal highway via Al Qunfudhah before climbing the Asir escarpment to Abha. Abha is one of Saudi Arabia's most visited domestic tourism destinations, known for its cool climate, Al Soudah cable car, Habala village, Asir National Park, and vibrant weekend markets. A popular route for Jeddah families seeking a highland escape during the summer months. We pick up from all Jeddah districts including KAIA airport, Al Hamra, Al Rawdah, North Jeddah, and the Corniche. We deliver to all Abha areas including city center, Green Mountain (Jabal Al Akhdar), Al Soudah, Khamis Mushait, and all Asir tourism sites.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Jeddah to Abha?", answer: "Jeddah to Abha is approximately 550km and takes 5–5.5 hours via Route 15 south. The route passes through Al Qunfudhah and climbs dramatically up the Asir escarpment into the highlands. Scenery is spectacular on the final mountain ascent section." },
+            { question: "How long is the drive from Jeddah to Abha?", answer: "Jeddah to Abha is approximately 610–650 km and takes 7–8.5 hours, depending on the road chosen. The route passes through Al Qunfudhah and climbs dramatically up the Asir escarpment into the highlands. Scenery is spectacular on the final mountain ascent section." },
             { question: "What is there to do in Abha?", answer: "Abha is Saudi Arabia's premier highland tourism destination. Key attractions include Al Soudah Cable Car, Habala (the hanging village), Asir National Park, Green Mountain viewpoint, Rijal Almaa heritage village, and weekend markets. The cool summer climate (18–25°C vs 40°C in Jeddah) is the main draw for Saudi families." },
             { question: "Can I book Jeddah to Abha and then continue to Al Baha?", answer: "Yes. We can plan a multi-city itinerary — Jeddah to Al Baha (midway) with a stop, then continue to Abha, or reverse. WhatsApp us for a multi-leg itinerary with a combined fixed rate." },
             { question: "Is the Jeddah to Abha route scenic?", answer: "Yes. The Asir escarpment section — approximately the last 80km approaching Abha — is one of the most dramatic mountain roads in Saudi Arabia. The road climbs from near sea level to 2,200m through terraced hillsides, mist, and mountain villages." },
@@ -6041,21 +6041,21 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "abha-to-jeddah",
-        title: "Abha to Jeddah Taxi | Asir Mountains to Red Sea City Transfer — 550km",
-        description: "Private taxi from Abha to Jeddah. Asir highlands to the Red Sea coast — 550km, 5.5 hours. Pick up from all Abha areas, Khamis Mushait, and Asir tourism sites.",
-        h1: "Abha to Jeddah Taxi — 550km Asir to Hejaz Transfer",
-        distance: "550 km",
-        duration: "5.5 hours",
-        content: "Travel from the cool Asir highlands of Abha back to the Red Sea city of Jeddah — descending from 2,200m down through the dramatic Asir escarpment to the Hejaz coast. The 550km route follows Route 15 north, passing through Al Qunfudhah and Lith before arriving in Jeddah approximately 5.5 hours later. We pick up from all Abha areas including Al Soudah, Green Mountain (Jabal Al Akhdar), city center, Khamis Mushait, and all Asir tourism sites. We deliver to all Jeddah addresses including KAIA airport, Al Hamra, Corniche, Al Balad, North Jeddah, and all hotels. Early morning departures from Abha arriving in Jeddah by early afternoon are recommended for KAIA flight connections.",
+        title: "Abha to Jeddah Taxi | Asir Mountains to Red Sea City Transfer — 610–650 km",
+        description: "Private taxi from Abha to Jeddah. Asir highlands to the Red Sea coast — 610–650 km, 7–8.5 hours. Pick up from all Abha areas, Khamis Mushait, and Asir tourism sites.",
+        h1: "Abha to Jeddah Taxi — 610–650 km Asir to Hejaz Transfer",
+        distance: "610–650 km",
+        duration: "7 - 8.5 hours",
+        content: "Travel from the cool Asir highlands of Abha back to the Red Sea city of Jeddah — descending from 2,200m down through the dramatic Asir escarpment to the Hejaz coast. The 610–650 km route usually follows the coastal highway via Al Qunfudhah, arriving in Jeddah approximately 7–8.5 hours later. We pick up from all Abha areas including Al Soudah, Green Mountain (Jabal Al Akhdar), city center, Khamis Mushait, and all Asir tourism sites. We deliver to all Jeddah addresses including KAIA airport, Al Hamra, Corniche, Al Balad, North Jeddah, and all hotels. Early morning departures from Abha arriving in Jeddah by early afternoon are recommended for KAIA flight connections.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Abha to Jeddah?", answer: "Abha to Jeddah is approximately 550km and takes 5–5.5 hours via Route 15 north. The descent from Abha's 2,200m altitude to Jeddah's sea-level coast includes spectacular mountain scenery on the Asir escarpment section." },
-            { question: "What time should I leave Abha to catch a Jeddah flight?", answer: "For a KAIA Jeddah Airport departure, add your travel time (5.5 hours) plus at least 2 hours check-in buffer. For a 2pm flight, depart Abha by 6am. We can arrange very early morning pickups — just WhatsApp your flight details when booking." },
+            { question: "How long is the drive from Abha to Jeddah?", answer: "Abha to Jeddah is approximately 610–650 km and takes 7–8.5 hours, depending on the road chosen. The descent from Abha's 2,200m altitude to Jeddah's sea-level coast includes spectacular mountain scenery on the Asir escarpment section." },
+            { question: "What time should I leave Abha to catch a Jeddah flight?", answer: "For a KAIA Jeddah Airport departure, add your travel time (7–8.5 hours) plus at least 2 hours check-in buffer. For a 2pm flight, plan to leave Abha in the very early hours. We can arrange very early morning pickups — just WhatsApp your flight details when booking." },
             { question: "Do you pick up from Al Soudah and Habala for the Jeddah transfer?", answer: "Yes. We pick up from Al Soudah Cable Car area, Habala village, Rijal Almaa, and all Asir tourism sites within reasonable distance of Abha. Mention your exact pickup location when booking for accurate scheduling." },
             { question: "Can you drop me at Jeddah Al Balad (Historic Jeddah) instead of a hotel?", answer: "Yes. We drop off at any Jeddah address — Al Balad old town, Corniche hotels, Al Hamra, North Jeddah compounds, or KAIA airport. Provide your exact destination when booking." }
         ]
@@ -6344,39 +6344,39 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "makkah-to-abha",
-        title: "Makkah to Abha Taxi | Private Transfer — 500km, 5 Hours",
-        description: "Private taxi from Makkah to Abha (Asir Region). 500km via Taif and the Asir highland road, approximately 5 hours. Scenic mountain route. Fixed rate.",
-        h1: "Makkah to Abha Taxi — 500km Holy City to Asir Highlands Transfer",
-        distance: "500 km",
-        duration: "5 hours",
-        content: "Travel from Makkah Al-Mukarramah to Abha — the mountain city capital of Asir Region at 2,200 metres altitude — via the spectacular highland road through Taif and Al Hada. The 500km journey climbs from the Tihama coastal plain through the Asir escarpment to Abha's cool highland altitude. Total journey time is approximately 5 hours. Popular with Hajj and Umrah pilgrims from Asir Region returning home after Makkah, and with Makkah-based travellers heading to Abha's famous tourism circuit.",
+        title: "Makkah to Abha Taxi | Private Transfer — 600–620 km, 7–8 Hours",
+        description: "Private taxi from Makkah to Abha (Asir Region). 600–620 km via Taif and the Asir highland road, approximately 7–8 hours. Scenic mountain route. Fixed rate.",
+        h1: "Makkah to Abha Taxi — 600–620 km Holy City to Asir Highlands Transfer",
+        distance: "600–620 km",
+        duration: "7 - 8 hours",
+        content: "Travel from Makkah Al-Mukarramah to Abha — the mountain city capital of Asir Region at 2,200 metres altitude — via the spectacular highland road through Taif and Al Hada. The 600–620 km journey climbs from the Tihama coastal plain through the Asir escarpment to Abha's cool highland altitude. Total journey time is approximately 7–8 hours. Popular with Hajj and Umrah pilgrims from Asir Region returning home after Makkah, and with Makkah-based travellers heading to Abha's famous tourism circuit.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Makkah to Abha?", answer: "Makkah to Abha is approximately 500km and takes 4.5–5 hours via Taif and the Asir highland road." },
+            { question: "How long is the drive from Makkah to Abha?", answer: "Makkah to Abha is approximately 600–620 km and takes 7–8 hours via Taif and the Asir highland road." },
             { question: "Does the Makkah to Abha route pass through Taif?", answer: "Yes — the most scenic and direct route passes through Taif and then climbs the Asir escarpment via the mountain highway. A brief Taif stop can be included on request." }
         ]
     },
     {
         slug: "abha-to-makkah",
-        title: "Abha to Makkah Taxi | Private Transfer — 500km, 5 Hours",
-        description: "Private taxi from Abha (Asir Region) to Makkah Al-Mukarramah. 500km via Taif highland road, approximately 5 hours. Door-to-door service. Fixed rate.",
-        h1: "Abha to Makkah Taxi — 500km Asir Highlands to Holy City",
-        distance: "500 km",
-        duration: "5 hours",
-        content: "Travel from Abha — the highland capital of Asir Region — down the spectacular mountain escarpment through Taif to Makkah Al-Mukarramah. The 500km journey takes 5 hours via the scenic highland road. We pick up from all Abha locations including Green Mountain, Al Soudah, Khamis Mushait, and Rijal Almaa, and deliver to any Makkah hotel.",
+        title: "Abha to Makkah Taxi | Private Transfer — 600–620 km, 7–8 Hours",
+        description: "Private taxi from Abha (Asir Region) to Makkah Al-Mukarramah. 600–620 km via Taif highland road, approximately 7–8 hours. Door-to-door service. Fixed rate.",
+        h1: "Abha to Makkah Taxi — 600–620 km Asir Highlands to Holy City",
+        distance: "600–620 km",
+        duration: "7 - 8 hours",
+        content: "Travel from Abha — the highland capital of Asir Region — down the spectacular mountain escarpment through Taif to Makkah Al-Mukarramah. The 600–620 km journey takes 7–8 hours via the scenic highland road. We pick up from all Abha locations including Green Mountain, Al Soudah, Khamis Mushait, and Rijal Almaa, and deliver to any Makkah hotel.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "Can I go from Abha to Makkah and then to Madinah?", answer: "Yes. Abha → Makkah (5 hrs) for Umrah, then Makkah → Madinah (4.5 hrs) for Ziyarat is a classic Umrah itinerary. We can arrange both legs." },
+            { question: "Can I go from Abha to Makkah and then to Madinah?", answer: "Yes. Abha → Makkah (7–8 hrs) for Umrah, then Makkah → Madinah (4.5 hrs) for Ziyarat is a classic Umrah itinerary. We can arrange both legs." },
             { question: "Do you pick up from Khamis Mushait?", answer: "Yes — Khamis Mushait is included in our Abha pickup zone at no extra charge. We also cover all Abha Province areas including Al Namas and Bisha." }
         ]
     },
@@ -6598,15 +6598,15 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "abha-to-najran",
-        title: "Abha to Najran Taxi | Asir Mountains to Najran — 300km",
-        description: "Private taxi from Abha to Najran — 300km, 3.5 hours east through the Asir highlands. Fixed rate.",
+        title: "Abha to Najran Taxi | Asir Mountains to Najran — 255–265 km",
+        description: "Private taxi from Abha to Najran — 255–265 km, 3–3.5 hours east through the Asir highlands. Fixed rate.",
         h1: "Abha to Najran Taxi — Asir to the Deep South",
-        distance: "300 km",
-        duration: "3.5 hours",
-        content: "Private taxi from Abha east to Najran — Saudi Arabia's southernmost city, near the Yemen border. The 300km journey crosses the Asir highlands on Route 15, descending into the Najran Valley where an ancient oasis city and historical sites (Ukhdood, Najran Old Town) await. A less-travelled but scenically dramatic route.",
+        distance: "255–265 km",
+        duration: "3 - 3.5 hours",
+        content: "Private taxi from Abha east to Najran — Saudi Arabia's southernmost city, near the Yemen border. The 255–265 km journey crosses the Asir highlands on Route 15, descending into the Najran Valley where an ancient oasis city and historical sites (Ukhdood, Najran Old Town) await. A less-travelled but scenically dramatic route.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "What is in Najran that is worth visiting from Abha?", answer: "Najran has Al-Ukhdood (an ancient pre-Islamic archaeological site mentioned in the Quran), Najran Palace Museum, the old mud-brick city, and the Najran Valley with dramatic palm-lined wadis. The Najran Corniche along Wadi Najran is the most scenic area." }
@@ -6614,15 +6614,15 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "najran-to-abha",
-        title: "Najran to Abha Taxi | Southern Saudi to Asir Mountains — 300km",
-        description: "Private taxi from Najran to Abha — 300km, 3.5 hours through the Asir highlands. Fixed rate.",
+        title: "Najran to Abha Taxi | Southern Saudi to Asir Mountains — 255–265 km",
+        description: "Private taxi from Najran to Abha — 255–265 km, 3–3.5 hours through the Asir highlands. Fixed rate.",
         h1: "Najran to Abha Taxi — Southern Saudi to Asir",
-        distance: "300 km",
-        duration: "3.5 hours",
+        distance: "255–265 km",
+        duration: "3 - 3.5 hours",
         content: "Return taxi from Najran west to Abha through the Asir mountain highlands. Pickup from Najran city, hotel, or Najran Airport (EAM) with flight tracking. Drop-off in Abha city or Khamis Mushait.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "Can I be picked up at Najran Airport (EAM) for Abha?", answer: "Yes — flight-tracked pickup at Najran Airport (EAM) with name board at arrivals. Direct to Abha city or Khamis Mushait." }
