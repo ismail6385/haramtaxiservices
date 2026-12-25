@@ -220,8 +220,8 @@ export const routesData: RouteData[] = [
         title: "Tabuk to Jordan Border Taxi Transfer",
         description: "Taxi service from Tabuk to Halat Ammar or Haql border crossings. Reliable border transfer.",
         h1: "Tabuk to Jordan Border Transfer",
-        distance: "150 km",
-        duration: "1 hour 45 minutes",
+        distance: "About 110–120 km",
+        duration: "About 1.5 hours",
         content: "Crossing into Jordan? We provide transfers from Tabuk city/airport to the Halat Ammar border or Al Durra border (Haql).",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
@@ -230,7 +230,7 @@ export const routesData: RouteData[] = [
         faqs: [
                   {
                             "question": "Which border crossing is used for Tabuk to Jordan?",
-                            "answer": "We typically use the Halat Ammar border crossing, which is approximately 150 km from Tabuk city."
+                            "answer": "We typically use the Halat Ammar border crossing, which is approximately 110–120 km from Tabuk city."
                   },
                   {
                             "question": "Do I need a visa for Jordan?",
@@ -3377,34 +3377,34 @@ export const routesData: RouteData[] = [
     {
         slug: "tabuk-to-neom",
         title: "Tabuk to NEOM Taxi | Private Intercity Transfer",
-        description: "Private taxi from Tabuk to NEOM, door to door with a professional driver. Fixed price, 24/7. About 220 km.",
+        description: "Private taxi from Tabuk to NEOM, door to door with a professional driver. Fixed price, 24/7. About 150–150–220 km.",
         h1: "Tabuk to NEOM Taxi Service",
-        distance: "About 220 km",
-        duration: "2.5 - 3 hours",
-        content: "Travel from Tabuk to NEOM in a private car with your own driver. We pick you up from your home, hotel or airport in Tabuk and drive you directly to your address in NEOM, with no shared rides or changes. The trip is about 220 km and usually takes 2.5 - 3 hours.",
+        distance: "About 150–150–220 km",
+        duration: "2 - 3 hours",
+        content: "Travel from Tabuk to NEOM in a private car with your own driver. We pick you up from your home, hotel or airport in Tabuk and drive you directly to your address in NEOM, with no shared rides or changes. The trip is about 150–150–220 km and usually takes 2.5 - 3 hours.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Tabuk to NEOM?", answer: "The journey is about 220 km and usually takes 2.5 - 3 hours, depending on traffic." },
+            { question: "How long is the drive from Tabuk to NEOM?", answer: "The journey is about 150–150–220 km and usually takes 2.5 - 3 hours, depending on traffic." },
             { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
         ]
     },
     {
         slug: "neom-to-tabuk",
         title: "NEOM to Tabuk Taxi | Private Intercity Transfer",
-        description: "Private taxi from NEOM to Tabuk, door to door with a professional driver. Fixed price, 24/7. About 220 km.",
+        description: "Private taxi from NEOM to Tabuk, door to door with a professional driver. Fixed price, 24/7. About 150–150–220 km.",
         h1: "NEOM to Tabuk Taxi Service",
-        distance: "About 220 km",
-        duration: "2.5 - 3 hours",
-        content: "Travel from NEOM to Tabuk in a private car with your own driver. We pick you up from your home, hotel or airport in NEOM and drive you directly to your address in Tabuk, with no shared rides or changes. The trip is about 220 km and usually takes 2.5 - 3 hours.",
+        distance: "About 150–150–220 km",
+        duration: "2 - 3 hours",
+        content: "Travel from NEOM to Tabuk in a private car with your own driver. We pick you up from your home, hotel or airport in NEOM and drive you directly to your address in Tabuk, with no shared rides or changes. The trip is about 150–150–220 km and usually takes 2.5 - 3 hours.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from NEOM to Tabuk?", answer: "The journey is about 220 km and usually takes 2.5 - 3 hours, depending on traffic." },
+            { question: "How long is the drive from NEOM to Tabuk?", answer: "The journey is about 150–150–220 km and usually takes 2.5 - 3 hours, depending on traffic." },
             { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
         ]
     },
@@ -3712,17 +3712,17 @@ export const routesData: RouteData[] = [
     {
         slug: "jordan-border-to-tabuk",
         title: "Jordan Border to Tabuk Taxi | Private Cross-Border Transfer",
-        description: "Private taxi from Jordan Border to Tabuk via Halat Ammar border crossing. Door to door, fixed price, professional driver. 150 km.",
+        description: "Private taxi from Jordan Border to Tabuk via Halat Ammar border crossing. Door to door, fixed price, professional driver. 110–120 km.",
         h1: "Jordan Border to Tabuk Taxi Service",
-        distance: "150 km",
-        duration: "1 hour 45 minutes",
-        content: "Travel from Jordan Border to Tabuk in a private car with your own driver. We pick you up from your hotel, home or office in Jordan Border and drive you directly to Tabuk, crossing at the Halat Ammar border crossing. The trip is about 150 km and usually takes 1 hour 45 minutes. Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
+        distance: "About 110–120 km",
+        duration: "About 1.5 hours",
+        content: "Travel from Jordan Border to Tabuk in a private car with your own driver. We pick you up from your hotel, home or office in Jordan Border and drive you directly to Tabuk, crossing at the Halat Ammar border crossing. The trip is about 110–120 km and usually takes about 1.5 hours. Your driver knows the border procedure and will guide you through passport and vehicle checks. Every passenger needs valid documents to enter Saudi Arabia.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Jordan Border to Tabuk?", answer: "The journey is about 150 km and usually takes 1 hour 45 minutes." },
+            { question: "How long is the drive from Jordan Border to Tabuk?", answer: "The journey is about 110–120 km and usually takes about 1.5 hours." },
             { question: "Which border do you cross?", answer: "We cross at the Halat Ammar border crossing." },
             { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
             { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
@@ -4158,17 +4158,17 @@ export const routesData: RouteData[] = [
     {
         slug: "tabuk-to-wadi-disah",
         title: "Tabuk to Wadi Disah Taxi | Private Day Trip with Driver",
-        description: "Private car with driver from Tabuk to Wadi Disah. The driver waits while you explore and brings you back. About 220 km, 2.5 - 3 hours each way.",
+        description: "Private car with driver from Tabuk to Wadi Disah. The driver waits while you explore and brings you back. About 250–260 km, about 3 hours each way.",
         h1: "Tabuk to Wadi Disah Taxi Service",
-        distance: "About 220 km",
-        duration: "2.5 - 3 hours",
-        content: "Wadi Disah is a spectacular canyon of towering sandstone cliffs, palm trees and freshwater springs, one of the most photographed landscapes in northern Saudi Arabia. We drive you from your hotel in Tabuk to Wadi Disah in a private car, wait while you explore, and bring you back, so you can travel at your own pace. The drive is about 220 km each way and takes 2.5 - 3 hours.",
+        distance: "About 250–260 km",
+        duration: "About 3 hours",
+        content: "Wadi Disah is a spectacular canyon of towering sandstone cliffs, palm trees and freshwater springs, one of the most photographed landscapes in northern Saudi Arabia. We drive you from your hotel in Tabuk to Wadi Disah in a private car, wait while you explore, and bring you back, so you can travel at your own pace. The drive is about 250–260 km each way and takes about 3 hours.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Tabuk to Wadi Disah?", answer: "It is about 220 km each way and takes 2.5 - 3 hours." },
+            { question: "How long is the drive from Tabuk to Wadi Disah?", answer: "It is about 250–260 km each way and takes about 3 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can we drive into the canyon?", answer: "Part of the canyon floor is sandy. We use an SUV and stay on accessible tracks; tell us if you want to arrange a local 4x4 for the deeper sections." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
@@ -4179,17 +4179,17 @@ export const routesData: RouteData[] = [
     {
         slug: "tabuk-to-haql",
         title: "Tabuk to Haql Taxi | Private Day Trip with Driver",
-        description: "Private car with driver from Tabuk to Haql. The driver waits while you explore and brings you back. About 250 km, 3 hours each way.",
+        description: "Private car with driver from Tabuk to Haql. The driver waits while you explore and brings you back. About 225–230 km, 3 hours each way.",
         h1: "Tabuk to Haql Taxi Service",
-        distance: "About 250 km",
-        duration: "3 hours",
-        content: "Haql sits on the Gulf of Aqaba, with views across to Jordan and Egypt, a long seafront and the Georgios G shipwreck just offshore. We drive you from your hotel in Tabuk to Haql in a private car, wait while you explore, and bring you back, so you can travel at your own pace. The drive is about 250 km each way and takes 3 hours.",
+        distance: "About 225–230 km",
+        duration: "2.5 - 3 hours",
+        content: "Haql sits on the Gulf of Aqaba, with views across to Jordan and Egypt, a long seafront and the Georgios G shipwreck just offshore. We drive you from your hotel in Tabuk to Haql in a private car, wait while you explore, and bring you back, so you can travel at your own pace. The drive is about 225–230 km each way and takes 3 hours.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Tabuk to Haql?", answer: "It is about 250 km each way and takes 3 hours." },
+            { question: "How long is the drive from Tabuk to Haql?", answer: "It is about 225–230 km each way and takes 3 hours." },
             { question: "Will the driver wait and bring me back?", answer: "Yes. Book a return day trip and the driver waits while you visit, then drives you back to your hotel. One-way transfers are also available." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
             { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
@@ -4712,8 +4712,8 @@ export const routesData: RouteData[] = [
         title: "Madinah to Tabuk Taxi Service | Intercity Transfer",
         description: "Long-distance taxi from Madinah to Tabuk. Reliable booking for families and individuals traveling the northern route.",
         h1: "Madinah to Tabuk Taxi Transfer",
-        distance: "620 km",
-        duration: "6 hours",
+        distance: "About 620–630 km",
+        duration: "6.5 - 8 hours",
         content: "Travel safely along the western route from the Holy City of Madinah straight to Tabuk. Our drivers are trained for ultra-long-haul intercity journeys, ensuring the highest standards of safety, vehicle maintenance, and passenger comfort. This route passes through the stunning Hejaz and Tabuk highland landscapes, making it an impressive journey as well as a practical one. We serve those heading to Tabuk city, NEOM projects, or connections to the northwest.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
@@ -4721,7 +4721,7 @@ export const routesData: RouteData[] = [
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Madinah to Tabuk?", answer: "The journey is approximately 620 km and takes around 6 hours via the Hejaz highway." },
+            { question: "How long is the drive from Madinah to Tabuk?", answer: "The journey is approximately 620–630 km and takes around 6.5–8 hours via the Hejaz highway." },
             { question: "Can I book a Madinah to Tabuk taxi for a group?", answer: "Yes, we have the Hyundai Staria (7 passengers) and GMC Yukon XL (7 passengers) available for group transfers." }
         ]
     },
@@ -4730,36 +4730,36 @@ export const routesData: RouteData[] = [
         title: "Tabuk to AlUla Taxi | Premium Tourist Transfer",
         description: "Private taxi connecting Tabuk Airport or City with the ancient sites of AlUla. Luxury transfer.",
         h1: "Tabuk to AlUla Taxi Service",
-        distance: "280 km",
-        duration: "3 hours",
-        content: "The easiest way to reach the stunning landscapes and ancient heritage of AlUla from the Tabuk region. Our premium SUVs, such as the GMC Yukon, are perfect for the desert highway, offering maximum comfort and luggage capacity for tourists and VIPs. We pick up from Tabuk City, Prince Sultan Airport (TUU), or any NEOM-area accommodation and drive you directly to AlUla's resorts and heritage sites in approximately 3 hours.",
+        distance: "About 295–300 km",
+        duration: "3.5 - 4.5 hours",
+        content: "The easiest way to reach the stunning landscapes and ancient heritage of AlUla from the Tabuk region. Our premium SUVs, such as the GMC Yukon, are perfect for the desert highway, offering maximum comfort and luggage capacity for tourists and VIPs. We pick up from Tabuk City, Prince Sultan Airport (TUU), or any NEOM-area accommodation and drive you directly to AlUla's resorts and heritage sites in approximately 3.5–4.5 hours.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "Do you pick up from Tabuk Airport for AlUla?", answer: "Yes, we provide meet and greet from Prince Sultan Airport in Tabuk and drive you directly to any AlUla resort or tour destination." },
-            { question: "How long is the drive from Tabuk to AlUla?", answer: "The journey is approximately 280 km and takes around 3 hours via the Hejaz highway." }
+            { question: "How long is the drive from Tabuk to AlUla?", answer: "The journey is approximately 295–300 km and takes around 3.5–4.5 hours via the Hejaz highway." }
         ]
     },
     {
         slug: "alula-to-tabuk",
-        title: "AlUla to Tabuk Taxi | Heritage Valley to Northwest Gateway — 280km",
-        description: "Private taxi from AlUla to Tabuk — 280km northwest via Route 375, 3 hours. Resort pickups, ULH Airport pickups, Tabuk city and TUU Airport drops. Fixed rate.",
+        title: "AlUla to Tabuk Taxi | Heritage Valley to Northwest Gateway — 295–300 km",
+        description: "Private taxi from AlUla to Tabuk — 295–300 km northwest via Route 375, 3.5–4.5 hours. Resort pickups, ULH Airport pickups, Tabuk city and TUU Airport drops. Fixed rate.",
         h1: "AlUla to Tabuk Taxi Transfer",
-        distance: "280 km",
-        duration: "3 hours",
-        content: "Private taxi from AlUla to Tabuk — 280km northwest via the Hejaz highway (Route 375). Pickup from any AlUla resort, heritage site, or ULH Airport. Drop to Tabuk city, Tabuk Airport (TUU), or onward to NEOM and the Jordan border. Fixed rate confirmed on WhatsApp.",
+        distance: "About 295–300 km",
+        duration: "3.5 - 4.5 hours",
+        content: "Private taxi from AlUla to Tabuk — 295–300 km northwest via the Hejaz highway (Route 375). Pickup from any AlUla resort, heritage site, or ULH Airport. Drop to Tabuk city, Tabuk Airport (TUU), or onward to NEOM and the Jordan border. Fixed rate confirmed on WhatsApp.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from AlUla to Tabuk?", answer: "Approximately 280km northwest — about 3 hours via Route 375 (the Hejaz highway north). The drive is straightforward on divided highway with desert scenery." },
+            { question: "How long is the drive from AlUla to Tabuk?", answer: "Approximately 295–300 km northwest — about 3.5–4.5 hours via Route 375 (the Hejaz highway north). The drive is straightforward on divided highway with desert scenery." },
             { question: "Can you pick me up from my AlUla resort?", answer: "Yes — we pickup from all AlUla resorts including Habitas, Banyan Tree, Shaden, and Hegra-area camps. Confirm your resort name and preferred departure time when booking." },
             { question: "Can I be dropped at Tabuk Airport (TUU)?", answer: "Yes — we drop at Prince Sultan bin Abdulaziz Airport (TUU) in Tabuk for connecting flights. Confirm your flight time so we plan the AlUla departure accordingly." },
-            { question: "Can I continue from Tabuk to NEOM or Jordan?", answer: "Yes — Tabuk is the gateway for NEOM (130km northwest) and the Haql Jordan border crossing (230km northwest). We can extend the AlUla–Tabuk transfer to include an onward leg. Confirm the full itinerary when booking." },
-            { question: "Is there a direct flight from AlUla to Tabuk?", answer: "Flights between ULH (AlUla) and TUU (Tabuk) are limited — check current airline schedules. The private taxi at 3 hours is often more practical than the flight connection with airport transfers at both ends." }
+            { question: "Can I continue from Tabuk to NEOM or Jordan?", answer: "Yes — Tabuk is the gateway for NEOM (roughly 150–220 km, depending on destination) and the Halat Ammar border crossing (about 110–120 km). We can extend the AlUla–Tabuk transfer to include an onward leg. Confirm the full itinerary when booking." },
+            { question: "Is there a direct flight from AlUla to Tabuk?", answer: "Flights between ULH (AlUla) and TUU (Tabuk) are limited — check current airline schedules. The private taxi at 3.5–4.5 hours is often more practical than the flight connection with airport transfers at both ends." }
         ]
     },
     {
@@ -5114,15 +5114,15 @@ export const routesData: RouteData[] = [
         title: "Jeddah to Tabuk Taxi | Northern Saudi Intercity Transfer",
         description: "Long-distance private taxi from Jeddah to Tabuk. Comfortable and safe 14-hour road transfer.",
         h1: "Jeddah to Tabuk Taxi Service",
-        distance: "1,300 km",
-        duration: "13 - 14 hours",
-        content: "Traveling from the coastal city of Jeddah to the northern city of Tabuk for business or tourism? Our ultra-long-distance taxi service covers the full 1,300km with experienced drivers who plan the journey with appropriate rest stops. This is an ideal option for those who prefer to avoid multiple flights and transfers, particularly for large families with significant luggage.",
+        distance: "About 950–980 km",
+        duration: "10 - 13 hours",
+        content: "Traveling from the coastal city of Jeddah to the northern city of Tabuk for business or tourism? Our ultra-long-distance taxi service covers the full 950–980 km with experienced drivers who plan the journey with appropriate rest stops. This is an ideal option for those who prefer to avoid multiple flights and transfers, particularly for large families with significant luggage.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How many hours is Jeddah to Tabuk by car?", answer: "The drive from Jeddah to Tabuk is approximately 1,300 km and takes 13-14 hours depending on traffic and rest stops." },
+            { question: "How many hours is Jeddah to Tabuk by car?", answer: "The drive from Jeddah to Tabuk is approximately 950–980 km and takes 13-10–13 hours depending on traffic and rest stops." },
             { question: "Do your drivers handle ultra-long haul journeys like this?", answer: "Absolutely. All our drivers for long-haul routes are specifically screened for endurance, experience on the route, and medical fitness." }
         ]
     },
@@ -5540,8 +5540,8 @@ export const routesData: RouteData[] = [
         title: "Riyadh to Tabuk Taxi | Private Transfer to NEOM Gateway — 1350km",
         description: "Book a private Riyadh to Tabuk taxi. Fixed rate, door-to-door, approximately 12–13 hours. NEOM gateway, AlUla, and northwest Saudi Arabia access.",
         h1: "Riyadh to Tabuk Private Taxi — 1350km Northwest Transfer",
-        distance: "1350 km",
-        duration: "12–13 hours",
+        distance: "About 1,350 km",
+        duration: "13 - 15 hours",
         content: "Tabuk is the gateway to northwest Saudi Arabia — connecting NEOM, AlUla, Hegra (Mada'in Saleh), and the Red Sea coastline. The 1,350km Riyadh to Tabuk journey crosses the entire width of the Arabian Peninsula, travelling via Route 65 through Al Qassim, then Route 80 northwest through Hail and the Nefud Desert. This long-haul route serves NEOM project workers, AlUla tourism travellers, government contractors, and increasing numbers of adventure tourists exploring Saudi Arabia's northwest.",
         pricing: [
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -5646,8 +5646,8 @@ export const routesData: RouteData[] = [
         title: "Tabuk to Riyadh Taxi | Private Transfer from Northwest Saudi Arabia — 1350km",
         description: "Book a private Tabuk to Riyadh taxi. Fixed rate, door-to-door, approximately 12–13 hours. NEOM workers, AlUla visitors, and northwest Saudi Arabia transfers.",
         h1: "Tabuk to Riyadh Private Taxi — 1350km Northwest Transfer",
-        distance: "1350 km",
-        duration: "12–13 hours",
+        distance: "About 1,350 km",
+        duration: "13 - 15 hours",
         content: "Tabuk to Riyadh covers 1,350km via Route 80 southeast through the Nefud Desert and Hail region, then Route 65 south to Riyadh. This long-haul corridor serves NEOM project workers completing rotations, AlUla tourists returning to Riyadh, government contractors, and Tabuk residents travelling to the capital for medical or government appointments. Two scheduled rest stops are included.",
         pricing: [
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -6184,12 +6184,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "tabuk-to-jeddah",
-        title: "Tabuk to Jeddah Taxi | Northwest Saudi to Red Sea City — 1,200km",
-        description: "Long-distance private taxi from Tabuk to Jeddah. 1,200km, approximately 12 hours via Route 65 south and Hijrah Highway. Scheduled rest stops. Fixed rate.",
-        h1: "Tabuk to Jeddah Taxi — 1,200km Northwest to Red Sea",
-        distance: "1,200 km",
-        duration: "12 hours",
-        content: "Long-haul private taxi from Tabuk in northwest Saudi Arabia to the Red Sea city of Jeddah — a 1,200km journey taking approximately 12 hours with two scheduled rest stops. The route follows Route 65 south from Tabuk through Al Ula and Madinah before joining the Hijrah Highway west to Jeddah. Overnight or split-day options available. Popular for Tabuk residents and NEOM workers relocating to or from Jeddah, and pilgrims connecting from northwest Saudi Arabia to KAIA airport. We pick up from Tabuk city, Tabuk Airport, NEOM Bay, The Line site, and Al Ula. We deliver to all Jeddah addresses including KAIA airport.",
+        title: "Tabuk to Jeddah Taxi | Northwest Saudi to Red Sea City — 950–980 km",
+        description: "Long-distance private taxi from Tabuk to Jeddah. 950–980 km, approximately 10–13 hours. Scheduled rest stops. Fixed rate.",
+        h1: "Tabuk to Jeddah Taxi — 950–980 km Northwest to Red Sea",
+        distance: "About 950–980 km",
+        duration: "10 - 13 hours",
+        content: "Long-haul private taxi from Tabuk in northwest Saudi Arabia to the Red Sea city of Jeddah — a 950–980 km journey taking approximately 10–13 hours with two scheduled rest stops. The route depends on road conditions and your addresses; a longer inland routing via Madinah is also possible on request. Overnight or split-day options available. Popular for Tabuk residents and NEOM workers relocating to or from Jeddah, and pilgrims connecting from northwest Saudi Arabia to KAIA airport. We pick up from Tabuk city, Tabuk Airport, NEOM Bay, The Line site, and Al Ula. We deliver to all Jeddah addresses including KAIA airport.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -6197,8 +6197,8 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Tabuk to Jeddah?", answer: "Tabuk to Jeddah is approximately 1,200km and takes 11–12 hours with two scheduled rest stops. An early morning departure from Tabuk (5–6am) arrives in Jeddah in the early evening." },
-            { question: "Can I stop in Madinah on the way from Tabuk to Jeddah?", answer: "Yes. Madinah is approximately mid-route. We can plan a Madinah Ziyarat stop — typically 2–3 hours — before continuing to Jeddah. Mention this when booking." },
+            { question: "How long is the drive from Tabuk to Jeddah?", answer: "Tabuk to Jeddah is approximately 950–980 km and takes around 10–13 hours with two scheduled rest stops. An early morning departure from Tabuk (5–6am) arrives in Jeddah in the early evening." },
+            { question: "Can I stop in Madinah on the way from Tabuk to Jeddah?", answer: "Yes, on request. Routing via Madinah makes the journey longer, so mention it when booking and we include it in the quote." },
             { question: "Do you pick up from NEOM for a Jeddah transfer?", answer: "Yes. If your origin is NEOM Bay, The Line site, Sharma, or Gayal, we pick up from there and route via Tabuk south to Jeddah. Add approximately 1.5–2 hours to the journey time." },
             { question: "Is an overnight stop available on Tabuk to Jeddah?", answer: "Yes. We offer an overnight option with a stop in Madinah — departing Tabuk one day, staying overnight in Madinah, then continuing to Jeddah the following morning. Ideal for pilgrims wanting to pray at Masjid Al-Nabawi." }
         ]
@@ -6225,12 +6225,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "tabuk-to-madinah",
-        title: "Tabuk to Madinah Taxi | Northwest Saudi to the Prophet's City — 500km",
-        description: "Private taxi from Tabuk to Madinah Al Munawwarah. 500km via Route 65 south, approximately 5 hours. Scheduled rest stop. Pick up from Tabuk city, Tabuk Airport, NEOM, and Al Ula.",
-        h1: "Tabuk to Madinah Taxi — 500km Northwest to Holy City",
-        distance: "500 km",
-        duration: "5 hours",
-        content: "Private taxi from Tabuk — capital of northwestern Saudi Arabia — south to Madinah Al Munawwarah, City of the Prophet ﷺ. The 500km journey follows Route 65 south through the Hejaz Mountains, passing through Al Ula and its famous Nabataean heritage before arriving in Madinah approximately 5 hours later. A popular route for Tabuk residents, NEOM workers, and northwest Saudi Arabia pilgrims heading to Madinah for Ziyarat and onward to Makkah for Umrah or Hajj. We pick up from Tabuk city, Tabuk Airport, NEOM Bay/The Line, and Al Ula (Hegra). We deliver to all Madinah hotels.",
+        title: "Tabuk to Madinah Taxi | Northwest Saudi to the Prophet's City — 620–630 km",
+        description: "Private taxi from Tabuk to Madinah Al Munawwarah. 620–630 km via Route 65 south, approximately 6.5–8 hours. Scheduled rest stop. Pick up from Tabuk city, Tabuk Airport, NEOM, and Al Ula.",
+        h1: "Tabuk to Madinah Taxi — 620–630 km Northwest to Holy City",
+        distance: "About 620–630 km",
+        duration: "6.5 - 8 hours",
+        content: "Private taxi from Tabuk — capital of northwestern Saudi Arabia — south to Madinah Al Munawwarah, City of the Prophet ﷺ. The 620–630 km journey follows Route 65 south through the Hejaz Mountains, passing through Al Ula and its famous Nabataean heritage before arriving in Madinah approximately 6.5–8 hours later. A popular route for Tabuk residents, NEOM workers, and northwest Saudi Arabia pilgrims heading to Madinah for Ziyarat and onward to Makkah for Umrah or Hajj. We pick up from Tabuk city, Tabuk Airport, NEOM Bay/The Line, and Al Ula (Hegra). We deliver to all Madinah hotels.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -6238,7 +6238,7 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Tabuk to Madinah?", answer: "Tabuk to Madinah is approximately 500km and takes 5–5.5 hours via Route 65 south. One rest stop is included. Early morning departures from Tabuk arrive in Madinah by early afternoon." },
+            { question: "How long is the drive from Tabuk to Madinah?", answer: "Tabuk to Madinah is approximately 620–630 km and takes around 6.5–8 hours with stops via Route 65 south. One rest stop is included. Early morning departures from Tabuk arrive in Madinah by early afternoon." },
             { question: "Can I stop at Al Ula on the way from Tabuk to Madinah?", answer: "Yes. Al Ula (Hegra / Mada'in Saleh) is approximately midway between Tabuk and Madinah on Route 65. We can plan a heritage stop at Al Ula — Hegra Nabataean tombs, Dadan ancient city, or the Al Ula old town — before continuing south to Madinah. Allow an extra 2–3 hours for the Al Ula stop." },
             { question: "Do you pick up from NEOM for a Madinah transfer?", answer: "Yes. We pick up from NEOM Bay, The Line site, Sharma, and the broader Tabuk/northwest area. NEOM to Madinah is approximately 550–600km depending on your specific NEOM location — 6–6.5 hours." }
         ]
