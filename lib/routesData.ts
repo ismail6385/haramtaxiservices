@@ -5876,22 +5876,22 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "taif-to-al-baha",
-        title: "Taif to Al Baha Taxi | Mountain Transfer — 220km",
-        description: "Private taxi from Taif to Al Baha. Scenic Route 15 mountain highway through the Hejaz highlands. Fixed rate, approximately 3 hours, all Taif districts served.",
-        h1: "Taif to Al Baha Private Taxi — 220km Direct Transfer",
-        distance: "220 km",
-        duration: "3 hours",
-        content: "Taif to Al Baha follows the spectacular Route 15 mountain highway south through the Hejaz highlands. Al Baha Province is famous for its cool climate, ancient stone villages, Al Shallal waterfall area, and Al Baha forests — making it a popular destination for Taif residents on extended mountain holidays. The 220km route takes approximately 3 hours and involves some of the most dramatic scenery in western Saudi Arabia. No rest stop is typically required for this duration, though we can arrange a mid-route prayer and coffee stop on request.",
+        title: "Taif to Al Baha Taxi | Private Transfer",
+        description: "Private taxi from Taif to Al Baha through the western highlands. About 220–240 km, around 2.5–3 hours. Camry, GMC Yukon XL or Staria — quote per vehicle.",
+        h1: "Taif to Al Baha Private Taxi",
+        distance: "About 220–240 km",
+        duration: "2.5 - 3 hours",
+        content: "Taif to Al Baha runs south through the western highlands, usually on Route 15. Al Baha is known for its cool climate, forests and stone villages. The drive is about 220–240 km and usually takes around 2.5–3 hours, depending on your exact addresses, the weather and any stops. Prayer or coffee stops can be arranged on request, and destinations outside Al Baha city, such as Baljurashi, are confirmed before booking.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Taif to Al Baha?", answer: "Taif to Al Baha is approximately 220km via Route 15 and takes around 3 hours. The route follows the Hejaz mountain highway south with spectacular highland scenery." },
-            { question: "Is the Taif to Al Baha road safe?", answer: "Yes. Route 15 from Taif to Al Baha is a well-maintained mountain highway. Our drivers are experienced with the mountain driving conditions and winding sections along this route." },
-            { question: "Can I book a round trip from Taif to Al Baha?", answer: "Yes. We offer round-trip packages with driver waiting or a scheduled return time. WhatsApp us with your dates and we will arrange a discounted round-trip rate." },
-            { question: "Do you serve all Al Baha areas and Baljurashi?", answer: "Yes. We deliver to Al Baha city, Baljurashi, Al Shallal, Al Namas, and all Al Baha Province destinations. Provide your specific address when booking." }
+            { question: "How long is the drive from Taif to Al Baha?", answer: "About 220–240 km, usually around 2.5–3 hours of driving. Weather, traffic and stops can make it longer." },
+            { question: "Is the journey affected by mountain weather?", answer: "It can be. Fog, rain and reduced visibility sometimes slow travel in the highlands, so allow some flexibility in your arrival time." },
+            { question: "Can I book a return trip?", answer: "Yes. The return is quoted separately and its pickup time agreed in advance. Driver waiting in Al Baha is only arranged if agreed." },
+            { question: "Can I travel to Baljurashi or other Al Baha towns?", answer: "You can request it. Destinations outside Al Baha city are confirmed before booking and quoted for the exact address." }
         ]
     },
     {
@@ -5899,18 +5899,18 @@ export const routesData: RouteData[] = [
         title: "Al Baha to Taif Taxi | Mountain Transfer — 220km",
         description: "Private taxi from Al Baha to Taif. Scenic Route 15 mountain highway north through the Hejaz highlands. Fixed rate, approximately 3 hours.",
         h1: "Al Baha to Taif Private Taxi — 220km Direct Transfer",
-        distance: "220 km",
-        duration: "3 hours",
-        content: "Travel from the lush Al Baha highlands north to Taif along the spectacular Route 15 mountain highway. Many visitors combine Al Baha's forest scenery and ancient stone villages with Taif's rose farms, Al Hada cable car, and mountain resorts. The 220km journey takes approximately 3 hours. We pick up from Al Baha city, Baljurashi, Al Shallal, Al Namas, and all Al Baha Province locations.",
+        distance: "About 220–240 km",
+        duration: "2.5 - 3 hours",
+        content: "Travel from the Al Baha highlands north to Taif, usually on Route 15. Many visitors combine Al Baha's forests and stone villages with Taif's rose farms and mountain resorts. The drive is about 220–240 km and usually takes around 2.5–3 hours, depending on the exact addresses, weather and stops. Pickups from Al Baha city are standard; other towns such as Baljurashi are confirmed before booking.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Al Baha to Taif?", answer: "Al Baha to Taif is approximately 220km via Route 15 north and takes around 3 hours. Our mountain-experienced drivers handle the highland highway sections safely." },
-            { question: "Can I continue from Taif to Makkah or Jeddah Airport?", answer: "Yes. We offer door-to-door transfers from Al Baha through Taif and onward to Makkah (additional 1.5 hrs) or Jeddah Airport (additional 2.5 hrs from Taif). Book the full route for a single fixed price." },
-            { question: "Do you pick up from all Al Baha locations?", answer: "Yes. We serve Al Baha city, Baljurashi, Al Shallal waterfall area, and all villages and resorts across Al Baha Province." }
+            { question: "How long is the drive from Al Baha to Taif?", answer: "About 220–240 km, usually around 2.5–3 hours of driving. Weather, traffic and stops can make it longer." },
+            { question: "Can I continue from Taif to Makkah or Jeddah Airport?", answer: "You can request an onward journey to Makkah or Jeddah Airport. The full route is quoted together before you book." },
+            { question: "Do you pick up outside Al Baha city?", answer: "You can request pickups from towns such as Baljurashi. Availability and the fare are confirmed for the exact address before booking." }
         ]
     },
     {
