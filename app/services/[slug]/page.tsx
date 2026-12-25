@@ -44,8 +44,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
 }
 
+// Services with their own dedicated page under app/services/<slug>
+const DEDICATED_SERVICE_PAGES = new Set(['umrah-taxi']);
+
 export async function generateStaticParams() {
-    return servicesData.map((service) => ({
+    return servicesData.filter((service) => !DEDICATED_SERVICE_PAGES.has(service.slug)).map((service) => ({
         slug: service.slug,
     }));
 }
