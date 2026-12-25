@@ -13,7 +13,7 @@ export default function BorderCrossingTips({ borderName, targetCountry }: Border
                     <Info className="w-6 h-6" />
                 </div>
                 <div>
-                    <h3 className="text-2xl font-bold text-gray-900 border-b-2 border-brand-navy/20 pb-1">Efficient Border Crossing Guide</h3>
+                    <h3 className="text-2xl font-bold text-gray-900 border-b-2 border-brand-navy/20 pb-1">Border Crossing Guide</h3>
                     <p className="text-brand-navy font-medium mt-1">Travel Seamlessly Through {borderName}</p>
                 </div>
             </div>
@@ -25,9 +25,9 @@ export default function BorderCrossingTips({ borderName, targetCountry }: Border
                             <Clock className="w-5 h-5 text-brand-navy" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-gray-900 mb-1">Timing your Arrival</h4>
+                            <h4 className="font-bold text-gray-900 mb-1">Timing Your Trip</h4>
                             <p className="text-gray-600 text-sm leading-relaxed">
-                                Most land ports like {borderName} are busiest during weekends and holidays. For {targetCountry} crossings, arriving before 10 AM or after 8 PM often saves up to 2 hours of processing time.
+                                Land borders like {borderName} are usually busiest on weekends, public holidays and holiday-season evenings. Queue times are never guaranteed, so we build extra time into your pickup, especially if you have a flight to catch.
                             </p>
                         </div>
                     </div>
@@ -39,7 +39,7 @@ export default function BorderCrossingTips({ borderName, targetCountry }: Border
                         <div>
                             <h4 className="font-bold text-gray-900 mb-1">Documentation Readiness</h4>
                             <p className="text-gray-600 text-sm leading-relaxed">
-                                Ensure your passport, visa, and vehicle registration (Istimara) are easily accessible. If crossing for a &quot;Visa Run,&quot; have your previous exit stamps ready for the immigration officer.
+                                Keep every passenger&apos;s passport or GCC ID, visa for {targetCountry} and, for Saudi residents, a valid exit/re-entry visa within reach. Visas and immigration are each traveller&apos;s responsibility; our drivers cannot arrange them.
                             </p>
                         </div>
                     </div>
@@ -51,9 +51,9 @@ export default function BorderCrossingTips({ borderName, targetCountry }: Border
                             <Car className="w-5 h-5 text-brand-navy" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-gray-900 mb-1">Drop-off Procedure</h4>
+                            <h4 className="font-bold text-gray-900 mb-1">Drop-off or Door-to-Door</h4>
                             <p className="text-gray-600 text-sm leading-relaxed">
-                                Our drivers drop you directly at the Saudi Departure Terminal. From there, you will proceed through immigration and customs before taking the neutral zone shuttle to the {targetCountry} side.
+                                Tell us when booking whether you need a drop-off at the Saudi departure checkpoint or a door-to-door trip to your address in {targetCountry}. We confirm on WhatsApp exactly where the trip starts and ends, so you know what to expect at the border.
                             </p>
                         </div>
                     </div>
@@ -65,7 +65,7 @@ export default function BorderCrossingTips({ borderName, targetCountry }: Border
                         <div>
                             <h4 className="font-bold text-gray-900 mb-1">Safety & Convenience</h4>
                             <p className="text-gray-600 text-sm leading-relaxed">
-                                Avoid unauthorized transportation offered at the gates. Stick with our verified drivers who are familiar with {borderName}&apos;s security protocols and authorized parking areas.
+                                Avoid accepting rides from strangers at the border. With a pre-booked car you know the driver&apos;s name, the vehicle and the agreed price before you travel.
                             </p>
                         </div>
                     </div>
@@ -73,7 +73,7 @@ export default function BorderCrossingTips({ borderName, targetCountry }: Border
             </div>
 
             <div className="pt-6 border-t border-brand-navy/10 flex items-center justify-between text-xs text-brand-navy-dark font-medium opacity-80 italic">
-                <span>* Crossing procedures vary by nationality and visa type. Stay updated with official government portals.</span>
+                <span>* Crossing rules vary by nationality and visa type. Check the latest requirements with official government sources before you travel.</span>
                 <span className="hidden sm:inline">24/7 Driver Support Available</span>
             </div>
         </div>
