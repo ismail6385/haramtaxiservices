@@ -3451,17 +3451,17 @@ export const routesData: RouteData[] = [
     {
         slug: "makkah-to-qassim",
         title: "Makkah to Qassim Taxi | Private Transfer",
-        description: "Private taxi from Makkah to Qassim. Door to door, fixed price, professional driver. 850 km.",
+        description: "Private taxi from Makkah to Qassim. Door to door to Buraidah, Unaizah or Ar Rass. About 740–930 km depending on your Qassim address. Fixed quote on WhatsApp.",
         h1: "Makkah to Qassim Taxi Service",
-        distance: "850 km",
-        duration: "8 hours",
-        content: "Travel from Makkah to Qassim in a private car with your own driver. We pick you up from your hotel, home or office in Makkah and drive you directly to Qassim. The trip is about 850 km and usually takes 8 hours.",
+        distance: "About 740–930 km",
+        duration: "8.5 - 10 hours (driving)",
+        content: "Travel from Makkah to Qassim in a private car with your own driver. We pick you up from your hotel, home or office in Makkah and drive you directly to Qassim. The distance is about 740–930 km depending on whether you are going to Ar Rass, Unaizah or Buraidah, with about 8.5 to 10 hours of driving before stops.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Makkah to Qassim?", answer: "The journey is about 850 km and usually takes 8 hours." },
+            { question: "How long is the drive from Makkah to Qassim?", answer: "About 740–930 km depending on your Qassim destination, with roughly 8.5 to 10 hours of driving. Allow extra time for breaks." },
             { question: "Is the price fixed?", answer: "Yes. You receive a fixed quote before booking, for the whole vehicle, with no meter and no hidden charges." },
         ]
     },
@@ -4901,12 +4901,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "qassim-to-makkah",
-        title: "Qassim to Makkah Taxi | Buraidah & Unaizah Umrah Transfer, ~900 km",
-        description: "Private taxi from Al Qassim (Buraidah, Unaizah, Ar Rass) to your Makkah hotel. About 850–950 km, 8–9 hours, Miqat stop for Ihram. Fixed price, card or cash.",
+        title: "Qassim to Makkah Taxi | Buraidah & Unaizah Umrah Transfer, ~740–930 km",
+        description: "Private taxi from Al Qassim (Buraidah, Unaizah, Ar Rass) to your Makkah hotel. About 740–930 km, 8.5–10 hours of driving, Miqat stop for Ihram. Fixed price, card or cash.",
         h1: "Qassim to Makkah Taxi Service",
-        distance: "850–950 km",
-        duration: "8–9 hours",
-        content: "Travelling from Al Qassim for Umrah? We drive you from Buraidah, Unaizah, Ar Rass or any Qassim town straight to your hotel in Makkah. The distance is about 850 to 950 km depending on your pickup city and the road taken, and the drive takes 8 to 9 hours with prayer and rest stops. Your driver stops at the Miqat on your route so you can enter Ihram before reaching the Haram. Choose a Camry for up to 4 passengers, or a GMC Yukon XL or Hyundai Staria for families with luggage. Long overnight trips can be arranged with two drivers on request.",
+        distance: "About 740–930 km",
+        duration: "8.5 - 10 hours (driving)",
+        content: "Travelling from Al Qassim for Umrah? We drive you from Buraidah, Unaizah, Ar Rass or any Qassim town straight to your hotel in Makkah. The distance is about 740 to 930 km depending on your pickup town and the road taken, with about 8.5 to 10 hours of driving before stops with prayer and rest stops. Your driver stops at the Miqat on your route so you can enter Ihram before reaching the Haram. Choose a Camry for up to 4 passengers, or a GMC Yukon XL or Hyundai Staria for families with luggage. Long overnight trips can be arranged with two drivers on request.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -4914,8 +4914,8 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How far is Qassim from Makkah?", answer: "About 850 to 950 km depending on whether you start in Buraidah, Unaizah or Ar Rass and which highway is used. Your exact route is confirmed when you book." },
-            { question: "How long is the drive from Qassim to Makkah?", answer: "Around 8 to 9 hours by private car, including short stops for prayer, fuel and food." },
+            { question: "How far is Qassim from Makkah?", answer: "About 740 to 930 km: roughly 740–750 km from Ar Rass and 820–930 km from Buraidah depending on the highway, with Unaizah in between. Your exact route is confirmed when you book." },
+            { question: "How long is the drive from Qassim to Makkah?", answer: "About 8.5 to 10 hours of driving depending on your pickup town and route, plus time for prayer, meal and Miqat stops." },
             { question: "Will the driver stop at the Miqat?", answer: "Yes. The driver stops at the Miqat on your route so you can change into Ihram and pray before continuing to Makkah. Tell us when booking if you are travelling for Umrah." },
             { question: "Can I book a return trip or a Makkah to Madinah leg?", answer: "Yes. Many Qassim families book Qassim to Makkah, then Makkah to Madinah, and back to Qassim. Ask for a multi-leg quote on WhatsApp." },
             { question: "Can you pick up from Qassim Airport?", answer: "Yes. We pick up from Prince Naif bin Abdulaziz Airport (ELQ) in Buraidah as well as homes and hotels anywhere in Al Qassim." },
