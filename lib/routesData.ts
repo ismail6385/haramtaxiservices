@@ -3920,23 +3920,23 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "madinah-airport-to-alula",
-        title: "Madinah Airport to AlUla Taxi | Airport Transfer with Meet & Greet",
-        description: "Private transfer from Prince Mohammad bin Abdulaziz International Airport to AlUla. Meet & greet in arrivals, flight tracking, fixed price. About 330 km.",
+        title: "Madinah Airport to AlUla Taxi | Private Transfer",
+        description: "Private transfer from Prince Mohammad bin Abdulaziz International Airport (MED) to your hotel, resort or address in AlUla. About 330–354 km, 3.5–4 hours. Quote per vehicle.",
         h1: "Madinah Airport to AlUla Taxi Service",
-        distance: "About 330 km",
+        distance: "About 330–354 km",
         duration: "3.5 - 4 hours",
-        content: "AlUla is home to Hegra, Saudi Arabia's first UNESCO World Heritage Site, the Old Town and Elephant Rock. Many visitors fly into Madinah and drive on to AlUla. Your driver tracks your flight, meets you in the arrivals hall at Prince Mohammad bin Abdulaziz International Airport (MED) with a name sign and drives you straight to your hotel in AlUla. The trip is about 330 km and takes 3.5 - 4 hours.",
+        content: "AlUla is home to Hegra, Saudi Arabia's first UNESCO World Heritage Site, the Old Town and Elephant Rock. Many visitors fly into Madinah and continue by road. We arrange a private car from Prince Mohammad bin Abdulaziz International Airport (MED) to your hotel, resort or address in AlUla. Share your flight number, passengers, bags and exact destination; the meeting point is confirmed on WhatsApp before you travel. The drive is approximately 330–354 km and takes around 3.5–4 hours, depending on the destination and stops.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Madinah Airport to AlUla?", answer: "It is about 330 km and takes 3.5 - 4 hours." },
-            { question: "What if my flight is delayed?", answer: "We track your flight and adjust the pickup time, so the driver is waiting when you land." },
+            { question: "How long is the drive from Madinah Airport to AlUla?", answer: "Approximately 330–354 km, or around 3.5–4 hours of driving, depending on where in AlUla you are going and any stops." },
+            { question: "What if my flight is delayed?", answer: "Send the new arrival time on WhatsApp as soon as you know it and we will adjust the pickup where possible. Waiting terms are confirmed with your quote." },
             { question: "Can non-Muslim visitors use Madinah Airport?", answer: "Yes. The airport is open to all travellers. The central area around the Prophet's Mosque is reserved for Muslims, and this route goes directly from the airport to AlUla." },
             { question: "Can I travel on a Saudi tourist visa?", answer: "Yes. Holders of the Saudi tourist eVisa or visa on arrival can travel freely to this destination by private car." },
-            { question: "Do you have English-speaking drivers?", answer: "Yes. English-speaking drivers are available. Mention it when you book and we will assign one for your trip." },
-            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a fixed quote for the whole vehicle before booking." },
+            { question: "Do you have English-speaking drivers?", answer: "English-speaking drivers are available on request. Mention it when you book and we will confirm." },
+            { question: "Can I pay by card?", answer: "Yes. We accept card payments as well as cash. You receive a quote for the whole vehicle before booking." },
         ]
     },
     {
