@@ -1,134 +1,69 @@
-'use client';
-import { useState } from 'react';
-import { ChevronDown, Star, CheckCircle2, MessageSquare } from 'lucide-react';
+// Server component: native <details> needs no client JS.
+// Keep answers to confirmed facts only; the same list feeds the FAQPage schema.
 
-const faqs = [
+export const HOME_FAQS = [
     {
-        question: "Where exactly will I meet my driver at the airport?",
-        answer: "We offer a 'No-Stress Meet & Greet' service. Your driver will be waiting at the arrivals terminal exit (International or Domestic) holding a clear name-board with your name and the Haram Taxi logo. We track your flight status live, so even if you land early or late, we are there."
+        question: 'How do I book a private taxi?',
+        answer: 'Use the quote form at the top of this page or send your trip on WhatsApp at +966 57 580 6733 with your pickup, drop-off, date, time, passengers and luggage. We check availability, confirm the vehicle and price, and the booking is confirmed once you accept.',
     },
     {
-        question: "Do I need to pay in advance for my Makkah to Madinah taxi?",
-        answer: "No pre-payment is required. We believe in trust-based service. You can book your ride today and pay the driver in cash or via local transfer after you safely reach your destination. This gives you total peace of mind and flexibility."
+        question: 'How much is a taxi from Jeddah Airport to Makkah?',
+        answer: 'Starting prices are from SAR 250 in a Toyota Camry sedan, and from SAR 500 in a GMC Yukon. Family vans, group vans and minibuses are quoted on request. The final price depends on the vehicle, date and any extra stops.',
     },
     {
-        question: "Can we stop for food or prayer during the long Makkah-Madinah journey?",
-        answer: "Absolutely. Our drivers understand the needs of pilgrims and families. The 450km journey includes stops at high-quality rest areas (like Sasco) for prayer, washrooms, or a meal. Just let your driver know — your comfort is our priority."
+        question: 'How much is a taxi from Makkah to Madinah?',
+        answer: 'From SAR 450 in a Toyota Camry, from SAR 550 in a Hyundai Staria and from SAR 1,000 in a GMC Yukon. Larger vehicles are quoted on request. The drive is about 435–450 km and usually takes 4–5 hours plus stops.',
     },
     {
-        question: "Are child seats available for family transfers?",
-        answer: "Yes, we prioritize the safety of your little ones. Please mention the requirement for a child seat when booking via WhatsApp, and we will ensure your vehicle (SUV or Van) is equipped with one before arrival."
+        question: 'Can we stop for prayer or food on a long journey?',
+        answer: 'Yes. Tell us when you book if you want a stop for prayer, food or rest, so it can be planned into the journey. Extra or long stops may change the price, which we confirm in advance.',
     },
     {
-        question: "How much is the taxi fare from Jeddah Airport to Makkah?",
-        answer: "Our Jeddah Airport to Makkah fare is fixed and confirmed before the journey. Pricing depends on vehicle type: Toyota Camry (4 passengers), Hyundai Staria (7 passengers), GMC Yukon (7 passengers), Toyota Hiace (11 passengers), or Toyota Coaster (17 passengers). WhatsApp us for an instant quote."
+        question: 'How do I pay?',
+        answer: 'Card payments are accepted. The payment method and timing are confirmed with you when the booking is made.',
     },
     {
-        question: "Do you provide service during Hajj and Ramadan seasons?",
-        answer: "Yes, we operate 24/7 every day of the year including Hajj season, Ramadan, Eid, and all public holidays. During peak season we recommend booking at least 48 hours in advance to secure your preferred vehicle and time slot."
+        question: 'Do your drivers speak English?',
+        answer: 'English-speaking drivers are available. Mention it when you book and we will confirm it with your quote.',
+    },
+    {
+        question: 'Are child seats available?',
+        answer: 'Child seats can be requested and are subject to availability. Tell us the children’s ages when you book so we can confirm before your trip.',
+    },
+    {
+        question: 'Do you travel to Bahrain, Qatar, the UAE and other GCC countries?',
+        answer: 'Cross-border trips can be requested. Availability depends on the route and vehicle permissions, and travel documents and visas are the traveller’s responsibility. Send us your route for a quote.',
     },
 ];
 
-
-function FAQItem({ question, answer, index }: { question: string; answer: string; index: number }) {
-    const [open, setOpen] = useState(false);
-    return (
-        <div className="border-b border-gray-100 last:border-none">
-            <button
-                className="w-full flex items-center justify-between text-left py-5 gap-4 group"
-                onClick={() => setOpen(!open)}
-                aria-expanded={open}
-            >
-                <span className="font-semibold text-gray-900 text-base leading-snug group-hover:text-brand-navy transition-colors">
-                    {question}
-                </span>
-                <ChevronDown
-                    className={`w-5 h-5 text-brand-navy flex-shrink-0 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
-                />
-            </button>
-            {open && (
-                <div className="pb-5 text-gray-600 leading-relaxed text-sm pr-8">
-                    {answer}
-                </div>
-            )}
-        </div>
-    );
-}
-
 export default function HomeFAQ() {
     return (
-        <section className="py-20 bg-white border-t border-gray-100" id="faq">
-            <div className="max-w-7xl mx-auto px-4">
-                <div className="grid lg:grid-cols-2 gap-16 items-start">
+        <section className="py-20 bg-white border-t border-gray-100" id="faq" aria-labelledby="home-faq">
+            <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-[0.8fr_1.2fr] gap-12 items-start">
+                <div>
+                    <p className="text-xs font-black text-brand-navy uppercase tracking-widest mb-3">Before you book</p>
+                    <h2 id="home-faq" className="text-3xl md:text-4xl font-display font-bold text-gray-900 leading-tight">
+                        Frequently Asked Questions
+                    </h2>
+                    <p className="mt-4 text-gray-600 leading-relaxed">
+                        Can’t find your answer?{' '}
+                        <a href="https://wa.me/966575806733?text=Hello%20Haram%20Taxi%20Service%2C%20I%20have%20a%20question%20about%20booking"
+                            target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-navy underline underline-offset-4">
+                            Ask us on WhatsApp
+                        </a>.
+                    </p>
+                </div>
 
-                    {/* LEFT: FAQ Accordion */}
-                    <div>
-                        <div className="mb-10">
-                            <p className="text-xs font-black text-brand-navy uppercase tracking-widest mb-3">Customer Questions</p>
-                            <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 leading-tight mb-4">
-                                Frequently Asked Questions
-                            </h2>
-                            <p className="text-gray-500 text-base leading-relaxed">
-                                Everything you need to know before booking your private taxi in Saudi Arabia.
-                            </p>
-                        </div>
-
-                        <div className="bg-gray-50 rounded-2xl px-6">
-                            {faqs.map((faq, i) => (
-                                <FAQItem key={i} question={faq.question} answer={faq.answer} index={i} />
-                            ))}
-                        </div>
-
-                        <div className="mt-6 flex items-center gap-3">
-                            <MessageSquare className="w-5 h-5 text-brand-navy flex-shrink-0" />
-                            <p className="text-sm text-gray-500">
-                                More questions?{' '}
-                                <a
-                                    href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20have%20a%20question%20about%20booking"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="text-brand-navy font-semibold hover:underline"
-                                >
-                                    WhatsApp us instantly
-                                </a>
-                            </p>
-                        </div>
-                    </div>
-
-                    {/* RIGHT: Google Reviews */}
-                    <div>
-                        <div className="mb-8">
-                            <div className="flex items-center gap-3 mb-3">
-                                <div className="flex">
-                                    {[1,2,3,4,5].map(i => (
-                                        <Star key={i} className="w-5 h-5 fill-yellow-400 text-brand-gold" />
-                                    ))}
-                                </div>
-                                <span className="font-bold text-gray-900">4.9 on Google</span>
-                                <span className="text-xs text-gray-400 font-medium">500+ reviews</span>
-                            </div>
-                            <p className="text-gray-500 text-sm">Read verified reviews directly on our Google Business Profile</p>
-                        </div>
-
-                        <div className="bg-white border border-gray-100 rounded-2xl p-8 shadow-sm flex flex-col items-center text-center gap-4">
-                            <div className="flex gap-0.5">
-                                {[1,2,3,4,5].map(i => (
-                                    <Star key={i} className="w-6 h-6 fill-yellow-400 text-brand-gold" />
-                                ))}
-                            </div>
-                            <p className="text-gray-600 text-sm leading-relaxed max-w-sm">
-                                We link directly to our Google Business Profile so you can read reviews exactly as pilgrims and customers left them — nothing curated or rewritten.
-                            </p>
-                            <a
-                                href="https://www.google.com/search?q=Haram+Taxi+Service+reviews"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 px-6 py-3 bg-brand-navy text-white font-bold text-sm rounded-xl hover:bg-brand-navy-light transition-colors"
-                            >
-                                <CheckCircle2 className="w-4 h-4" /> View All Reviews on Google
-                            </a>
-                        </div>
-                    </div>
+                <div className="divide-y divide-gray-200 border-y border-gray-200">
+                    {HOME_FAQS.map(f => (
+                        <details key={f.question} className="group">
+                            <summary className="flex items-start justify-between gap-4 cursor-pointer list-none py-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold rounded [&::-webkit-details-marker]:hidden">
+                                <h3 className="font-semibold text-gray-900 text-base md:text-lg leading-snug">{f.question}</h3>
+                                <span aria-hidden="true" className="flex-none mt-0.5 text-xl leading-none text-brand-navy transition-transform group-open:rotate-45">+</span>
+                            </summary>
+                            <p className="pb-5 -mt-1 text-gray-600 leading-relaxed">{f.answer}</p>
+                        </details>
+                    ))}
                 </div>
             </div>
         </section>
