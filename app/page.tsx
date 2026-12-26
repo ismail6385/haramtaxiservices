@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 };
 import Hero from '@/components/Hero';
 import Script from 'next/script';
-import { MapPin, Phone } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import JsonLdFAQ from '@/components/JsonLdFAQ';
@@ -177,29 +177,6 @@ export default async function Home() {
         <BlogTeaser />
       </div>
 
-      {/* FOOTER NAP (FOR LOCAL SEO) */}
-      <footer className="bg-brand-navy py-10 px-4">
-          <div className="max-w-7xl mx-auto flex flex-col items-center text-center gap-8">
-              <div className="vcard flex flex-col items-center text-white/40 font-bold text-xs uppercase tracking-widest gap-2">
-                  <div className="fn text-brand-gold text-lg font-black mb-2">HARAM TAXI SERVICE</div>
-                  <div className="adr text-center">
-                      <span className="locality">Makkah Al Mukarramah</span>, <span className="country-name">Kingdom of Saudi Arabia</span>
-                      <div className="text-white/30 text-[10px] normal-case tracking-normal mt-1">Service area — Makkah, Madinah, Jeddah &amp; across Saudi Arabia</div>
-                  </div>
-                  <div className="tel flex items-center gap-2">
-                      <Phone className="w-3 h-3" /> +966 57 580 6733
-                  </div>
-                  <div className="email">booking@haramtaxiservice.com</div>
-              </div>
-              <div className="flex flex-wrap justify-center gap-8 text-xs font-black text-white/20 uppercase tracking-[0.2em] border-t border-white/5 pt-8 w-full">
-                  <Link href="/locations/makkah">Makkah Taxi</Link>
-                  <Link href="/locations/madinah">Madinah Taxi</Link>
-                  <Link href="/locations/jeddah">Jeddah Taxi</Link>
-                  <Link href="/services/airport-transfers">Airport Pickup</Link>
-                  <Link href="/services/umrah-taxi">Umrah Packages</Link>
-              </div>
-          </div>
-      </footer>
     </div>
   );
 }
