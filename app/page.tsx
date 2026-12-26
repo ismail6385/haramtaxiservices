@@ -40,8 +40,6 @@ import FounderNote from '@/components/FounderNote';
 import PilgrimTips from '@/components/PilgrimTips';
 import HomeFAQ, { HOME_FAQS } from '@/components/HomeFAQ';
 import HomeSections from '@/components/HomeSections';
-import WhatsAppFloating from '@/components/WhatsAppFloating';
-import StickyCallButton from '@/components/StickyCallButton';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 
@@ -86,9 +84,6 @@ export default async function Home() {
       <JsonLdFAQ faqs={HOME_FAQS} />
       <JsonLdService />
       
-      {/* Sticky Components */}
-      <WhatsAppFloating />
-      <StickyCallButton />
 
       {/* NEW HERO COMPONENT */}
       <Hero />
