@@ -1,302 +1,262 @@
-﻿import Image from 'next/image';
+﻿import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
-import { Users, Briefcase, CheckCircle2, ArrowRight, Car, MessageCircle } from 'lucide-react';
-import { Button } from '@/components/ui/button';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
-import HeroBookingForm from '@/components/HeroBookingForm';
+import FleetMatcher from './FleetMatcher';
+import { FLEET, MATCH_FLEET } from './fleetData';
+
+const URL = 'https://haramtaxiservice.com/fleet';
+const TITLE = 'Our Fleet: Camry, GMC Yukon, Staria, Hiace & Coaster | Haram Taxi';
+const DESCRIPTION =
+    'Private taxi vehicles in Saudi Arabia: Toyota Camry (4 seats), Staria and GMC Yukon (7), Hiace (11) and Coaster (17). Find the right fit for your group.';
 
 export const metadata: Metadata = {
-    alternates: {
-        canonical: 'https://haramtaxiservice.com/fleet',
-    },
-    title: 'Our Taxi Fleet | GMC Yukon, Toyota Camry & VIP Vans',
-    description: 'View our private taxi fleet in Saudi Arabia — GMC Yukon XL (7-seat), Toyota Camry, Hyundai Staria, and Toyota Hiace. All vehicles are air-conditioned, licensed, and available 24/7.',
-    keywords: ['chauffeur fleet Saudi Arabia', 'GMC Yukon VIP', 'executive sedan Makkah', 'premium family transport', 'luxury SUV chauffeur', 'VIP pilgrimage transport', 'Saudi Arabia executive car'],
-    openGraph: {
-        images: DEFAULT_OG_IMAGES,
-        title: 'Elite Chauffeur Fleet | Premium Saudi VIP Transport',
-        description: 'Elite SUVs, executive sedans, and VIP vans for distinguished travel in Saudi Arabia. Reserve your professional chauffeur today.',
-        url: 'https://haramtaxiservice.com/fleet',
-        type: 'website',
-    },
+    title: { absolute: TITLE },
+    description: DESCRIPTION,
+    alternates: { canonical: URL },
+    openGraph: { title: TITLE, description: DESCRIPTION, url: URL, type: 'website', images: DEFAULT_OG_IMAGES },
+    twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
+const waFor = (name: string) => `https://wa.me/966575806733?text=${encodeURIComponent(`Hello Haram Taxi Service, I would like a quote for a ${name}.\nPickup: ___\nDrop-off: ___\nDate: ___\nPassengers: ___`)}`;
+
+const EVERY = [
+    ['Private, never shared', 'The whole vehicle is yours — no other passengers are picked up on the way.'],
+    ['Price per vehicle', 'One price for the car, not per seat, agreed on WhatsApp before you book.'],
+    ['Air-conditioned', 'Every vehicle is air-conditioned — essential for Saudi summers and long highway drives.'],
+    ['Card payments', 'Card payments are accepted. Payment details are confirmed with your booking.'],
+    ['English-speaking drivers', 'Available on request — mention it when you book.'],
+    ['Child seats', 'Subject to availability. Add it to your request and we confirm with the quote.'],
+];
+
+const BY_TRIP = [
+    { trip: 'Umrah arrival at Jeddah Airport', pick: 'Camry for 1–3 people; Staria or Yukon for families', href: '/routes/jeddah-airport-to-makkah' },
+    { trip: 'Makkah ↔ Madinah', pick: 'Staria or Yukon for a 4–5 hour drive with luggage', href: '/routes/makkah-to-madinah' },
+    { trip: 'Ziyarat in Makkah or Madinah', pick: 'Camry for couples; Hiace for big families', href: '/services/makkah-ziyarat' },
+    { trip: 'Group Umrah or delegation', pick: 'Hiace (up to 11) or Coaster (up to 17)', href: '/fleet/toyota-coaster' },
+    { trip: 'Business and hourly hire', pick: 'Camry or GMC Yukon with a driver by the hour', href: '/services/hourly-chauffeur' },
+];
+
+const FAQS = [
+    { q: 'Which vehicles do you have?', a: 'Toyota Camry sedan (up to 4 passengers), Hyundai Staria family van and GMC Yukon SUV (up to 7 each), Toyota Hiace group van (up to 11) and Toyota Coaster minibus (up to 17). For bigger groups we can arrange more than one vehicle.' },
+    { q: 'Which vehicle is best for a family of five with luggage?', a: 'A 7-seat Hyundai Staria or GMC Yukon. A sedan seats four at most, and five people with suitcases need the extra room.' },
+    { q: 'How many suitcases fit in each vehicle?', a: 'As a guide, a Camry takes 2–3 suitcases, and a Staria or Yukon about 5–6 with all seats in use. In a Hiace or Coaster it depends on how many seats are filled. Tell us your bags and we confirm the right vehicle.' },
+    { q: 'How much does each vehicle cost?', a: 'Prices are per vehicle and depend on the trip. For example, Jeddah Airport to a Makkah hotel starts from SAR 300 in a Toyota Camry and SAR 450 in a GMC Yukon, and Makkah to Madinah from SAR 400 and SAR 1,000. See the price list for more trips.' },
+    { q: 'Can I request a specific vehicle?', a: 'Yes. Choose the vehicle in the quote or booking form. We confirm availability for your date with your quote.' },
+    { q: 'Do you have child seats?', a: 'Child seats are subject to availability. Add it to your request and we confirm when we send the price.' },
+    { q: 'Can I pay by card?', a: 'Yes, card payments are accepted. English-speaking drivers are also available on request.' },
+];
+
 export default function FleetPage() {
-    const fleet = [
+    const schema = [
+        { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${URL}#webpage`, url: URL, name: TITLE, description: DESCRIPTION, inLanguage: 'en' },
         {
-            name: "GMC Yukon XL",
-            image: "/gmc-yukon-xl-taxi.webp",
-            passengers: 7,
-            luggage: 5,
-            category: "Luxury SUV",
-            features: ["Luxury Interior", "Extra Legroom", "VIP Experience", "Premium Sound"],
-            description: "Perfect for VIP travel and families seeking ultimate comfort",
-            href: "/fleet/gmc-yukon",
-            alt: "GMC Yukon XL luxury SUV for VIP chauffeur service in Saudi Arabia"
+            '@context': 'https://schema.org',
+            '@type': 'ItemList',
+            name: 'Haram Taxi Service vehicles',
+            itemListElement: FLEET.map((v, i) => ({ '@type': 'ListItem', position: i + 1, name: `${v.name} (${v.kind}, up to ${v.seats} passengers)`, url: `https://haramtaxiservice.com${v.href}` })),
         },
-        {
-            name: "Toyota Camry Executive",
-            image: "/toyota-camry-taxi-sedan.webp",
-            passengers: 4,
-            luggage: 2,
-            category: "Executive Sedan",
-            features: ["Discrete Travel", "Climate Control", "Professional Chauffeur", "Punctual Service"],
-            description: "The refined choice for business executives and single-traveler transfers",
-            href: "/fleet/toyota-camry",
-            alt: "Toyota Camry executive chauffeur sedan for city transfers in Jeddah"
-        },
-        {
-            name: "Hyundai Staria",
-            image: "/hyundai-staria-family-taxi.webp",
-            passengers: 7,
-            luggage: 4,
-            category: "Family Van",
-            features: ["Modern Design", "Spacious", "Family Friendly", "USB Charging"],
-            description: "Modern van perfect for families with children",
-            href: "/fleet/hyundai-staria",
-            alt: "Hyundai Staria modern family van for Umrah pilgrimage chauffeur service"
-        },
-        {
-            name: "Toyota Hiace",
-            image: "/toyota-hiace-commuter-van.webp",
-            passengers: 11,
-            luggage: 16,
-            category: "Group Van",
-            features: ["Group Travel", "Spacious", "Reliable", "Long Distance"],
-            description: "Best choice for medium-sized groups and tours",
-            href: "/fleet/toyota-hiace",
-            alt: "Toyota Hiace commuter van for group transport in Makkah"
-        },
-        {
-            name: "Toyota Coaster",
-            image: "/toyota-coaster-minibus.webp",
-            passengers: 17,
-            luggage: 20,
-            category: "Mini Bus",
-            features: ["Large Groups", "Tour Bus", "Corporate", "Long Distance"],
-            description: "Perfect for large groups and corporate events",
-            href: "/fleet/toyota-coaster",
-            alt: "Toyota Coaster minibus for corporate and group events in Riyadh"
-        },
-        {
-            name: "Hyundai Starex",
-            image: "/hyundai-starex-family-van.webp",
-            passengers: 7,
-            luggage: 10,
-            category: "Van",
-            features: ["Family Friendly", "Comfortable", "Reliable", "Airport Transfer"],
-            description: "Reliable van for airport transfers and family trips",
-            href: "/fleet/hyundai-starex",
-            alt: "Hyundai Starex family van for airport transfers in Madinah"
-        }
+        { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQS.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
     ];
 
+    const wrap = 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8';
+    const kicker = 'text-xs font-bold uppercase tracking-[0.24em]';
+    const h2 = 'font-display text-3xl md:text-[2.4rem] font-black leading-[1.1] text-gray-900';
+    const textLink = 'inline-flex items-center min-h-[44px] font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4 hover:decoration-brand-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold rounded';
+
     return (
-        <div className="bg-white min-h-screen">
-            {/* Breadcrumb */}
-            <div className="bg-gray-50 py-4">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="flex items-center gap-2 text-sm text-gray-600">
-                        <Link href="/" className="hover:text-slate-500">Home</Link>
-                        <span>/</span>
-                        <span className="text-gray-900 font-medium">Fleet</span>
-                    </div>
-                </div>
-            </div>
+        <div className="bg-white text-gray-900">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-            {/* Hero Section */}
-            <section className="bg-gradient-to-b from-gray-50 to-white pt-20 pb-20">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-16">
-                        <div className="inline-flex items-center gap-2 px-4 py-2 bg-brand-navy-pale/10 rounded-full mb-6">
-                            <Car className="w-4 h-4 text-brand-gold" />
-                            <span className="text-brand-navy text-sm font-bold uppercase tracking-wider">Elite Fleet Selection</span>
+            {/* ============================== HERO — lineup + matcher */}
+            <section className="bg-[#F3F1EC]">
+                <div className={`${wrap} pt-6 pb-14 md:pb-20`}>
+                    <nav aria-label="Breadcrumb" className="text-sm text-gray-600">
+                        <ol className="flex flex-wrap items-center gap-2">
+                            <li><Link href="/" className="hover:text-gray-900 underline-offset-4 hover:underline">Home</Link></li>
+                            <li aria-hidden="true">/</li>
+                            <li aria-current="page" className="text-gray-900 font-medium">Fleet</li>
+                        </ol>
+                    </nav>
+                    <div className="mt-10 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 items-start">
+                        <div>
+                            <p className={`${kicker} text-[#8A6A00]`}>Our vehicles</p>
+                            <h1 className="mt-4 font-display text-[2.4rem] leading-[1.04] sm:text-5xl lg:text-[3.4rem] font-black">
+                                Sedan, SUV, Van or Minibus — Pick the Right Vehicle for Your Trip
+                            </h1>
+                            <p className="mt-5 text-lg text-gray-700 leading-relaxed max-w-xl">
+                                Five vehicle types, from a Toyota Camry for two to a Toyota Coaster for seventeen. Every trip is a private car
+                                with your own driver, and the price is for the whole vehicle.
+                            </p>
+
+                            {/* Seat-count lineup */}
+                            <ol className="mt-10 grid grid-cols-5 items-end gap-2 sm:gap-4 max-w-2xl" aria-label="Vehicles by number of seats">
+                                {FLEET.map(v => (
+                                    <li key={v.value}>
+                                        <a href={`#${v.value.toLowerCase().replace(/\s+/g, '-')}`} className="group block text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold rounded">
+                                            <span aria-hidden="true" className="mx-auto block w-full rounded-t-md bg-brand-navy group-hover:bg-brand-gold transition-colors" style={{ height: `${28 + v.seats * 6}px` }} />
+                                            <span className="mt-2 block font-display text-2xl font-black tabular-nums">{v.seats}</span>
+                                            <span className="block text-[11px] sm:text-xs font-semibold text-gray-600 leading-tight">{v.name.replace('Toyota ', '').replace('Hyundai ', '')}</span>
+                                        </a>
+                                    </li>
+                                ))}
+                            </ol>
+                            <p className="mt-3 text-xs text-gray-500">Maximum passengers per vehicle.</p>
                         </div>
 
-                        <h1 className="text-fluid-h1 font-bold text-gray-900 mb-6 underline decoration-brand-gold decoration-4 underline-offset-8">
-                            Our <span className="text-brand-navy">Executive Fleet</span>
-                        </h1>
-
-                        <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-light">
-                            Experience the pinnacle of comfort with our curated selection of late-model executive vehicles. From flagship SUVs to VIP family vans, we provide the ultimate sanctuary on the road.
-                        </p>
-                        <HeroBookingForm className="mt-8" />
-                    </div>
-
-                    {/* Quick Stats */}
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-                        <div className="text-center p-6 bg-white rounded-xl shadow-sm">
-                            <div className="text-3xl font-bold text-brand-gold mb-2">6</div>
-                            <div className="text-sm text-gray-600">Vehicle Types</div>
-                        </div>
-                        <div className="text-center p-6 bg-white rounded-xl shadow-sm">
-                            <div className="text-3xl font-bold text-brand-gold mb-2">24/7</div>
-                            <div className="text-sm text-gray-600">Availability</div>
-                        </div>
-                        <div className="text-center p-6 bg-white rounded-xl shadow-sm">
-                            <div className="text-3xl font-bold text-brand-gold mb-2">100%</div>
-                            <div className="text-sm text-gray-600">Clean & Safe</div>
-                        </div>
-                        <div className="text-center p-6 bg-white rounded-xl shadow-sm border-b-2 border-brand-gold">
-                            <div className="text-3xl font-bold text-brand-navy mb-2">24/7</div>
-                            <div className="text-sm text-gray-600">VIP Service</div>
+                        <div id="match" className="scroll-mt-24 rounded-3xl bg-white p-5 sm:p-7 shadow-[0_30px_70px_-30px_rgba(0,0,0,0.35)]">
+                            <h2 className="font-display text-xl sm:text-2xl font-black text-brand-navy">Which vehicle do I need?</h2>
+                            <p className="mt-1 mb-5 text-sm text-gray-600">Set your group and bags — we suggest a fit.</p>
+                            <FleetMatcher fleet={MATCH_FLEET} />
                         </div>
                     </div>
                 </div>
             </section>
 
-            {/* Quick Navigation */}
-            <div className="bg-white border-b border-gray-100 sticky top-[117px] z-40 shadow-sm">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-                    <nav className="flex flex-wrap items-center gap-6 text-sm">
-                        <span className="font-bold text-gray-900 uppercase tracking-wider text-[10px] text-gray-400">Quick Navigation:</span>
-                        <a href="#vehicles" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Vehicle Types</a>
-                        <a href="#why-choose" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Quality Standards</a>
-                        <a href="#book" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Book Now</a>
-                    </nav>
+            {/* ============================== SPEC SHEET */}
+            <section className="py-16 md:py-20" aria-labelledby="compare">
+                <div className={wrap}>
+                    <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+                        <div>
+                            <p className={`${kicker} text-gray-500`}>Compare</p>
+                            <h2 id="compare" className={`mt-2 ${h2}`}>All vehicles side by side</h2>
+                        </div>
+                        <p className="text-gray-700 max-w-md">Luggage is a guide — it depends on bag sizes and how many seats are in use.</p>
+                    </div>
+                    <div className="mt-8 overflow-x-auto">
+                        <table className="w-full min-w-[760px] text-left">
+                            <caption className="sr-only">Vehicle comparison: type, seats, luggage, best use and starting price</caption>
+                            <thead>
+                                <tr className="border-b-2 border-gray-900 text-xs uppercase tracking-[0.14em] text-gray-600">
+                                    <th scope="col" className="py-3 pr-4 font-bold">Vehicle</th>
+                                    <th scope="col" className="py-3 pr-4 font-bold">Seats</th>
+                                    <th scope="col" className="py-3 pr-4 font-bold">Luggage</th>
+                                    <th scope="col" className="py-3 pr-4 font-bold">Best for</th>
+                                    <th scope="col" className="py-3 font-bold text-right">Example price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {FLEET.map(v => (
+                                    <tr key={v.value} className="border-b border-gray-200 align-top">
+                                        <th scope="row" className="py-4 pr-4">
+                                            <Link href={v.href} className="font-bold hover:underline underline-offset-4 decoration-brand-gold decoration-2">{v.name}</Link>
+                                            <span className="block text-sm font-normal text-gray-500">{v.kind}</span>
+                                        </th>
+                                        <td className="py-4 pr-4 font-display text-xl font-black tabular-nums">{v.seats}</td>
+                                        <td className="py-4 pr-4 text-gray-700">{v.bags}</td>
+                                        <td className="py-4 pr-4 text-gray-700 max-w-xs">{v.bestFor}</td>
+                                        <td className="py-4 text-right">
+                                            {v.from ? (
+                                                <><span className="font-display text-lg font-black">{v.from.price}</span><span className="block text-xs text-gray-500">{v.from.trip}</span></>
+                                            ) : <span className="text-gray-600">On quote</span>}
+                                        </td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <p className="mt-4 text-sm text-gray-600">Starting prices per vehicle. <Link href="/pricing" className="font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">Full price list →</Link></p>
                 </div>
-            </div>
+            </section>
 
-            {/* Fleet Grid */}
-            <section id="vehicles" className="py-20 scroll-mt-24">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {fleet.map((vehicle, index) => (
-                            <div key={index} className="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
-                                {/* Image */}
-                                <div className="relative h-64 overflow-hidden">
-                                    <Image
-                                        src={vehicle.image}
-                                        alt={vehicle.name}
-                                        width={500}
-                                        height={300}
-                                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                                    />
-                                    <div className="absolute top-4 left-4">
-                                        <span className="px-3 py-1 bg-brand-navy text-white text-xs font-bold uppercase tracking-widest rounded-full">
-                                            {vehicle.category}
-                                        </span>
-                                    </div>
+            {/* ============================== PROFILES */}
+            <section className="bg-gray-50 border-y border-gray-200" aria-labelledby="profiles">
+                <h2 id="profiles" className="sr-only">Vehicle profiles</h2>
+                {FLEET.map((v, i) => (
+                    <article key={v.value} id={v.value.toLowerCase().replace(/\s+/g, '-')} className={`scroll-mt-24 ${i ? 'border-t border-gray-200' : ''}`}>
+                        <div className={`${wrap} py-14 md:py-16 grid gap-8 lg:gap-14 lg:grid-cols-2 items-center`}>
+                            <div className={`relative aspect-[16/10] overflow-hidden rounded-2xl bg-gray-200 ${i % 2 ? 'lg:order-2' : ''}`}>
+                                <Image src={v.img} alt={`${v.name} ${v.kind.toLowerCase()} for private taxi trips in Saudi Arabia`} fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+                            </div>
+                            <div>
+                                <p className={`${kicker} text-[#8A6A00]`}>{v.kind}</p>
+                                <h3 className="mt-2 font-display text-3xl md:text-4xl font-black">{v.name}</h3>
+                                <dl className="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-gray-200 bg-gray-200 max-w-md">
+                                    <div className="flex flex-col-reverse bg-white p-4"><dt className="text-xs uppercase tracking-wider text-gray-500">Passengers</dt><dd className="font-display text-2xl font-black">Up to {v.seats}</dd></div>
+                                    <div className="flex flex-col-reverse bg-white p-4"><dt className="text-xs uppercase tracking-wider text-gray-500">Luggage</dt><dd className="font-display text-lg font-black leading-tight">{v.bags}</dd></div>
+                                </dl>
+                                <p className="mt-5 text-gray-800"><span className="font-semibold">Best for:</span> {v.bestFor}.</p>
+                                <p className="mt-2 text-gray-600 leading-relaxed">{v.note}</p>
+                                {v.from && <p className="mt-3 text-gray-800">{v.from.trip} from <strong>{v.from.price}</strong></p>}
+                                <div className="mt-6 flex flex-col sm:flex-row gap-3">
+                                    <Link href={v.href} className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-brand-navy px-6 font-bold text-white hover:bg-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold">
+                                        {v.name} details
+                                    </Link>
+                                    <a href={waFor(v.name)} target="_blank" rel="noopener noreferrer"
+                                        className="inline-flex min-h-[48px] items-center justify-center rounded-xl border-2 border-[#1FAF54] px-6 font-bold text-[#137A3A] hover:bg-[#1FAF54] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold">
+                                        Quote this vehicle
+                                    </a>
                                 </div>
+                            </div>
+                        </div>
+                    </article>
+                ))}
+                <div className={`${wrap} pb-14`}>
+                    <p className="rounded-xl border border-gray-200 bg-white p-5 text-gray-700">
+                        Looking for the older <Link href="/fleet/hyundai-starex" className="font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">Hyundai Starex</Link>?
+                        It also seats up to 7 — ask us about availability, or choose the Hyundai Staria.
+                    </p>
+                </div>
+            </section>
 
-                                {/* Content */}
-                                <div className="p-6">
-                                    <h3 className="text-2xl font-bold text-gray-900 mb-2 group-hover:text-brand-gold transition-colors">
-                                        {vehicle.name}
-                                    </h3>
+            {/* ============================== BY TRIP */}
+            <section className="py-16 md:py-20" aria-labelledby="bytrip">
+                <div className={`${wrap} grid gap-10 lg:grid-cols-[0.8fr_1.2fr]`}>
+                    <div>
+                        <p className={`${kicker} text-gray-500`}>By trip</p>
+                        <h2 id="bytrip" className={`mt-2 ${h2}`}>What people usually book</h2>
+                        <p className="mt-4 text-gray-700">A quick guide for the most common journeys.</p>
+                    </div>
+                    <ul className="border-t border-gray-300">
+                        {BY_TRIP.map(t => (
+                            <li key={t.trip} className="border-b border-gray-300">
+                                <Link href={t.href} className="group grid grid-cols-[1fr_auto] items-center gap-4 py-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold rounded">
+                                    <span>
+                                        <span className="block font-bold text-[17px] group-hover:underline underline-offset-4 decoration-brand-gold decoration-2">{t.trip}</span>
+                                        <span className="mt-1 block text-gray-600">{t.pick}</span>
+                                    </span>
+                                    <span aria-hidden="true" className="text-xl text-gray-400 group-hover:text-brand-navy">→</span>
+                                </Link>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            </section>
 
-                                    <p className="text-gray-600 text-sm mb-4">
-                                        {vehicle.description}
-                                    </p>
-
-                                    {/* Capacity */}
-                                    <div className="flex items-center gap-6 mb-4 pb-4 border-b border-gray-100">
-                                        <div className="flex items-center gap-2 text-gray-700">
-                                            <Users className="w-5 h-5 text-brand-gold" />
-                                            <span className="text-sm font-medium">{vehicle.passengers} Seats</span>
-                                        </div>
-                                        <div className="flex items-center gap-2 text-gray-700">
-                                            <Briefcase className="w-5 h-5 text-brand-gold" />
-                                            <span className="text-sm font-medium">{vehicle.luggage} Bags</span>
-                                        </div>
-                                    </div>
-
-                                    {/* Features */}
-                                    <div className="space-y-2 mb-6">
-                                        {vehicle.features.slice(0, 3).map((feature, idx) => (
-                                            <div key={idx} className="flex items-center gap-2">
-                                                <CheckCircle2 className="w-4 h-4 text-brand-gold flex-shrink-0" />
-                                                <span className="text-sm text-gray-600">{feature}</span>
-                                            </div>
-                                        ))}
-                                    </div>
-
-                                    {/* CTAs */}
-                                    <div className="flex flex-col sm:flex-row gap-3">
-                                        <Button asChild className="flex-1 bg-brand-navy hover:bg-brand-navy-pale text-white group-hover:shadow-lg transition-all">
-                                            <Link href={vehicle.href}>
-                                                View {vehicle.name} Details
-                                                <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-                                            </Link>
-                                        </Button>
-                                        <a 
-                                            href={`https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20want%20to%20get%20a%20quote%20for%20a%20${encodeURIComponent(vehicle.name)}.`}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className="flex-1"
-                                        >
-                                            <Button variant="outline" className="w-full border-[#25D366] text-[#25D366] hover:bg-[#25D366] hover:text-white transition-all">
-                                                WhatsApp
-                                            </Button>
-                                        </a>
-                                    </div>
-                                </div>
+            {/* ============================== EVERY VEHICLE */}
+            <section className="bg-brand-navy text-white py-16 md:py-20" aria-labelledby="every">
+                <div className={wrap}>
+                    <p className={`${kicker} text-brand-gold`}>In every vehicle</p>
+                    <h2 id="every" className="mt-2 font-display text-3xl md:text-[2.4rem] font-black leading-[1.1]">Whichever car you choose</h2>
+                    <dl className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+                        {EVERY.map(([k, v]) => (
+                            <div key={k} className="border-t border-brand-gold/60 pt-4">
+                                <dt className="text-lg font-bold">{k}</dt>
+                                <dd className="mt-1.5 text-white/70 leading-relaxed">{v}</dd>
                             </div>
                         ))}
-                    </div>
+                    </dl>
                 </div>
             </section>
 
-            {/* Why Choose Our Fleet */}
-            <section id="why-choose" className="py-20 bg-gray-50 scroll-mt-24">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-12">
-                        <h2 className="text-fluid-h1 font-bold text-gray-900 mb-4">Why Choose Our Fleet?</h2>
-                        <p className="text-xl text-gray-600">Quality and comfort guaranteed</p>
+            {/* ============================== FAQ */}
+            <section className="py-16 md:py-20" aria-labelledby="faq">
+                <div className={`${wrap} grid gap-10 lg:grid-cols-[0.7fr_1.3fr]`}>
+                    <div>
+                        <p className={`${kicker} text-gray-500`}>FAQ</p>
+                        <h2 id="faq" className={`mt-2 ${h2}`}>Questions about our vehicles</h2>
+                        <p className="mt-4 text-gray-700">Not sure which to pick? <a href="#match" className={textLink}>Use the vehicle finder</a></p>
                     </div>
-
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                        <div className="bg-white p-8 rounded-2xl text-center border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                            <div className="w-16 h-16 bg-brand-navy-pale/30 rounded-full flex items-center justify-center mx-auto mb-4">
-                                <CheckCircle2 className="w-8 h-8 text-brand-navy" />
-                            </div>
-                            <h3 className="text-xl font-bold text-gray-900 mb-2 font-display">Meticulously Maintained</h3>
-                            <p className="text-gray-600 font-light">All vehicles represent the pinnacle of Saudi transport standards, regularly serviced and inspected.</p>
-                        </div>
-
-                        <div className="bg-white p-8 rounded-2xl text-center border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                            <div className="w-16 h-16 bg-brand-gold-pale/30 rounded-full flex items-center justify-center mx-auto mb-4">
-                                <CheckCircle2 className="w-8 h-8 text-brand-gold" />
-                            </div>
-                            <h3 className="text-xl font-bold text-gray-900 mb-2 font-display">Pristine & Sanitized</h3>
-                            <p className="text-gray-600 font-light">Thoroughly detailed and sanitized before every pickup to ensure a fresh, welcoming environment.</p>
-                        </div>
-
-                        <div className="bg-white p-8 rounded-2xl text-center border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                            <div className="w-16 h-16 bg-brand-navy-pale/30 rounded-full flex items-center justify-center mx-auto mb-4">
-                                <CheckCircle2 className="w-8 h-8 text-brand-navy-dark" />
-                            </div>
-                            <h3 className="text-xl font-bold text-gray-900 mb-2 font-display">Contemporary Models</h3>
-                            <p className="text-gray-600 font-light">Equipped with modern amenities, robust climate control, and advanced safety features for your comfort.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* CTA Section */}
-            <section id="book" className="py-20 bg-brand-navy text-white relative overflow-hidden scroll-mt-24">
-                <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-10"></div>
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-                    <h2 className="text-fluid-h1 font-bold mb-6 font-display">Experience Distinguished Travel</h2>
-                    <p className="text-xl mb-8 opacity-90 font-light">
-                        The journey to the Holy Cities deserves a vehicle that matches the reverence of your pilgrimage.
-                    </p>
-                    <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a 
-                            href="https://wa.me/966575806733"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <Button size="lg" className="bg-brand-gold text-brand-navy-dark hover:bg-brand-gold-dark px-12 py-7 text-xl font-bold shadow-xl border-none rounded-xl transition-all hover:scale-105">
-                                <MessageCircle className="w-6 h-6 mr-2" /> WhatsApp for Booking
-                            </Button>
-                        </a>
-                        <Link href="/contact">
-                            <Button size="lg" variant="outline" className="border-white/60 text-white hover:bg-white hover:text-brand-navy px-12 py-7 text-xl font-bold transition-all rounded-xl">
-                                Contact Support
-                            </Button>
-                        </Link>
+                    <div className="border-t border-gray-300">
+                        {FAQS.map(f => (
+                            <details key={f.q} className="group border-b border-gray-300">
+                                <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold [&::-webkit-details-marker]:hidden">
+                                    <h3 className="text-lg font-bold">{f.q}</h3>
+                                    <span aria-hidden="true" className="mt-0.5 text-xl font-bold text-gray-500 transition-transform group-open:rotate-45">+</span>
+                                </summary>
+                                <p className="pb-5 -mt-1 text-gray-700 leading-relaxed max-w-2xl">{f.a}</p>
+                            </details>
+                        ))}
                     </div>
                 </div>
             </section>
