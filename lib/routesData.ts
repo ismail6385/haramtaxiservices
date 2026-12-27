@@ -378,20 +378,20 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "riyadh-to-hail",
-        title: "Riyadh to Hail Taxi | Long-Distance Desert Highway Transfer",
-        description: "Private taxi from Riyadh to Hail — 640km, 6 hours on Highway 65 through the Najd plateau. Direct transfer to Hail city, UNESCO Jubbah, or any Hail destination.",
-        h1: "Riyadh to Hail Taxi — Desert Highway Transfer",
-        distance: "640 km",
+        title: "Riyadh to Hail Taxi | Private Car, Door to Door (≈630 km)",
+        description: "Private taxi from Riyadh or RUH Airport to Hail city, Hail Airport or Jubbah. About 620–640 km, around 6 hours driving. Price per car on WhatsApp.",
+        h1: "Riyadh to Hail Taxi — Private Car, Door to Door",
+        distance: "620–640 km",
         duration: "6 hours",
-        content: "Private long-distance taxi from Riyadh to Hail — 640km north through the central Najd desert on Highway 65. Direct to Hail city, Jubbah, Qasr Barzan, or your hotel. Fixed rate confirmed on WhatsApp before departure.",
+        content: "Private taxi from Riyadh to Hail — about 620–640 km north via the Qassim highway and Buraidah, around 6 hours of driving. Pickup anywhere in Riyadh or at King Khalid International Airport (RUH); drop-off in Hail city, at Hail Airport (HAS), a hotel, or onward to Jubbah. Price per vehicle, confirmed on WhatsApp before you book.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Riyadh to Hail?", answer: "The journey is approximately 640km and takes around 6 hours by private taxi on Highway 65 through the Najd plateau." },
+            { question: "How long is the drive from Riyadh to Hail?", answer: "The journey is about 620–640 km and takes around 6 hours of driving via the Qassim highway and Buraidah. With stops, plan for about 7 hours door to door." },
             { question: "Can I be picked up from Riyadh Airport (RUH) and taken to Hail?", answer: "Yes — we pick up from King Khalid International Airport (RUH) or any Riyadh address and transfer directly to Hail city or Jubbah." },
-            { question: "Is there a bus or train from Riyadh to Hail?", answer: "SAPTCO buses operate Riyadh–Hail but take longer and require a transfer. Private taxi is the most practical option for visitors, especially families or those with luggage." }
+            { question: "Is there a train from Riyadh to Hail?", answer: "Yes — Saudi Arabia Railways (SAR) runs passenger services from Riyadh that stop in Hail. Check sar.com.sa for times and fares. A private car suits families, groups and heavy luggage, and goes door to door." }
         ]
     },
     {
