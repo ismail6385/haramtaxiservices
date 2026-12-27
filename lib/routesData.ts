@@ -4697,18 +4697,18 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "jubail-to-riyadh",
-        title: "Jubail to Riyadh Taxi | Corporate Long-Distance Transfer",
-        description: "Direct taxi from Jubail Industrial City to Riyadh. Premium business transfers via secure private cars and SUVs.",
+        title: "Jubail to Riyadh Taxi | Private Car from Jubail Industrial City",
+        description: "Direct taxi from Jubail Industrial City to Riyadh. About 460 km, 4.5–5 hours. Price per car confirmed before pickup.",
         h1: "Jubail to Riyadh Taxi Service",
-        distance: "460 km",
+        distance: "About 460 km",
         duration: "4.5 - 5 hours",
-        content: "We provide specialized private transfers connecting Jubail Industrial City with Riyadh. Ideal for corporate delegates, engineers, and medical travelers requiring a direct, uninterrupted journey to King Khalid Airport (RUH) or Riyadh's business districts like KAFD or King Fahd Medical City. Our vehicles are premium, air-conditioned, and routinely maintained for long-haul reliability.",
+        content: "We provide specialized private transfers connecting Jubail Industrial City with Riyadh. Ideal for corporate delegates, engineers, and medical travelers requiring a direct, uninterrupted journey to King Khalid Airport (RUH) or Riyadh's business districts like KAFD or King Fahd Medical City. Vehicles range from a Toyota Camry sedan to a Toyota Hiace for groups, subject to availability.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "Do you pick up from Jubail Royal Commission compounds?", answer: "Yes, we pick up from all Jubail Royal Commission areas, residential compounds, and the industrial city entrance points." },
+            { question: "Do you pick up from Jubail Royal Commission compounds?", answer: "Yes, we pick up across Jubail Industrial City and residential compounds. Share a location pin and any gate or access instructions when you book." },
             { question: "How far is Jubail from Riyadh by car?", answer: "Jubail to Riyadh is approximately 460 km and takes 4.5-5 hours by private taxi." }
         ]
     },
