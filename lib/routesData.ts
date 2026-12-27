@@ -1427,18 +1427,18 @@ export const routesData: RouteData[] = [
     {
         slug: "riyadh-to-bahrain",
         title: "Riyadh to Bahrain Taxi | Private Cross-Border Transfer",
-        description: "Private VIP taxi from Riyadh to Manama, Bahrain. Cross the King Fahd Causeway safely and comfortably.",
+        description: "Private taxi from Riyadh or RUH Airport to Manama and all of Bahrain via the King Fahd Causeway. About 460 km, from SAR 1,250.",
         h1: "Riyadh to Bahrain Taxi Service",
-        distance: "About 470 km",
-        duration: "4.5 - 5 hours (incl. causeway)",
-        content: "Experience a seamless, long-distance ride from the capital to the island of Bahrain. Our experienced cross-border drivers will pick you up anywhere in Riyadh and drop you off directly at your hotel or residence in Manama, handling the King Fahd Causeway border crossing efficiently. Popular for business travelers, weekend family trips, and corporate delegations between the two Gulf capitals.",
+        distance: "About 460 km",
+        duration: "5 - 6.5 hours (incl. border checks)",
+        content: "Experience a seamless, long-distance ride from the capital to the island of Bahrain. Your driver will pick you up anywhere in Riyadh and drop you off directly at your hotel or residence in Manama, crossing at the King Fahd Causeway and staying with you through both border checks. Popular for business travelers, weekend family trips, and corporate delegations between the two Gulf capitals.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 1,250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Riyadh to Bahrain?", answer: "The journey from Riyadh to Manama, Bahrain is about 470 km and takes around 4.5 to 5 hours including the King Fahd Causeway crossing." },
-            { question: "Do I need a visa to cross from Saudi Arabia to Bahrain?", answer: "GCC nationals do not require a visa. Other nationalities should arrange their Bahrain visa in advance. Our driver will guide you through the crossing process." },
+            { question: "How long is the drive from Riyadh to Bahrain?", answer: "The journey from Riyadh to Manama, Bahrain is about 460 km. Driving takes about 4 to 4.5 hours; with a stop and border checks most trips take 5 to 6.5 hours door to door." },
+            { question: "Do I need a visa to cross from Saudi Arabia to Bahrain?", answer: "GCC nationals do not require a visa. Other nationalities should arrange their Bahrain visa in advance. Check evisa.gov.bh before travel." },
             { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
             { question: "Can we stop on the way?", answer: "Yes. Rest, meal and prayer stops can be made along the Riyadh-Dammam highway." },
         ]
@@ -5583,15 +5583,15 @@ export const routesData: RouteData[] = [
 ,
     {
         slug: "bahrain-to-riyadh",
-        title: "Bahrain to Riyadh Taxi | Private Transfer via King Fahad Causeway — 450km",
-        description: "Book a private Bahrain to Riyadh taxi. Fixed rate, door-to-door, approximately 4–4.5 hours via King Fahad Causeway and Route 40. Manama, Muharraq, and all Bahrain areas served.",
-        h1: "Bahrain to Riyadh Private Taxi — 450km via King Fahad Causeway",
-        distance: "About 470 km",
-        duration: "4.5 - 5 hours (incl. causeway)",
-        content: "The Bahrain to Riyadh route crosses the King Fahad Causeway — the 25km bridge connecting Bahrain to Saudi Arabia's Eastern Province — then continues 400km west via Route 40 to Riyadh. This is a popular business corridor connecting Manama's financial district with KAFD, the Saudi government ministries, and Aramco's Dhahran compound. Our private taxi provides door-to-door transfer with pre-arranged border crossing coordination. Passengers must hold valid Saudi entry visas and Bahrain exit clearance.",
+        title: "Bahrain to Riyadh Taxi | Private Transfer via King Fahad Causeway",
+        description: "Book a private Bahrain to Riyadh taxi. Door-to-door via the King Fahd Causeway and the Riyadh–Dammam highway, about 460 km. Manama, Muharraq, and all Bahrain areas served.",
+        h1: "Bahrain to Riyadh Private Taxi via King Fahd Causeway",
+        distance: "About 460 km",
+        duration: "5 - 6.5 hours (incl. border checks)",
+        content: "The Bahrain to Riyadh route crosses the King Fahad Causeway — the 25km bridge connecting Bahrain to Saudi Arabia's Eastern Province — then continues 400km west via Route 40 to Riyadh. This is a popular business corridor connecting Manama's financial district with KAFD, the Saudi government ministries, and Aramco's Dhahran compound. Our private taxi provides door-to-door transfer. Passengers must hold valid Saudi entry visas and Bahrain exit clearance.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 1,250 SAR", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
         ],
         faqs: [

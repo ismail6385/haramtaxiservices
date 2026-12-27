@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
-import CausewayBooking from './CausewayBooking';
+import CausewayBooking from '@/components/CausewayBooking';
 
 export const dynamic = 'force-static';
 

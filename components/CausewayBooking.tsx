@@ -6,7 +6,17 @@ import { cn } from '@/lib/utils';
 
 const WHATSAPP = '966575806733';
 
-const PICKUPS = ['Dammam city', 'King Fahd International Airport (DMM)', 'Dammam railway station', 'Al Khobar', 'Dhahran', 'Qatif'];
+const DAMMAM_PICKUPS = ['Dammam city', 'King Fahd International Airport (DMM)', 'Dammam railway station', 'Al Khobar', 'Dhahran', 'Qatif'];
+const STOPS = ['No stops needed', 'Prayer stops', 'One rest / meal stop', 'Prayer and meal stops'];
+
+type Props = {
+    /** Saudi end of the trip, e.g. "Dammam" or "Riyadh" */
+    origin?: string;
+    defaultPickup?: string;
+    places?: string[];
+    /** Long-distance routes: ask about rest and prayer stops */
+    askStops?: boolean;
+};
 const DOCS = [
     'GCC citizen (national ID)',
     'Saudi resident — exit/re-entry visa ready',
@@ -26,10 +36,10 @@ const lbl = 'block text-[13px] font-semibold text-gray-800 mb-1.5';
 const fld = 'w-full h-12 rounded-lg bg-white border border-gray-300 px-3.5 text-[15px] text-gray-900 placeholder:text-gray-400 outline-none focus-visible:border-[#0B4F5C] focus-visible:ring-2 focus-visible:ring-brand-gold aria-[invalid=true]:border-red-600';
 const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => String(a + i));
 
-export default function CausewayBooking() {
+export default function CausewayBooking({ origin = 'Dammam', defaultPickup = 'Dammam city', places = DAMMAM_PICKUPS, askStops = false }: Props) {
     const id = useId();
     const [direction, setDirection] = useState<'to' | 'from'>('to');
-    const [pickup, setPickup] = useState('Dammam city');
+    const [pickup, setPickup] = useState(defaultPickup);
     const [dropoff, setDropoff] = useState('');
     const [date, setDate] = useState('');
     const [time, setTime] = useState('');
@@ -41,6 +51,7 @@ export default function CausewayBooking() {
     const [retDate, setRetDate] = useState('');
     const [retTime, setRetTime] = useState('');
     const [flight, setFlight] = useState('');
+    const [stops, setStops] = useState('');
     const [name, setName] = useState('');
     const [errors, setErrors] = useState<Record<string, string>>({});
     const [sent, setSent] = useState(false);
@@ -51,7 +62,7 @@ export default function CausewayBooking() {
     }, []);
     const seats = VEHICLES.find(v => v.value === vehicle)?.seats ?? 0;
     const total = parseInt(pax) || 1;
-    const airport = /airport|DMM|BAH/i.test(`${pickup} ${dropoff}`);
+    const airport = /airport|DMM|BAH|RUH/i.test(`${pickup} ${dropoff}`);
 
     const flip = (d: 'to' | 'from') => {
         if (d === direction) return;
@@ -69,22 +80,23 @@ export default function CausewayBooking() {
             if (!m) return;
             const d = m[1] as 'to' | 'from';
             setDirection(d);
-            if (d === 'from') { setPickup(''); setDropoff('Dammam city'); } else { setPickup('Dammam city'); setDropoff(''); }
+            if (d === 'from') { setPickup(''); setDropoff(defaultPickup); } else { setPickup(defaultPickup); setDropoff(''); }
             document.getElementById('book')?.scrollIntoView({ block: 'start' });
         };
         apply();
         window.addEventListener('hashchange', apply);
         return () => window.removeEventListener('hashchange', apply);
-    }, []);
+    }, [defaultPickup]);
 
     const message = [
-        `Hello Haram Taxi Service, I would like a quote for ${direction === 'to' ? 'Dammam to Bahrain' : 'Bahrain to Dammam'} via the King Fahd Causeway.`,
+        `Hello Haram Taxi Service, I would like a quote for ${direction === 'to' ? `${origin} to Bahrain` : `Bahrain to ${origin}`} via the King Fahd Causeway.`,
         `Pickup: ${pickup || '___'}`,
         `Drop-off: ${dropoff || '___'}`,
         date && `Date: ${date}${time ? ` at ${time}` : ''}`,
         airport && flight && `Flight: ${flight}`,
         `Passengers: ${pax} · Bags: ${bags}`,
         docs && `Travel documents: ${docs}`,
+        askStops && stops && `Stops: ${stops}`,
         `Vehicle: ${vehicle || 'please suggest'}`,
         ret ? `Return trip: yes${retDate ? ` — ${retDate}` : ''}${retTime ? ` at ${retTime}` : ''}` : 'Return trip: no',
         name && `Name: ${name}`,
@@ -97,9 +109,10 @@ export default function CausewayBooking() {
     if (date) qs.set('date', date);
     if (vehicle) qs.set('vehicle', vehicle);
     qs.set('service', [
-        `${direction === 'to' ? 'Dammam to Bahrain' : 'Bahrain to Dammam'} via King Fahd Causeway`,
+        `${direction === 'to' ? `${origin} to Bahrain` : `Bahrain to ${origin}`} via King Fahd Causeway`,
         time && `Pickup ${time}`,
         docs && `Documents: ${docs}`,
+        askStops && stops && `Stops: ${stops}`,
         ret && `Return${retDate ? ` ${retDate}` : ''}${retTime ? ` ${retTime}` : ''}`,
         `Passengers ${pax}`,
         `Bags ${bags}`,
@@ -133,7 +146,7 @@ export default function CausewayBooking() {
 
     return (
         <form
-            aria-label="Dammam to Bahrain quote request"
+            aria-label={`${origin} to Bahrain quote request`}
             noValidate
             className="space-y-4"
             onSubmit={e => {
@@ -161,7 +174,7 @@ export default function CausewayBooking() {
             </div>
 
             <datalist id={`${id}-places`}>
-                {PICKUPS.map(p => <option key={p} value={p} />)}
+                {places.map(p => <option key={p} value={p} />)}
                 <option value="Manama hotel" />
                 <option value="Bahrain International Airport (BAH)" />
                 <option value="Seef / Juffair, Manama" />
@@ -171,13 +184,13 @@ export default function CausewayBooking() {
                 <div>
                     <label htmlFor={`${id}-pickup`} className={lbl}>Pickup *</label>
                     <input id={`${id}-pickup`} list={`${id}-places`} className={fld} value={pickup} onChange={e => setPickup(e.target.value)}
-                        placeholder={direction === 'to' ? 'Hotel, home or airport in Dammam' : 'Hotel or address in Bahrain'} autoComplete="off" {...errProps('pickup')} />
+                        placeholder={direction === 'to' ? `Hotel, home or airport in ${origin}` : 'Hotel or address in Bahrain'} autoComplete="off" {...errProps('pickup')} />
                     {errText('pickup')}
                 </div>
                 <div>
                     <label htmlFor={`${id}-dropoff`} className={lbl}>Drop-off *</label>
                     <input id={`${id}-dropoff`} list={`${id}-places`} className={fld} value={dropoff} onChange={e => setDropoff(e.target.value)}
-                        placeholder={direction === 'to' ? 'Hotel or address in Bahrain' : 'Hotel, home or airport in Dammam'} autoComplete="off" {...errProps('dropoff')} />
+                        placeholder={direction === 'to' ? 'Hotel or address in Bahrain' : `Hotel, home or airport in ${origin}`} autoComplete="off" {...errProps('dropoff')} />
                     {errText('dropoff')}
                 </div>
             </div>
@@ -229,6 +242,16 @@ export default function CausewayBooking() {
                     {DOCS.map(d => <option key={d}>{d}</option>)}
                 </select>
             </div>
+
+            {askStops && (
+                <div>
+                    <label htmlFor={`${id}-stops`} className={lbl}>Stops on the way</label>
+                    <select id={`${id}-stops`} className={fld} value={stops} onChange={e => setStops(e.target.value)}>
+                        <option value="">Decide later</option>
+                        {STOPS.map(o => <option key={o}>{o}</option>)}
+                    </select>
+                </div>
+            )}
 
             <label className="flex items-center gap-3 min-h-[40px] cursor-pointer text-sm font-semibold text-gray-800">
                 <input type="checkbox" checked={ret} onChange={e => setRet(e.target.checked)} className="h-5 w-5 accent-[#0B4F5C]" />
