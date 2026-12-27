@@ -6476,14 +6476,14 @@ export const routesData: RouteData[] = [
     {
         slug: "dammam-to-bahrain",
         title: "Dammam to Bahrain Taxi | King Fahd Causeway Transfer to Manama",
-        description: "Taxi from Dammam or Al Khobar to Bahrain via King Fahd Causeway. Door-to-door Manama transfer. Licensed cross-border taxi, immigration experienced. Fixed rate.",
+        description: "Taxi from Dammam or Al Khobar to Bahrain via King Fahd Causeway. Door-to-door Manama transfer. Border times, documents and a WhatsApp quote.",
         h1: "Dammam to Bahrain Taxi — King Fahd Causeway to Manama",
-        distance: "About 75 km",
-        duration: "1 - 1.5 hours (incl. causeway)",
-        content: "Private taxi from Dammam (or Al Khobar) to Manama, Bahrain via the King Fahd Causeway. Door-to-door service — pickup at your Dammam hotel or address, drop-off at your Bahrain destination. Our driver is licensed for cross-border Saudi–Bahrain crossings and experienced with both immigration checkpoints. The Causeway is 25km long — allow 20–90 minutes at checkpoints depending on the day.",
+        distance: "About 70 km",
+        duration: "1.5 - 3 hours (incl. border checks)",
+        content: "Private taxi from Dammam (or Al Khobar) to Manama, Bahrain via the King Fahd Causeway. Door-to-door service — pickup at your Dammam hotel or address, drop-off at your Bahrain destination. Your driver stays with you through both immigration checkpoints; cross-border eligibility of the vehicle and driver is confirmed with your quote. The Causeway is 25km long — allow 20–90 minutes at checkpoints depending on the day.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "Can all nationalities cross the Bahrain Causeway by taxi?", answer: "GCC nationals can cross freely. Non-GCC residents require a valid Bahrain visa (or eVisa). Some nationalities receive Bahrain visa on arrival. Check Bahrain eVisa eligibility before travel." },
@@ -6495,18 +6495,18 @@ export const routesData: RouteData[] = [
     {
         slug: "bahrain-to-dammam",
         title: "Bahrain to Dammam Taxi | King Fahd Causeway Return Transfer",
-        description: "Taxi from Manama Bahrain to Dammam or Al Khobar via King Fahd Causeway. Licensed cross-border taxi. Airport drop-off to KFAC or city hotels. Fixed rate.",
+        description: "Taxi from Manama Bahrain to Dammam or Al Khobar via King Fahd Causeway. Drop-off at DMM Airport, hotels or homes. Quote on WhatsApp.",
         h1: "Bahrain to Dammam Taxi — Manama to Eastern Province via Causeway",
-        distance: "About 75 km",
-        duration: "1 - 1.5 hours (incl. causeway)",
+        distance: "About 70 km",
+        duration: "1.5 - 3 hours (incl. border checks)",
         content: "Return taxi from Manama (or any Bahrain city) to Dammam, Al Khobar, KFAC Airport, or Dhahran via the King Fahd Causeway. Pickup from your Bahrain hotel or address, door-to-door to your Saudi destination. Pre-book the return leg when booking your outward Dammam–Bahrain journey.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "Can I be dropped at KFAC Airport from Bahrain?", answer: "Yes — pickup in Manama, Bahrain and drop-off at KFAC Airport (DMM) is a common route. Allow 2–2.5 hours total for normal days — add extra buffer if crossing on Thursday/Friday." },
-            { question: "Do I need to pre-book a return from Bahrain?", answer: "Yes — we recommend booking both outward and return at the same time. Pre-booking ensures a licensed cross-border taxi is available for your return regardless of timing." },
+            { question: "Do I need to pre-book a return from Bahrain?", answer: "Yes — we recommend booking both outward and return at the same time. Pre-booking helps us plan a vehicle for your return regardless of timing." },
             { question: "Which border do you cross?", answer: "We cross at the King Fahd Causeway, the bridge linking Saudi Arabia's Eastern Province with Bahrain." },
             { question: "What documents do I need?", answer: "GCC nationals cross with their ID. Other nationalities need a valid Saudi visa or residency (with exit/re-entry) to enter Saudi Arabia." },
             { question: "When are causeway queues longest?", answer: "Queues are longest on Thursday evenings, Fridays and public holidays. Travel early in the day to save time." },
