@@ -170,12 +170,6 @@ export default function RiyadhLocationPage() {
             "latitude": 24.7136,
             "longitude": 46.6753
         },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "00:00",
-            "closes": "23:59"
-        },
         "areaServed": [
             { "@type": "City", "name": "Riyadh" },
             { "@type": "Place", "name": "KAFD — King Abdullah Financial District" },
@@ -189,13 +183,6 @@ export default function RiyadhLocationPage() {
             "https://www.instagram.com/haramtaxiservice",
             "https://wa.me/966575806733"
         ],
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "212",
-            "bestRating": "5",
-            "worstRating": "1"
-        }
     };
 
     const faqSchema = {

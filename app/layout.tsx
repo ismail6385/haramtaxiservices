@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     default: 'Haram Taxi Service | Private Taxi & Airport Transfers Saudi Arabia',
     template: '%s | Haram Taxi Service'
   },
-  description: 'Book the most trusted private taxi & chauffeur service in Saudi Arabia. ' +
+  description: 'Private taxi & chauffeur service in Saudi Arabia and the GCC. ' +
                'Airport transfers from Jeddah (KAIA), Makkah, Madinah & Riyadh. ' +
-               'Umrah taxi, VIP transfers & intercity routes. Available 24/7.',
+               'Umrah taxi, Ziyarat, VIP transfers & intercity routes. Price confirmed before you book.',
   keywords: [
     'taxi service Saudi Arabia', 'Haram Taxi Service', 'private taxi Makkah', 'private taxi Madinah',
     'Jeddah airport taxi', 'KAIA airport transfer', 'Umrah taxi', 'makkah to madinah taxi',
@@ -83,21 +83,16 @@ export default function RootLayout({
     "url": "https://haramtaxiservice.com",
     "logo": "https://haramtaxiservice.com/icon.png",
     "image": "https://haramtaxiservice.com/makkah-clock-tower-new.webp",
-    "description": "Haram Taxi Service is the most trusted private taxi and chauffeur service in Saudi Arabia. We specialise in airport transfers from KAIA Jeddah, Prince Mohammad Airport Madinah, and King Khalid Airport Riyadh. We provide Umrah taxi, Ziyarat tours, VIP chauffeur, and intercity transport across KSA, available 24/7.",
+    "description": "Haram Taxi Service is a private taxi and chauffeur service in Saudi Arabia and the GCC. We specialise in airport transfers from KAIA Jeddah, Prince Mohammad Airport Madinah, and King Khalid Airport Riyadh. We provide Umrah taxi, Ziyarat tours, VIP chauffeur, and intercity transport across KSA. Prices are confirmed on WhatsApp before booking.",
     "telephone": "+966575806733",
-    "email": "info@haramtaxiservice.com",
+    "email": "booking@haramtaxiservice.com",
     "priceRange": "$$",
     "currenciesAccepted": "SAR, USD",
-    "paymentAccepted": "Cash, Credit Card, Debit Card, Bank Transfer, WhatsApp Pay",
+    "paymentAccepted": "Credit Card, Debit Card",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "SA",
       "addressRegion": "Makkah Province"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 21.3891,
-      "longitude": 39.8579
     },
     "areaServed": [
       { "@type": "City", "name": "Jeddah", "sameAs": "https://www.wikidata.org/wiki/Q79286" },
@@ -109,7 +104,6 @@ export default function RootLayout({
       { "@type": "City", "name": "Abha" },
       { "@type": "Country", "name": "Saudi Arabia" },
       { "@type": "Country", "name": "Bahrain" },
-      { "@type": "Country", "name": "Kuwait" },
       { "@type": "Country", "name": "Qatar" },
       { "@type": "Country", "name": "United Arab Emirates" },
       { "@type": "Country", "name": "Oman" }
@@ -122,19 +116,6 @@ export default function RootLayout({
       "Ziyarat Tours",
       "Intercity Transfer"
     ],
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "00:00",
-      "closes": "23:59"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "547",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
     "sameAs": [
       "https://wa.me/966575806733"
     ]

@@ -140,12 +140,6 @@ export default function JeddahPage() {
             "latitude": 21.4858,
             "longitude": 39.1925
         },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "00:00",
-            "closes": "23:59"
-        },
         "areaServed": [
             { "@type": "City", "name": "Jeddah" },
             { "@type": "Place", "name": "King Abdulaziz International Airport (KAIA)" },
@@ -159,13 +153,6 @@ export default function JeddahPage() {
             "https://www.instagram.com/haramtaxiservice",
             "https://wa.me/966575806733"
         ],
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "418",
-            "bestRating": "5",
-            "worstRating": "1"
-        }
     };
 
     const faqSchema = {

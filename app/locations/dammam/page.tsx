@@ -48,24 +48,11 @@ const localBusinessSchema = {
         { "@type": "Place", "name": "King Fahd International Airport (KFAC/DMM)" },
         { "@type": "Place", "name": "Saudi Aramco compound, Dhahran" }
     ],
-    "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        "opens": "00:00",
-        "closes": "23:59"
-    },
     "sameAs": [
         "https://www.facebook.com/haramtaxiservice",
         "https://www.instagram.com/haramtaxiservice",
         "https://wa.me/966575806733"
     ],
-    "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "167",
-        "bestRating": "5",
-        "worstRating": "1"
-    }
 };
 
 const faqs = [

@@ -141,12 +141,6 @@ export default function MadinahPage() {
             "latitude": 24.5247,
             "longitude": 39.5692
         },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "00:00",
-            "closes": "23:59"
-        },
         "areaServed": [
             { "@type": "City", "name": "Madinah Al Munawwarah" },
             { "@type": "Place", "name": "Markaziyah, Madinah" },
@@ -160,13 +154,6 @@ export default function MadinahPage() {
             "https://www.instagram.com/haramtaxiservice",
             "https://wa.me/966575806733"
         ],
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "345",
-            "bestRating": "5",
-            "worstRating": "1"
-        }
     };
 
     const faqSchema = {

@@ -17,9 +17,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "jeddah-airport-transfer",
         title: "Jeddah Airport Taxi Transfer | KAIA to Makkah / Madinah",
-        description: "Professional airport transfer service from King Abdulaziz International Airport (JED). Meet and greet included.",
-        content: "Arriving in Jeddah for Umrah? Our specialized airport transfer service ensures a smooth transition from the terminal to your hotel in Makkah or Madinah. We monitor your flight status to handle delays and our drivers meet you at the arrivals hall with a name board/sign.",
-        features: ["Meet & Greet Service", "Flight Tracking", "60 Minutes Free Waiting", "Help with Luggage"],
+        description: "Professional airport transfer service from King Abdulaziz International Airport (JED). Pickup from arrivals, planned around your flight.",
+        content: "Arriving in Jeddah for Umrah? Our specialized airport transfer service ensures a smooth transition from the terminal to your hotel in Makkah or Madinah. Share your flight details when you book so the pickup is planned around your arrival time, and we confirm the exact meeting point on WhatsApp.",
+        features: ["Arrivals Pickup", "Pickup Planned Around Your Flight", "Waiting Time Agreed in Advance", "Help with Luggage"],
         pricing: [
             { title: "Jeddah Airport to Makkah hotel (Sedan)", price: "From 300 SAR" },
             { title: "Jeddah Airport to Makkah hotel (GMC Yukon)", price: "From 450 SAR" },
@@ -39,7 +39,7 @@ export const servicesData: ServiceData[] = [
         title: "Madinah Airport Taxi Service | Prince Mohammad Airport",
         description: "Reliable taxi transfers from Prince Mohammad Bin Abdulaziz International Airport to your Madinah hotel.",
         content: "Start your visit to the Prophet's City with ease. Our Madinah airport taxi service provides quick and comfortable transfers to all hotels near Masjid Nabawi. Avoid the hassle of haggling and enjoy a competitive-rate ride.",
-        features: ["24/7 Availability", "competitive quotes", "English Speaking Drivers", "VIP Options"],
+        features: ["Pre-Booked Pickups", "competitive quotes", "English Speaking Drivers", "VIP Options"],
         pricing: [
             { title: "Madinah Airport to Madinah hotel (Sedan)", price: "From 150 SAR" },
             { title: "Madinah Airport to Madinah hotel (GMC Yukon)", price: "From 350 SAR" },
@@ -109,8 +109,8 @@ export const servicesData: ServiceData[] = [
         slug: "riyadh-airport-transfer",
         title: "Riyadh Airport (RUH) Taxi Transfer",
         description: "Premium airport transfer service from King Khalid International Airport to Riyadh city and beyond.",
-        content: "Professional chauffeur service for business and leisure travelers arriving in Riyadh. We provide meet & greet services at all terminals of KKIA.",
-        features: ["Flight Monitoring", "Luxury Vehicles", "English Speaking Drivers", "Corporate Accounts"],
+        content: "Professional chauffeur service for business and leisure travelers arriving in Riyadh. We arrange pickups at KKIA arrivals and confirm the meeting point on WhatsApp.",
+        features: ["Pickup Planned Around Your Flight", "Luxury Vehicles", "English Speaking Drivers", "Corporate Accounts"],
         pricing: [
             { title: "City Center (Sedan)", price: "Get Quote" },
             { title: "City Center (GMC)", price: "Get Quote" },
@@ -122,7 +122,7 @@ export const servicesData: ServiceData[] = [
         title: "Dammam Airport (KFIA) Taxi Service",
         description: "Reliable taxi from King Fahd International Airport to Dammam, Khobar, and Dhahran.",
         content: "Fast and comfortable transfers from Dammam Airport. Whether you are heading to Khobar Corniche, Dhahran Aramco Camp, or Dammam city, we get you there safely.",
-        features: ["Eastern Province Coverage", "24/7 Operations", "competitive rates", " Spacious Cars"],
+        features: ["Eastern Province Coverage", "Pre-Booked Pickups", "competitive rates", " Spacious Cars"],
         pricing: [
             { title: "Dammam (Sedan)", price: "Get Quote" },
             { title: "Khobar (Sedan)", price: "Get Quote" },
@@ -134,7 +134,7 @@ export const servicesData: ServiceData[] = [
         title: "NEOM Bay Airport Transfer & Taxi",
         description: "Private transfer service to/from NEOM Bay Airport to Trojena, The Line, and Sindalah.",
         content: "Experience the future with our NEOM transfer services. We provide authorized transport from NEOM Bay Airport to all major project sites and camps.",
-        features: ["Permitted Vehicles", "Knowledgeable Drivers", "Premium Fleet", "Punctual Service"],
+        features: ["Comfortable Vehicles", "Knowledgeable Drivers", "Premium Fleet", "Punctual Service"],
         pricing: [
             { title: "Transfer (Sedan)", price: "Get Quote" },
             { title: "Transfer (GMC)", price: "Get Quote" },
@@ -158,7 +158,7 @@ export const servicesData: ServiceData[] = [
         title: "Tabuk to Jordan Border Taxi",
         description: "Cross the border with ease. Taxi from Tabuk to Halat Ammar.",
         content: "Reliable transfer for travelers crossing into Jordan. We drop you right at the Saudi passport control.",
-        features: ["Border Expertise", "24/7 Service", "Help with Formalities", "Safe Driving"],
+        features: ["Border Trips on Request", "Pre-Booked Pickups", "Help with Formalities", "Safe Driving"],
         pricing: [
             { title: "Transfer (Sedan)", price: "Get Quote" },
         ],
@@ -218,9 +218,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "alula-old-town-circuit",
         title: "AlUla Valley Heritage Circuit | Old Town + Dadan + Jabal Ikmah Half-Day Tour",
-        description: "Private taxi half-day heritage circuit in AlUla valley — Old Town (Al-Ula Al-Qadimah), Dadan ancient city, and Jabal Ikmah open-air library. Driver waits between sites. Fixed rate.",
+        description: "Private taxi half-day heritage circuit in AlUla valley — Old Town (Al-Ula Al-Qadimah), Dadan ancient city, and Jabal Ikmah open-air library. Driver waits between sites. Price confirmed before booking.",
         content: "The AlUla Valley heritage circuit covers three key sites in the valley south of the city — all within 15km of each other. AlUla Old Town (900-year mud-brick city, fort view, old souq) + Dadan ancient city (Dadanite/Lihyanite capital, lion tombs on cliff face) + Jabal Ikmah (thousands of ancient inscriptions, sacred valley). Each site takes 1–1.5 hours. The full circuit (3 sites) fits in a half-day (4–5 hours). Driver waits between all sites. These three sites complement Hegra perfectly — cover Hegra in the morning and the valley circuit in the afternoon for a complete AlUla heritage day.",
-        features: ["3 Sites in Half Day", "Driver Waits Between Sites", "Old Town + Dadan + Ikmah", "Valley Circuit", "Complement to Hegra", "Fixed Rate"],
+        features: ["3 Sites in Half Day", "Driver Waits Between Sites", "Old Town + Dadan + Ikmah", "Valley Circuit", "Complement to Hegra", "Price Confirmed Before Booking"],
         pricing: [
             { title: "Valley Heritage Circuit (Half Day)", price: "Get Quote" },
             { title: "Full AlUla Day (Hegra + Valley Circuit)", price: "Get Quote" }
@@ -259,7 +259,7 @@ export const servicesData: ServiceData[] = [
         title: "Dammam to Bahrain Taxi",
         description: "Causeway transfer to Bahrain.",
         content: "Cross the King Fahd Causeway comfortably.",
-        features: ["Causeway Permit", "Insurance Included"],
+        features: ["Causeway Trips on Request", "Price Confirmed Before Booking"],
         pricing: [{ title: "One Way", price: "Get Quote" }],
         faqs: []
     },
@@ -287,7 +287,7 @@ export const servicesData: ServiceData[] = [
         title: "Taxi Service in Jubail",
         description: "Local and intercity taxi in Jubail.",
         content: "Leading taxi provider in Jubail Industrial City.",
-        features: ["Industrial Area Access", "24/7"],
+        features: ["Industrial Area Access", "Pre-Booked Pickups"],
         pricing: [{ title: "City Ride", price: "Get Quote" }],
         faqs: []
     },
@@ -305,7 +305,7 @@ export const servicesData: ServiceData[] = [
         title: "Taxi Service in Taif — City, Mountain & Intercity Transfers",
         description: "Complete taxi service in Taif covering Al Hada, Shafa, Al Hawiya, City Center, and intercity routes to Makkah, Jeddah, and Madinah.",
         content: "Haram Taxi provides comprehensive taxi service across all Taif districts and mountain areas. From Al Hada cable car tours to Miqat transfers for Hajj and Umrah, city center sightseeing to airport pickups at Taif Regional Airport (TIF). All Taif areas served including Al Hada, Shafa, Al Hawiya, Al Rudaf, and Wadi Naaman rose farms.",
-        features: ["Mountain-Expert Drivers", "Al Hada Cable Car", "Miqat Transfers", "Rose Farm Tours", "Airport Pickups", "24/7 Availability"],
+        features: ["Mountain Road Trips", "Al Hada Cable Car", "Miqat Transfers", "Rose Farm Tours", "Airport Pickups", "Pre-Booked Pickups"],
         pricing: [
             { title: "City Transfer (within Taif)", price: "Get Quote" },
             { title: "Mountain Tour (Al Hada/Shafa)", price: "Get Quote" },
@@ -320,7 +320,7 @@ export const servicesData: ServiceData[] = [
     {
         slug: "taif-rose-farm-tour",
         title: "Taif Rose Farm Tour | Wadi Naaman Damask Rose & Honey Market",
-        description: "Full-day rose farm tour in Taif. Visit Damask rose farms in Wadi Naaman, traditional perfume distilleries, and honey markets. Best March–April. Fixed rate, expert guide-driver.",
+        description: "Full-day rose farm tour in Taif. Visit Damask rose farms in Wadi Naaman, traditional perfume distilleries, and honey markets. Best March–April. Price confirmed before booking.",
         content: "Taif is the undisputed rose capital of Saudi Arabia, producing Damask roses (Rosa damascena) used in the world's finest perfumes and oud blends. Our rose farm tour takes you to Wadi Naaman — where the majority of Taif's rose farms are concentrated — during the March–April bloom season. You'll visit 2–3 authentic farms, watch the traditional steam distillation process that produces pure rose water (attar), browse the honey market, and return with fresh produce. Our drivers know the best farms for quality and value. The tour is also available year-round for rose product shopping and farm visits, though the bloom season provides the most spectacular experience.",
         features: ["Wadi Naaman Rose Farms", "Attar Distillery Visit", "Honey Market", "Pomegranate Orchards", "Fresh Product Shopping", "All-Day Driver"],
         pricing: [
@@ -337,9 +337,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "taif-mountain-tour",
         title: "Taif Mountain Tour | Al Hada Cable Car, Zigzag Road & Shafa Highlands",
-        description: "Full-day Taif mountain tour. Al Hada cable car (Telefric), zigzag road scenic viewpoints, Shafa highland resorts, and mountain cafes. Fixed rate, expert mountain driver.",
+        description: "Full-day Taif mountain tour. Al Hada cable car (Telefric), zigzag road scenic viewpoints, Shafa highland resorts, and mountain cafes. Price confirmed before booking.",
         content: "The Taif mountain tour is one of the most memorable experiences in Saudi Arabia. Starting from your hotel in Taif city or Al Hada, your expert mountain driver takes you along the famous Al Hada zigzag road — 30+ switchback turns with breathtaking Hejaz mountain scenery. Highlights include the Al Hada Cable Car (Telefric) with panoramic views over the mountains, waterfall viewpoints, mountain cafes and restaurants, and optional extension to the cooler Shafa highlands. The tour can be combined with a Wadi Naaman rose farm visit for a complete Taif day experience. All our mountain tour drivers have years of experience on the Al Hada and Shafa routes.",
-        features: ["Al Hada Cable Car", "Zigzag Road Viewpoints", "Shafa Highlands", "Mountain Cafes", "Waterfall Stops", "Expert Mountain Driver"],
+        features: ["Al Hada Cable Car", "Zigzag Road Viewpoints", "Shafa Highlands", "Mountain Cafes", "Waterfall Stops", "Mountain Road Route"],
         pricing: [
             { title: "Al Hada Half-Day Tour (4 hours)", price: "Get Quote" },
             { title: "Al Hada + Shafa Full-Day Tour (8 hours)", price: "Get Quote" },
@@ -354,9 +354,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "taif-miqat-transfer",
         title: "Taif Miqat Transfer | Qarn al-Manazil Ihram Stop for Hajj & Umrah",
-        description: "Dedicated Miqat transfer from Taif to Qarn al-Manazil (As-Sail Al-Kabir) for Hajj 2027 and Umrah. Fixed rate, driver waits at Miqat, 24/7 service.",
-        content: "For pilgrims in Taif preparing for Hajj or Umrah, the Miqat point is Qarn al-Manazil (also called As-Sail Al-Kabir), located en route to Makkah approximately 45 minutes from Taif city center. Our dedicated Miqat transfer service picks you up from any Taif hotel or resort, drives you to the Miqat facilities where you can shower, wear your Ihram, and make your intention (niyyah), then continues directly to your Makkah hotel. For Hajj 2027, this service is in extremely high demand — pre-booking weeks in advance is essential. We are available 24/7 and can accommodate early Fajr departures for those planning to arrive in Makkah for morning prayers.",
-        features: ["Miqat Stop Included", "Driver Waits at Miqat", "Direct to Makkah Hotel", "Hajj 2027 Permitted Vehicles", "24/7 Availability", "Pre-Booking Available"],
+        description: "Dedicated Miqat transfer from Taif to Qarn al-Manazil (As-Sail Al-Kabir) for Hajj 2027 and Umrah. Driver waits at the Miqat; price confirmed before booking.",
+        content: "For pilgrims in Taif preparing for Hajj or Umrah, the Miqat point is Qarn al-Manazil (also called As-Sail Al-Kabir), located en route to Makkah approximately 45 minutes from Taif city center. Our dedicated Miqat transfer service picks you up from any Taif hotel or resort, drives you to the Miqat facilities where you can shower, wear your Ihram, and make your intention (niyyah), then continues directly to your Makkah hotel. For Hajj 2027, this service is in extremely high demand — pre-booking weeks in advance is essential. Early Fajr departures can be arranged on request for those planning to arrive in Makkah for morning prayers.",
+        features: ["Miqat Stop Included", "Driver Waits at Miqat", "Direct to Makkah Hotel", "Hajj Season Bookings", "Pre-Booked Pickups", "Pre-Booking Available"],
         pricing: [
             { title: "Taif to Miqat + Makkah (Camry)", price: "Get Quote" },
             { title: "Taif to Miqat + Makkah (Yukon XL)", price: "Get Quote" },
@@ -372,7 +372,7 @@ export const servicesData: ServiceData[] = [
     {
         slug: "taif-city-tour",
         title: "Taif City Tour | Shubra Palace, Abdullah Ibn Abbas Mosque & Historic Sites",
-        description: "Guided taxi tour of Taif city. Shubra Palace Museum, Abdullah Ibn Abbas Mosque, Al Baz Tower, traditional souq, and Al Rudaf Park. Half-day or full-day. Fixed rate.",
+        description: "Guided taxi tour of Taif city. Shubra Palace Museum, Abdullah Ibn Abbas Mosque, Al Baz Tower, traditional souq, and Al Rudaf Park. Half-day or full-day. Price confirmed before booking.",
         content: "Taif's city center holds rich historical and Islamic significance. Our city tour takes you to Shubra Palace Museum (an Ottoman-era royal palace now converted to a heritage museum), the Mosque of Abdullah Ibn Abbas (a companion of the Prophet and governor of Taif), Al Baz Tower with panoramic city views, Taif's traditional souq markets, and Al Rudaf Park. The tour can be combined with a rose farm visit or mountain tour for a complete Taif experience. Our drivers are knowledgeable about the historical context of each site and can answer questions about Taif's Islamic history.",
         features: ["Shubra Palace Museum", "Abdullah Ibn Abbas Mosque", "Al Baz Tower", "Traditional Souq", "Al Rudaf Park", "Flexible Itinerary"],
         pricing: [
@@ -400,7 +400,7 @@ export const servicesData: ServiceData[] = [
         title: "Jazan Airport Taxi",
         description: "Pickup from King Abdullah Bin Abdulaziz Airport (Jazan).",
         content: "Transfer to Jazan city, Sabya, or Abu Arish.",
-        features: ["Flight Monitoring", "Punctual"],
+        features: ["Pickup Planned Around Your Flight", "Punctual"],
         pricing: [{ title: "City Transfer", price: "Get Quote" }],
         faqs: []
     },
@@ -409,7 +409,7 @@ export const servicesData: ServiceData[] = [
         title: "Jazan to Farasan Islands Ferry Port Transfer — Morning Drop & Return Pickup",
         description: "Pre-booked taxi from Jazan hotel to Farasan Islands ferry port (Al-Minaab Terminal) — morning drop-off for ferry departure and return pickup when ferry arrives back. Essential pre-booking: no taxis at port in evenings.",
         content: "The Farasan Islands are reached by ferry from Jazan Port — and getting to and from the ferry terminal requires a pre-booked taxi. Our service covers: morning pickup from your Jazan hotel, drop at the ferry terminal in time for departure, and return pickup from the terminal when your ferry arrives back. The evening return is the most critical booking — app taxis are scarce at the port in the late afternoon and evening.",
-        features: ["Morning Ferry Drop-off", "Return Port Pickup", "Hotel to Terminal", "Flexible Return Timing", "No Taxi at Port at Night", "Fixed Round-Trip Rate"],
+        features: ["Morning Ferry Drop-off", "Return Port Pickup", "Hotel to Terminal", "Flexible Return Timing", "No Taxi at Port at Night", "Round-Trip Price Agreed in Advance"],
         pricing: [
             { title: "One-way to ferry port", price: "Get Quote" },
             { title: "Round trip (drop + return pickup)", price: "Get Quote" },
@@ -423,7 +423,7 @@ export const servicesData: ServiceData[] = [
     {
         slug: "jazan-to-abha-mountain-transfer",
         title: "Jazan to Abha Mountain Highway Transfer — Asir Escarpment Route",
-        description: "Private taxi from Jazan to Abha on the Asir escarpment mountain highway — 200km, 2.5–3 hours. One of Saudi Arabia's most scenic drives. Experienced mountain-road drivers. Fixed rate.",
+        description: "Private taxi from Jazan to Abha on the Asir escarpment mountain highway — 200km, 2.5–3 hours. One of Saudi Arabia's most scenic drives. Experienced mountain-road drivers. Price confirmed before booking.",
         content: "The Jazan to Abha transfer is one of Saudi Arabia's most spectacular road journeys — ascending from sea level at Jazan to 2,200m at Abha through the Asir escarpment. The drive covers flat Tihama coastal plain, transitional foothills, and dramatic mountain switchbacks with cloud forest and valley views. Our drivers know the mountain highway well. Drop-off at any Abha or Khamis Mushait hotel, airport, or attraction. Return Abha–Jazan transfers also available.",
         features: ["Asir Escarpment Route", "200km, 2.5–3 Hours", "Experienced Mountain Drivers", "Drop at Abha Hotels", "Khamis Mushait Option", "Return Transfers Available"],
         pricing: [
@@ -469,7 +469,7 @@ export const servicesData: ServiceData[] = [
         title: "Hail to Jubbah UNESCO Day Trip — Driver Waits Round Trip",
         description: "Pre-booked taxi day trip from Hail to Jubbah UNESCO World Heritage petroglyphs. 100km, 1 hour each way. Driver waits at site 2–3 hours. No taxis at Jubbah — essential to pre-book.",
         content: "A day trip from Hail to the Jubbah UNESCO rock art site requires a pre-booked driver-waits taxi — there are no local taxis or app taxis at Jubbah. Our driver departs Hail in the morning, takes you to the Jabal Umm Sinman petroglyph panels and visitor centre, waits 2–3 hours, and returns to Hail. Early morning departure recommended for best photography light on the 10,000-year-old rock carvings.",
-        features: ["Driver Waits at Site", "No Jubbah Taxis Available", "Round Trip Fixed Rate", "Early Morning Recommended", "Visitor Centre Stop", "Photography Time Included"],
+        features: ["Driver Waits at Site", "No Jubbah Taxis Available", "Round-Trip Price Agreed in Advance", "Early Morning Recommended", "Visitor Centre Stop", "Photography Time Included"],
         pricing: [
             { title: "Round Trip (driver waits 2–3 hrs)", price: "Get Quote" },
             { title: "Extended Day (full day, multiple sites)", price: "Get Quote" },
@@ -483,9 +483,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "hail-heritage-circuit",
         title: "Hail Heritage City Circuit — A'arif Fort, Qasr Barzan & Al-Qishla",
-        description: "Driver-waits heritage circuit of Hail city covering A'arif Fort (hilltop panorama), Qasr Barzan (Shammar palace), and Al-Qishla (Ottoman barracks). 3.5–4 hours, fixed rate.",
+        description: "Driver-waits heritage circuit of Hail city covering A'arif Fort (hilltop panorama), Qasr Barzan (Shammar palace), and Al-Qishla (Ottoman barracks). 3.5–4 hours; price confirmed before booking.",
         content: "Hail's three major heritage sites — A'arif Fort, Qasr Barzan, and Al-Qishla Palace — are all within the central city area and cover the layered history of northern Arabia: Shammar tribal fortress, Al Rashid dynasty palace, and Ottoman military architecture. Our driver takes you between all three sites and waits at each. Combine with Jabal Aja mountain for a full Hail discovery day.",
-        features: ["A'arif Fort — 360° Panorama", "Qasr Barzan — Shammar Palace", "Al-Qishla — Ottoman Heritage", "Driver Waits at Each Site", "3.5–4 Hours", "Fixed Rate"],
+        features: ["A'arif Fort — 360° Panorama", "Qasr Barzan — Shammar Palace", "Al-Qishla — Ottoman Heritage", "Driver Waits at Each Site", "3.5–4 Hours", "Price Confirmed Before Booking"],
         pricing: [
             { title: "Heritage Circuit (3 sites)", price: "Get Quote" },
             { title: "Heritage + Jabal Aja (full day)", price: "Get Quote" },
@@ -591,7 +591,7 @@ export const servicesData: ServiceData[] = [
         title: "Gurayat Airport Taxi",
         description: "Gurayat Airport transfer.",
         content: "Serving the northern border city.",
-        features: ["Border Access", "24/7"],
+        features: ["Border Access", "Pre-Booked Pickups"],
         pricing: [{ title: "City Transfer", price: "Get Quote" }],
         faqs: []
     },
@@ -618,11 +618,11 @@ export const servicesData: ServiceData[] = [
         title: "VIP Luxury Chauffeur Service | Lexus & Mercedes Umrah Transfers",
         description: "Elite VIP chauffeur service in KSA. Featuring late-model Mercedes V-Class, S-Class, and Lexus ES 300 for premium Umrah transfers.",
         content: "Experience true 5-Star travel with our Elite VIP Limousine service. We offer the latest models of Lexus ES 300, Mercedes-Benz V-Class, and GMC Yukon Denali. Enjoy a whisper-quiet ride, English/Urdu speaking professional chauffeurs, complimentary chilled water, and premium tissues. Perfect for high-net-worth pilgrims, corporate executives, and VIP Makkah to Madinah transfers.",
-        features: ["Late-Model Fleet", "Mercedes V-Class / Lexus", "Meet & Greet Service", "Free Water & Tissues"],
+        features: ["Premium Vehicles", "Premium SUVs on Request", "Arrivals Pickup", "Clean, Air-Conditioned Cars"],
         pricing: [{ title: "Lexus ES 300 (JED to Makkah)", price: "Get Quote" }, { title: "V-Class 6-Seater", price: "Get Quote" }],
         faqs: [
             { question: "Do you have the Mercedes V-Class available?", answer: "Yes, our VIP fleet includes the latest Mercedes V-Class luxury vans with captain chairs." },
-            { question: "Are your drivers trained chauffeurs?", answer: "Yes, our luxury tier features highly trained, uniformed chauffeurs who provide complimentary flight tracking and luggage assistance." }
+            { question: "Are your drivers trained chauffeurs?", answer: "Yes, our drivers are professional and help with luggage. Share your flight details and we plan the pickup around your arrival." }
         ]
     },
     {
@@ -649,8 +649,8 @@ export const servicesData: ServiceData[] = [
         slug: "safe-umrah-taxi-solo-females-families",
         title: "Safe Umrah Taxi | For Solo Females & Families",
         description: "Verified, safe, and strictly private taxi transfers from Jeddah airport to Makkah for women and families.",
-        content: "Safety is our priority. We offer vetted, licensed drivers with a strict privacy protocol for solo female travelers and families. Enjoy live ride-tracking, 'Pay After Journey' security, and complete peace of mind without dealing with aggressive street taxis.",
-        features: ["Verified Drivers", "Live WhatsApp Tracking", "Pay After Journey", "Family Privacy"],
+        content: "Safety is our priority. You travel in a private car with no shared passengers, and you can share your trip details with family. The price is confirmed before you book, so there is without dealing with aggressive street taxis.",
+        features: ["Private Car, No Shared Riders", "Trip Details Shared on WhatsApp", "Card Payments Accepted", "Family Privacy"],
         pricing: [{ title: "Sedan Transfer", price: "Get Quote" }, { title: "Family SUV", price: "Get Quote" }],
         faqs: [
             { question: "Can I share my live location?", answer: "Yes, you are provided with your driver's details beforehand, and we encourage you to share your live WhatsApp location with family." }
@@ -662,7 +662,7 @@ export const servicesData: ServiceData[] = [
         title: "Tabuk Airport Transfer Service",
         description: "Professional transfer from Prince Sultan Airport to Tabuk city, NEOM, and surrounding areas.",
         content: "Reliable airport transfer from Tabuk Airport to your hotel or destination. We serve Tabuk city center, NEOM project sites, and surrounding areas.",
-        features: ["Flight Monitoring", "Meet & Greet", "Wide Coverage", "24/7"],
+        features: ["Pickup Planned Around Your Flight", "Arrivals Pickup", "Wide Coverage", "Pre-Booked Pickups"],
         pricing: [{ title: "City Transfer", price: "Get Quote" }, { title: "NEOM Transfer", price: "Get Quote" }],
         faqs: []
     },
@@ -701,7 +701,7 @@ export const servicesData: ServiceData[] = [
         title: "Khobar Airport Taxi",
         description: "Airport transfer from KFIA to Khobar city.",
         content: "Direct transfer from King Fahd International Airport to Al Khobar hotels and corniche area.",
-        features: ["Direct Route", "Competitive Quote", "Comfortable", "Meet & Greet"],
+        features: ["Direct Route", "Competitive Quote", "Comfortable", "Arrivals Pickup"],
         pricing: [{ title: "Khobar Transfer", price: "Get Quote" }],
         faqs: []
     },
@@ -763,7 +763,7 @@ export const servicesData: ServiceData[] = [
         title: "NEOM Airport Taxi",
         description: "Transfer from NEOM Bay Airport to project sites.",
         content: "Authorized transport from NEOM Bay Airport to The Line, Trojena, Sindalah port, and all NEOM zones.",
-        features: ["NEOM Permitted", "Premium Fleet", "Project Access", "Reliable"],
+        features: ["NEOM Area Trips", "Premium Fleet", "Project Access", "Reliable"],
         pricing: [{ title: "Transfer", price: "Get Quote" }],
         faqs: []
     },
@@ -808,8 +808,8 @@ export const servicesData: ServiceData[] = [
         slug: "buraidah-riyadh-express",
         title: "Buraidah to Riyadh Express Transfer | Private Taxi — 330km Fixed Rate",
         description: "Private express taxi from Buraidah to Riyadh — 330km, 3.5 hours on Qassim Expressway. ELQ Airport pickup, hotel pickup, door-to-door. Most popular Qassim route.",
-        content: "The Buraidah–Riyadh corridor is the highest-traffic intercity route in Qassim Region — thousands of passengers daily. Our express transfer covers all departure points: ELQ Airport, central Buraidah hotels, Unaizah (25km south), and the Dates Market area. Drop to any Riyadh address. Door-to-door, fixed rate, no shared rides. Early morning departures available.",
-        features: ["330km Direct", "ELQ Airport Pickup", "Hotel Drop", "Dates Market Pickup", "Fixed Rate", "Early Morning"],
+        content: "The Buraidah–Riyadh corridor is the highest-traffic intercity route in Qassim Region. Our express transfer covers all departure points: ELQ Airport, central Buraidah hotels, Unaizah (25km south), and the Dates Market area. Drop to any Riyadh address. Door-to-door, price confirmed before booking, no shared rides. Early morning departures available.",
+        features: ["330km Direct", "ELQ Airport Pickup", "Hotel Drop", "Dates Market Pickup", "Price Confirmed Before Booking", "Early Morning"],
         pricing: [
             { title: "Saloon (1–4 pax)", price: "Get Quote" },
             { title: "SUV (1–7 pax)", price: "Get Quote" }
@@ -889,7 +889,7 @@ export const servicesData: ServiceData[] = [
         title: "Taxi Service in Riyadh",
         description: "Professional taxi service across the capital city of Riyadh.",
         content: "Reliable transport in Riyadh. Airport transfers, business district, Diriyah, Boulevard, and all major destinations.",
-        features: ["Capital Coverage", "Business District", "Airport Runs", "24/7"],
+        features: ["Capital Coverage", "Business District", "Airport Runs", "Pre-Booked Pickups"],
         pricing: [{ title: "City Ride", price: "Get Quote" }, { title: "Airport", price: "Get Quote" }],
         faqs: []
     },
@@ -925,7 +925,7 @@ export const servicesData: ServiceData[] = [
         title: "Taxi Service in Rabigh",
         description: "Taxi in Rabigh industrial and residential areas.",
         content: "Serving Petro Rabigh workers, KAEC residents, and transit passengers along the Jeddah-Madinah highway.",
-        features: ["Industrial Zone", "KAEC Link", "Highway Access", "24/7"],
+        features: ["Industrial Zone", "KAEC Link", "Highway Access", "Pre-Booked Pickups"],
         pricing: [{ title: "City Ride", price: "Get Quote" }, { title: "KAEC", price: "Get Quote" }],
         faqs: []
     },
@@ -934,7 +934,7 @@ export const servicesData: ServiceData[] = [
         title: "Taxi Service in Madinah",
         description: "Premium taxi service in the holy city of Madinah.",
         content: "Reliable transport in Madinah. Hotel to Haram transfers, Ziyarat tours, airport pickups, and intercity connections.",
-        features: ["Haram Transfers", "Ziyarat Tours", "Airport Runs", "24/7 Prayer Times"],
+        features: ["Haram Transfers", "Ziyarat Tours", "Airport Runs", "Prayer-Time Trips"],
         pricing: [{ title: "City Ride", price: "Get Quote" }, { title: "Airport", price: "Get Quote" }],
         faqs: []
     },
@@ -1299,7 +1299,7 @@ export const servicesData: ServiceData[] = [
         title: "KKMC (King Khalid Military City) Taxi",
         description: "Taxi service in and around King Khalid Military City, Hafr Al Batin.",
         content: "Serving KKMC and Hafr Al Batin. Reliable transport for military personnel and civilian workers.",
-        features: ["Military City", "Hafr Al Batin", "Reliable", "24/7"],
+        features: ["Military City", "Hafr Al Batin", "Reliable", "Pre-Booked Pickups"],
         pricing: [{ title: "City Ride", price: "Get Quote" }],
         faqs: []
     },
@@ -1327,7 +1327,7 @@ export const servicesData: ServiceData[] = [
         title: "Kuwait Border Taxi",
         description: "Transfer to Saudi-Kuwait border crossings.",
         content: "Reliable taxi to Al Raqi and Al Khafji border crossings. Serving travelers heading to Kuwait.",
-        features: ["Border Experience", "Document Help", "24/7", "Return Trips"],
+        features: ["Border Trips on Request", "Document Help", "Pre-Booked Pickups", "Return Trips"],
         pricing: [{ title: "From Hafr Al Batin", price: "Get Quote" }, { title: "From Dammam", price: "Get Quote" }],
         faqs: []
     },
@@ -1354,7 +1354,7 @@ export const servicesData: ServiceData[] = [
         title: "Jordan Border Taxi",
         description: "Transfer to Saudi-Jordan border crossings.",
         content: "Transport to Halat Ammar, Al Durra (Haql), and Al Haditha border crossings for travelers heading to Jordan.",
-        features: ["Multiple Crossings", "Tabuk Area", "Document Help", "24/7"],
+        features: ["Multiple Crossings", "Tabuk Area", "Document Help", "Pre-Booked Pickups"],
         pricing: [{ title: "From Tabuk", price: "Get Quote" }],
         faqs: []
     },
@@ -1372,7 +1372,7 @@ export const servicesData: ServiceData[] = [
         title: "Yemen Border Taxi",
         description: "Transfer to Saudi-Yemen border at Al Tuwal and Wadeeah.",
         content: "Transport to Yemen border crossings from Najran, Jazan, and surrounding areas.",
-        features: ["Al Tuwal", "Wadeeah", "Border Expert", "Safe"],
+        features: ["Al Tuwal", "Wadeeah", "Border Trips on Request", "Safe"],
         pricing: [{ title: "From Najran", price: "Get Quote" }, { title: "From Jazan", price: "Get Quote" }],
         faqs: []
     },
@@ -1599,9 +1599,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "airport-transfers",
         title: "Airport Transfer Service in Saudi Arabia | Jeddah, Madinah, Riyadh & Dammam",
-        description: "Meet-and-greet airport transfers at every major Saudi airport, with flight tracking and a fixed fare confirmed before pickup.",
-        content: "Landing after a long flight is the wrong time to negotiate a fare or wait for a taxi that isn't coming. Our airport transfer service covers Jeddah (KAIA), Madinah (Prince Mohammad Bin Abdulaziz), Riyadh (KKIA) and Dammam (KFIA), with a driver waiting in the arrivals hall holding a name board. We track your flight number, so a delay on your end doesn't mean an empty pickup slot — the driver adjusts automatically and waits without extra charge for a reasonable window after landing. The fare to your hotel, whether in the same city or onward to Makkah or Madinah, is agreed before you land and doesn't change at the curb.",
-        features: ["Meet & Greet at Arrivals", "Live Flight Tracking", "Free Waiting Window on Delays", "Fixed Fare Confirmed Before Pickup"],
+        description: "Private airport transfers at major Saudi airports, planned around your flight, with the price confirmed before you book.",
+        content: "Landing after a long flight is the wrong time to negotiate a fare or wait for a taxi that isn't coming. Our airport transfer service covers Jeddah (KAIA), Madinah (Prince Mohammad Bin Abdulaziz), Riyadh (KKIA) and Dammam (KFIA), with the pickup point confirmed on WhatsApp. Share your flight number when you book, and message us if your flight is delayed so we can adjust the pickup. Waiting time is agreed with your quote. The fare to your hotel, whether in the same city or onward to Makkah or Madinah, is agreed before you land and doesn't change at the curb.",
+        features: ["Arrivals Pickup", "Pickup Planned Around Your Flight", "Waiting Time Agreed in Advance", "Price Confirmed Before Booking"],
         pricing: [
             { title: "Jeddah (JED) → Makkah / Madinah", price: "Get Quote" },
             { title: "Madinah (MED) → Hotel", price: "Get Quote" },
@@ -1610,8 +1610,8 @@ export const servicesData: ServiceData[] = [
         ],
         faqs: [
             { question: "Where exactly will the driver meet me at the airport?", answer: "At the arrivals hall exit, holding a sign with your name — we'll send you the driver's WhatsApp and photo before you land." },
-            { question: "What happens if my flight is delayed?", answer: "We track your flight number and adjust the pickup time automatically, so a delay doesn't affect your booking." },
-            { question: "Do you charge extra for late-night or early-morning arrivals?", answer: "No, the fare is the same regardless of arrival time — we run airport transfers 24/7." },
+            { question: "What happens if my flight is delayed?", answer: "Share your flight number when you book and message us on WhatsApp if it changes — we adjust the pickup time where possible." },
+            { question: "Do you charge extra for late-night or early-morning arrivals?", answer: "Tell us your arrival time when you request a quote. Late-night and early-morning pickups can be arranged, and the price is confirmed before you book." },
             { question: "Can I book a round-trip airport transfer in advance?", answer: "Yes, you can book both the arrival and departure transfer in one WhatsApp booking." },
         ],
         relatedLinks: [
@@ -1827,8 +1827,8 @@ export const servicesData: ServiceData[] = [
         slug: "riyadh-kafd-corporate-chauffeur",
         title: "KAFD Corporate Chauffeur Riyadh",
         description: "Dedicated corporate chauffeur service for King Abdullah Financial District — KKIA airport transfers, business circuits, and intercity executive travel.",
-        content: "Professional corporate chauffeur service serving KAFD businesses and executives. Named drivers, fixed rates, and flexible scheduling for daily KKIA airport runs, KAFD to Diplomatic Quarter circuits, and long-haul intercity trips to Jeddah or Madinah.",
-        features: ["Named Driver", "Fixed Rate", "Flight Tracking", "Corporate Account", "24/7 Availability", "KAFD Tower Pickup"],
+        content: "Professional corporate chauffeur service serving KAFD businesses and executives. Prices confirmed in advance and flexible scheduling for daily KKIA airport runs, KAFD to Diplomatic Quarter circuits, and long-haul intercity trips to Jeddah or Madinah.",
+        features: ["Corporate Bookings", "Price Confirmed Before Booking", "Pickup Planned Around Your Flight", "Corporate Account", "Pre-Booked Pickups", "KAFD Tower Pickup"],
         pricing: [
             { title: "KAFD to KKIA Airport", price: "Get Quote" },
             { title: "KAFD to Diplomatic Quarter", price: "Get Quote" },
@@ -1836,15 +1836,15 @@ export const servicesData: ServiceData[] = [
         ],
         faqs: [
             { question: "Can I set up a corporate account for regular KAFD transfers?", answer: "Yes. We support corporate accounts for businesses in KAFD with consolidated monthly billing and priority booking. Contact us via WhatsApp to discuss your requirements." },
-            { question: "How long does it take from KAFD to KKIA Airport?", answer: "KAFD to KKIA is approximately 32km and takes 35–45 minutes depending on Riyadh traffic. We track your flight and adjust pickup timing accordingly." }
+            { question: "How long does it take from KAFD to KKIA Airport?", answer: "KAFD to KKIA is approximately 32km and takes 35–45 minutes depending on Riyadh traffic. Share your flight details and we plan the pickup time around them." }
         ]
     },
     {
         slug: "riyadh-to-makkah-umrah-taxi",
         title: "Riyadh to Makkah Umrah Private Taxi",
-        description: "Private Umrah taxi from Riyadh to Makkah — direct door-to-hotel transfer, Hajj-permitted vehicles, 24/7 departure flexibility.",
-        content: "The most requested intercity route in Saudi Arabia — Riyadh to Makkah for Umrah. Covering approximately 870km via Route 65 and Route 15, our private Umrah taxi provides door-to-hotel delivery at your Makkah accommodation. All vehicles are Hajj and Umrah-permitted. Departure at your preferred time — early morning before Fajr or after Isha for optimal arrival.",
-        features: ["Hajj-Permitted Vehicles", "Door-to-Makkah-Hotel", "Fajr Arrival Option", "Group Vehicles", "Fixed Rate", "24/7 Departure"],
+        description: "Private Umrah taxi from Riyadh to Makkah — direct door-to-hotel transfer with flexible departure times.",
+        content: "The most requested intercity route in Saudi Arabia — Riyadh to Makkah for Umrah. Covering approximately 870km via Route 65 and Route 15, our private Umrah taxi provides door-to-hotel delivery at your Makkah accommodation. Departure at your preferred time — early morning before Fajr or after Isha for optimal arrival.",
+        features: ["Hajj Season Bookings", "Door-to-Makkah-Hotel", "Fajr Arrival Option", "Group Vehicles", "Price Confirmed Before Booking", "Flexible Departure Time"],
         pricing: [
             { title: "Toyota Camry (4 Pax)", price: "Get Quote" },
             { title: "GMC Yukon XL (7 Pax)", price: "Get Quote" },
@@ -1876,9 +1876,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "riyadh-medical-transfer",
         title: "Riyadh Medical Transfer — Hospital Taxi & Airport to Hospital Service",
-        description: "Private taxi for medical appointments in Riyadh. King Faisal Specialist Hospital, Saudi German Hospital, KKIA airport to hospital transfers. Fixed rate, door-to-door.",
+        description: "Private taxi for medical appointments in Riyadh. King Faisal Specialist Hospital, Saudi German Hospital, KKIA airport to hospital transfers. Door to door; price confirmed before booking.",
         content: "Riyadh is one of the Middle East's premier medical tourism destinations — home to King Faisal Specialist Hospital & Research Centre (internationally accredited), Saudi German Hospital, King Abdulaziz Medical City, and National Guard Health Affairs. International medical patients, their families, and Saudi residents travelling for treatment need a reliable transfer that accommodates medical equipment, wheelchairs, and hospital schedules. Our medical transfer service provides fixed-rate KKIA airport-to-hospital delivery, inter-hospital transfers, and daily appointment runs.",
-        features: ["KKIA Airport to Hospital", "Wheelchair Accessible Options", "Flight Tracked Arrivals", "Fixed Rate", "24/7 Including Emergency Hours", "Door to Ward Entrance"],
+        features: ["KKIA Airport to Hospital", "Tell Us About Mobility Needs", "Airport Arrivals Pickup", "Price Confirmed Before Booking", "Early & Late Pickups on Request", "Drop at Hospital Entrance"],
         pricing: [
             { title: "KKIA to King Faisal Specialist Hospital", price: "Get Quote" },
             { title: "KKIA to Saudi German Hospital", price: "Get Quote" },
@@ -1886,7 +1886,7 @@ export const servicesData: ServiceData[] = [
             { title: "Daily Appointment Transfer (hourly)", price: "Get Quote" }
         ],
         faqs: [
-            { question: "Can you take a patient from KKIA Airport directly to King Faisal Specialist Hospital?", answer: "Yes. We meet you at KKIA arrivals with a name board, assist with luggage and any medical equipment, and deliver directly to the hospital entrance. Journey time is approximately 35–45 minutes depending on traffic." },
+            { question: "Can you take a patient from KKIA Airport directly to King Faisal Specialist Hospital?", answer: "Yes. We pick you up at KKIA arrivals, help with luggage and any medical equipment, and deliver directly to the hospital entrance. Journey time is approximately 35–45 minutes depending on traffic." },
             { question: "Do you have wheelchair-accessible vehicles in Riyadh?", answer: "Please mention accessibility requirements when booking. We will confirm vehicle suitability for your specific needs." },
             { question: "Can you arrange daily transfers for multiple hospital appointments?", answer: "Yes. Many medical tourists book a recurring daily transfer for the duration of their treatment programme. We quote a fixed daily rate and assign the same driver where possible." }
         ]
@@ -1897,7 +1897,7 @@ export const servicesData: ServiceData[] = [
         title: "Riyadh Group Minibus Transfer — Toyota Hiace & Coaster for Corporate & Family Groups",
         description: "Group taxi and minibus service in Riyadh. Toyota Hiace (11 pax) and Coaster (22 pax) for corporate groups, large families, school trips, and intercity group travel.",
         content: "Large families, corporate delegations, and event groups need more than a standard 4-seater. Our Riyadh group transfer service offers Toyota Hiace (11 passengers) and Coaster (22 passengers) — fully air-conditioned, professional drivers, fixed group rates. Ideal for KKIA airport group arrivals, KAFD to hotel shuttles, Diriyah and Riyadh Season group trips, and intercity group travel to Jeddah, Madinah, or Makkah.",
-        features: ["Toyota Hiace 11 Pax", "Coaster 22 Pax", "KKIA Group Arrivals", "Corporate Shuttle", "Intercity Groups", "Fixed Group Rate"],
+        features: ["Toyota Hiace 11 Pax", "Coaster 22 Pax", "KKIA Group Arrivals", "Corporate Shuttle", "Intercity Groups", "One Price for the Group"],
         pricing: [
             { title: "Toyota Hiace (11 Pax)", price: "Get Quote" },
             { title: "Toyota Coaster (22 Pax)", price: "Get Quote" },
@@ -1905,39 +1905,39 @@ export const servicesData: ServiceData[] = [
         ],
         faqs: [
             { question: "What is the largest group vehicle available in Riyadh?", answer: "We offer Toyota Coaster (22 passengers) for large groups. For groups above 22, we coordinate multiple vehicles — all departing together. Quote via WhatsApp with your group size and route." },
-            { question: "Can I book a group minibus from KKIA Airport for a corporate delegation?", answer: "Yes. We meet your group at KKIA arrivals (all on the same or different flights) and transfer together to your hotel or KAFD office. Meet-and-greet with name board included." }
+            { question: "Can I book a group minibus from KKIA Airport for a corporate delegation?", answer: "Yes. We meet your group at KKIA arrivals (all on the same or different flights) and transfer together to your hotel or KAFD office. The pickup point is confirmed on WhatsApp." }
         ]
     },
     {
         slug: "riyadh-hajj-2026-transfer",
         title: "Riyadh Hajj 2027 Transfer — Hajj-Permitted Private Taxi to Makkah & Mina",
-        description: "Official Hajj 2027 transfer from Riyadh to Makkah and Mina. Hajj-permitted vehicles, fixed rate, KKIA airport pickup for Hajj pilgrims — pre-booking essential.",
-        content: "Hajj 2027 is expected around mid-May 2027 (8–13 Dhul Hijjah 1448, subject to moon sighting). Pilgrims travelling from Riyadh or arriving at KKIA need Hajj-permitted vehicles to pass the Makkah and Mina security cordons — unauthorised vehicles are turned back at checkpoints. Our fleet carries full Hajj permits issued by the Saudi Ministry of Hajj and Umrah. Pre-booking is essential — Hajj period capacity fills weeks in advance. We transfer from KKIA Airport, central Riyadh, KAFD, and all Riyadh hotels directly to your Makkah hotel or Mina camp.",
-        features: ["Ministry Hajj Permit", "KKIA Airport Pickup", "Makkah Hotel Drop", "Mina Camp Transfer", "Pre-Book Required", "24/7 Hajj Season"],
+        description: "Official Hajj 2027 transfer from Riyadh to Makkah and Mina. Price confirmed before booking, KKIA airport pickup for Hajj pilgrims — pre-booking essential.",
+        content: "Hajj 2027 is expected around mid-May 2027 (8–13 Dhul Hijjah 1448, subject to moon sighting). Pilgrims travelling from Riyadh or arriving at KKIA need Hajj-permitted vehicles to pass the Makkah and Mina security cordons — unauthorised vehicles are turned back at checkpoints. Ask us about Hajj season requirements when you book. Book early — demand is high in the Hajj period. We transfer from KKIA Airport, central Riyadh, KAFD, and all Riyadh hotels directly to your Makkah hotel or Mina camp.",
+        features: ["Hajj Season Bookings", "KKIA Airport Pickup", "Makkah Hotel Drop", "Mina Camp Transfer", "Pre-Book Required", "Hajj Season Bookings"],
         pricing: [
             { title: "KKIA to Makkah Hotel (Hajj 2027)", price: "Get Quote" },
             { title: "Riyadh City to Makkah (Hajj 2027)", price: "Get Quote" },
             { title: "Makkah to Mina (Hajj Days)", price: "Get Quote" }
         ],
         faqs: [
-            { question: "Why do I need a Hajj-permitted taxi to get to Makkah during Hajj 2027?", answer: "During Hajj season (Dhul Hijja 1–15), Saudi authorities operate strict vehicle checkpoints on all routes into Makkah and Mina. Only vehicles with Ministry of Hajj-issued permits can pass. Unlicensed taxis and rideshare apps are turned back. Our fleet carries full permits." },
+            { question: "Why do I need a Hajj-permitted taxi to get to Makkah during Hajj 2027?", answer: "During Hajj season (Dhul Hijja 1–15), Saudi authorities operate strict vehicle checkpoints on all routes into Makkah and Mina. Only vehicles with Ministry of Hajj-issued permits can pass. Unlicensed taxis and rideshare apps are turned back. Ask us about Hajj season requirements for your dates when you book." },
             { question: "When should I pre-book my Riyadh to Makkah Hajj 2027 transfer?", answer: "Pre-book as early as possible — ideally 4–8 weeks before your Hajj travel date. Hajj capacity is limited by permit allocation. Contact us via WhatsApp with your flight arrival details and Makkah accommodation." }
         ]
     },
     {
         slug: "riyadh-vip-luxury-chauffeur",
         title: "Riyadh VIP Luxury Chauffeur Service — Executive Car Hire for Business & Events",
-        description: "VIP luxury chauffeur in Riyadh. Mercedes S-Class, GMC Yukon XL, and premium SUV fleet for business executives, dignitaries, and special occasions. Fixed rate, named driver, 24/7.",
-        content: "For executives requiring a premium experience, dignitaries visiting Riyadh, and high-profile occasions, our VIP chauffeur service provides luxury vehicles, formally presented drivers, and a white-glove experience from KKIA arrivals through every leg of your Riyadh programme. Available for KKIA airport meet-and-greet, KAFD business circuit, Ministry and government meeting transfers, gala events, and intercity VIP transfers.",
-        features: ["Premium Fleet", "Formally Presented Driver", "KKIA VIP Arrivals", "Discrete Service", "Account Billing", "24/7 Availability"],
+        description: "VIP luxury chauffeur in Riyadh. Mercedes S-Class, GMC Yukon XL, and premium SUV fleet for business executives, dignitaries, and special occasions. Price confirmed before booking.",
+        content: "For executives requiring a premium experience, dignitaries visiting Riyadh, and high-profile occasions, our VIP chauffeur service provides luxury vehicles, formally presented drivers, and a white-glove experience from KKIA arrivals through every leg of your Riyadh programme. Available for KKIA airport pickups, KAFD business circuit, Ministry and government meeting transfers, gala events, and intercity VIP transfers.",
+        features: ["Premium Fleet", "Professional Drivers", "KKIA Arrivals Pickup", "Discrete Service", "Account Billing", "Pre-Booked Pickups"],
         pricing: [
             { title: "GMC Yukon XL Executive (per transfer)", price: "Get Quote" },
             { title: "Full Day VIP Chauffeur (8 hrs)", price: "Get Quote" },
-            { title: "KKIA VIP Meet & Greet + Transfer", price: "Get Quote" }
+            { title: "KKIA Arrival Pickup + Transfer", price: "Get Quote" }
         ],
         faqs: [
             { question: "Do you offer Mercedes S-Class or luxury sedans in Riyadh?", answer: "Our premium fleet includes GMC Yukon XL Executive and Toyota Staria VIP. For specific luxury sedan requests, contact us via WhatsApp — we confirm availability and pricing." },
-            { question: "Can you arrange a VIP meet-and-greet at KKIA for an executive arrival?", answer: "Yes. We provide a formally presented driver at KKIA arrivals with a professional name board, fast-track assistance through the terminal, and direct transfer to your Riyadh destination." }
+            { question: "Can you pick up an executive arriving at KKIA?", answer: "Yes. We arrange a pickup at KKIA arrivals with the meeting point confirmed on WhatsApp, and direct transfer to your Riyadh destination." }
         ]
     },
     {
@@ -1945,7 +1945,7 @@ export const servicesData: ServiceData[] = [
         title: "Riyadh School Run Service — Expat Family School Transfer (DQ, Olaya & North Riyadh)",
         description: "Reliable daily school run taxi in Riyadh for expat families. Diplomatic Quarter, Olaya, and north Riyadh areas. Fixed weekly rate, consistent driver, WhatsApp scheduling.",
         content: "Riyadh's international school community — French School Lycée Théodore Monod, British International School, American International School, and others — is centred in the Diplomatic Quarter, Al Malqa, and north Riyadh. Expat families need a reliable, consistent driver for morning drop-off and afternoon collection. Our school run service provides a fixed weekly rate, same driver where possible, and WhatsApp confirmation each morning.",
-        features: ["Consistent Driver", "Fixed Weekly Rate", "Morning & Afternoon Runs", "DQ & North Riyadh", "WhatsApp Scheduling", "Safe Child Transfer"],
+        features: ["Regular Pickups", "Weekly Price Agreed in Advance", "Morning & Afternoon Runs", "DQ & North Riyadh", "WhatsApp Scheduling", "Safe Child Transfer"],
         pricing: [
             { title: "Morning Drop (per trip)", price: "Get Quote" },
             { title: "Afternoon Collection (per trip)", price: "Get Quote" },
@@ -1959,7 +1959,7 @@ export const servicesData: ServiceData[] = [
     {
         slug: "jeddah-al-balad-tour",
         title: "Jeddah Al Balad City Tour — UNESCO Historic Jeddah by Private Taxi",
-        description: "Private taxi tour of Al Balad (Historic Jeddah) — UNESCO World Heritage coral houses, Naseef House, Al-Shafi'i Mosque, and the old souq. Half-day and full-day options. Fixed rate.",
+        description: "Private taxi tour of Al Balad (Historic Jeddah) — UNESCO World Heritage coral houses, Naseef House, Al-Shafi'i Mosque, and the old souq. Half-day and full-day options. Price confirmed before booking.",
         content: "Al Balad — the historic heart of Jeddah — is a UNESCO World Heritage Site of extraordinary cultural significance. The district preserves 700 years of Hejazi merchant architecture: towering coral-block houses with elaborately carved rowshan wooden lattice balconies, ancient mosques, fragrant spice souqs, and the covered market lanes that once connected the Red Sea's most important trade port to the Hejaz pilgrimage roads. Our Al Balad city tour service provides a private taxi driver who drops you at the Bab Makkah entrance and waits while you explore, or accompanies your group on a guided walking circuit. Key landmarks include Naseef House (the city's most iconic merchant mansion, now a museum), Al-Shafi'i Mosque (the oldest mosque in Jeddah with its distinctive cylindrical minaret), Al Alawi Mosque, and the labyrinthine Al Balad Souq. We also offer a combined Al Balad + Corniche + King Fahd Fountain full-day city tour.",
         features: ["UNESCO Heritage District", "Naseef House Museum", "Al-Shafi'i Mosque", "Old Souq", "Rowshan Architecture", "Half-Day & Full-Day Options"],
         pricing: [
@@ -1969,7 +1969,7 @@ export const servicesData: ServiceData[] = [
         ],
         faqs: [
             { question: "How long should I spend in Al Balad (Historic Jeddah)?", answer: "A minimum of 2–3 hours is needed to appreciate Al Balad properly — walking the main lanes, visiting Naseef House, and exploring the souq. Architecture enthusiasts and photographers often spend 4–6 hours. The best light is early morning or late afternoon." },
-            { question: "Can I combine Al Balad with the Corniche in one booking?", answer: "Yes. Our most popular Jeddah city tour combines Al Balad (2–3 hours) with the Corniche and King Fahd Fountain — all within 10km of each other. Ask us for a combined half-day or full-day fixed rate via WhatsApp." },
+            { question: "Can I combine Al Balad with the Corniche in one booking?", answer: "Yes. Our most popular Jeddah city tour combines Al Balad (2–3 hours) with the Corniche and King Fahd Fountain — all within 10km of each other. Ask us for a combined half-day or full-day price via WhatsApp." },
             { question: "Is Al Balad open at night?", answer: "Al Balad is accessible at all hours as an open-air neighbourhood. Many restaurants and cafes in the district open in the evenings. The souq lanes are best explored during daytime when shops are open. Evening visits offer atmospheric lighting in the heritage lanes." }
         ]
     },
@@ -1995,7 +1995,7 @@ export const servicesData: ServiceData[] = [
         title: "Madinah Wadi Al-Jinn Tour — Magnetic Valley Day Trip by Private Taxi",
         description: "Private taxi tour to Wadi Al-Jinn (Al-Baida Magnetic Valley) from Madinah — where cars roll uphill and water defies gravity. 40km north. Fixed-rate round trip, driver waits.",
         content: "Wadi Al-Jinn — officially Wadi Al-Baida — is the most visited day trip from Madinah beyond the standard Ziyarat circuit. Located 40km north of the city, this desert valley creates a remarkable optical illusion: when a car is placed in neutral, it appears to roll uphill by itself. Water poured on the road also appears to flow against gravity. The effect is caused by the surrounding mountain ridges creating a false horizon that reverses the perceived slope — GPS elevation measurements confirm the road is actually downward sloping in the direction things appear to roll 'uphill.' Our Wadi Al-Jinn tour departs from your Madinah hotel in the morning, drives 40 minutes north to the valley, waits 1–2 hours while you experience the phenomenon, and returns. We also offer a combined Ziyarat + Wadi Al-Jinn full-day tour.",
-        features: ["40km North of Madinah", "Optical Illusion Valley", "Driver Waits at Site", "Morning Departure", "Combined Ziyarat Option", "Fixed Round-Trip Rate"],
+        features: ["40km North of Madinah", "Optical Illusion Valley", "Driver Waits at Site", "Morning Departure", "Combined Ziyarat Option", "Round-Trip Price Agreed in Advance"],
         pricing: [
             { title: "Ziyarat + Wadi Jinn (Sedan)", price: "From 350 SAR" },
             { title: "Ziyarat + Wadi Jinn (GMC Yukon)", price: "From 600 SAR" },
@@ -2025,7 +2025,7 @@ export const servicesData: ServiceData[] = [
     {
         slug: "makkah-ziyarat-private-tour",
         title: "Makkah Ziyarat Private Tour — Hira, Thawr, Mina, Arafat by Private Taxi",
-        description: "Private Makkah Ziyarat tour: Jabal Al-Nour (Cave of Hira), Jabal Thawr (Cave of Thawr), Mina Tent City, Plain of Arafat, Muzdalifah, Jannat Al-Mualla. Half-day and full-day options. Fixed rate.",
+        description: "Private Makkah Ziyarat tour: Jabal Al-Nour (Cave of Hira), Jabal Thawr (Cave of Thawr), Mina Tent City, Plain of Arafat, Muzdalifah, Jannat Al-Mualla. Half-day and full-day options. Price confirmed before booking.",
         content: "Makkah Al-Mukarramah is not only the site of Masjid Al-Haram and the Kaaba — it is surrounded by a remarkable collection of Quranic and prophetic historical sites that most pilgrims never visit. Our Makkah Ziyarat Private Tour covers the complete circuit: Jabal Al-Nour (the Mountain of Light — home of Ghar Hira where the first Quranic revelation descended to the Prophet ﷺ in 610 CE), Jabal Thawr (where the Prophet ﷺ and Abu Bakr RA hid in Ghar Thawr for three days during the Hijrah to Madinah in 622 CE), the Mina Tent City (the world's largest annual tent settlement — site of the Jamarat stoning), the Plain of Arafat (where the Prophet ﷺ delivered his Farewell Sermon and the Wuquf of Hajj takes place), Muzdalifah (the open-air overnight Hajj site), and Jannat Al-Mualla (the historic cemetery where Khadijah RA, Abu Talib, and many of the Prophet's family are buried). Each site is covered with historical context from our experienced drivers. Half-day tours focus on Jabal Al-Nour, Jabal Thawr, and Jannat Al-Mualla. Full-day tours add Mina, Arafat, and Muzdalifah.",
         features: ["Jabal Al-Nour (Cave of Hira)", "Jabal Thawr (Cave of Thawr)", "Mina Tent City", "Plain of Arafat & Jabal Al-Rahma", "Muzdalifah (Mash'ar Al-Haram)", "Jannat Al-Mualla Cemetery"],
         pricing: [
@@ -2042,26 +2042,26 @@ export const servicesData: ServiceData[] = [
     {
         slug: "makkah-hajj-airport-transfer",
         title: "Makkah Hajj Airport Transfer — KAIA to Makkah Hotel with Hajj Permits",
-        description: "Hajj 2027 airport transfer from KAIA Jeddah Airport to Makkah hotel. Hajj-permitted vehicles with Ministry clearance, meet & greet, flight tracking, fixed rate. 24/7 WhatsApp booking.",
-        content: "The KAIA Jeddah Airport to Makkah hotel transfer for Hajj 2027 is the most critical transport arrangement for every Hajj pilgrim. After a long international flight — often 10–20 hours — arriving at KAIA and having to negotiate with unregistered taxis, deal with checkpoint issues, or wait for group coaches is the worst possible start to the most important journey of your life. Our Hajj Airport Transfer service solves every problem: your driver is waiting at arrivals with a name board before you clear customs; your vehicle has the required Ministry of Hajj permits to pass all Makkah security cordons; your luggage is loaded and you are en route to your hotel within 20–30 minutes of collecting bags. The KAIA to Makkah journey takes 1.5–2 hours via the Haramain Highway under normal conditions. During peak Hajj arrival days, allow 2.5–3 hours due to checkpoint queues — we account for this in scheduling. We operate GMC Yukon XLs for families (7 passengers, all Hajj luggage), Toyota Camry for smaller groups, and Toyota Hiace for larger delegations. All vehicles are 2022–2025 model, fully air-conditioned, and fitted for long-distance passenger comfort. After confirming your booking on WhatsApp, you receive your driver's name, mobile number, and vehicle plate before your flight departs. Your driver tracks your flight and adjusts pickup timing automatically for delays.",
-        features: ["Ministry-permitted Hajj vehicles", "Meet & greet at KAIA arrivals", "Flight tracking — delays covered", "All Makkah hotel zones served", "GMC Yukon XL for families", "Fixed rate — no surprises"],
+        description: "Hajj 2027 airport transfer from KAIA Jeddah Airport to Makkah hotel. Pickup planned around your flight; price confirmed before booking. Book on WhatsApp.",
+        content: "The KAIA Jeddah Airport to Makkah hotel transfer for Hajj 2027 is the most critical transport arrangement for every Hajj pilgrim. After a long international flight — often 10–20 hours — arriving at KAIA and having to negotiate with unregistered taxis, deal with checkpoint issues, or wait for group coaches is the worst possible start to the most important journey of your life. Our Hajj Airport Transfer service solves every problem: your pickup is arranged before you land; your luggage is loaded and you are en route to your hotel within 20–30 minutes of collecting bags. The KAIA to Makkah journey takes 1.5–2 hours via the Haramain Highway under normal conditions. During peak Hajj arrival days, allow 2.5–3 hours due to checkpoint queues — we account for this in scheduling. We operate GMC Yukon XLs for families (7 passengers, all Hajj luggage), Toyota Camry for smaller groups, and Toyota Hiace for larger delegations. All vehicles are 2022–2025 model, fully air-conditioned, and fitted for long-distance passenger comfort. After confirming your booking on WhatsApp, you receive your driver's name, mobile number, and vehicle plate before your flight departs. Share your flight details and message us if it is delayed so we can adjust the pickup.",
+        features: ["Hajj season transfers", "Pickup at KAIA arrivals", "Pickup planned around your flight", "All Makkah hotel zones served", "GMC Yukon XL for families", "Price confirmed before booking"],
         pricing: [
             { title: "Toyota Camry (1–3 passengers)", price: "Get Quote" },
             { title: "GMC Yukon XL (4–7 passengers)", price: "Get Quote" },
             { title: "Toyota Hiace (8–12 passengers)", price: "Get Quote" }
         ],
         faqs: [
-            { question: "Why can't I just take a regular taxi from KAIA to Makkah during Hajj?", answer: "During Hajj season, all vehicles entering Makkah pass through Ministry of Interior security checkpoints. Only vehicles with valid Hajj transport permits can pass. Unregistered taxis and ride-hailing apps are turned back at the checkpoints — passengers are left stranded far from their hotel with all their Hajj luggage. Pre-booking with a registered operator like Haram Taxi is the only reliable solution." },
-            { question: "What if my KAIA flight is delayed?", answer: "Your driver tracks your flight in real-time and adjusts the pickup time accordingly. There is no extra charge for flight delays. Your driver waits at arrivals until you have cleared customs and collected baggage — we know KAIA well and will communicate via WhatsApp if your specific situation requires a different arrangement." },
+            { question: "Why can't I just take a regular taxi from KAIA to Makkah during Hajj?", answer: "During Hajj season, all vehicles entering Makkah pass through Ministry of Interior security checkpoints. Only vehicles with valid Hajj transport permits can pass. Unregistered taxis and ride-hailing apps are turned back at the checkpoints — passengers are left stranded far from their hotel with all their Hajj luggage. Ask us about Hajj season requirements for your dates before you book." },
+            { question: "What if my KAIA flight is delayed?", answer: "Share your flight details and message us if it changes — we adjust the pickup time where possible. There is no extra charge for flight delays. Your driver waits at arrivals until you have cleared customs and collected baggage — we know KAIA well and will communicate via WhatsApp if your specific situation requires a different arrangement." },
             { question: "Can you arrange Hajj airport transfers for a large group (20+ people)?", answer: "Yes. For large groups we coordinate multiple vehicles — GMC Yukon XLs, Toyota Hiaces, or a combination — travelling in convoy to keep the group together. We assign a group coordinator for large Hajj delegations. Contact us at least 4–6 weeks before your Hajj departure for large-group arrangements." }
         ]
     },
     {
         slug: "tabuk-neom-transfer",
         title: "Tabuk to NEOM Transfer — The Line, NEOM Bay, Sindalah & Gayal",
-        description: "Private taxi from Tabuk city or Tabuk Airport (TUU) to NEOM Bay, The Line, Sindalah, and Gayal. 200km northwest, 2.5 hours. NEOM worker rotations and visitor transfers. Fixed rate, 24/7.",
-        content: "Tabuk is the gateway to NEOM — Saudi Arabia's Vision 2030 megaproject spanning 26,500 km² in northwest Saudi Arabia. Our dedicated Tabuk-NEOM transfer service covers all NEOM sub-destinations: NEOM Bay (Sharma coastal hub), The Line construction site, Sindalah Island access, Gayal (mountain zone), and Trojena (ski resort venue of 2029 Asian Winter Games). Workers on rotation, project visitors, and VIPs: we know every NEOM access route and checkpoint procedure. For NEOM worker rotations from Tabuk Airport — our most frequent booking — we track your incoming flight and have your vehicle ready at TUU arrivals with a name board before you clear customs. Groups of up to 12 workers are accommodated in our Toyota Hiace fleet. NEOM permits required for construction zone access — ensure your NEOM host has issued permits before travel.",
-        features: ["All NEOM sub-destinations", "NEOM worker rotations", "Checkpoint-familiar drivers", "Flight tracking from TUU", "Group vehicles (up to 12)", "Fixed rate — no surge"],
+        description: "Private taxi from Tabuk city or Tabuk Airport (TUU) to NEOM Bay, The Line, Sindalah, and Gayal. 200km northwest, 2.5 hours. NEOM worker rotations and visitor transfers. Price confirmed before booking.",
+        content: "Tabuk is the gateway to NEOM — Saudi Arabia's Vision 2030 megaproject spanning 26,500 km² in northwest Saudi Arabia. Our dedicated Tabuk-NEOM transfer service covers all NEOM sub-destinations: NEOM Bay (Sharma coastal hub), The Line construction site, Sindalah Island access, Gayal (mountain zone), and Trojena (ski resort venue of 2029 Asian Winter Games). Workers on rotation, project visitors, and VIPs: we know every NEOM access route and checkpoint procedure. For NEOM worker rotations from Tabuk Airport — our most frequent booking — share your flight details and we plan the pickup at TUU arrivals around your landing time. Groups of up to 12 workers are accommodated in our Toyota Hiace fleet. NEOM permits required for construction zone access — ensure your NEOM host has issued permits before travel.",
+        features: ["All NEOM sub-destinations", "NEOM worker rotations", "Pickup and drop at your site", "Pickups from Tabuk Airport (TUU)", "Group vehicles (up to 12)", "Price confirmed before booking"],
         pricing: [
             { title: "Toyota Camry (1–3 passengers)", price: "Get Quote" },
             { title: "GMC Yukon XL (4–7 passengers)", price: "Get Quote" },
@@ -2078,7 +2078,7 @@ export const servicesData: ServiceData[] = [
         title: "AlUla Day Trip from Tabuk — Hegra, Dadan & Elephant Rock Tour",
         description: "Private taxi day trip from Tabuk to AlUla — Hegra Nabataean tombs (UNESCO), Dadan ancient city, Jabal Ikmah inscriptions, AlUla Old Town, and Elephant Rock. 340km, 3.5 hours each way. Driver waits.",
         content: "AlUla is one of Saudi Arabia's most extraordinary heritage destinations — and it is only 340km (3.5 hours) from Tabuk, making it the closest major city for an AlUla day trip. Our Tabuk–AlUla service provides a private taxi with a driver who waits in AlUla while you explore the sites, then returns you to Tabuk in the evening. Key sites: Hegra (Madain Saleh) — 111 Nabataean tombs carved into sandstone outcrops, Saudi Arabia's first UNESCO World Heritage Site; Dadan — one of Arabia's earliest sophisticated kingdoms with lion tombs and inscribed cliffs; Jabal Ikmah — 450+ inscriptions in multiple ancient languages; AlUla Old Town — abandoned 14th-century mud-brick village; Elephant Rock (Jabal Al-Fil) — 52m mushroom sandstone formation. Pre-booking Hegra tickets is mandatory (alula.sa app). For those wanting more time, overnight drop-off in AlUla and a return booking the next day is the recommended approach.",
-        features: ["Driver waits in AlUla", "All heritage site locations known", "Day trip or overnight drop-off", "Hegra booking guidance", "Fixed round-trip rate", "Depart from Tabuk city or airport"],
+        features: ["Driver waits in AlUla", "All heritage site locations known", "Day trip or overnight drop-off", "Hegra booking guidance", "Round-trip price agreed in advance", "Depart from Tabuk city or airport"],
         pricing: [
             { title: "Day Trip (round-trip, driver waits)", price: "Get Quote" },
             { title: "One-Way Drop-Off (AlUla)", price: "Get Quote" },
@@ -2108,9 +2108,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "abha-airport-transfer",
         title: "Abha Airport Transfer — Prince Sultan Airport (AHB) Arrivals & Departures",
-        description: "Pre-booked taxi at Abha Airport (AHB). Flight tracked, name board. Transfer to Abha, Khamis Mushait, Al-Soudah, or anywhere in Asir. Fixed rate, 24/7.",
-        content: "Professional airport transfer service at Abha Airport (AHB / Prince Sultan bin Abdulaziz Airport). We provide flight-tracked arrivals pickup with name board at the arrivals exit. Destinations from the airport: Abha city (20km, 25 min), Khamis Mushait (15km, 20 min), Al-Soudah (45km, 55 min), Habala Village cable car station (60km, 70 min), and Asir National Park. For departures, we provide hotel pickup and drop-off at AHB departures. All rates are fixed and confirmed by WhatsApp before travel.",
-        features: ["Flight tracking — no extra charge for delays", "Name board at AHB arrivals exit", "Transfer to Abha, Khamis Mushait, or any Asir destination", "Departures pickup from any Abha or Khamis Mushait hotel", "Group vehicles (Hiace, Yukon XL) for families"],
+        description: "Pre-booked taxi at Abha Airport (AHB). Pickup planned around your flight. Transfer to Abha, Khamis Mushait, Al-Soudah, or anywhere in Asir. Price confirmed before booking.",
+        content: "Professional airport transfer service at Abha Airport (AHB / Prince Sultan bin Abdulaziz Airport). We arrange arrivals pickups planned around your flight, with the meeting point confirmed on WhatsApp. Destinations from the airport: Abha city (20km, 25 min), Khamis Mushait (15km, 20 min), Al-Soudah (45km, 55 min), Habala Village cable car station (60km, 70 min), and Asir National Park. For departures, we provide hotel pickup and drop-off at AHB departures. All rates are fixed and confirmed by WhatsApp before travel.",
+        features: ["Pickup planned around your flight", "Pickup at AHB arrivals", "Transfer to Abha, Khamis Mushait, or any Asir destination", "Departures pickup from any Abha or Khamis Mushait hotel", "Group vehicles (Hiace, Yukon XL) for families"],
         pricing: [
             { title: "AHB to Abha City", price: "Get Quote" },
             { title: "AHB to Khamis Mushait", price: "Get Quote" },
@@ -2124,9 +2124,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "dammam-khobar-bahrain-transfer",
         title: "Dammam, Khobar & Bahrain Causeway Transfer Service",
-        description: "Private taxi across the King Fahd Causeway — Dammam or Khobar to Manama, Bahrain. Also KFAC Airport transfers and Eastern Province intercity routes. Licensed cross-border driver.",
-        content: "Our Eastern Province transfer service covers the full triangle: Dammam, Al Khobar, and the Bahrain Causeway. For Bahrain Causeway crossings, we use only licensed cross-border taxis — standard Saudi app taxis cannot cross into Bahrain. Our drivers know both immigration checkpoints (Saudi exit at Al Aziziyah, Bahrain entry at the Bahrain side) and all document requirements for GCC and non-GCC travellers. We also handle KFAC Airport (DMM) arrivals pickups with flight tracking, intercity transfers between Dammam and Khobar, and Dhahran/Aramco compound transfers. For regular Causeway commuters and Aramco families, ask about monthly fixed-rate accounts.",
-        features: ["Licensed cross-border Causeway taxi", "KFAC Airport arrivals pickup (flight tracked)", "Dammam ↔ Khobar intercity", "Dhahran/Aramco compound transfers", "Bahrain door-to-door (any Manama address)", "Monthly accounts for regular commuters"],
+        description: "Private taxi across the King Fahd Causeway — Dammam or Khobar to Manama, Bahrain. Also KFAC Airport transfers and Eastern Province intercity routes. Causeway trips on request.",
+        content: "Our Eastern Province transfer service covers the full triangle: Dammam, Al Khobar, and the Bahrain Causeway. For Bahrain Causeway trips, ask us when you book — standard Saudi app taxis usually cannot cross into Bahrain. Our drivers know both immigration checkpoints (Saudi exit at Al Aziziyah, Bahrain entry at the Bahrain side) and all document requirements for GCC and non-GCC travellers. We also handle KFAC Airport (DMM) arrivals pickups, intercity transfers between Dammam and Khobar, and Dhahran/Aramco compound transfers. For regular Causeway commuters and Aramco families, ask about monthly fixed-rate accounts.",
+        features: ["Causeway trips to Bahrain on request", "KFIA Airport arrivals pickup", "Dammam ↔ Khobar intercity", "Dhahran/Aramco compound transfers", "Bahrain door-to-door (any Manama address)", "Monthly accounts for regular commuters"],
         pricing: [
             { title: "Khobar to Manama, Bahrain", price: "Get Quote" },
             { title: "Dammam to Manama, Bahrain", price: "Get Quote" },
@@ -2142,7 +2142,7 @@ export const servicesData: ServiceData[] = [
         title: "Jubail Industrial City Contractor Transfer Service",
         description: "Contractor and corporate taxi to Jubail Industrial City from Dammam, Al Khobar, and KFAC Airport. SABIC, SADAF, SAFCO facilities. Group vehicles, shift rotations, monthly accounts.",
         content: "Jubail Industrial City — one of the world's largest planned industrial cities — is 100km north of Dammam along the Arabian Gulf coast. Our Jubail contractor transfer service is designed for the specific needs of petrochemical workers, site managers, and corporate visitors: gate-specific drop-off to SABIC, SADAF, SAFCO, National Petrochemical Company, and the dozens of downstream facilities; group vehicles for shift rotations (Toyota Hiace, 11 passengers); KFAC Airport arrivals pickups for contractors arriving from international rotations; and monthly account billing for companies with regular staff movements. For executives and visitors, we also handle ITHRA (Dhahran) transfers and Khobar corporate hotel pickups.",
-        features: ["Gate-specific facility drop-off in Jubail", "KFAC Airport arrivals for contractor rotations", "Group vehicles (4–12 passengers)", "Monthly fixed-rate corporate accounts", "Shift rotation scheduling (morning and evening)", "Jubail to Dammam / KFAC return trips"],
+        features: ["Gate-specific facility drop-off in Jubail", "KFAC Airport arrivals for contractor rotations", "Group vehicles (4–12 passengers)", "Monthly corporate bookings", "Shift rotation scheduling (morning and evening)", "Jubail to Dammam / KFAC return trips"],
         pricing: [
             { title: "Dammam to Jubail (single)", price: "Get Quote" },
             { title: "KFAC Airport to Jubail", price: "Get Quote" },
@@ -2158,7 +2158,7 @@ export const servicesData: ServiceData[] = [
         title: "Wadi Disah Canyon Tour from Tabuk — Half-Day & Full-Day Driver-Waits",
         description: "Private taxi day trip from Tabuk to Wadi Disah (Wadi Qaraqir) — 60km south, 50 minutes. Dramatic 200–300m sandstone canyon, palm groves, freshwater springs. Driver waits while you explore. Half-day or full-day.",
         content: "Wadi Disah (Wadi Qaraqir) is Tabuk's closest extraordinary natural destination — just 60km south, 50 minutes from the city. The sandstone canyon cuts through the Hisma plateau with walls rising 200–300m on either side of a lush palm-grove valley floor with freshwater springs and a resident Bedouin farming community. Unlike AlUla (3.5 hrs) or NEOM (2.5 hrs), Wadi Disah is a half-day escape from Tabuk — depart after breakfast, spend the morning inside the canyon, and return for lunch. Our driver takes you to the canyon entrance, waits at the agreed meeting point while you walk and explore, and returns you to Tabuk — or continues south if you are heading to AlUla. The canyon is driveable on the main floor track without a 4x4. Best season: October–April. Summer visits: before 8am strongly recommended. No facilities inside the canyon — bring food and 3+ litres of water.",
-        features: ["Driver waits inside canyon", "50 min from Tabuk", "No 4x4 required", "Half-day or full-day option", "Optional continue-south to AlUla", "Fixed rate"],
+        features: ["Driver waits inside canyon", "50 min from Tabuk", "No 4x4 required", "Half-day or full-day option", "Optional continue-south to AlUla", "Price confirmed before booking"],
         pricing: [
             { title: "Half-Day (3–4 hrs in canyon)", price: "Get Quote" },
             { title: "Full-Day (5–6 hrs in canyon)", price: "Get Quote" },
@@ -2171,10 +2171,10 @@ export const servicesData: ServiceData[] = [
     },
     {
         slug: "umrah-taxi-jeddah",
-        title: "Umrah Taxi Jeddah | Jeddah Airport (KAIA) to Makkah 24/7",
+        title: "Umrah Taxi Jeddah | Jeddah Airport (KAIA) to Makkah",
         description: "Book your private Umrah taxi from King Abdulaziz International Airport (KAIA) Jeddah to your hotel in Makkah. Premium & economy cars available.",
-        content: "Arriving at Jeddah Airport (KAIA) for Umrah? Avoid the long queues and stress of bargaining with local taxis. Our private Umrah taxi service from Jeddah to Makkah offers a seamless door-to-door transfer. Your professional driver will meet you at the arrivals terminal with a name board, help with your luggage, and drive you directly to your hotel near Masjid Al-Haram in Makkah via the Haramain Highway. All our vehicles are air-conditioned, regularly cleaned, and fully licensed for pilgrim transport.",
-        features: ["Meet & Greet with Name Board", "Haramain Highway Direct Route", "Hajj & Umrah Permitted Fleet", "24/7 Customer Support"],
+        content: "Arriving at Jeddah Airport (KAIA) for Umrah? Avoid the long queues and stress of bargaining with local taxis. Our private Umrah taxi service from Jeddah to Makkah offers a seamless door-to-door transfer. Your driver picks you up at arrivals, helps with your luggage, and drive you directly to your hotel near Masjid Al-Haram in Makkah via the Haramain Highway. All our vehicles are air-conditioned, regularly cleaned.",
+        features: ["Arrivals Pickup", "Haramain Highway Direct Route", "Umrah & Hajj Transfers", "WhatsApp Booking Support"],
         pricing: [
             { title: "Jeddah Airport to Makkah — Sedan (Toyota Camry)", price: "From 300 SAR" },
             { title: "Jeddah Airport to Makkah — SUV (GMC Yukon)", price: "From 450 SAR" },
@@ -2183,15 +2183,15 @@ export const servicesData: ServiceData[] = [
         ],
         faqs: [
             { question: "How long does the journey take from Jeddah Airport to Makkah?", answer: "The drive typically takes 75 to 90 minutes under normal traffic conditions. During peak hours or Ramadan/Hajj seasons, it may take slightly longer due to checkpoint checks." },
-            { question: "Are your drivers permitted to enter Makkah?", answer: "Yes, all our drivers and vehicles carry the necessary permits and licenses from the Ministry of Hajj & Umrah to enter Makkah's hotel zones and inner ring roads." }
+            { question: "Are your drivers permitted to enter Makkah?", answer: "Our drivers regularly take guests to Makkah hotels. Some central roads have access rules, so the driver drops you at the closest permitted point to your hotel. Ask us about your hotel when you book." }
         ]
     },
     {
         slug: "airport-transfer-makkah",
         title: "Airport Transfer Makkah | Taxi to Jeddah (KAIA) & Madinah (MED)",
-        description: "Reliable private taxi transfers from your hotel in Makkah to King Abdulaziz Airport Jeddah (KAIA) or Madinah Airport (MED). 24/7 service.",
+        description: "Reliable private taxi transfers from your hotel in Makkah to King Abdulaziz Airport Jeddah (KAIA) or Madinah Airport (MED).",
         content: "Ensure a stress-free departure from Makkah. Our private airport transfer service picks you up directly from your Makkah hotel lobby and transports you to King Abdulaziz International Airport (KAIA) Jeddah or Prince Mohammad bin Abdulaziz Airport (MED) Madinah. We coordinate pickup times based on your flight schedule to ensure you arrive with plenty of buffer time. Our drivers monitor traffic conditions and checkpoints, assuring a smooth journey.",
-        features: ["Punctual Hotel Pickups", "Luggage Assistance", "Flight-Coordinated Scheduling", "24/7 Operations Support"],
+        features: ["Punctual Hotel Pickups", "Luggage Assistance", "Flight-Coordinated Scheduling", "WhatsApp Booking Support"],
         pricing: [
             { title: "Makkah hotel to Jeddah Airport (Sedan)", price: "From 250 SAR" },
             { title: "Makkah hotel to Jeddah Airport (GMC Yukon)", price: "From 450 SAR" },
@@ -2216,7 +2216,7 @@ export const servicesData: ServiceData[] = [
         ],
         faqs: [
             { question: "Can I book a VIP chauffeur by the hour in Riyadh?", answer: "Yes, we offer flexible hourly and daily rates for our executive chauffeur services. Minimum booking is typically 4 hours." },
-            { question: "Do you provide airport meet & greet with this service?", answer: "Absolutely. For all KKIA airport pickups, your chauffeur will meet you at the arrivals terminal with a personalized name board and escort you to your vehicle." }
+            { question: "Do you pick up from the airport with this service?", answer: "Absolutely. For all KKIA airport pickups, we arrange the pickup at arrivals and confirm the meeting point on WhatsApp." }
         ]
     },
     {
@@ -2239,9 +2239,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "intercity-taxi-taif",
         title: "Intercity Taxi Taif | Private Transfers to Makkah, Jeddah & Madinah",
-        description: "Book reliable intercity taxi transfers from Taif to Makkah, Jeddah, or Madinah. Hajj-permitted vehicles and expert mountain-road drivers.",
+        description: "Book reliable intercity taxi transfers from Taif to Makkah, Jeddah, or Madinah. comfortable vehicles for the mountain road.",
         content: "Travel between Taif and other major Saudi cities in absolute comfort. Our intercity taxi service connects Taif with Makkah, Jeddah, and Madinah. Navigating the mountain highways and the famous Al Hada zigzag road requires experienced, professional drivers. Our fleet is equipped with modern, air-conditioned vehicles, including economy sedans and spacious GMC SUVs. For pilgrims preparing for Umrah or Hajj, we include stops at the Qarn al-Manazil Miqat to wear the Ihram and make niyyah.",
-        features: ["Experienced Mountain-Highway Drivers", "Miqat Stop at Qarn al-Manazil", "Door-to-Door Intercity Transfer", "24/7 Availability & Fixed Rates"],
+        features: ["Mountain Highway Route", "Miqat Stop at Qarn al-Manazil", "Door-to-Door Intercity Transfer", "Price Confirmed Before Booking"],
         pricing: [
             { title: "Taif to Makkah (Toyota Camry)", price: "Get Quote" },
             { title: "Taif to Makkah (GMC Yukon XL)", price: "Get Quote" },
