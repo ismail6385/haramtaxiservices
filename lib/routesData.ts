@@ -1344,14 +1344,14 @@ export const routesData: RouteData[] = [
     {
         slug: "riyadh-airport-to-qassim",
         title: "Riyadh Airport to Qassim Taxi | Buraidah & Unaizah Transfers",
-        description: "Private taxi from King Khalid Airport (RUH) in Riyadh to Qassim (Buraidah). Comfortable 3.5-hour intercity drive.",
-        h1: "Riyadh to Qassim Taxi Transfer",
-        distance: "350 km",
+        description: "Private taxi from King Khalid International Airport (RUH) to Buraidah, Unaizah, Al Rass and all of Qassim. About 350 km, around 3.5 hours.",
+        h1: "Riyadh Airport to Qassim Taxi Transfer",
+        distance: "About 350 km",
         duration: "3.5 hours",
-        content: "Direct intercity transfer from Riyadh to the Al Qassim region. Whether you're heading to Buraidah or Unaizah for family visits or agricultural business, our chauffeurs provide a highly comfortable 350km ride directly from the Riyadh airport or city center.",
+        content: "Direct intercity transfer from Riyadh to the Al Qassim region. Whether you're heading to Buraidah or Unaizah for family visits or agricultural business, your driver takes you about 350 km directly from King Khalid International Airport, without a stop in Riyadh city.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
@@ -1365,7 +1365,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "Can I pre-book this transfer for my flight arrival?",
-                            "answer": "Yes, WhatsApp us your flight number and we will have a driver waiting at the arrivals hall."
+                            "answer": "Yes, WhatsApp us your flight number and landing time, and we confirm the pickup arrangements with your quote."
                   }
         ]
     },
