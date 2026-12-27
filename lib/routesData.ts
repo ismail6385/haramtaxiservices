@@ -191,12 +191,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "riyadh-to-makkah",
-        title: "Riyadh to Makkah Taxi | Intercity Transfer",
-        description: "Travel from Riyadh to Makkah by private taxi. Door-to-door service for individuals and families.",
+        title: "Riyadh to Makkah Taxi | Private Car for Umrah, Door to Hotel",
+        description: "Private taxi from Riyadh to your Makkah hotel for Umrah — about 870 km via Taif, with a Miqat stop for ihram. WhatsApp quote.",
         h1: "Riyadh to Makkah Taxi Service",
-        distance: "870 km",
+        distance: "About 870 km",
         duration: "8-9 hours",
-        content: "Comfortable intercity transfer from Riyadh to Makkah. Drivers experienced in long-distance travel ensure a safe journey.",
+        content: "Private transfer from Riyadh to your hotel in Makkah via Highway 40 and the Taif region, with stops for prayer, rest and the Miqat (Qarn al-Manazil) for pilgrims entering ihram.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -212,7 +212,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "Is there a rest stop along the way?",
-                            "answer": "Yes, our drivers make scheduled rest and prayer stops on this long-haul route."
+                            "answer": "Yes. Rest, meal and prayer stops can be planned along the route — tell us what you need when you book."
                   }
         ]
     },
