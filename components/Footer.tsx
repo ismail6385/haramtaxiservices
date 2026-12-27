@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Car, Facebook, Instagram, Mail, CreditCard, Languages, MapPin } from 'lucide-react';
+import HomeHeroForm from "./HomeHeroForm";
 
 const WA_URL = 'https://wa.me/966575806733?text=' + encodeURIComponent('Hello Haram Taxi Service, I would like a quote.');
 const PHONE = '+966 57 580 6733';
@@ -90,30 +91,33 @@ export default function Footer() {
     const pathname = usePathname();
     if (pathname && pathname.startsWith('/admin')) return null;
     const year = new Date().getFullYear();
+    const hideBand = !!pathname && pathname.startsWith("/booking");
 
     return (
         <footer className="bg-gray-950 text-gray-300" aria-labelledby="footer-heading">
             <h2 id="footer-heading" className="sr-only">Site footer</h2>
 
-            {/* Pre-footer booking band */}
-            <div className="bg-brand-gold text-brand-navy">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid gap-6 md:grid-cols-[1fr_auto] md:items-center">
-                    <div>
-                        <p className="text-2xl md:text-3xl font-display font-black leading-tight">Planning a trip in Saudi Arabia or the GCC?</p>
-                        <p className="mt-2 text-brand-navy/80 font-medium">Send your route, date and passengers. We reply with a price for your vehicle before you book.</p>
-                    </div>
-                    <div className="flex flex-col sm:flex-row gap-3">
-                        <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-                            className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-[#1FAF54] px-6 font-bold text-white hover:bg-[#1a9a49] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy focus-visible:ring-offset-2 focus-visible:ring-offset-brand-gold">
-                            <WhatsAppGlyph className="h-5 w-5" /> WhatsApp {PHONE}
-                        </a>
-                        <Link href="/booking"
-                            className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-brand-navy px-6 font-bold text-white hover:bg-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-gold">
-                            Get a Quote
-                        </Link>
+            {/* Pre-footer booking band — same quote form as the homepage hero */}
+            {!hideBand && (
+                <div className="bg-brand-gold text-brand-navy">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
+                        <div>
+                            <p className="text-xs font-black uppercase tracking-[0.22em] text-brand-navy/70">Get a price</p>
+                            <p className="mt-2 text-3xl md:text-4xl font-display font-black leading-tight">Planning a trip in Saudi Arabia or the GCC?</p>
+                            <p className="mt-3 text-brand-navy/80 font-medium max-w-md">Tell us the route, date and passengers. We reply with a price for your vehicle before you book.</p>
+                            <a href={WA_URL} target="_blank" rel="noopener noreferrer"
+                                className="mt-6 inline-flex min-h-[48px] items-center gap-2 font-bold text-brand-navy underline decoration-2 underline-offset-4 hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy rounded">
+                                <WhatsAppGlyph className="h-5 w-5 text-[#128C3E]" /> WhatsApp {PHONE}
+                            </a>
+                        </div>
+                        <div className="rounded-3xl bg-white text-gray-900 p-4 sm:p-6 shadow-[0_30px_70px_-25px_rgba(0,0,0,0.45)]">
+                            <p className="text-lg sm:text-xl font-black text-brand-navy">Where are you going?</p>
+                            <p className="mt-0.5 mb-4 text-sm text-gray-500">Private car, door to door. Price confirmed before you travel.</p>
+                            <HomeHeroForm />
+                        </div>
                     </div>
                 </div>
-            </div>
+            )}
 
             {/* Main footer */}
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
