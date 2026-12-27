@@ -30,7 +30,7 @@ export default function MobileBottomCTA() {
                     Need a Taxi? 🚖
                 </p>
                 <p className="text-brand-gold text-xs truncate">
-                    Fixed Price • Pay After Arrival
+                    Private car · Card payments
                 </p>
             </div>
             <a
@@ -38,6 +38,12 @@ export default function MobileBottomCTA() {
                 className="flex items-center gap-1 bg-brand-gold hover:bg-brand-gold-light text-brand-navy font-bold px-3 py-2.5 rounded-lg text-sm transition-colors whitespace-nowrap"
             >
                 📞 Call
+            </a>
+            <a
+                href="/booking"
+                className="flex items-center bg-white hover:bg-brand-gold-pale text-brand-navy font-bold px-3 py-2.5 rounded-lg text-sm transition-colors whitespace-nowrap"
+            >
+                Book
             </a>
             <a
                 href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20quote%20please."

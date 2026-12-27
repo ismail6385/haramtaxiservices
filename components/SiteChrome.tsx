@@ -5,6 +5,7 @@ import Navbar from './Navbar';
 import Footer from './Footer';
 import ScrollToTop from './ScrollToTop';
 import WhatsAppButton from './WhatsAppButton';
+import BookingFloatButton from './BookingFloatButton';
 import UrgencyTopBar from './UrgencyTopBar';
 import MobileBottomCTA from './MobileBottomCTA';
 import JsonLdBreadcrumb from './JsonLdBreadcrumb';
@@ -30,6 +31,7 @@ export default function SiteChrome({ children }: { children: React.ReactNode }) 
             </main>
             <Footer />
             <WhatsAppButton />
+            <BookingFloatButton />
             <ScrollToTop />
             <MobileBottomCTA />
         </>
