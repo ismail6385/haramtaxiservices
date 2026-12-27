@@ -1,207 +1,108 @@
 import BookingForm from '@/components/BookingForm';
 import Image from 'next/image';
 import { Suspense } from 'react';
-import { CheckCircle2, Shield, Clock, Car } from 'lucide-react';
+import { Car, CreditCard, Languages, MessageCircle, BadgeCheck } from 'lucide-react';
 import { Metadata } from 'next';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
+const TITLE = 'Book a Private Taxi in Saudi Arabia | Haram Taxi Service';
+const DESCRIPTION =
+    'Request a private taxi in Saudi Arabia and the GCC — airport pickups, Umrah transfers and intercity trips. Send your trip details and we reply with a price on WhatsApp.';
+
 export const metadata: Metadata = {
-    alternates: {
-        canonical: 'https://haramtaxiservice.com/booking',
-    },
-    title: 'Book a Taxi in Saudi Arabia | Instant Confirmation',
-    description: 'Book your private taxi in Saudi Arabia online. Serving Makkah, Madinah, Jeddah, and Riyadh. Fixed rates with no hidden charges — confirm via WhatsApp in under 2 minutes.',
-    keywords: ['book taxi online Saudi Arabia', 'VIP car booking Makkah', 'book private transport Madinah', 'executive car service booking', 'taxi reservation Saudi Arabia'],
-    openGraph: {
-        images: DEFAULT_OG_IMAGES,
-        title: 'Book Elite Taxi in Saudi Arabia | VIP Transport',
-        description: 'Book premium taxi service with instant confirmation. Makkah, Madinah, Jeddah. Available 24/7.',
-        url: 'https://haramtaxiservice.com/booking',
-        type: 'website',
-    },
+    alternates: { canonical: 'https://haramtaxiservice.com/booking' },
+    title: { absolute: TITLE },
+    description: DESCRIPTION,
+    openGraph: { images: DEFAULT_OG_IMAGES, title: TITLE, description: DESCRIPTION, url: 'https://haramtaxiservice.com/booking', type: 'website' },
+    twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
-export default function BookingPage() {
-    const benefits = [
-        {
-            icon: CheckCircle2,
-            title: "Competitive Quotes",
-            description: "No hidden fees or surprises"
-        },
-        {
-            icon: Shield,
-            title: "Safe & Secure",
-            description: "Licensed drivers and insured vehicles"
-        },
-        {
-            icon: Clock,
-            title: "24/7 Service",
-            description: "Available anytime you need"
-        },
-        {
-            icon: Car,
-            title: "Clean Vehicles",
-            description: "Well-maintained and sanitized"
-        }
-    ];
+const WA = 'https://wa.me/966575806733?text=' + encodeURIComponent('Hello Haram Taxi Service, I would like to book a taxi.');
 
+const STEPS = [
+    { t: 'Send your trip', d: 'Route, date, time, passengers and luggage.' },
+    { t: 'Get your price', d: 'We check availability and send the price for your vehicle on WhatsApp.' },
+    { t: 'Confirm', d: 'Your booking is confirmed once you accept. Driver and vehicle details follow once assigned.' },
+];
+
+const TRUST = [
+    { icon: Car, t: 'Private car, not shared', d: 'The vehicle is for you and your group only.' },
+    { icon: BadgeCheck, t: 'Price before you travel', d: 'Nothing is booked until you accept the quote.' },
+    { icon: CreditCard, t: 'Card payments accepted', d: 'Payment details are confirmed with your booking.' },
+    { icon: Languages, t: 'English-speaking drivers', d: 'Available on request — add it in the notes.' },
+];
+
+export default function BookingPage() {
     return (
         <div className="bg-white min-h-screen">
-            {/* Quick Navigation */}
-            <div className="bg-white border-b border-gray-100 sticky top-[117px] z-40 shadow-sm">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-                    <nav className="flex flex-wrap items-center gap-6 text-sm">
-                        <span className="font-bold uppercase tracking-wider text-xs text-gray-400">Quick Navigation:</span>
-                        <a href="#booking-form" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Booking Form</a>
-                        <a href="#benefits" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Service Benefits</a>
-                        <a href="#commitment" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Our Commitment</a>
-                    </nav>
-                </div>
-            </div>
-
-            {/* Booking Form Section - TOP */}
-            <section id="booking-form" className="pt-20 pb-12 bg-gradient-to-b from-brand-navy-pale/30 to-white scroll-mt-24">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-8">
-                        <div className="inline-flex items-center gap-2 px-4 py-2 bg-brand-navy-pale/20 rounded-full mb-4">
-                            <Car className="w-4 h-4 text-brand-navy-dark" />
-                            <span className="text-brand-navy-dark text-sm font-semibold">Book Your Ride</span>
-                        </div>
-                        <h1 className="text-4xl md:text-5xl font-bold font-display text-gray-900 mb-4">
-                            Reserve Your <span className="text-brand-navy">Taxi</span>
-                        </h1>
-                        <p className="text-lg text-gray-600">
-                            Fill out the form below to secure your executive transport. We&apos;ll confirm your arrangement immediately.
+            <section className="bg-gradient-to-b from-brand-gold-pale/60 to-white pt-12 pb-16 md:pt-16">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-10 lg:grid-cols-[1fr_0.75fr] items-start">
+                    <div>
+                        <h1 className="text-4xl md:text-5xl font-bold font-display text-gray-900 leading-tight">Book your private taxi</h1>
+                        <p className="mt-3 text-lg text-gray-600 max-w-xl">
+                            Tell us about your trip. We check availability and send you a price on WhatsApp — no payment is taken now.
                         </p>
-                    </div>
 
-                    {/* Booking Form */}
-                    <div className="bg-white rounded-2xl shadow-xl border border-brand-navy-pale overflow-hidden">
-                        <div className="h-2 bg-brand-navy"></div>
-                        <div className="p-8">
-                            <Suspense fallback={
-                                <div className="text-center py-12">
-                                    <div className="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-brand-navy"></div>
-                                    <p className="mt-4 text-gray-600">Loading booking form...</p>
-                                </div>
-                            }>
+                        <div id="booking-form" className="mt-8 scroll-mt-28 bg-white rounded-2xl shadow-xl border border-gray-200 p-5 sm:p-7">
+                            <Suspense fallback={<p className="py-12 text-center text-gray-600">Loading booking form…</p>}>
                                 <BookingForm />
                             </Suspense>
                         </div>
                     </div>
+
+                    <aside className="space-y-6 lg:sticky lg:top-28" aria-label="How booking works">
+                        <div className="rounded-2xl bg-brand-navy text-white p-6">
+                            <h2 className="text-lg font-bold">How it works</h2>
+                            <ol className="mt-4 space-y-4">
+                                {STEPS.map((s, i) => (
+                                    <li key={s.t} className="flex gap-3">
+                                        <span className="flex h-7 w-7 flex-none items-center justify-center rounded-full bg-brand-gold text-sm font-black text-brand-navy">{i + 1}</span>
+                                        <span><span className="font-semibold">{s.t}</span><span className="block text-sm text-white/75">{s.d}</span></span>
+                                    </li>
+                                ))}
+                            </ol>
+                        </div>
+
+                        <div className="rounded-2xl border border-gray-200 p-6">
+                            <h2 className="text-lg font-bold text-gray-900">Prefer to chat?</h2>
+                            <p className="mt-1 text-sm text-gray-600">Send your trip straight to our team on WhatsApp.</p>
+                            <a href={WA} target="_blank" rel="noopener noreferrer"
+                                className="mt-4 inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#1FAF54] px-5 font-bold text-white hover:bg-[#1a9a49]">
+                                <MessageCircle className="h-5 w-5" aria-hidden="true" /> WhatsApp +966 57 580 6733
+                            </a>
+                            <p className="mt-3 text-sm text-gray-600">Or email <a href="mailto:booking@haramtaxiservice.com" className="font-semibold text-brand-navy underline underline-offset-4 break-all">booking@haramtaxiservice.com</a></p>
+                        </div>
+                    </aside>
                 </div>
             </section>
 
-            {/* Benefits Grid - BELOW FORM */}
-            <section id="benefits" className="py-12 bg-white scroll-mt-24">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-12">
-                        <h2 className="text-3xl font-bold text-gray-900 mb-4">Why Choose Haram Taxi?</h2>
-                        <p className="text-lg text-gray-600">Elite VIP service tailored to your spiritual journey</p>
-                    </div>
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-                        {benefits.map((benefit, index) => (
-                            <div key={index} className="bg-gray-50 p-6 rounded-xl text-center hover:shadow-lg transition-all border border-gray-100 hover:border-brand-navy/20">
-                                <div className="w-12 h-12 bg-brand-navy-pale/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                                    <benefit.icon className="w-6 h-6 text-brand-navy" />
+            <section className="py-14 bg-white" aria-labelledby="booking-trust">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 id="booking-trust" className="text-2xl md:text-3xl font-bold text-gray-900">What to expect</h2>
+                    <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        {TRUST.map(({ icon: Icon, t, d }) => (
+                            <li key={t} className="rounded-2xl border border-gray-200 bg-gray-50 p-5">
+                                <Icon className="h-6 w-6 text-brand-navy" aria-hidden="true" />
+                                <h3 className="mt-3 font-semibold text-gray-900">{t}</h3>
+                                <p className="mt-1 text-sm text-gray-600">{d}</p>
+                            </li>
+                        ))}
+                    </ul>
+
+                    <div className="mt-10 grid gap-6 md:grid-cols-2">
+                        {[
+                            { src: '/driver-nameboard.webp', alt: 'Driver waiting for passengers at an airport arrivals hall', t: 'Airport pickups', d: 'Share your flight number in the notes so we can plan your pickup.' },
+                            { src: '/family-arrival.webp', alt: 'Family arriving with luggage for a private transfer', t: 'Families and groups', d: 'Sedans, family vans, SUVs and minibuses, subject to availability.' },
+                        ].map(c => (
+                            <div key={c.t} className="relative h-64 overflow-hidden rounded-2xl">
+                                <Image src={c.src} alt={c.alt} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/75 to-transparent" />
+                                <div className="absolute bottom-5 left-5 right-5 text-white">
+                                    <h3 className="text-xl font-bold">{c.t}</h3>
+                                    <p className="text-sm opacity-90">{c.d}</p>
                                 </div>
-                                <h3 className="font-semibold text-gray-900 mb-2">{benefit.title}</h3>
-                                <p className="text-sm text-gray-600">{benefit.description}</p>
                             </div>
                         ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* Trust Section - BELOW BENEFITS */}
-            <section className="py-12 bg-gray-50">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid md:grid-cols-2 gap-8">
-                        {/* Trust Card 1 */}
-                        <div className="bg-white rounded-2xl shadow-lg overflow-hidden group">
-                            <div className="relative h-64 w-full">
-                                <Image
-                                    src="/driver-nameboard.webp"
-                                    alt="Professional Driver"
-                                    width={600}
-                                    height={400}
-                                    sizes="(max-width: 768px) 100vw, 50vw"
-                                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                                />
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-                                <div className="absolute bottom-6 left-6 text-white">
-                                    <h3 className="font-bold text-xl mb-1">Professional Service</h3>
-                                    <p className="text-sm opacity-90">Experienced drivers ready to serve you</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        {/* Trust Card 2 */}
-                        <div className="bg-white rounded-2xl shadow-lg overflow-hidden group">
-                            <div className="relative h-64 w-full">
-                                <Image
-                                    src="/family-arrival.webp"
-                                    alt="Family Friendly"
-                                    width={600}
-                                    height={400}
-                                    sizes="(max-width: 768px) 100vw, 50vw"
-                                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                                />
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-                                <div className="absolute bottom-6 left-6 text-white">
-                                    <h3 className="font-bold text-xl mb-1">Family Friendly</h3>
-                                    <p className="text-sm opacity-90">Spacious vehicles for everyone</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Additional Benefits */}
-            <section id="commitment" className="py-12 bg-white scroll-mt-24">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="bg-brand-navy rounded-2xl p-8 text-white shadow-xl shadow-brand-navy/20">
-                        <h2 className="text-2xl font-bold mb-6 text-center font-display">Our Commitment to You</h2>
-                        <ul className="space-y-4">
-                            <li className="flex items-start gap-3">
-                                <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0 mt-0.5">
-                                    <CheckCircle2 className="w-5 h-5" />
-                                </div>
-                                { /* Rest of the list... */ }
-                                <div>
-                                    <div className="font-semibold mb-1">Competitive Quotes</div>
-                                    <div className="text-sm opacity-90">No hidden fees or charges</div>
-                                </div>
-                            </li>
-                            <li className="flex items-start gap-3">
-                                <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0 mt-0.5">
-                                    <CheckCircle2 className="w-5 h-5" />
-                                </div>
-                                <div>
-                                    <div className="font-semibold mb-1">Instant Confirmation</div>
-                                    <div className="text-sm opacity-90">Quick booking confirmation</div>
-                                </div>
-                            </li>
-                            <li className="flex items-start gap-3">
-                                <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0 mt-0.5">
-                                    <CheckCircle2 className="w-5 h-5" />
-                                </div>
-                                <div>
-                                    <div className="font-semibold mb-1">24/7 Support</div>
-                                    <div className="text-sm opacity-90">Always here to help you</div>
-                                </div>
-                            </li>
-                            <li className="flex items-start gap-3">
-                                <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0 mt-0.5">
-                                    <CheckCircle2 className="w-5 h-5" />
-                                </div>
-                                <div>
-                                    <div className="font-semibold mb-1">Professional Drivers</div>
-                                    <div className="text-sm opacity-90">Licensed and experienced</div>
-                                </div>
-                            </li>
-                        </ul>
                     </div>
                 </div>
             </section>

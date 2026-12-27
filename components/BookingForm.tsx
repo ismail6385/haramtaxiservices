@@ -1,721 +1,426 @@
 "use client";
 
-import { useState, useEffect, Suspense } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import {
-    Select,
-    SelectContent,
-    SelectItem,
-    SelectTrigger,
-    SelectValue,
-} from "@/components/ui/select";
-import {
-    Command,
-    CommandEmpty,
-    CommandGroup,
-    CommandInput,
-    CommandItem,
-    CommandList,
-} from "@/components/ui/command";
-import {
-    Popover,
-    PopoverContent,
-    PopoverTrigger,
-} from "@/components/ui/popover";
-import { cn } from "@/lib/utils";
-import { MapPin, Phone, MessageCircle, User, Clock, Car, Mail, ArrowRight, ArrowLeft, Check, Users, Briefcase, Wallet, ChevronsUpDown, Search, Calendar as CalendarIcon } from 'lucide-react';
-import { supabase, vehicles, type BookingData } from '@/lib/supabase';
-import { getPrice } from '@/lib/pricing';
+import { ArrowLeft, ArrowRight, Check, MessageCircle } from 'lucide-react';
+import { supabase, vehicles } from '@/lib/supabase';
 import { countryCodes } from '@/data/countryCodes';
-import { format } from "date-fns";
-import { Calendar as CalendarComponent } from "@/components/ui/calendar";
+import { cn } from '@/lib/utils';
 
-const POPULAR_ROUTES = [
-    { id: 'custom', label: 'Custom Location (Enter below)' },
-    { id: 'jeddah-makkah', from: 'Jeddah Airport', to: 'Makkah Hotel', label: 'Jeddah Airport → Makkah' },
-    { id: 'makkah-madinah-hotel', from: 'Makkah Hotel', to: 'Madinah Hotel', label: 'Makkah → Madinah Hotel' },
-    { id: 'makkah-madinah-badr-ziyarat', from: 'Makkah', to: 'Madinah (via Badr Ziyarat)', label: 'Makkah → Madinah (via Baddar Ziyarat)' },
-    { id: 'makkah-ziyarat-tour', from: 'Makkah Hotel', to: 'Makkah Ziyarat Tour', label: 'Makkah Ziyarat Tour' },
-    { id: 'madinah-hotel-airport', from: 'Madinah Hotel', to: 'Madinah Airport', label: 'Madinah Hotel → Jeddah Airport' },
-    { id: 'madinah-ziyarat-tour', from: 'Madinah Hotel', to: 'Madinah Ziyarat Tour', label: 'Madinah Ziyarat Tour' },
-    { id: 'madinah-hotel-train', from: 'Madinah Hotel', to: 'Madinah Train Station', label: 'Madinah Hotel → Train Station' },
-    { id: 'madinah-hotel-jeddah-airport', from: 'Madinah Hotel', to: 'Jeddah Airport', label: 'Madinah Hotel → Jeddah Airport' },
-    { id: 'makkah-hotel-train', from: 'Makkah Hotel', to: 'Makkah Train Station', label: 'Makkah Hotel → Train Station' },
-    { id: 'makkah-hotel-jeddah-airport', from: 'Makkah Hotel', to: 'Jeddah Airport', label: 'Makkah Hotel → Jeddah Airport' },
+const WHATSAPP = '966575806733';
+const SUGGEST = 'To be suggested';
+
+const QUICK_ROUTES = [
+    { id: 'jed-mak', from: 'Jeddah Airport (JED)', to: 'Makkah hotel', label: 'Jeddah Airport → Makkah' },
+    { id: 'mak-mad', from: 'Makkah hotel', to: 'Madinah hotel', label: 'Makkah → Madinah' },
+    { id: 'mad-mak', from: 'Madinah hotel', to: 'Makkah hotel', label: 'Madinah → Makkah' },
+    { id: 'mak-mad-badr', from: 'Makkah hotel', to: 'Madinah hotel (via Badr Ziyarat)', label: 'Makkah → Madinah via Badr' },
+    { id: 'mak-jed', from: 'Makkah hotel', to: 'Jeddah Airport (JED)', label: 'Makkah → Jeddah Airport' },
+    { id: 'mad-med', from: 'Madinah hotel', to: 'Madinah Airport (MED)', label: 'Madinah hotel → Madinah Airport' },
+    { id: 'mad-jed', from: 'Madinah hotel', to: 'Jeddah Airport (JED)', label: 'Madinah hotel → Jeddah Airport' },
+    { id: 'mak-zy', from: 'Makkah hotel', to: 'Makkah Ziyarat tour', label: 'Makkah Ziyarat tour' },
+    { id: 'mad-zy', from: 'Madinah hotel', to: 'Madinah Ziyarat tour', label: 'Madinah Ziyarat tour' },
+    { id: 'mak-train', from: 'Makkah hotel', to: 'Haramain Train Station Makkah', label: 'Makkah hotel → Train station' },
+    { id: 'mad-train', from: 'Madinah hotel', to: 'Haramain Train Station Madinah', label: 'Madinah hotel → Train station' },
 ];
+
+const lbl = 'block text-sm font-semibold text-gray-800 mb-1.5';
+const hint = 'font-normal text-gray-500';
+const fld = 'w-full h-12 rounded-xl bg-white border border-gray-300 px-3.5 text-base text-gray-900 placeholder:text-gray-400 outline-none focus-visible:border-brand-navy focus-visible:ring-2 focus-visible:ring-brand-gold aria-[invalid=true]:border-red-600';
+const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => String(a + i));
+
+// crypto.randomUUID is missing on older iOS Safari (before 15.4).
+function makeId(): string {
+    if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') return crypto.randomUUID();
+    const b = new Uint8Array(16);
+    crypto.getRandomValues(b);
+    b[6] = (b[6] & 0x0f) | 0x40;
+    b[8] = (b[8] & 0x3f) | 0x80;
+    const h = Array.from(b, x => x.toString(16).padStart(2, '0')).join('');
+    return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+}
+
+// Accepts "0575…", "575…", "+92 300…", "00966…". A typed + or 00 prefix wins over the dropdown.
+function fullPhone(code: string, raw: string): string {
+    const t = raw.trim();
+    if (t.startsWith('+')) return '+' + t.replace(/\D/g, '');
+    if (t.startsWith('00')) return '+' + t.replace(/\D/g, '').slice(2);
+    return code + t.replace(/\D/g, '').replace(/^0+/, '');
+}
+
+// "yyyy-mm-dd" shown without timezone shifts.
+function prettyDate(d: string): string {
+    const [y, m, day] = d.split('-').map(Number);
+    if (!y || !m || !day) return d;
+    return new Date(y, m - 1, day).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+}
 
 interface BookingFormProps {
     variant?: 'default' | 'hero';
 }
 
-export default function BookingForm({ variant = 'default' }: BookingFormProps) {
-    const isHero = variant === 'hero';
+export default function BookingForm(_props: BookingFormProps) {
+    const id = useId();
+    const searchParams = useSearchParams();
+    const today = useMemo(() => {
+        const n = new Date();
+        return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`;
+    }, []);
 
-    // Dynamic Styles based on variant
-    const containerClasses = isHero
-        ? "bg-transparent w-full max-w-full mx-auto relative text-left"
-        : "bg-white border border-gray-200 p-3 sm:p-4 md:p-6 lg:p-8 rounded-xl sm:rounded-2xl md:rounded-3xl shadow-xl w-full max-w-2xl mx-auto relative overflow-hidden text-left";
-
-    const textPrimary = isHero ? "text-white" : "text-gray-900";
-    const textSecondary = isHero ? "text-neutral-300" : "text-gray-600";
-    const inputBg = isHero ? "bg-white/10 border-white/20 text-white placeholder:text-neutral-400 focus:bg-black/50 focus:border-brand-navy rounded-xl text-sm sm:text-base" : "bg-gray-50 border-gray-300 text-gray-900 focus:border-brand-navy focus:bg-white rounded-lg sm:rounded-xl text-sm sm:text-base";
-    const labelColor = isHero ? "text-neutral-200" : "text-gray-700";
-    const iconColor = isHero ? "text-neutral-400" : "text-gray-400";
-
-    const [step, setStep] = useState(1);
-    const [loading, setLoading] = useState(false);
-    const [success, setSuccess] = useState(false);
-    const [calculatedPrice, setCalculatedPrice] = useState<number | null>(null);
-    const [countryCode, setCountryCode] = useState('+1');
-    const [open, setOpen] = useState(false);
-    const [isRoundTrip, setIsRoundTrip] = useState(false);
+    const [step, setStep] = useState<1 | 2 | 3>(1);
+    const [pickup, setPickup] = useState('');
+    const [dropoff, setDropoff] = useState('');
+    const [date, setDate] = useState('');
+    const [time, setTime] = useState('');
+    const [passengers, setPassengers] = useState('2');
+    const [luggage, setLuggage] = useState('2');
+    const [vehicle, setVehicle] = useState('');
+    const [roundTrip, setRoundTrip] = useState(false);
     const [returnDate, setReturnDate] = useState('');
     const [returnTime, setReturnTime] = useState('');
+    const [notes, setNotes] = useState('');
+    const [service, setService] = useState('');
+    const [name, setName] = useState('');
+    const [code, setCode] = useState('+966');
+    const [phone, setPhone] = useState('');
+    const [email, setEmail] = useState('');
+    const [errors, setErrors] = useState<Record<string, string>>({});
+    const [loading, setLoading] = useState(false);
+    const [failed, setFailed] = useState(false);
+    const [ref, setRef] = useState('');
 
-    const [formData, setFormData] = useState<BookingData>({
-        customer_name: '',
-        customer_email: '',
-        customer_phone: '',
-        pickup_location: '',
-        destination: '',
-        pickup_date: '',
-        pickup_time: '',
-        vehicle_type: '',
-        vehicle_image: '',
-        passengers: 1,
-        luggage: 0,
-        special_requests: '',
-        status: 'pending'
-    });
-
-    const searchParams = useSearchParams();
-
+    // Prefill from links: ?pickup=&dropoff=&date=&vehicle=&service=
     useEffect(() => {
-        const vehicleParam = searchParams.get('vehicle');
-        const serviceParam = searchParams.get('service');
-        const pickupParam = searchParams.get('pickup');
-        const dropoffParam = searchParams.get('dropoff');
-        const dateParam = searchParams.get('date');
-
-        setFormData(prev => ({
-            ...prev,
-            ...(pickupParam ? { pickup_location: pickupParam } : {}),
-            ...(dropoffParam ? { destination: dropoffParam } : {}),
-            ...(dateParam ? { pickup_date: dateParam } : {}),
-        }));
-
-        if (vehicleParam) {
-            const selectedVehicle = vehicles.find(v => v.name === vehicleParam);
-            if (selectedVehicle) {
-                setFormData(prev => ({
-                    ...prev,
-                    vehicle_type: selectedVehicle.name,
-                    vehicle_image: selectedVehicle.image,
-                    passengers: selectedVehicle.passengers,
-                    luggage: selectedVehicle.luggage
-                }));
-            }
-        }
-
-        if (serviceParam) {
-            setFormData(prev => ({
-                ...prev,
-                special_requests: prev.special_requests ? `${prev.special_requests}. Service: ${serviceParam}` : `Service: ${serviceParam}`
-            }));
-        }
+        const p = searchParams.get('pickup');
+        const d = searchParams.get('dropoff');
+        const dt = searchParams.get('date');
+        const v = searchParams.get('vehicle');
+        const s = searchParams.get('service');
+        if (p) setPickup(p);
+        if (d) setDropoff(d);
+        if (dt && /^\d{4}-\d{2}-\d{2}$/.test(dt)) setDate(dt);
+        if (v && vehicles.some(x => x.name === v)) setVehicle(v);
+        if (s) setService(s);
     }, [searchParams]);
 
-    // Price calculation removed as per user request
-    const price = null;
+    const seats = vehicles.find(v => v.name === vehicle)?.passengers ?? 0;
+    const pax = parseInt(passengers) || 1;
 
-    useEffect(() => {
-        // No-op for now
-    }, [formData.pickup_location, formData.destination, formData.vehicle_type]);
+    const errText = (k: string) => errors[k] && <p id={`${id}-${k}-e`} role="alert" className="mt-1 text-sm font-semibold text-red-700">{errors[k]}</p>;
+    const errProps = (k: string) => ({ 'aria-invalid': !!errors[k], 'aria-describedby': errors[k] ? `${id}-${k}-e` : undefined });
 
-    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
-        const { name, value } = e.target;
-        const numericFields = ['passengers', 'luggage'];
-        setFormData(prev => ({
-            ...prev,
-            [name]: numericFields.includes(name) ? Number(value) || 0 : value
-        }));
+    const focusFirst = (next: Record<string, string>) => {
+        const first = Object.keys(next)[0];
+        if (first) document.getElementById(`${id}-${first}`)?.focus();
+        return !first;
     };
 
-    const selectVehicle = (vehicle: typeof vehicles[0]) => {
-        setFormData({
-            ...formData,
-            vehicle_type: vehicle.name,
-            vehicle_image: vehicle.image,
-            passengers: vehicle.passengers,
-            luggage: vehicle.luggage
-        });
+    const validateTrip = () => {
+        const next: Record<string, string> = {};
+        if (!pickup.trim()) next.pickup = 'Please enter a pickup location.';
+        if (!dropoff.trim()) next.dropoff = 'Please enter a drop-off location.';
+        if (!date) next.date = 'Please choose a pickup date.';
+        else if (date < today) next.date = 'The date can’t be in the past.';
+        if (!time) next.time = 'Please choose a pickup time.';
+        if (roundTrip && returnDate && date && returnDate < date) next.returnDate = 'Return date can’t be before the pickup date.';
+        setErrors(next);
+        return focusFirst(next);
     };
 
-    const handleSubmit = async (e: React.FormEvent) => {
+    const validateContact = () => {
+        const next: Record<string, string> = {};
+        if (!name.trim()) next.name = 'Please enter your name.';
+        const digits = fullPhone(code, phone).replace(/\D/g, '');
+        if (!phone.trim()) next.phone = 'Please enter your WhatsApp number.';
+        else if (digits.length < 8 || digits.length > 15) next.phone = 'Please check the number — it looks too short or too long.';
+        if (email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) next.email = 'Please check the email address, or leave it empty.';
+        setErrors(next);
+        return focusFirst(next);
+    };
+
+    const requestLines = () => [
+        service && `Service: ${service}`,
+        `Luggage: ${luggage} bag(s)`,
+        !vehicle && 'Vehicle: please suggest',
+        notes.trim() && `Notes: ${notes.trim()}`,
+    ].filter(Boolean).join('. ');
+
+    const waText = (reference?: string) => [
+        reference ? `Hello Haram Taxi Service, I just sent booking request #${reference}.` : 'Hello Haram Taxi Service, I would like to book a taxi.',
+        `Pickup: ${pickup || '___'}`,
+        `Drop-off: ${dropoff || '___'}`,
+        date && `Date: ${prettyDate(date)}${time ? ` at ${time}` : ''}`,
+        roundTrip && `Return: ${returnDate ? prettyDate(returnDate) : 'yes'}${returnTime ? ` at ${returnTime}` : ''}`,
+        `Passengers: ${passengers} · Luggage: ${luggage}`,
+        `Vehicle: ${vehicle || 'please suggest'}`,
+        notes.trim() && `Notes: ${notes.trim()}`,
+        name && `Name: ${name}`,
+    ].filter(Boolean).join('\n');
+    const waHref = (reference?: string) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(waText(reference))}`;
+
+    const submit = async (e: React.FormEvent) => {
         e.preventDefault();
+        if (step === 1) {
+            if (validateTrip()) { setStep(2); window.scrollTo({ top: (document.getElementById(`${id}-top`)?.getBoundingClientRect().top ?? 0) + window.scrollY - 120, behavior: 'smooth' }); }
+            return;
+        }
+        if (!validateContact()) return;
+
         setLoading(true);
+        setFailed(false);
+        const bookingId = makeId();
+        const booking = {
+            id: bookingId,
+            customer_name: name.trim(),
+            customer_email: email.trim(),
+            customer_phone: fullPhone(code, phone),
+            pickup_location: pickup.trim(),
+            destination: dropoff.trim(),
+            pickup_date: date,
+            pickup_time: time,
+            vehicle_type: vehicle || SUGGEST,
+            passengers: pax,
+            luggage: parseInt(luggage) || 0,
+            special_requests: requestLines(),
+            status: 'pending',
+            is_round_trip: roundTrip,
+            ...(roundTrip && returnDate ? { return_date: returnDate, return_time: returnTime || null } : {}),
+        };
 
         try {
-            const fullPhoneNumber = `${countryCode}${formData.customer_phone}`;
-
-            // Generate unique confirmation token
-            // const confirmationToken = `${Date.now()}-${Math.random().toString(36).substring(2, 15)}`;
-
-            // Exclude vehicle_image as it might not be in the DB schema and causes 400 error
-            // eslint-disable-next-line
-            const { vehicle_image, ...restFormData } = formData;
-
-            // The ID is generated here because visitors may only INSERT into
-            // bookings, not read them back (RLS). `.insert().select()` made
-            // every booking fail with "new row violates row-level security".
-            const bookingId = crypto.randomUUID();
-
-            const finalFormData: Record<string, unknown> = {
-                id: bookingId,
-                ...restFormData,
-                customer_phone: fullPhoneNumber,
-                // confirmation_token: confirmationToken, // Disabled due to missing DB column
-                special_requests: calculatedPrice
-                    ? `${formData.special_requests ? formData.special_requests + '. ' : ''}Quoted Price: SAR ${calculatedPrice}`
-                    : formData.special_requests,
-                is_round_trip: isRoundTrip,
-                ...(isRoundTrip && returnDate ? { return_date: returnDate, return_time: returnTime || null } : {}),
-            };
-
-            // No .select(): reading the row back is blocked by RLS.
-            const { error } = await supabase
-                .from('bookings')
-                .insert([finalFormData]);
-
+            // No .select(): visitors may insert but not read bookings (RLS).
+            const { error } = await supabase.from('bookings').insert([booking]);
             if (error) throw error;
-
-            try {
-                await fetch('/api/send-booking-emails', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        booking: finalFormData,
-                        price: calculatedPrice
-                        // confirmationToken // Disabled due to missing DB column
-                    })
-                });
-            } catch (emailError) {
-                console.error('Email sending failed (booking still saved):', emailError);
-            }
-
-            setSuccess(true);
-            setStep(4);
-        } catch (error) {
-            console.error('Error:', error);
-            alert('Booking failed. Please try again or contact us directly.');
+            fetch('/api/send-booking-emails', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ booking, price: null }),
+            }).catch(err => console.error('Booking saved; email failed:', err));
+            setRef(bookingId.slice(0, 8).toUpperCase());
+            setStep(3);
+        } catch (err) {
+            console.error('Booking insert failed:', err);
+            setFailed(true);
         } finally {
             setLoading(false);
         }
     };
 
-    const nextStep = () => {
-        if (step === 1 && (!formData.customer_name || !formData.customer_email || !formData.customer_phone)) {
-            alert('Please fill all required fields');
-            return;
-        }
-        if (step === 2 && (!formData.pickup_location || !formData.destination || !formData.pickup_date || !formData.pickup_time || !formData.vehicle_type)) {
-            alert('Please fill all required fields and select a vehicle');
-            return;
-        }
-        setStep(step + 1);
-    };
-
-    const prevStep = () => setStep(step - 1);
-
-    return (
-        <div className={containerClasses}>
-            {/* Progress Bar */}
-            <div className={`mb-4 sm:mb-6 md:mb-8 ${isHero ? 'mb-5 lg:mb-6' : ''}`}>
-                <div className={`flex justify-between items-center mb-2 sm:mb-3 md:mb-4 ${isHero ? 'px-0' : 'px-1'}`}>
-                    {[1, 2, 3].map((s) => (
-                        <div key={s} className="flex items-center flex-1">
-                            <div className={`${isHero ? 'w-8 h-8 lg:w-9 lg:h-9' : 'w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10'} rounded-full flex items-center justify-center ${isHero ? 'text-sm lg:text-base' : 'text-xs sm:text-sm md:text-base'} font-bold transition-all flex-shrink-0 ${step >= s ? (isHero ? 'bg-brand-navy text-white' : 'bg-brand-navy text-white') : (isHero ? 'bg-white/10 text-white/50' : 'bg-gray-200 text-gray-500')
-                                }`}>
-                                {step > s ? <Check className={`${isHero ? 'w-3.5 h-3.5 lg:w-4 lg:h-4' : 'w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-5 md:h-5'}`} /> : s}
-                            </div>
-                            {s < 3 && (
-                                <div className={`h-[2px] flex-1 ${isHero ? 'mx-1 lg:mx-2' : 'mx-1 sm:mx-2'} transition-all ${step > s ? (isHero ? 'bg-brand-navy' : 'bg-brand-navy') : (isHero ? 'bg-white/20' : 'bg-gray-200')
-                                    }`} />
-                            )}
-                        </div>
-                    ))}
-                </div>
-                <div className={`text-center ${isHero ? '' : 'px-2'}`}>
-                    <h3 className={`${isHero ? 'text-sm lg:text-base' : 'text-sm sm:text-base md:text-lg lg:text-xl'} font-bold ${textPrimary} font-serif`}>
-                        {step === 1 && 'Your Contact Details'}
-                        {step === 2 && 'Trip Information'}
-                        {step === 3 && 'Confirm Booking'}
-                        {step === 4 && 'Booking Confirmed!'}
-                    </h3>
+    /* ---------------------------------------------------------------- done */
+    if (step === 3) {
+        return (
+            <div role="status" aria-live="polite" className="text-center py-6">
+                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#1FAF54] text-white"><Check className="h-8 w-8" aria-hidden="true" /></div>
+                <h3 className="mt-5 text-2xl font-bold text-gray-900">Request received</h3>
+                <p className="mt-1 text-sm font-semibold text-gray-500">Reference #{ref}</p>
+                <p className="mt-4 text-gray-600 leading-relaxed max-w-md mx-auto">
+                    We’ll check availability and send your price on WhatsApp to <strong dir="ltr">{fullPhone(code, phone)}</strong>.
+                    Your booking is confirmed once you accept the quote.
+                    {email.trim() && <> A copy of your request is also sent to <strong className="break-all">{email.trim()}</strong>.</>}
+                </p>
+                <div className="mt-6 flex flex-col sm:flex-row justify-center gap-3">
+                    <a href={waHref(ref)} target="_blank" rel="noopener noreferrer"
+                        className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#1FAF54] px-6 font-bold text-white hover:bg-[#1a9a49]">
+                        <MessageCircle className="h-5 w-5" aria-hidden="true" /> Message us on WhatsApp
+                    </a>
+                    <button type="button" onClick={() => { setStep(1); setRef(''); setErrors({}); }}
+                        className="inline-flex min-h-[50px] items-center justify-center rounded-xl border border-gray-300 px-6 font-semibold hover:border-brand-navy">
+                        Book another trip
+                    </button>
                 </div>
             </div>
+        );
+    }
 
-            <form onSubmit={handleSubmit} className={`space-y-3 sm:space-y-4 ${isHero ? 'lg:space-y-4' : ''}`}>
-                {/* Step 1: User Details */}
-                {step === 1 && (
-                    <div className={`${isHero ? 'space-y-3 sm:space-y-4' : 'space-y-4 sm:space-y-5'} animate-fade-in-up`}>
-                        <div className="relative group/input">
-                            <User className={`absolute left-3 top-2.5 sm:top-3.5 ${isHero ? 'lg:top-3.5' : ''} w-4 h-4 sm:w-5 sm:h-5 ${iconColor} transition-colors z-10`} />
-                            <Input
-                                name="customer_name"
-                                placeholder="Full Name *"
-                                required
-                                value={formData.customer_name}
-                                className={`${isHero ? 'pl-10 lg:pl-12 h-11 lg:h-12' : 'pl-10 sm:pl-12 h-11 sm:h-12'} text-sm sm:text-base ${inputBg}`}
-                                onChange={handleChange}
-                            />
-                        </div>
+    /* ---------------------------------------------------------------- form */
+    return (
+        <form onSubmit={submit} noValidate aria-label="Taxi booking request" className="text-left">
+            <div id={`${id}-top`} />
+            {/* Progress */}
+            <ol className="mb-6 grid grid-cols-2 gap-2 text-sm font-semibold" aria-label="Booking steps">
+                {['Your trip', 'Your contact'].map((t, i) => {
+                    const n = i + 1;
+                    const active = step === n;
+                    const done = step > n;
+                    return (
+                        <li key={t} aria-current={active ? 'step' : undefined}
+                            className={cn('flex items-center gap-2 rounded-xl border px-3 py-2.5', active ? 'border-brand-navy bg-brand-navy text-white' : done ? 'border-brand-navy text-brand-navy' : 'border-gray-200 text-gray-500')}>
+                            <span className={cn('flex h-6 w-6 flex-none items-center justify-center rounded-full text-xs', active ? 'bg-brand-gold text-brand-navy' : done ? 'bg-brand-navy text-white' : 'bg-gray-200')}>
+                                {done ? <Check className="h-3.5 w-3.5" aria-hidden="true" /> : n}
+                            </span>
+                            {t}
+                        </li>
+                    );
+                })}
+            </ol>
 
-                        <div className="relative group/input">
-                            <Mail className={`absolute left-3 top-2.5 sm:top-3.5 ${isHero ? 'lg:top-3.5' : ''} w-4 h-4 sm:w-5 sm:h-5 ${iconColor} transition-colors z-10`} />
-                            <Input
-                                name="customer_email"
-                                type="email"
-                                placeholder="Email Address *"
-                                required
-                                value={formData.customer_email}
-                                className={`${isHero ? 'pl-10 lg:pl-12 h-11 lg:h-12' : 'pl-10 sm:pl-12 h-11 sm:h-12'} text-sm sm:text-base ${inputBg}`}
-                                onChange={handleChange}
-                            />
-                        </div>
-
-                        <div className="space-y-3 sm:space-y-4">
-                            <div className="relative group/input">
-                                <h4 className={`${isHero ? 'text-xs lg:text-sm' : 'text-xs sm:text-sm'} font-medium ${labelColor} mb-1.5 sm:mb-2 ml-1`}>Enter country where you are coming from</h4>
-                                <Popover open={open} onOpenChange={setOpen}>
-                                    <PopoverTrigger asChild>
-                                        <Button
-                                            variant="outline"
-                                            role="combobox"
-                                            aria-expanded={open}
-                                            className={`w-full ${isHero ? 'h-11 lg:h-12' : 'h-11 sm:h-12'} justify-between font-normal px-3 ${isHero ? 'text-sm lg:text-base' : 'text-sm sm:text-base'} ${inputBg} hover:bg-brand-navy-pale/10 hover:border-brand-navy`}
-
-                                        >
-                                            {countryCode ? (
-                                                <span className={`flex items-center truncate ${isHero ? 'text-xs lg:text-sm' : 'text-xs sm:text-sm'}`}>
-                                                    <span className={`mr-2 ${isHero ? 'text-base lg:text-lg' : 'text-base sm:text-lg'}`}>{countryCodes.find((c) => c.code === countryCode)?.flag}</span>
-                                                    <span className="truncate">{countryCodes.find((c) => c.code === countryCode)?.country}</span>
-                                                </span>
-                                            ) : (
-                                                <span className={isHero ? 'text-xs lg:text-sm' : 'text-xs sm:text-sm'}>Select country...</span>
-                                            )}
-                                            <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
-                                        </Button>
-                                    </PopoverTrigger>
-                                    <PopoverContent className="w-[--radix-popover-trigger-width] p-0 max-h-[300px] z-50" align="start">
-                                        <Command>
-                                            <CommandInput placeholder="Search country..." className="text-sm" />
-                                            <CommandList>
-                                                <CommandEmpty>No country found.</CommandEmpty>
-                                                <CommandGroup>
-                                                    {countryCodes.map((country) => (
-                                                        <CommandItem
-                                                            key={country.country}
-                                                            value={country.country}
-                                                            onSelect={(currentValue) => {
-                                                                const found = countryCodes.find((c) => c.country.toLowerCase() === currentValue.toLowerCase());
-                                                                if (found) {
-                                                                    setCountryCode(found.code);
-                                                                }
-                                                                setOpen(false);
-                                                            }}
-                                                            className="text-sm"
-                                                        >
-                                                            <Check className={cn("mr-2 h-4 w-4", countryCode === country.code ? "opacity-100" : "opacity-0")} />
-                                                            <span className="mr-2 text-base">{country.flag}</span>
-                                                            <span className="flex-1 truncate">{country.country}</span>
-                                                            <span className="ml-auto text-muted-foreground text-xs">{country.code}</span>
-                                                        </CommandItem>
-                                                    ))}
-                                                </CommandGroup>
-                                            </CommandList>
-                                        </Command>
-                                    </PopoverContent>
-                                </Popover>
-                            </div>
-
-                            <div className="relative group/input">
-                                <h4 className={`${isHero ? 'text-xs lg:text-sm' : 'text-xs sm:text-sm'} font-medium ${labelColor} mb-1.5 sm:mb-2 ml-1`}>WhatsApp Number</h4>
-                                <div className="flex">
-                                    <div className={`${isHero ? 'h-11 lg:h-12' : 'h-11 sm:h-12'} flex items-center justify-center ${isHero ? 'px-2 lg:px-3' : 'px-2 sm:px-3 md:px-4'} font-mono ${isHero ? 'text-xs lg:text-sm' : 'text-xs sm:text-sm'} ${isHero ? 'min-w-[65px] lg:min-w-[75px]' : 'min-w-[65px] sm:min-w-[75px] md:min-w-[85px]'} gap-1 border border-r-0 ${isHero ? 'bg-white/5 border-white/20 text-neutral-300 rounded-l-none' : 'bg-gray-100 border-gray-300 text-gray-500 rounded-l-lg sm:rounded-l-xl'}`}>
-                                        <MessageCircle className={`w-3 h-3 sm:w-4 sm:h-4 ${iconColor} shrink-0`} />
-                                        <span className="truncate">{countryCode}</span>
-                                    </div>
-                                    <Input
-                                        name="customer_phone"
-                                        type="tel"
-                                        placeholder="Number *"
-                                        required
-                                        value={formData.customer_phone}
-                                        className={`pl-3 sm:pl-4 ${isHero ? 'h-11 lg:h-12' : 'h-11 sm:h-12'} text-sm sm:text-base ${inputBg} !rounded-l-none border-l-0 flex-1`}
-                                        onChange={handleChange}
-                                    />
-                                </div>
-                            </div>
-                        </div>
-
-                        <Button
-                            type="button"
-                            onClick={nextStep}
-                            className={`w-full bg-brand-navy hover:bg-brand-navy-dark text-white font-bold ${isHero ? 'h-11 lg:h-12 text-sm lg:text-base' : 'py-3 sm:py-3.5 md:py-4 text-sm sm:text-base md:text-lg'} rounded-xl shadow-lg transition-transform hover:scale-[1.02] mt-2`}
-                        >
-                            Continue <ArrowRight className={`${isHero ? 'w-4 h-4' : 'w-4 h-4 sm:w-5 sm:h-5'} ml-2`} />
-                        </Button>
-                    </div>
-                )}
-
-                {/* Step 2: Trip Details & Vehicle Selection */}
-                {step === 2 && (
-                    <div className={`${isHero ? 'space-y-3 sm:space-y-4' : 'space-y-4 sm:space-y-5'} animate-fade-in-up`}>
-
-                        {/* Quick Route Selection */}
-                        <div className={`p-2.5 sm:p-3 rounded-lg sm:rounded-xl border border-dashed ${isHero ? 'bg-white/5 border-white/10' : 'bg-gray-50/50 border-gray-200'}`}>
-                            <label className={`text-xs sm:text-sm font-semibold ml-1 sm:ml-2 mb-1.5 sm:mb-2 block ${labelColor}`}>Quick Select Route (Optional)</label>
-                            <Select onValueChange={(value) => {
-                                if (value === 'custom') {
-                                    setFormData(prev => ({ ...prev, pickup_location: '', destination: '' }));
-                                } else {
-                                    const route = POPULAR_ROUTES.find(r => r.id === value);
-                                    if (route) {
-                                        setFormData(prev => ({
-                                            ...prev,
-                                            pickup_location: route.from || '',
-                                            destination: route.to || ''
-                                        }));
-                                    }
-                                }
+            {step === 1 && (
+                <div className="space-y-4">
+                    <div>
+                        <label htmlFor={`${id}-quick`} className={lbl}>Popular route <span className={hint}>(optional)</span></label>
+                        <select id={`${id}-quick`} className={fld} defaultValue=""
+                            onChange={e => {
+                                const r = QUICK_ROUTES.find(x => x.id === e.target.value);
+                                if (r) { setPickup(r.from); setDropoff(r.to); setErrors({}); }
                             }}>
-                                <SelectTrigger className={`w-full h-11 sm:h-12 text-sm sm:text-base ${inputBg}`}>
-                                    <SelectValue placeholder="Select a popular route..." />
-                                </SelectTrigger>
-                                <SelectContent className="z-50">
-                                    {POPULAR_ROUTES.map((route) => (
-                                        <SelectItem key={route.id} value={route.id} className="text-sm">
-                                            {route.label}
-                                        </SelectItem>
-                                    ))}
-                                </SelectContent>
-                            </Select>
+                            <option value="">Choose a route, or type below</option>
+                            {QUICK_ROUTES.map(r => <option key={r.id} value={r.id}>{r.label}</option>)}
+                        </select>
+                    </div>
+
+                    <div className="grid gap-4 sm:grid-cols-2">
+                        <div>
+                            <label htmlFor={`${id}-pickup`} className={lbl}>Pickup location *</label>
+                            <input id={`${id}-pickup`} className={fld} value={pickup} onChange={e => setPickup(e.target.value)} placeholder="Airport, hotel or address" autoComplete="off" {...errProps('pickup')} />
+                            {errText('pickup')}
                         </div>
-
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-                            <div className="relative group/input">
-                                <MapPin className={`absolute left-3 top-2.5 sm:top-3.5 w-4 h-4 sm:w-5 sm:h-5 ${iconColor} z-10`} />
-                                <Input
-                                    name="pickup_location"
-                                    placeholder="Pickup Location *"
-                                    required
-                                    value={formData.pickup_location}
-                                    className={`pl-10 sm:pl-12 h-11 sm:h-12 text-sm sm:text-base ${inputBg}`}
-                                    onChange={handleChange}
-                                />
-                            </div>
-                            <div className="relative group/input">
-                                <MapPin className={`absolute left-3 top-2.5 sm:top-3.5 w-4 h-4 sm:w-5 sm:h-5 ${iconColor} z-10`} />
-                                <Input
-                                    name="destination"
-                                    placeholder="Destination *"
-                                    required
-                                    value={formData.destination}
-                                    className={`pl-10 sm:pl-12 h-11 sm:h-12 text-sm sm:text-base ${inputBg}`}
-                                    onChange={handleChange}
-                                />
-                            </div>
+                        <div>
+                            <label htmlFor={`${id}-dropoff`} className={lbl}>Drop-off location *</label>
+                            <input id={`${id}-dropoff`} className={fld} value={dropoff} onChange={e => setDropoff(e.target.value)} placeholder="Hotel, address or city" autoComplete="off" {...errProps('dropoff')} />
+                            {errText('dropoff')}
                         </div>
+                    </div>
 
-                        {/* Vehicle Selection - under route */}
-                        <div className="space-y-2">
-                            <h4 className={`text-xs sm:text-sm font-bold ${textPrimary}`}>Choose Your Vehicle *</h4>
-                            <Select
-                                value={formData.vehicle_type}
-                                onValueChange={(value) => {
-                                    const vehicle = vehicles.find(v => v.name === value);
-                                    if (vehicle) selectVehicle(vehicle);
-                                }}
-                            >
-                                <SelectTrigger className={`w-full h-11 sm:h-12 text-sm sm:text-base ${inputBg}`}>
-                                    <SelectValue placeholder="Select vehicle type..." />
-                                </SelectTrigger>
-                                <SelectContent className="z-50">
-                                    {vehicles.map((vehicle) => (
-                                        <SelectItem key={vehicle.name} value={vehicle.name} className="text-sm">
-                                            {vehicle.name} — {vehicle.passengers} pax
-                                        </SelectItem>
-                                    ))}
-                                </SelectContent>
-                            </Select>
+                    <div className="grid grid-cols-2 gap-4">
+                        <div>
+                            <label htmlFor={`${id}-date`} className={lbl}>Pickup date *</label>
+                            <input id={`${id}-date`} type="date" min={today} className={fld} value={date} onChange={e => setDate(e.target.value)} {...errProps('date')} />
+                            {errText('date')}
                         </div>
-
-                        {/* Passenger count */}
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-                            <div className="relative group/input">
-                                <Users className={`absolute left-3 top-2.5 sm:top-3.5 w-4 h-4 sm:w-5 sm:h-5 ${iconColor} z-10`} />
-                                <Input
-                                    name="passengers"
-                                    type="number"
-                                    min={1}
-                                    max={50}
-                                    placeholder="Number of Passengers *"
-                                    required
-                                    value={formData.passengers}
-                                    className={`pl-10 sm:pl-12 h-11 sm:h-12 text-sm sm:text-base ${inputBg}`}
-                                    onChange={handleChange}
-                                />
-                            </div>
+                        <div>
+                            <label htmlFor={`${id}-time`} className={lbl}>Pickup time *</label>
+                            <input id={`${id}-time`} type="time" className={fld} value={time} onChange={e => setTime(e.target.value)} {...errProps('time')} />
+                            {errText('time')}
                         </div>
+                    </div>
 
-                        {/* Date & time */}
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-                            <div className="relative group/input flex flex-col gap-1.5">
-                                <label className={`text-xs sm:text-sm font-semibold ml-1 ${labelColor}`}>Pickup Date</label>
-                                <Popover>
-                                    <PopoverTrigger asChild>
-                                        <Button
-                                            variant={"outline"}
-                                            className={cn(
-                                                `w-full h-11 sm:h-12 justify-start text-left font-normal text-sm sm:text-base ${inputBg} hover:bg-brand-navy-pale/10 hover:border-brand-navy`,
-                                                !formData.pickup_date && "text-muted-foreground"
-                                            )}
-                                        >
-                                            <CalendarIcon className="mr-2 h-4 w-4 opacity-50 shrink-0" />
-                                            <span className="truncate">
-                                                {formData.pickup_date ? (
-                                                    format(new Date(formData.pickup_date), "PPP")
-                                                ) : (
-                                                    "Pick a date"
-                                                )}
-                                            </span>
-                                        </Button>
-                                    </PopoverTrigger>
-                                    <PopoverContent className="w-auto p-0 z-50" align="start">
-                                        <CalendarComponent
-                                            mode="single"
-                                            selected={formData.pickup_date ? new Date(formData.pickup_date) : undefined}
-                                            onSelect={(date) => {
-                                                if (date) {
-                                                    setFormData(prev => ({
-                                                        ...prev,
-                                                        pickup_date: format(date, "yyyy-MM-dd")
-                                                    }));
-                                                }
-                                            }}
-                                            disabled={(date) => date < new Date(new Date().setHours(0, 0, 0, 0))}
-                                            initialFocus
-                                        />
-                                    </PopoverContent>
-                                </Popover>
-                            </div>
-
-                            <div className="relative group/input flex flex-col gap-1.5">
-                                <label className={`text-xs sm:text-sm font-semibold ml-1 ${labelColor}`}>Pickup Time</label>
-                                <Select
-                                    value={formData.pickup_time}
-                                    onValueChange={(value) =>
-                                        setFormData(prev => ({ ...prev, pickup_time: value }))
-                                    }
-                                >
-                                    <SelectTrigger className={`w-full h-11 sm:h-12 text-sm sm:text-base ${inputBg}`}>
-                                        <div className="flex items-center">
-                                            <Clock className="mr-2 h-4 w-4 opacity-50 shrink-0" />
-                                            <SelectValue placeholder="Select time" />
-                                        </div>
-                                    </SelectTrigger>
-                                    <SelectContent className="max-h-[300px] z-50">
-                                        {Array.from({ length: 48 }).map((_, i) => {
-                                            const hour = Math.floor(i / 2);
-                                            const minute = i % 2 === 0 ? '00' : '30';
-                                            const timeString = `${hour.toString().padStart(2, '0')}:${minute}`;
-                                            const date = new Date();
-                                            date.setHours(hour);
-                                            date.setMinutes(parseInt(minute));
-                                            return (
-                                                <SelectItem key={timeString} value={timeString} className="text-sm">
-                                                    {format(date, "h:mm a")}
-                                                </SelectItem>
-                                            );
-                                        })}
-                                    </SelectContent>
-                                </Select>
-                            </div>
+                    <div className="grid grid-cols-2 gap-4">
+                        <div>
+                            <label htmlFor={`${id}-pax`} className={lbl}>Passengers *</label>
+                            <select id={`${id}-pax`} className={fld} value={passengers} onChange={e => setPassengers(e.target.value)}>
+                                {range(1, 30).map(n => <option key={n}>{n}</option>)}
+                            </select>
                         </div>
+                        <div>
+                            <label htmlFor={`${id}-bags`} className={lbl}>Luggage</label>
+                            <select id={`${id}-bags`} className={fld} value={luggage} onChange={e => setLuggage(e.target.value)}>
+                                {range(0, 30).map(n => <option key={n} value={n}>{n} {n === '1' ? 'bag' : 'bags'}</option>)}
+                            </select>
+                        </div>
+                    </div>
 
-                        {/* Round trip toggle */}
-                        <div className={`p-3 rounded-xl border ${isHero ? 'bg-white/5 border-white/10' : 'bg-gray-50 border-gray-200'}`}>
-                            <div className="flex items-center justify-between">
+                    <div>
+                        <label htmlFor={`${id}-veh`} className={lbl}>Vehicle</label>
+                        <select id={`${id}-veh`} className={fld} value={vehicle} onChange={e => setVehicle(e.target.value)}>
+                            <option value="">Not sure — suggest one for me</option>
+                            {vehicles.map(v => <option key={v.name} value={v.name}>{v.name} — up to {v.passengers} passengers</option>)}
+                        </select>
+                        {seats > 0 && pax > seats && (
+                            <p role="note" className="mt-2 rounded-lg bg-brand-gold-pale px-3 py-2 text-sm text-gray-800">
+                                {pax} passengers is more than a {vehicle} usually seats ({seats}). Choose a larger vehicle or let us suggest one.
+                            </p>
+                        )}
+                    </div>
+
+                    <div className="rounded-xl border border-gray-200 bg-gray-50 p-4">
+                        <label className="flex items-center gap-3 cursor-pointer min-h-[32px]">
+                            <input type="checkbox" checked={roundTrip} onChange={e => setRoundTrip(e.target.checked)} className="h-5 w-5 accent-brand-navy" />
+                            <span className="text-sm font-semibold text-gray-800">I also need a return trip</span>
+                        </label>
+                        {roundTrip && (
+                            <div className="mt-3 grid grid-cols-2 gap-4">
                                 <div>
-                                    <p className={`text-sm font-semibold ${textPrimary}`}>Round Trip</p>
-                                    <p className={`text-xs ${textSecondary}`}>Need a return journey?</p>
+                                    <label htmlFor={`${id}-returnDate`} className={lbl}>Return date</label>
+                                    <input id={`${id}-returnDate`} type="date" min={date || today} className={fld} value={returnDate} onChange={e => setReturnDate(e.target.value)} {...errProps('returnDate')} />
+                                    {errText('returnDate')}
                                 </div>
-                                <button
-                                    type="button"
-                                    onClick={() => setIsRoundTrip(v => !v)}
-                                    className={`relative w-12 h-6 rounded-full transition-colors ${isRoundTrip ? 'bg-brand-navy' : isHero ? 'bg-white/20' : 'bg-gray-300'}`}
-                                >
-                                    <span className={`absolute top-1 w-4 h-4 rounded-full bg-white transition-transform shadow-sm ${isRoundTrip ? 'translate-x-7' : 'translate-x-1'}`} />
-                                </button>
-                            </div>
-                            {isRoundTrip && (
-                                <div className="grid grid-cols-2 gap-3 mt-3">
-                                    <div className="flex flex-col gap-1.5">
-                                        <label className={`text-xs font-semibold ml-1 ${labelColor}`}>Return Date</label>
-                                        <Input
-                                            type="date"
-                                            value={returnDate}
-                                            onChange={e => setReturnDate(e.target.value)}
-                                            className={`h-11 text-sm ${inputBg}`}
-                                        />
-                                    </div>
-                                    <div className="flex flex-col gap-1.5">
-                                        <label className={`text-xs font-semibold ml-1 ${labelColor}`}>Return Time</label>
-                                        <Input
-                                            type="time"
-                                            value={returnTime}
-                                            onChange={e => setReturnTime(e.target.value)}
-                                            className={`h-11 text-sm ${inputBg}`}
-                                        />
-                                    </div>
-                                </div>
-                            )}
-                        </div>
-
-                        <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 pt-2">
-                            <Button
-                                type="button"
-                                onClick={prevStep}
-                                variant="outline"
-                                className={`flex-1 ${isHero ? 'h-11 lg:h-12 text-sm lg:text-base' : 'py-3 sm:py-3.5 md:py-4 text-sm sm:text-base md:text-lg'} rounded-xl border border-white/20`}
-                            >
-                                <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5 mr-1 sm:mr-2" /> Back
-                            </Button>
-                            <Button
-                                type="button"
-                                onClick={nextStep}
-                                className={`flex-1 bg-brand-navy hover:bg-brand-navy-dark text-white font-bold ${isHero ? 'h-11 lg:h-12 text-sm lg:text-base' : 'py-3 sm:py-3.5 md:py-4 text-sm sm:text-base md:text-lg'} rounded-xl`}
-                            >
-                                Continue <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 ml-1 sm:ml-2" />
-                            </Button>
-                        </div>
-                    </div>
-                )}
-
-                {/* Step 3: Confirmation */}
-                {step === 3 && (
-                    <div className={`${isHero ? 'space-y-3 sm:space-y-4' : 'space-y-4 sm:space-y-5'} animate-fade-in-up`}>
-                        <div className={`rounded-lg sm:rounded-xl p-4 sm:p-5 md:p-6 space-y-3 sm:space-y-4 border ${isHero ? 'bg-white/5 border-white/10' : 'bg-gray-50 border-gray-100'}`}>
-                            <h4 className={`font-bold text-base sm:text-lg mb-3 sm:mb-4 ${textPrimary}`}>Booking Summary</h4>
-
-                            <div className={`space-y-2 text-xs sm:text-sm ${textSecondary}`}>
-                                <div className="flex justify-between items-start gap-2">
-                                    <span className="shrink-0">Name:</span>
-                                    <span className={`font-semibold text-right break-words ${textPrimary}`}>{formData.customer_name}</span>
-                                </div>
-                                <div className="flex justify-between items-start gap-2">
-                                    <span className="shrink-0">Phone:</span>
-                                    <span className={`font-semibold text-right break-all ${textPrimary}`} dir="ltr">{countryCode} {formData.customer_phone}</span>
-                                </div>
-                                <div className={`border-t my-2 sm:my-3 ${isHero ? 'border-white/10' : 'border-gray-200'}`}></div>
-                                <div className="flex justify-between items-start gap-2">
-                                    <span className="shrink-0">From:</span>
-                                    <span className={`font-semibold text-right break-words ${textPrimary}`}>{formData.pickup_location}</span>
-                                </div>
-                                <div className="flex justify-between items-start gap-2">
-                                    <span className="shrink-0">To:</span>
-                                    <span className={`font-semibold text-right break-words ${textPrimary}`}>{formData.destination}</span>
-                                </div>
-                                <div className="flex justify-between items-start gap-2">
-                                    <span className="shrink-0">Vehicle:</span>
-                                    <span className={`font-semibold text-right break-words ${textPrimary}`}>{formData.vehicle_type}</span>
-                                </div>
-
-                                <div className={`border-t my-2 sm:my-3 ${isHero ? 'border-white/10' : 'border-gray-200'}`}></div>
-                                {isRoundTrip && returnDate && (
-                                    <div className="flex justify-between items-start gap-2">
-                                        <span className="shrink-0">Return:</span>
-                                        <span className={`font-semibold text-right ${textPrimary}`}>{returnDate}{returnTime ? ` at ${returnTime}` : ''}</span>
-                                    </div>
-                                )}
-                                <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 bg-brand-navy-pale/10 p-3 rounded-lg border border-brand-navy-pale/20">
-                                    <span className="text-brand-navy font-bold flex items-center text-sm sm:text-base">
-                                        <Wallet className="w-4 h-4 mr-2 shrink-0" /> Total Price:
-                                    </span>
-                                    <span className={`font-bold text-base sm:text-lg ${textPrimary}`}>
-                                        Get Quote via WhatsApp
-                                    </span>
+                                <div>
+                                    <label htmlFor={`${id}-rt`} className={lbl}>Return time</label>
+                                    <input id={`${id}-rt`} type="time" className={fld} value={returnTime} onChange={e => setReturnTime(e.target.value)} />
                                 </div>
                             </div>
-                        </div>
-
-                        <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 pt-2">
-                            <Button
-                                type="button"
-                                onClick={prevStep}
-                                variant="outline"
-                                className={`flex-1 ${isHero ? 'h-11 lg:h-12 text-sm lg:text-base' : 'py-3 sm:py-3.5 md:py-4 text-sm sm:text-base md:text-lg'} rounded-xl border-white/20`}
-                                disabled={loading}
-                            >
-                                <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5 mr-1 sm:mr-2" /> Back
-                            </Button>
-                            <Button
-                                type="submit"
-                                className={`flex-1 bg-brand-navy hover:bg-brand-navy-dark text-white font-bold ${isHero ? 'h-11 lg:h-12 text-sm lg:text-base' : 'py-3 sm:py-3.5 md:py-4 text-sm sm:text-base md:text-lg'} rounded-xl`}
-                                disabled={loading}
-                            >
-                                {loading ? 'Booking...' : 'Confirm Booking'} <Check className="w-4 h-4 sm:w-5 sm:h-5 ml-1 sm:ml-2" />
-                            </Button>
-                        </div>
+                        )}
                     </div>
-                )}
 
-                {/* Step 4: Success */}
-                {step === 4 && success && (
-                    <div className="text-center space-y-4 sm:space-y-6 animate-fade-in-up py-6 sm:py-8 px-2">
-                        <div className="w-16 h-16 sm:w-20 sm:h-20 bg-brand-navy rounded-full flex items-center justify-center mx-auto">
-                            <Check className="w-8 h-8 sm:w-10 sm:h-10 text-white" />
-                        </div>
-                        <h3 className={`text-xl sm:text-2xl font-bold ${textPrimary} px-2`}>Booking Confirmed!</h3>
-                        <p className={`text-sm sm:text-base ${textSecondary} px-2 sm:px-4`}>
-                            Thank you for choosing Haram Taxi Service. We&apos;ve sent a confirmation email to <strong className="break-all">{formData.customer_email}</strong>.
-                        </p>
-                        <Button
-                            type="button"
-                            onClick={() => {
-                                setStep(1);
-                                setSuccess(false);
-                                setCalculatedPrice(null);
-                                setCountryCode('+1');
-                                setIsRoundTrip(false);
-                                setReturnDate('');
-                                setReturnTime('');
-                                setFormData({
-                                    customer_name: '',
-                                    customer_email: '',
-                                    customer_phone: '',
-                                    pickup_location: '',
-                                    destination: '',
-                                    pickup_date: '',
-                                    pickup_time: '',
-                                    vehicle_type: '',
-                                    vehicle_image: '',
-                                    passengers: 1,
-                                    luggage: 0,
-                                    special_requests: '',
-                                    status: 'pending'
-                                });
-                            }}
-                            className={`bg-brand-navy hover:bg-brand-navy-dark text-white font-bold ${isHero ? 'h-11 lg:h-12 px-6 lg:px-8 text-sm lg:text-base' : 'py-3 sm:py-3.5 md:py-4 px-4 sm:px-6 md:px-8 text-sm sm:text-base'} rounded-xl mx-2`}
-                        >
-                            Make Another Booking
-                        </Button>
+                    <div>
+                        <label htmlFor={`${id}-notes`} className={lbl}>Notes <span className={hint}>(optional)</span></label>
+                        <textarea id={`${id}-notes`} rows={3} value={notes} onChange={e => setNotes(e.target.value)}
+                            placeholder="Flight number, children’s ages, child seat, wheelchair, extra stops…"
+                            className="w-full rounded-xl bg-white border border-gray-300 px-3.5 py-3 text-base text-gray-900 placeholder:text-gray-400 outline-none focus-visible:border-brand-navy focus-visible:ring-2 focus-visible:ring-brand-gold" />
+                        <p className="mt-1 text-xs text-gray-500">Child seats are subject to availability.</p>
                     </div>
-                )}
-            </form>
-        </div>
+
+                    <button type="submit"
+                        className="w-full min-h-[54px] rounded-xl bg-brand-navy text-white font-bold text-base inline-flex items-center justify-center gap-2 hover:bg-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold focus-visible:ring-offset-2">
+                        Continue <ArrowRight className="h-5 w-5" aria-hidden="true" />
+                    </button>
+                </div>
+            )}
+
+            {step === 2 && (
+                <div className="space-y-4">
+                    <div>
+                        <label htmlFor={`${id}-name`} className={lbl}>Full name *</label>
+                        <input id={`${id}-name`} className={fld} value={name} onChange={e => setName(e.target.value)} autoComplete="name" {...errProps('name')} />
+                        {errText('name')}
+                    </div>
+
+                    <div>
+                        <label htmlFor={`${id}-phone`} className={lbl}>WhatsApp number *</label>
+                        <div className="flex gap-2">
+                            <label htmlFor={`${id}-code`} className="sr-only">Country code</label>
+                            <select id={`${id}-code`} className={cn(fld, 'w-[132px] flex-none px-2 text-sm')} value={code} onChange={e => setCode(e.target.value)}>
+                                {countryCodes.map(c => <option key={c.country} value={c.code}>{c.flag} {c.code} {c.country}</option>)}
+                            </select>
+                            <input id={`${id}-phone`} type="tel" inputMode="tel" autoComplete="tel-national" className={fld} value={phone}
+                                onChange={e => setPhone(e.target.value)} placeholder="5X XXX XXXX" {...errProps('phone')} />
+                        </div>
+                        {errText('phone') || <p className="mt-1 text-xs text-gray-500">We send your price here. You can also type the full number with + and country code.</p>}
+                    </div>
+
+                    <div>
+                        <label htmlFor={`${id}-email`} className={lbl}>Email <span className={hint}>(optional)</span></label>
+                        <input id={`${id}-email`} type="email" inputMode="email" autoComplete="email" className={fld} value={email} onChange={e => setEmail(e.target.value)} {...errProps('email')} />
+                        {errText('email')}
+                    </div>
+
+                    <div className="rounded-xl border border-gray-200 bg-gray-50 p-4 text-sm">
+                        <p className="font-bold text-gray-900">Your trip</p>
+                        <dl className="mt-2 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-gray-700">
+                            <dt className="text-gray-500">From</dt><dd className="font-semibold break-words">{pickup}</dd>
+                            <dt className="text-gray-500">To</dt><dd className="font-semibold break-words">{dropoff}</dd>
+                            <dt className="text-gray-500">When</dt><dd className="font-semibold">{prettyDate(date)} at {time}</dd>
+                            {roundTrip && <><dt className="text-gray-500">Return</dt><dd className="font-semibold">{returnDate ? prettyDate(returnDate) : 'Yes'}{returnTime ? ` at ${returnTime}` : ''}</dd></>}
+                            <dt className="text-gray-500">Group</dt><dd className="font-semibold">{passengers} passenger(s), {luggage} bag(s)</dd>
+                            <dt className="text-gray-500">Vehicle</dt><dd className="font-semibold">{vehicle || 'We’ll suggest one'}</dd>
+                        </dl>
+                        <p className="mt-3 text-gray-600">Price: we send it on WhatsApp after checking availability.</p>
+                    </div>
+
+                    {failed && (
+                        <div role="alert" className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm">
+                            <p className="font-bold text-red-800">We couldn’t send your request.</p>
+                            <p className="mt-1 text-red-800">Please try again, or send the same details to us on WhatsApp — nothing is lost.</p>
+                            <a href={waHref()} target="_blank" rel="noopener noreferrer"
+                                className="mt-3 inline-flex min-h-[46px] items-center justify-center gap-2 rounded-xl bg-[#1FAF54] px-5 font-bold text-white hover:bg-[#1a9a49]">
+                                <MessageCircle className="h-5 w-5" aria-hidden="true" /> Send on WhatsApp instead
+                            </a>
+                        </div>
+                    )}
+
+                    <div className="grid grid-cols-[auto_1fr] gap-3">
+                        <button type="button" onClick={() => { setStep(1); setErrors({}); }} disabled={loading}
+                            className="min-h-[54px] px-5 rounded-xl border border-gray-300 font-semibold inline-flex items-center gap-2 hover:border-brand-navy disabled:opacity-50">
+                            <ArrowLeft className="h-5 w-5" aria-hidden="true" /> Back
+                        </button>
+                        <button type="submit" disabled={loading}
+                            className="min-h-[54px] rounded-xl bg-brand-gold text-brand-navy font-black text-base inline-flex items-center justify-center gap-2 hover:bg-brand-gold-light disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy focus-visible:ring-offset-2">
+                            {loading ? 'Sending…' : 'Send booking request'} {!loading && <Check className="h-5 w-5" aria-hidden="true" />}
+                        </button>
+                    </div>
+                    <p className="text-xs text-gray-500 text-center">This sends a request, not a payment. Nothing is charged now.</p>
+                </div>
+            )}
+        </form>
     );
 }

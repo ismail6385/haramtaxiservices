@@ -88,13 +88,11 @@ export async function POST(request: NextRequest) {
         // Validate required fields
         const requiredFields = [
             'customer_name',
-            'customer_email',
             'customer_phone',
             'pickup_location',
             'destination',
             'pickup_date',
-            'pickup_time',
-            'vehicle_type'
+            'pickup_time'
         ];
 
         const missingFields = requiredFields.filter(field => !booking[field]);
@@ -128,18 +126,16 @@ export async function POST(request: NextRequest) {
 
         // Validate email format
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!emailRegex.test(booking.customer_email)) {
-            return NextResponse.json(
-                { error: 'Invalid customer email format' },
-                { status: 400 }
-            );
-        }
+        // Email is optional on the booking form. Without a valid address we
+        // skip the customer email but still notify the admin.
+        const hasCustomerEmail = typeof booking.customer_email === 'string' && emailRegex.test(booking.customer_email);
 
         console.log('Sending emails for booking:', booking.id || 'new booking');
 
         // Send email to customer
         let customerEmail;
         try {
+            if (!hasCustomerEmail) throw new Error('No customer email provided');
             const confirmationUrl = confirmationToken
                 ? `${request.url.replace('/api/send-booking-emails', '')}/api/confirm-booking?token=${confirmationToken}`
                 : '';
