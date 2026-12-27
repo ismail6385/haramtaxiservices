@@ -1448,9 +1448,9 @@ export const routesData: RouteData[] = [
         title: "Riyadh to Doha Taxi | Private Cross-Border Transfer to Qatar",
         description: "Private taxi from Riyadh to Doha, Qatar via the Salwa border. GMC Yukon / Tahoe from 2,500 SAR, mid-size SUV from 1,500 SAR. Door to door.",
         h1: "Riyadh to Doha Taxi Service",
-        distance: "About 570 km",
-        duration: "6 - 7 hours (incl. border)",
-        content: "Travel from Riyadh to Doha in a private car with a driver experienced in the Saudi-Qatar crossing. We pick you up from your home, hotel or King Khalid International Airport and drive east via Al-Ahsa to the Salwa (Abu Samra) border, then on to your hotel or address anywhere in Doha. Rest and prayer stops are planned along the way. Make sure every passenger has valid entry documents for Qatar before you travel.",
+        distance: "About 580 km",
+        duration: "7 - 10 hours (incl. border)",
+        content: "Travel from Riyadh to Doha in a private car with your own driver. We pick you up from your home, hotel or King Khalid International Airport and drive east via Al-Ahsa to the Salwa (Abu Samra) border, then on to your hotel or address anywhere in Doha. Rest and prayer stops can be planned along the way, and the vehicle and driver's eligibility for the crossing is confirmed with your quote. Make sure every passenger has valid entry documents for Qatar before you travel.",
         pricing: [
             { vehicle: "GMC Yukon / Chevrolet Tahoe", price: "From 2,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Mid-size SUV", price: "From 1,500 SAR", capacity: "4 Pax", luggage: "3 Bags" },
@@ -1737,10 +1737,10 @@ export const routesData: RouteData[] = [
     {
         slug: "doha-to-riyadh",
         title: "Doha to Riyadh Taxi | Private Cross-Border Transfer",
-        description: "Private taxi from Doha to Riyadh in Saudi Arabia via Salwa / Abu Samra border. Door-to-door, fixed quote, experienced cross-border drivers. About 570 km.",
+        description: "Private taxi from Doha to Riyadh in Saudi Arabia via Salwa / Abu Samra border. Door-to-door, about 580 km. Quote on WhatsApp.",
         h1: "Doha to Riyadh Taxi Service",
-        distance: "About 570 km",
-        duration: "6 - 7 hours (incl. border)",
+        distance: "About 580 km",
+        duration: "7 - 10 hours (incl. border)",
         content: "Travel from Doha to Riyadh in Saudi Arabia in a private car with your own driver. We pick you up from your home, hotel or airport in Doha and drive you directly to your address in Riyadh, crossing at the Salwa (Saudi) / Abu Samra (Qatar) border. Your driver knows the border procedure and will guide you through the passport and vehicle checks. The trip is about 570 km and usually takes 6 - 7 hours (incl. border), depending on border queues. Every passenger needs valid travel documents for Saudi Arabia.",
         pricing: [
             { vehicle: "GMC Yukon / Chevrolet Tahoe", price: "From 2,500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
