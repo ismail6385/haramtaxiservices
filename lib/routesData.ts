@@ -4935,15 +4935,15 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "dammam-to-riyadh",
-        title: "Dammam to Riyadh Taxi | Direct Corporate Transfer",
-        description: "Private taxi from Dammam or King Fahd Airport directly to Riyadh. Comfortable high-speed highway transfers.",
+        title: "Dammam to Riyadh Taxi | Private Car, Door to Door",
+        description: "Private taxi from Dammam or King Fahd Airport directly to Riyadh. About 400 km, around 4 hours. Sedan from SAR 500.",
         h1: "Dammam to Riyadh Taxi Service",
-        distance: "400 km",
+        distance: "About 400 km",
         duration: "4 hours",
-        content: "The reverse route of one of Saudi Arabia's busiest business corridors. Whether returning from a business trip in Dammam to Riyadh, or traveling from Eastern Province to King Khalid Airport, we offer premium door-to-door chauffeured cars.",
+        content: "The reverse route of one of Saudi Arabia's busiest business corridors. Whether returning from a business trip in Dammam to Riyadh, or traveling from Eastern Province to King Khalid Airport, we offer private door-to-door cars — one way, same-day return or a return on another day.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Toyota Camry", price: "From 500 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
                   {
@@ -4952,7 +4952,7 @@ export const routesData: RouteData[] = [
                   },
                   {
                             "question": "Do you pick up from King Fahd International Airport in Dammam?",
-                            "answer": "Yes, we provide 24/7 pickups from DMM Airport for direct transfer to Riyadh."
+                            "answer": "Yes, we can collect you at DMM Airport and drive directly to Riyadh. Share your flight number when you book."
                   },
                   {
                             "question": "Can I be dropped at Riyadh Airport?",
