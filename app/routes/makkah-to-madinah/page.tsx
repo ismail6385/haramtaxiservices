@@ -70,7 +70,7 @@ const FAQS = [
     },
     {
         q: 'Can we stop at Badr during the journey?',
-        a: 'You can request a Badr detour when you book. It is not part of the standard direct transfer, and it adds time and distance; we confirm whether it can be arranged and any change to the fare before you book.',
+        a: 'Yes. A trip via Badr, with time to visit the Badr sites, starts from SAR 500 in a Toyota Camry and SAR 1,200 in a GMC Yukon. It adds time and distance to the direct transfer, so choose it when you book and we confirm the timing with your quote.',
     },
     {
         q: 'Can we arrange a Miqat stop?',

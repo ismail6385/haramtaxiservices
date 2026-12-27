@@ -21,9 +21,13 @@ export const servicesData: ServiceData[] = [
         content: "Arriving in Jeddah for Umrah? Our specialized airport transfer service ensures a smooth transition from the terminal to your hotel in Makkah or Madinah. We monitor your flight status to handle delays and our drivers meet you at the arrivals hall with a name board/sign.",
         features: ["Meet & Greet Service", "Flight Tracking", "60 Minutes Free Waiting", "Help with Luggage"],
         pricing: [
-            { title: "Makkah (Sedan)", price: "Get Quote" },
-            { title: "Makkah (GMC)", price: "Get Quote" },
-            { title: "Madinah (Sedan)", price: "Get Quote" },
+            { title: "Jeddah Airport to Makkah hotel (Sedan)", price: "From 300 SAR" },
+            { title: "Jeddah Airport to Makkah hotel (GMC Yukon)", price: "From 450 SAR" },
+            { title: "Jeddah Airport to Jeddah hotel (Sedan)", price: "From 200 SAR" },
+            { title: "Jeddah Airport to Jeddah hotel (GMC Yukon)", price: "From 300 SAR" },
+            { title: "Jeddah Airport to Madinah hotel (Sedan)", price: "From 400 SAR" },
+            { title: "Jeddah Airport to Madinah hotel (GMC Yukon)", price: "From 1,000 SAR" },
+            { title: "Jeddah hotel to Jeddah Airport (GMC Yukon)", price: "From 250 SAR" },
         ],
         faqs: [
             { question: "Where will the driver meet me?", answer: "The driver will wait at the arrivals hall with a sign bearing your name." },
@@ -37,8 +41,10 @@ export const servicesData: ServiceData[] = [
         content: "Start your visit to the Prophet's City with ease. Our Madinah airport taxi service provides quick and comfortable transfers to all hotels near Masjid Nabawi. Avoid the hassle of haggling and enjoy a competitive-rate ride.",
         features: ["24/7 Availability", "competitive quotes", "English Speaking Drivers", "VIP Options"],
         pricing: [
-            { title: "Madinah Hotel (Sedan)", price: "Get Quote" },
-            { title: "Madinah Hotel (GMC)", price: "Get Quote" },
+            { title: "Madinah Airport to Madinah hotel (Sedan)", price: "From 150 SAR" },
+            { title: "Madinah Airport to Madinah hotel (GMC Yukon)", price: "From 350 SAR" },
+            { title: "Madinah hotel to Madinah Airport (Sedan)", price: "From 150 SAR" },
+            { title: "Madinah hotel to Madinah Airport (GMC Yukon)", price: "From 250 SAR" },
         ],
         faqs: []
     },
@@ -49,8 +55,8 @@ export const servicesData: ServiceData[] = [
         content: "Experience the profound history of Makkah with our Ziyarat tours. Our knowledgeable drivers will take you to Jabal Al-Nour (Cave of Hira), Jabal Thawr, Mina, Muzdalifah, Arafat, and Jannat al-Mu'alla. Take your time to pray and reflect at each location.",
         features: ["Get Quote Hour Tour", "Knowledgeable Driver", "Flexible Route", "Air Conditioned"],
         pricing: [
-            { title: "Sedan (4 Pax)", price: "Get Quote" },
-            { title: "GMC (7 Pax)", price: "Get Quote" },
+            { title: "Sedan (4 Pax)", price: "From 250 SAR" },
+            { title: "GMC Yukon (7 Pax)", price: "From 450 SAR" },
         ],
         faqs: [
             { question: "Can we climb the mountain?", answer: "Yes, but please allocate extra time. Standard tours are for visiting the base." }
@@ -63,8 +69,10 @@ export const servicesData: ServiceData[] = [
         content: "Visit the sacred landmarks of Madinah. Our tour includes Masjid Quba (where 2 rakats equal an Umrah), Mount Uhud & Archers' Hill, Masjid Qiblatain, and the Seven Mosques. A spiritual journey for every pilgrim.",
         features: ["Get Quote Hour Tour", "Guided Visit", "Door-to-door", "Family Friendly"],
         pricing: [
-            { title: "Sedan (4 Pax)", price: "Get Quote" },
-            { title: "GMC (7 Pax)", price: "Get Quote" },
+            { title: "Sedan (4 Pax)", price: "From 250 SAR" },
+            { title: "GMC Yukon (7 Pax)", price: "From 450 SAR" },
+            { title: "Ziyarat + Wadi Jinn — Sedan", price: "From 350 SAR" },
+            { title: "Ziyarat + Wadi Jinn — GMC Yukon", price: "From 600 SAR" },
         ],
         faqs: []
     },
@@ -75,8 +83,8 @@ export const servicesData: ServiceData[] = [
         content: "Take a step back into Islamic history with a dedicated private taxi tour to Badr. Located 150km from Madinah, our tour takes you safely to the Shuhada graveyard, the Areesh Mosque, and the historic battlefield with Urdu & English speaking drivers.",
         features: ["4-5 Hour Tour", "Historical Sites", "Urdu/English Drivers", "Door-to-door"],
         pricing: [
-            { title: "Sedan (4 Pax)", price: "Get Quote" },
-            { title: "GMC (7 Pax)", price: "Get Quote" },
+            { title: "Makkah ↔ Madinah via Badr (Sedan)", price: "From 500 SAR" },
+            { title: "Makkah ↔ Madinah via Badr (GMC Yukon)", price: "From 1,200 SAR" },
             { title: "Hiace (10 Pax)", price: "Get Quote" },
         ],
         faqs: [
@@ -175,7 +183,8 @@ export const servicesData: ServiceData[] = [
         content: "Need a car for the whole day? Our hourly chauffeur service gives you the freedom to go where you want, when you want.",
         features: ["Unlimited Stops", "Fuel Included", "Professional Driver", "Clean Vehicle"],
         pricing: [
-            { title: "Per Hour (Min 4h)", price: "Get Quote" },
+            { title: "Sedan — per hour", price: "From 100 SAR" },
+            { title: "GMC Yukon — per hour", price: "From 130 SAR" },
         ],
         faqs: []
     },
@@ -1621,9 +1630,9 @@ export const servicesData: ServiceData[] = [
         content: "A Ziyarat tour is more useful with a driver who knows the sites, not just the roads. In Makkah that means Jabal al-Nour (Cave of Hira), Jabal Thawr, Mina, Muzdalifah, Arafat and Jannat al-Mu'alla; in Madinah it means Masjid Quba, Mount Uhud, Masjid Qiblatain and the Seven Mosques. The vehicle is private for your group — no shared seats, no fixed departure time — so you can linger at a site for reflection or skip one that doesn't interest you without holding up other passengers. Tours can be booked for Makkah alone, Madinah alone, or combined if you're moving between the two cities anyway.",
         features: ["Makkah & Madinah Coverage", "Knowledgeable Local Drivers", "Flexible Stops & Prayer Breaks", "Private Vehicle — No Shared Seats"],
         pricing: [
-            { title: "Makkah Ziyarat (half-day)", price: "Get Quote" },
-            { title: "Madinah Ziyarat (half-day)", price: "Get Quote" },
-            { title: "Combined Makkah + Madinah Ziyarat", price: "Get Quote" },
+            { title: "Makkah Ziyarat (Sedan / GMC Yukon)", price: "From 250 / 450 SAR" },
+            { title: "Madinah Ziyarat (Sedan / GMC Yukon)", price: "From 250 / 450 SAR" },
+            { title: "Madinah Ziyarat + Wadi Jinn (Sedan / GMC Yukon)", price: "From 350 / 600 SAR" },
         ],
         faqs: [
             { question: "How long does a typical Ziyarat tour take?", answer: "Most half-day tours run 3-4 hours; a combined Makkah and Madinah tour is usually split across two separate half-days." },
@@ -1988,8 +1997,8 @@ export const servicesData: ServiceData[] = [
         content: "Wadi Al-Jinn — officially Wadi Al-Baida — is the most visited day trip from Madinah beyond the standard Ziyarat circuit. Located 40km north of the city, this desert valley creates a remarkable optical illusion: when a car is placed in neutral, it appears to roll uphill by itself. Water poured on the road also appears to flow against gravity. The effect is caused by the surrounding mountain ridges creating a false horizon that reverses the perceived slope — GPS elevation measurements confirm the road is actually downward sloping in the direction things appear to roll 'uphill.' Our Wadi Al-Jinn tour departs from your Madinah hotel in the morning, drives 40 minutes north to the valley, waits 1–2 hours while you experience the phenomenon, and returns. We also offer a combined Ziyarat + Wadi Al-Jinn full-day tour.",
         features: ["40km North of Madinah", "Optical Illusion Valley", "Driver Waits at Site", "Morning Departure", "Combined Ziyarat Option", "Fixed Round-Trip Rate"],
         pricing: [
-            { title: "Wadi Al-Jinn Half-Day (return transfer + wait)", price: "Get Quote" },
-            { title: "Ziyarat + Wadi Al-Jinn Full Day", price: "Get Quote" }
+            { title: "Ziyarat + Wadi Jinn (Sedan)", price: "From 350 SAR" },
+            { title: "Ziyarat + Wadi Jinn (GMC Yukon)", price: "From 600 SAR" },
         ],
         faqs: [
             { question: "Is the Wadi Al-Jinn effect real?", answer: "The visual phenomenon is real and striking — cars genuinely appear to roll uphill and water appears to flow the wrong direction. However, the cause is a natural optical illusion rather than supernatural forces. GPS and topographic measurements confirm the road slopes slightly downhill in the 'uphill' direction." },
@@ -2003,9 +2012,10 @@ export const servicesData: ServiceData[] = [
         content: "Madinah Al Munawwarah — the City of the Prophet ﷺ — contains some of the most sacred Islamic heritage sites in the world. Our full-day Ziyarat tour covers all major sites in a carefully planned sequence: starting with Masjid Quba (the first mosque in Islam, where praying two Rak'ah earns the reward of Umrah), continuing to Mount Uhud and the Martyrs' Cemetery (where 70 Companions including Hamza RA are buried), Masjid Al-Qiblatain (where the Qibla changed from Jerusalem to Makkah during a prayer), the Sab'a Masajid or Seven Mosques (the sites of the Battle of the Trench), Masjid Al-Ijabah (where the Prophet ﷺ's Du'a was accepted), and Wadi Al-Jinn if you wish to add the natural phenomenon visit. Our half-day tour covers the four primary sites (Quba, Uhud, Qiblatain, Sab'a Masajid). Both packages include a knowledgeable driver who understands the significance of each site.",
         features: ["Masjid Quba", "Mount Uhud & Martyrs' Cemetery", "Masjid Al-Qiblatain", "Sab'a Masajid (Seven Mosques)", "Masjid Al-Ijabah", "Optional Wadi Al-Jinn Add-On"],
         pricing: [
-            { title: "Half-Day Ziyarat (4 sites — 3–4 hrs)", price: "Get Quote" },
-            { title: "Full-Day Ziyarat (all 6+ sites — 6 hrs)", price: "Get Quote" },
-            { title: "Full-Day + Wadi Al-Jinn (all day)", price: "Get Quote" }
+            { title: "Madinah Ziyarat (Sedan)", price: "From 250 SAR" },
+            { title: "Madinah Ziyarat (GMC Yukon)", price: "From 450 SAR" },
+            { title: "Ziyarat + Wadi Jinn (Sedan)", price: "From 350 SAR" },
+            { title: "Ziyarat + Wadi Jinn (GMC Yukon)", price: "From 600 SAR" },
         ],
         faqs: [
             { question: "What is the best order to visit Madinah Ziyarat sites?", answer: "The optimal sequence from Markaziah hotels: Masjid Quba (south) → Sab'a Masajid → Masjid Al-Qiblatain (west) → Masjid Al-Ijabah (center-east) → Mount Uhud (north). This clockwise route minimises backtracking. For a half-day, Quba + Uhud + Qiblatain is the most popular combination." },
@@ -2019,9 +2029,9 @@ export const servicesData: ServiceData[] = [
         content: "Makkah Al-Mukarramah is not only the site of Masjid Al-Haram and the Kaaba — it is surrounded by a remarkable collection of Quranic and prophetic historical sites that most pilgrims never visit. Our Makkah Ziyarat Private Tour covers the complete circuit: Jabal Al-Nour (the Mountain of Light — home of Ghar Hira where the first Quranic revelation descended to the Prophet ﷺ in 610 CE), Jabal Thawr (where the Prophet ﷺ and Abu Bakr RA hid in Ghar Thawr for three days during the Hijrah to Madinah in 622 CE), the Mina Tent City (the world's largest annual tent settlement — site of the Jamarat stoning), the Plain of Arafat (where the Prophet ﷺ delivered his Farewell Sermon and the Wuquf of Hajj takes place), Muzdalifah (the open-air overnight Hajj site), and Jannat Al-Mualla (the historic cemetery where Khadijah RA, Abu Talib, and many of the Prophet's family are buried). Each site is covered with historical context from our experienced drivers. Half-day tours focus on Jabal Al-Nour, Jabal Thawr, and Jannat Al-Mualla. Full-day tours add Mina, Arafat, and Muzdalifah.",
         features: ["Jabal Al-Nour (Cave of Hira)", "Jabal Thawr (Cave of Thawr)", "Mina Tent City", "Plain of Arafat & Jabal Al-Rahma", "Muzdalifah (Mash'ar Al-Haram)", "Jannat Al-Mualla Cemetery"],
         pricing: [
-            { title: "Half-Day Ziyarat (Hira, Thawr, Mualla — 3–4 hrs)", price: "Get Quote" },
-            { title: "Full-Day Ziyarat (all 6 sites — 6–7 hrs)", price: "Get Quote" },
-            { title: "Full-Day + Arafat & Mina Extended (8+ hrs)", price: "Get Quote" }
+            { title: "Makkah Ziyarat (Sedan)", price: "From 250 SAR" },
+            { title: "Makkah Ziyarat (GMC Yukon)", price: "From 450 SAR" },
+            { title: "Extended full-day tour", price: "Get Quote" },
         ],
         faqs: [
             { question: "How long does the Makkah Ziyarat tour take?", answer: "The half-day Makkah Ziyarat tour (Jabal Al-Nour, Jabal Thawr, Jannat Al-Mualla) takes 3–4 hours. The full-day tour adding Mina, Arafat, and Muzdalifah takes 6–7 hours. Jabal Al-Nour alone — with the 1,200-step climb to Ghar Hira — accounts for 2–3 hours of the tour." },
@@ -2166,10 +2176,10 @@ export const servicesData: ServiceData[] = [
         content: "Arriving at Jeddah Airport (KAIA) for Umrah? Avoid the long queues and stress of bargaining with local taxis. Our private Umrah taxi service from Jeddah to Makkah offers a seamless door-to-door transfer. Your professional driver will meet you at the arrivals terminal with a name board, help with your luggage, and drive you directly to your hotel near Masjid Al-Haram in Makkah via the Haramain Highway. All our vehicles are air-conditioned, regularly cleaned, and fully licensed for pilgrim transport.",
         features: ["Meet & Greet with Name Board", "Haramain Highway Direct Route", "Hajj & Umrah Permitted Fleet", "24/7 Customer Support"],
         pricing: [
-            { title: "Sedan (Toyota Camry) — 1-3 Pax", price: "Get Quote" },
-            { title: "SUV (GMC Yukon XL) — 4-7 Pax", price: "Get Quote" },
+            { title: "Jeddah Airport to Makkah — Sedan (Toyota Camry)", price: "From 300 SAR" },
+            { title: "Jeddah Airport to Makkah — SUV (GMC Yukon)", price: "From 450 SAR" },
             { title: "Minivan (Hyundai Staria) — 5-7 Pax", price: "Get Quote" },
-            { title: "Minibus (Toyota Hiace) — 8-12 Pax", price: "Get Quote" }
+            { title: "Minibus (Toyota Hiace) — 8-12 Pax", price: "Get Quote" },
         ],
         faqs: [
             { question: "How long does the journey take from Jeddah Airport to Makkah?", answer: "The drive typically takes 75 to 90 minutes under normal traffic conditions. During peak hours or Ramadan/Hajj seasons, it may take slightly longer due to checkpoint checks." },
@@ -2183,10 +2193,10 @@ export const servicesData: ServiceData[] = [
         content: "Ensure a stress-free departure from Makkah. Our private airport transfer service picks you up directly from your Makkah hotel lobby and transports you to King Abdulaziz International Airport (KAIA) Jeddah or Prince Mohammad bin Abdulaziz Airport (MED) Madinah. We coordinate pickup times based on your flight schedule to ensure you arrive with plenty of buffer time. Our drivers monitor traffic conditions and checkpoints, assuring a smooth journey.",
         features: ["Punctual Hotel Pickups", "Luggage Assistance", "Flight-Coordinated Scheduling", "24/7 Operations Support"],
         pricing: [
-            { title: "Makkah to Jeddah Airport (Sedan)", price: "Get Quote" },
-            { title: "Makkah to Jeddah Airport (GMC Yukon XL)", price: "Get Quote" },
+            { title: "Makkah hotel to Jeddah Airport (Sedan)", price: "From 250 SAR" },
+            { title: "Makkah hotel to Jeddah Airport (GMC Yukon)", price: "From 450 SAR" },
             { title: "Makkah to Madinah Airport (Sedan)", price: "Get Quote" },
-            { title: "Makkah to Madinah Airport (GMC Yukon)", price: "Get Quote" }
+            { title: "Makkah to Madinah Airport (GMC Yukon)", price: "Get Quote" },
         ],
         faqs: [
             { question: "What time should I book my pickup from Makkah to Jeddah Airport?", answer: "We recommend scheduling your pickup at least 4 to 5 hours before your flight departure. The drive takes around 1.5 to 2 hours, and you will need 2 to 3 hours for check-in procedures." },
@@ -2216,10 +2226,10 @@ export const servicesData: ServiceData[] = [
         content: "Embark on a spiritual journey through the history of Al Madinah Al Munawwarah. Our private Ziyarat tours offer a comfortable and flexible way to visit the sacred sites of the Prophet's City. A typical tour includes Masjid Quba (the first mosque built in Islam, where praying 2 rakat is equivalent to performing Umrah), Mount Uhud (the historic battle site and graveyard of martyrs), Masjid Al-Qiblatain (the mosque of two Qiblas), and the Seven Mosques. Our professional drivers are knowledgeable about the history and significance of each site, providing a meaningful experience for your family.",
         features: ["Private, Flexible Tour Routes", "Comfortable, Air-Conditioned Vehicles", "Knowledgeable English/Urdu Drivers", "Family & Kid-Friendly Itinerary"],
         pricing: [
-            { title: "Half-Day Tour (3-4 Hours) — Sedan", price: "Get Quote" },
-            { title: "Half-Day Tour (3-4 Hours) — GMC SUV", price: "Get Quote" },
-            { title: "Full-Day Tour (including Wadi Al-Jinn) — Sedan", price: "Get Quote" },
-            { title: "Full-Day Tour (including Wadi Al-Jinn) — GMC SUV", price: "Get Quote" }
+            { title: "Madinah Ziyarat — Sedan", price: "From 250 SAR" },
+            { title: "Madinah Ziyarat — GMC Yukon", price: "From 450 SAR" },
+            { title: "Ziyarat + Wadi Jinn — Sedan", price: "From 350 SAR" },
+            { title: "Ziyarat + Wadi Jinn — GMC Yukon", price: "From 600 SAR" },
         ],
         faqs: [
             { question: "Can we customize the sites we want to visit in Madinah?", answer: "Yes, our Ziyarat tours are fully private. You can adjust the itinerary and spend as much time as you like at each historic location." },

@@ -16,18 +16,18 @@ const SERVICES = [
 ];
 
 const ROUTES = [
-    { from: 'Jeddah Airport', to: 'Makkah', meta: 'About 1–1.5 hrs', price: 'SAR 250', note: 'Camry · GMC from SAR 500', href: '/routes/jeddah-airport-to-makkah', featured: true },
-    { from: 'Makkah', to: 'Madinah', meta: 'About 435–450 km · 4–5 hrs', price: 'SAR 450', note: 'Camry · Staria 550 · GMC 1,000', href: '/routes/makkah-to-madinah', featured: true },
-    { from: 'Madinah', to: 'Makkah', meta: 'About 435–450 km · 4–5 hrs', price: 'SAR 450', note: 'Camry · Staria 550 · GMC 1,000', href: '/routes/madinah-to-makkah' },
-    { from: 'Jeddah Airport', to: 'Madinah', meta: 'Long-distance transfer', price: 'SAR 450', note: 'Camry · GMC from SAR 800', href: '/routes/jeddah-airport-to-madinah' },
-    { from: 'Makkah', to: 'Ziyarat', meta: 'Visits around Makkah', price: 'SAR 200', note: 'Camry', href: '/services/makkah-ziyarat' },
+    { from: 'Jeddah Airport', to: 'Makkah', meta: 'About 1–1.5 hrs', price: 'SAR 300', note: 'Camry · GMC from SAR 450', href: '/routes/jeddah-airport-to-makkah', featured: true },
+    { from: 'Makkah', to: 'Madinah', meta: 'About 435–450 km · 4–5 hrs', price: 'SAR 400', note: 'Camry · Staria 550 · GMC 1,000', href: '/routes/makkah-to-madinah', featured: true },
+    { from: 'Madinah', to: 'Makkah', meta: 'About 435–450 km · 4–5 hrs', price: 'SAR 400', note: 'Camry · Staria 550 · GMC 1,000', href: '/routes/madinah-to-makkah' },
+    { from: 'Jeddah Airport', to: 'Madinah', meta: 'Long-distance transfer', price: 'SAR 400', note: 'Camry · GMC from SAR 1,000', href: '/routes/jeddah-airport-to-madinah' },
+    { from: 'Makkah', to: 'Ziyarat', meta: 'Visits around Makkah', price: 'SAR 250', note: 'Camry · GMC from SAR 450', href: '/services/makkah-ziyarat' },
     { from: 'Riyadh', to: 'Jeddah', meta: 'Full-day drive', price: 'SAR 1,500', note: 'Camry · GMC from SAR 2,500', href: '/routes/riyadh-to-jeddah' },
 ];
 
 const FLEET = [
-    { name: 'Toyota Camry', type: 'Sedan', seats: 'Up to 4 passengers', img: '/toyota-camry-taxi-sedan.webp', href: '/fleet/toyota-camry', from: 'From SAR 250' },
+    { name: 'Toyota Camry', type: 'Sedan', seats: 'Up to 4 passengers', img: '/toyota-camry-taxi-sedan.webp', href: '/fleet/toyota-camry', from: 'From SAR 130' },
     { name: 'Hyundai Staria', type: 'Family van', seats: 'Up to 7 passengers', img: '/hyundai-staria-family-taxi.webp', href: '/fleet/hyundai-staria', from: 'Makkah ↔ Madinah from SAR 550' },
-    { name: 'GMC Yukon', type: 'SUV', seats: 'Up to 7 passengers', img: '/gmc-yukon-xl-taxi.webp', href: '/fleet/gmc-yukon', from: 'From SAR 500' },
+    { name: 'GMC Yukon', type: 'SUV', seats: 'Up to 7 passengers', img: '/gmc-yukon-xl-taxi.webp', href: '/fleet/gmc-yukon', from: 'From SAR 250' },
     { name: 'Toyota Hiace', type: 'Group van', seats: 'Up to 11 passengers', img: '/toyota-hiace-commuter-van.webp', href: '/fleet/toyota-hiace', from: 'Get a quote' },
     { name: 'Toyota Coaster', type: 'Minibus', seats: 'Up to 17 passengers', img: '/toyota-coaster-minibus.webp', href: '/fleet/toyota-coaster', from: 'Get a quote' },
 ];

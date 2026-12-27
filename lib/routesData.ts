@@ -33,10 +33,10 @@ export const routesData: RouteData[] = [
         duration: "1 hour 15 minutes",
         content: "Start your Umrah journey with peace of mind. Our driver will wait for you at the Jeddah Airport arrivals hall with a name sign. We service all terminals including Terminal 1, North Terminal, and Hajj Terminal. Direct transfer to your hotel in Makkah (Clock Tower, Aziziyah, etc).",
         pricing: [
-            { vehicle: "Toyota Camry", price: "From 250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 300 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-            { vehicle: "GMC Yukon", price: "From 500 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 450 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         pricingNote: "Airport parking fee: passengers arriving on a tourist visa or an Umrah visa pay an extra 90 SAR airport parking fee. Umrah visa holders are transported in a Nusuk-registered vehicle.",
@@ -55,9 +55,9 @@ export const routesData: RouteData[] = [
         duration: "4 hours",
         content: "Travel seamlessly from Jeddah to the Prophet's City of Madinah with our private door-to-door taxi. Whether departing from a Jeddah hotel or King Abdulaziz International Airport (KAIA), we deliver you directly to any Madinah hotel near Masjid Nabawi via the fast Hijrah Highway in approximately 4 hours. No shared rides, no detours — just you, your family, and a professional driver.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 400 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
-            { vehicle: "GMC Yukon", price: "From 800 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
                   {
@@ -82,15 +82,16 @@ export const routesData: RouteData[] = [
         distance: "About 435–450 km",
         duration: "4 - 5 hours",
         content: "A private transfer from your hotel or address in Makkah to your destination in Madinah, usually on the Hijrah Highway. The drive is about 435–450 km and takes around 4–5 hours, plus any breaks. Optional stops, such as a Badr detour or a Miqat stop, can be requested when you book; the time and any change to the fare are confirmed before booking.",
+        pricingNote: "Via Badr (Ziyarat stop on the way): Toyota Camry from 500 SAR, GMC Yukon from 1,200 SAR.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 400 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "From 550 SAR", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         faqs: [
-            { question: "How much is a taxi from Makkah to Madinah?", answer: "From 450 SAR in a Toyota Camry, 550 SAR in a Hyundai Staria and 1,000 SAR in a GMC Yukon XL, for the whole vehicle (not per person)." },
+            { question: "How much is a taxi from Makkah to Madinah?", answer: "From 400 SAR in a Toyota Camry, 550 SAR in a Hyundai Staria and 1,000 SAR in a GMC Yukon, for the whole vehicle (not per person)." },
             { question: "How long is the drive from Makkah to Madinah?", answer: "About 435–450 km, which takes around 4–5 hours of driving, plus any breaks or optional detour." },
             { question: "Can we arrange a Miqat stop?", answer: "Tell us before booking if your plans include a Miqat stop, so the route, timing and any extra cost can be confirmed. Our drivers do not give religious rulings." }
         ]
@@ -104,10 +105,10 @@ export const routesData: RouteData[] = [
         duration: "1 hour 15 minutes",
         content: "End your Umrah trip with a hassle-free ride to the airport. We pick you up from your hotel lobby in Makkah (Clock Tower, Aziziyah, etc) and drop you off at your departure terminal in Jeddah (Terminal 1, North Terminal, or Hajj Terminal). Ensure you arrive on time for your flight with our reliable taxi service.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 250 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 450 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         faqs: [
@@ -123,10 +124,10 @@ export const routesData: RouteData[] = [
         duration: "4 hours",
         content: "Direct transfer from your hotel in Madinah to Jeddah Airport. Avoid the hassle of buses and travel in privacy.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 400 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         faqs: [
@@ -142,9 +143,9 @@ export const routesData: RouteData[] = [
         duration: "25 minutes",
         content: "Fast and convenient drop-off to Madinah Airport. Ensure you arrive on time for your departure.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 150 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 250 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
                   {
@@ -852,7 +853,8 @@ export const routesData: RouteData[] = [
         duration: "20 minutes",
         content: "Catch your train on time. reliable transfer from Clock Tower or Aziziyah to the Makkah Train Station.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 130 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon", price: "From 250 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
@@ -879,7 +881,8 @@ export const routesData: RouteData[] = [
         duration: "25 minutes",
         content: "Seamless transfer to Madinah Train Station. We ensure you reach the platform relaxed and on time.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 130 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon", price: "From 250 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
@@ -906,9 +909,9 @@ export const routesData: RouteData[] = [
         duration: "4 Hours",
         content: "Explore the sacred history of Makkah. Our knowledgeable drivers will take you to Jabal Al-Nour, Jabal Thawr, Masjid Al-Jinn, and the Hajj sites (Mina, Muzdalifah, Arafat).",
         pricing: [
-            { vehicle: "Toyota Camry", price: "From 200 SAR", capacity: "4 Pax", luggage: "N/A" },
+            { vehicle: "Toyota Camry", price: "From 250 SAR", capacity: "4 Pax", luggage: "N/A" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "N/A" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "N/A" },
+            { vehicle: "GMC Yukon", price: "From 450 SAR", capacity: "7 Pax", luggage: "N/A" },
         ],
         faqs: [
                   {
@@ -933,10 +936,11 @@ export const routesData: RouteData[] = [
         distance: "City Tour",
         duration: "4 Hours",
         content: "Complete your pilgrimage with a tour of Madinah's holy sites. Visit the first mosque of Islam (Quba), the site of the Battle of Uhud, and more.",
+        pricingNote: "Madinah Ziyarat with Wadi Jinn: Toyota Camry from 350 SAR, GMC Yukon from 600 SAR.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "N/A" },
+            { vehicle: "Toyota Camry", price: "From 250 SAR", capacity: "4 Pax", luggage: "N/A" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "N/A" },
-            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "N/A" },
+            { vehicle: "GMC Yukon", price: "From 450 SAR", capacity: "7 Pax", luggage: "N/A" },
         ],
         faqs: [
                   {
@@ -1068,8 +1072,9 @@ export const routesData: RouteData[] = [
         distance: "450 km",
         duration: "4 hours 30 minutes",
         content: "Travel from the Prophet's City to the Holy City of Makkah. Our experienced drivers take you via the fast Hijrah Highway with an optional stop at Meeqat Dhul Hulayfah for those who wish to enter Ihram. Comfortable, air-conditioned vehicles ensure a smooth journey between the two holiest cities.",
+        pricingNote: "Via Badr (Ziyarat stop on the way): Toyota Camry from 500 SAR, GMC Yukon from 1,200 SAR.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 400 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "From 550 SAR", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
             { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
@@ -2439,7 +2444,7 @@ export const routesData: RouteData[] = [
         pricing: [
             { vehicle: "Toyota Camry", price: "From 150 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 350 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "How long is the drive from Madinah Airport to Madinah Hotel?", answer: "The journey is about 20 km and usually takes 25 - 35 minutes, depending on traffic." },
@@ -2476,9 +2481,9 @@ export const routesData: RouteData[] = [
         duration: "4 - 4.5 hours",
         content: "Arrive at King Abdulaziz International Airport (JED) and travel straight to Madinah in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 410 km and usually takes 4 - 4.5 hours.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "From 450 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 400 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
-            { vehicle: "GMC Yukon XL", price: "From 800 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "How long is the drive from Jeddah Airport to Madinah?", answer: "The journey is about 410 km and usually takes 4 - 4.5 hours, depending on traffic." },
@@ -2496,9 +2501,9 @@ export const routesData: RouteData[] = [
         duration: "30 - 45 minutes",
         content: "Arrive at King Abdulaziz International Airport (JED) and travel straight to Jeddah Hotel in a private car. Your driver tracks your flight, meets you in the arrivals hall with a name sign and helps with your luggage. The trip is about 25 - 35 km and usually takes 30 - 45 minutes.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 200 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 300 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "How long is the drive from Jeddah Airport to Jeddah Hotel?", answer: "The journey is about 25 - 35 km and usually takes 30 - 45 minutes, depending on traffic." },
@@ -4325,9 +4330,9 @@ export const routesData: RouteData[] = [
         duration: "15–25 minutes",
         content: "Masjid Aisha, also called Masjid al-Taneem, is the nearest Miqat point for people already in Makkah who want to perform another Umrah. It is about 7.5 km north of Masjid al-Haram, and the drive takes 15 to 25 minutes depending on traffic. Our driver picks you up from your hotel near the Haram, takes you to Masjid Aisha, waits while you change into Ihram and pray, then brings you back to the Haram to perform your Umrah. Book one-way or return, for yourself or the whole family. The fare is fixed and confirmed on WhatsApp before the trip.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 130 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 250 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "What is the taxi fare from the Haram to Masjid Aisha?", answer: "Fares depend on the vehicle and whether you want one-way or return with waiting. Send us your hotel name and group size on WhatsApp and we confirm a fixed fare straight away. Card and cash are accepted." },
@@ -4354,9 +4359,9 @@ export const routesData: RouteData[] = [
         duration: "30–40 minutes",
         content: "Masjid al-Ji'ranah is a historic Miqat northeast of Makkah, where the Prophet ﷺ entered Ihram for Umrah after the Battle of Hunayn. Many pilgrims staying in Makkah choose it for an additional Umrah. It is about 25 km from Masjid al-Haram, and the drive takes 30 to 40 minutes depending on traffic. Our driver collects you from your hotel, waits at Ji'ranah while you change into Ihram and pray, then brings you back to the Haram. You can also combine it with a Makkah Ziyarat tour. The fare is fixed and agreed on WhatsApp before you travel.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "Toyota Camry", price: "From 150 SAR", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 300 SAR", capacity: "7 Pax", luggage: "6 Bags" },
         ],
         faqs: [
             { question: "What is the taxi fare from the Haram to Masjid Ji'ranah?", answer: "Fares depend on the vehicle and whether you book one-way or return with waiting. Share your hotel and group size on WhatsApp for an instant fixed fare. Card and cash are accepted." },
@@ -5327,9 +5332,10 @@ export const routesData: RouteData[] = [
         distance: "90 km",
         duration: "1.5 hours",
         content: "After completing Umrah in Makkah, many pilgrims take a short trip to the beautiful mountain city of Taif. We provide comfortable and reliable private taxis from your Makkah hotel to Taif, Al-Hawiya, or Al-Shafa highlands. Enjoy the scenic drive through the mountains as temperatures drop and the scenery transforms.",
+        pricingNote: "Prices shown are for a Makkah–Taif return trip (there and back the same day). One-way trips are quoted on request.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Toyota Camry", price: "From 500 SAR", capacity: "4 Pax", luggage: "2 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
@@ -5764,9 +5770,10 @@ export const routesData: RouteData[] = [
         distance: "170 km",
         duration: "2.5 hours",
         content: "Escape the intense Jeddah summer heat by booking a private taxi to the cool mountain city of Taif. The 170km journey from central Jeddah to Taif takes approximately 2.5 hours via the mountain highway, climbing from sea level to 1,800m elevation. Popular with Jeddah families heading to Al Hada resorts, Shafa highlands, and Taif rose farms. This route is distinct from Jeddah Airport to Taif — we pick up from any Jeddah address including Al Hamra, Al Rawdah, Al Zahra, Corniche hotels, and all residential districts.",
+        pricingNote: "Prices shown are for a Jeddah–Taif return trip (there and back the same day). One-way trips are quoted on request.",
         pricing: [
-            { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "Toyota Camry", price: "From 650 SAR", capacity: "4 Pax", luggage: "3 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],

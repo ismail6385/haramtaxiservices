@@ -17,13 +17,15 @@ import {
 import BookingForm from '@/components/BookingForm';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import HeroBookingForm from '@/components/HeroBookingForm';
+import PriceList from '@/components/PriceList';
+import { PRICE_GROUPS } from '@/lib/priceList';
 
 export const metadata: Metadata = {
     alternates: {
         canonical: 'https://haramtaxiservice.com/pricing',
     },
-    title: 'Our Executive Fleet & Service Areas',
-    description: 'Explore our premium fleet for Umrah & Hajj transfers. competitive quotes for Camry, GMC Yukon, Staria, and Hiace. WhatsApp for an instant quote.',
+    title: { absolute: 'Taxi Prices Makkah, Madinah & Jeddah | Haram Taxi Service' },
+    description: 'Private taxi price list: Jeddah Airport to Makkah from SAR 300, Makkah to Madinah from SAR 400, Ziyarat from SAR 250. Sedan and GMC Yukon, per vehicle.',
 };
 
 const fleet = [
@@ -82,88 +84,13 @@ const fleet = [
 export default function PricingPage() {
     const pricingSchema = {
         "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "Product",
-                "name": "Toyota Camry Private Taxi Service",
-                "description": "Comfortable 4-passenger sedan for airport transfers and intercity travel.",
-                "offers": {
-                    "@type": "Offer",
-                    "priceCurrency": "SAR",
-                    "price": "150",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "150",
-                        "priceCurrency": "SAR",
-                        "priceType": "https://schema.org/MinimumPrice"
-                    }
-                }
-            },
-            {
-                "@type": "Product",
-                "name": "GMC Yukon XL Private Taxi Service",
-                "description": "Spacious 7-passenger VIP SUV for families with luggage.",
-                "offers": {
-                    "@type": "Offer",
-                    "priceCurrency": "SAR",
-                    "price": "350",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "350",
-                        "priceCurrency": "SAR",
-                        "priceType": "https://schema.org/MinimumPrice"
-                    }
-                }
-            },
-            {
-                "@type": "Product",
-                "name": "Hyundai Staria Private Taxi Service",
-                "description": "Modern 7-9 passenger family minivan.",
-                "offers": {
-                    "@type": "Offer",
-                    "priceCurrency": "SAR",
-                    "price": "300",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "300",
-                        "priceCurrency": "SAR",
-                        "priceType": "https://schema.org/MinimumPrice"
-                    }
-                }
-            },
-            {
-                "@type": "Product",
-                "name": "Toyota Hiace Minibus Service",
-                "description": "11-14 passenger minibus for group transfers and Ziyarats.",
-                "offers": {
-                    "@type": "Offer",
-                    "priceCurrency": "SAR",
-                    "price": "450",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "450",
-                        "priceCurrency": "SAR",
-                        "priceType": "https://schema.org/MinimumPrice"
-                    }
-                }
-            },
-            {
-                "@type": "Product",
-                "name": "Toyota Coaster Bus Service",
-                "description": "17-22 passenger minibus for large pilgrim groups.",
-                "offers": {
-                    "@type": "Offer",
-                    "priceCurrency": "SAR",
-                    "price": "800",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "800",
-                        "priceCurrency": "SAR",
-                        "priceType": "https://schema.org/MinimumPrice"
-                    }
-                }
-            }
-        ]
+        "@type": "OfferCatalog",
+        "name": "Haram Taxi Service price list",
+        "url": "https://haramtaxiservice.com/pricing",
+        "itemListElement": PRICE_GROUPS.flatMap(g => g.rows).flatMap(r => [
+            r.sedan != null && { "@type": "Offer", "name": `${r.trip} — Toyota Camry sedan`, "price": r.sedan, "priceCurrency": "SAR" },
+            r.gmc != null && { "@type": "Offer", "name": `${r.trip} — GMC Yukon`, "price": r.gmc, "priceCurrency": "SAR" },
+        ].filter(Boolean)),
     };
 
     return (
@@ -180,15 +107,26 @@ export default function PricingPage() {
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full mb-6 border border-white/20 text-white/90">
                         <Award className="w-4 h-4" />
-                        <span className="text-xs font-bold uppercase tracking-widest">Premium Transportation Network</span>
+                        <span className="text-xs font-bold uppercase tracking-widest">Price list · per vehicle</span>
                     </div>
                     <h1 className="text-4xl md:text-6xl font-display font-bold text-white mb-6">
-                        Our Executive Fleet & <span className="text-brand-gold">Service Areas</span>
+                        Private Taxi Prices in <span className="text-brand-gold">Makkah, Madinah &amp; Jeddah</span>
                     </h1>
                     <p className="max-w-2xl mx-auto text-lg md:text-xl text-white/80 leading-relaxed">
-                        Moving away from fixed lists to personalized value. WhatsApp us your requirements for a customized, competitive quote tailored to your exact journey.
+                        Starting prices for our most-booked trips in a Toyota Camry sedan or GMC Yukon. Prices are per vehicle, not per person — other routes and larger vehicles are quoted on WhatsApp.
                     </p>
+                    <a href="#price-list" className="mt-8 inline-flex min-h-[48px] items-center rounded-lg bg-brand-gold px-6 font-bold text-brand-navy hover:bg-brand-gold-light">See the price list</a>
                     <HeroBookingForm className="mt-8" />
+                </div>
+            </section>
+
+            {/* Price list */}
+            <section id="price-list" aria-labelledby="price-list-h" className="py-16 md:py-20 bg-white scroll-mt-24">
+                <div className="max-w-4xl mx-auto px-4">
+                    <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#8A6A00]">Starting prices</p>
+                    <h2 id="price-list-h" className="mt-3 font-serif text-3xl md:text-4xl font-bold text-gray-900">Taxi price list</h2>
+                    <p className="mt-3 text-gray-600">Choose a trip to see the route details, or send it on WhatsApp for a confirmed price.</p>
+                    <div className="mt-10"><PriceList /></div>
                 </div>
             </section>
 
@@ -198,10 +136,10 @@ export default function PricingPage() {
                     <h2 className="sr-only">Our Core Service Values</h2>
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                         {[
-                            { icon: Clock, label: '24/7 Availability', sub: 'Across KSA Airports', isWA: false },
-                            { icon: ShieldCheck, label: 'Verified Drivers', sub: 'Safety & Reliability', isWA: false },
+                            { icon: Clock, label: 'Price per vehicle', sub: 'Not per person', isWA: false },
+                            { icon: ShieldCheck, label: 'Card payments', sub: 'Accepted', isWA: false },
                             { icon: Globe, label: 'All City Routes', sub: 'Kingdom Wide Service', isWA: false },
-                            { icon: null, label: 'Instant Quotes', sub: 'Via WhatsApp Chat', isWA: true },
+                            { icon: null, label: 'WhatsApp quotes', sub: '+966 57 580 6733', isWA: true },
                         ].map((item, i) => (
                             <div key={i} className="flex flex-col items-center text-center">
                                 {item.isWA 

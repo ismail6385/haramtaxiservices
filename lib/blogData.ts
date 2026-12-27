@@ -13340,7 +13340,7 @@ export const blogData: BlogPost[] = [
 <p>Many assume the train is cheaper. Let's do the math for a family of 4:</p>
 <ul>
     <li><strong>Train Cost:</strong> 4 tickets (~600 SAR) + Taxi to station (~50 SAR) + Taxi to Hotel (~50 SAR) = <strong>~700 SAR total.</strong></li>
-    <li><strong>Private Taxi Cost:</strong> A comfortable GMC or Innova directly door-to-door is only <strong>~500 to 550 SAR total.</strong></li>
+    <li><strong>Private Taxi Cost:</strong> A Toyota Camry sedan door-to-door from a Makkah hotel to a Madinah hotel starts from <strong>400 SAR total</strong> with Haram Taxi Service (a Hyundai Staria from 550 SAR, a GMC Yukon from 1,000 SAR).</li>
 </ul>
 <p>Families pay <em>more</em> for the train and end up doing <em>more</em> heavy lifting!</p>
 
@@ -13454,7 +13454,7 @@ export const blogData: BlogPost[] = [
 <p>You don't get a standard taxi driver when you book a V-Class. You are assigned a highly trained, uniformed chauffeur who provides a complete "Meet & Greet" service inside the Jeddah Airport terminal, handles your luggage, and offers complimentary chilled water and premium tissues.</p>
 
 <h3>Is it Worth the Premium?</h3>
-<p>Compared to standard Umrah taxis, the V-Class is an elite service. While a standard GMC might cost 600 SAR for a Makkah to Madinah transfer, a V-Class typically ranges significantly higher. However, for those seeking a "Journey of Faith and Comfort," the V-Class is unparalleled.</p>
+<p>Compared to standard Umrah taxis, the V-Class is an elite service. While a GMC Yukon starts from 1,000 SAR for a Makkah to Madinah transfer with Haram Taxi Service, a V-Class typically ranges significantly higher. However, for those seeking a "Journey of Faith and Comfort," the V-Class is unparalleled.</p>
 
 <div class="cta-box">
     <h4>Reserve Your VIP V-Class Today</h4>
@@ -17276,29 +17276,30 @@ export const blogData: BlogPost[] = [
     excerpt: "Wondering how much a taxi costs in Saudi Arabia? We break down exact 2026 taxi fares for the most common routes: Jeddah to Makkah, Makkah to Madinah, Riyadh airport, and more — no hidden fees.",
     content: `
 <h2>Saudi Arabia Taxi Prices 2026 — What to Actually Expect</h2>
-<p>Taxi pricing in Saudi Arabia confuses many first-time visitors. There is no single, official rate card. Prices depend on distance, vehicle type, number of passengers, luggage, and season. This guide gives you real 2026 reference prices for the most common routes, so you know what to expect before you arrive.</p>
+<p>Taxi pricing in Saudi Arabia confuses many first-time visitors. There is no single, official rate card. Prices depend on distance, vehicle type, number of passengers, luggage, and season. Below are Haram Taxi Service's own starting prices for the most-booked routes (per vehicle, not per person), plus general reference figures for a few other trips. The full list is on our <a href="/pricing">price list page</a>.</p>
 
 <div class="cta-box">
-  <h3>Get Your Exact Quote — Fixed Price, No Surprises</h3>
-  <p>WhatsApp us your route and we'll give you a confirmed price within minutes. No surge pricing. No hidden fees.</p>
+  <h3>Get Your Exact Quote</h3>
+  <p>WhatsApp us your route and we'll confirm the price before you book.</p>
   <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20price%20quote%20for%20Saudi%20Arabia" target="_blank" rel="noopener noreferrer" class="inline-cta">Get Price via WhatsApp</a>
 </div>
 
 <h2>Jeddah Airport (KAIA) to Makkah — 2026 Taxi Price</h2>
 <p><strong>Distance:</strong> 90–100km | <strong>Journey time:</strong> 1–1.5 hours (off-peak), 2–3 hours (Hajj/Umrah peaks)</p>
 <ul>
-  <li>Standard sedan (1–3 passengers, limited luggage): 250–350 SAR</li>
-  <li>SUV / GMC Yukon (1–6 passengers, full luggage): 400–550 SAR</li>
-  <li>Minivan / Staria (up to 7 passengers): 500–650 SAR</li>
-  <li>Hajj peak (Dhul Hijjah): add 30–50% to above rates</li>
+  <li>Toyota Camry sedan (up to 4 passengers), airport to Makkah hotel: from 300 SAR</li>
+  <li>GMC Yukon (up to 7 passengers): from 450 SAR</li>
+  <li>Makkah hotel back to Jeddah Airport: from 250 SAR (sedan) or 450 SAR (GMC Yukon)</li>
+  <li>Hyundai Staria and larger vans: quoted on request</li>
 </ul>
 
 <h2>Makkah to Madinah — 2026 Taxi Price</h2>
 <p><strong>Distance:</strong> 420km | <strong>Journey time:</strong> 4–5 hours via Haramain Expressway</p>
 <ul>
-  <li>Sedan (1–3 passengers): 700–900 SAR</li>
-  <li>SUV (1–6 passengers): 950–1,200 SAR</li>
-  <li>Minivan (up to 7): 1,100–1,400 SAR</li>
+  <li>Toyota Camry sedan (up to 4), hotel to hotel: from 400 SAR</li>
+  <li>Hyundai Staria (up to 7): from 550 SAR</li>
+  <li>GMC Yukon (up to 7): from 1,000 SAR</li>
+  <li>Via Badr, with a stop at the Badr sites: from 500 SAR (sedan) or 1,200 SAR (GMC Yukon)</li>
 </ul>
 
 <div class="tip-box">
@@ -17308,45 +17309,41 @@ export const blogData: BlogPost[] = [
 
 <h2>Riyadh (KKIA Airport) to City Centre — 2026 Price</h2>
 <p><strong>Distance:</strong> 25–35km | <strong>Journey time:</strong> 30–45 minutes</p>
-<ul>
-  <li>Standard sedan: 80–120 SAR</li>
-  <li>SUV: 150–200 SAR</li>
-  <li>Uber/Careem estimate: 60–100 SAR (surge varies)</li>
-</ul>
+<p>General reference for this trip (not a Haram Taxi price list figure): app-based rides often cost roughly 60–120 SAR, and more at busy times. Ask us on WhatsApp for a private-car quote.</p>
 
 <h2>Jeddah to Madinah — 2026 Taxi Price</h2>
 <p><strong>Distance:</strong> 420km | <strong>Journey time:</strong> 4–5 hours</p>
 <ul>
-  <li>Sedan: 700–850 SAR</li>
-  <li>SUV: 900–1,100 SAR</li>
+  <li>Jeddah Airport to a Madinah hotel, Toyota Camry: from 400 SAR</li>
+  <li>GMC Yukon: from 1,000 SAR</li>
+  <li>Madinah hotel to Jeddah Airport: the same starting prices</li>
 </ul>
 
 <h2>Makkah to Taif — 2026 Taxi Price</h2>
 <p><strong>Distance:</strong> 85km | <strong>Journey time:</strong> 1–1.5 hours</p>
 <ul>
-  <li>Sedan: 200–300 SAR</li>
-  <li>SUV: 300–400 SAR</li>
+  <li>Makkah to Taif and return (same-day trip), Toyota Camry: from 500 SAR</li>
+  <li>GMC Yukon: from 1,000 SAR</li>
+  <li>Jeddah to Taif and return: from 650 SAR (sedan) or 1,000 SAR (GMC Yukon)</li>
+  <li>One-way trips are quoted on request</li>
 </ul>
 
 <h2>Riyadh to Makkah — 2026 Taxi Price</h2>
 <p><strong>Distance:</strong> 950km | <strong>Journey time:</strong> 8–10 hours</p>
-<ul>
-  <li>Sedan: 1,200–1,500 SAR</li>
-  <li>SUV: 1,600–2,000 SAR</li>
-</ul>
+<p>This long-distance trip is quoted on request. For reference, our Riyadh to Jeddah route starts from 1,500 SAR in a Toyota Camry and 2,500 SAR in a GMC Yukon.</p>
 
 <h2>What Affects the Final Price?</h2>
 <ul>
-  <li><strong>Season:</strong> Ramadan and Hajj add 30–50% to most Makkah routes</li>
+  <li><strong>Season:</strong> Ramadan and Hajj are the busiest times and can affect availability and price</li>
   <li><strong>Luggage:</strong> Excess bags beyond the vehicle's standard capacity may require a supplement or upgrade</li>
-  <li><strong>Waiting time:</strong> If you book a vehicle to wait (e.g., for a ziyarat tour), hourly waiting rates of 50–100 SAR apply</li>
-  <li><strong>Night rate:</strong> Some providers add a 10–20% surcharge for journeys starting between midnight and 5am</li>
+  <li><strong>Waiting time:</strong> If you need a car and driver by the hour, our hourly rate starts from 100 SAR (sedan) or 130 SAR (GMC Yukon)</li>
+  <li><strong>Night rate:</strong> Some providers charge more for journeys starting late at night — ask when you book</li>
   <li><strong>Booking method:</strong> App taxis (Uber/Careem) use dynamic pricing that can spike during high demand</li>
 </ul>
 
 <div class="warning-box">
   <strong>⚠️ Unmetered Taxis Warning</strong>
-  Saudi Arabia's street taxis do not have meters. Always agree on a price BEFORE getting in. If a driver refuses to give a price upfront or seems evasive, find another taxi. Pre-booked private transfers with fixed pricing eliminate this problem entirely.
+  Saudi Arabia's street taxis do not have meters. Always agree on a price BEFORE getting in. If a driver refuses to give a price upfront or seems evasive, find another taxi. Pre-booked private transfers with a price agreed in advance avoid this problem.
 </div>
 
 <h2>How to Avoid Overpaying</h2>
@@ -17362,11 +17359,11 @@ export const blogData: BlogPost[] = [
     category: "Travel Tips",
     image: "/jeddah-city.webp",
     faqs: [
-      { question: "How much is a taxi from Jeddah airport to Makkah?", answer: "A standard sedan from King Abdulaziz International Airport (KAIA) Jeddah to Makkah costs 250–350 SAR in 2026 for 1–3 passengers, while a large SUV such as a GMC Yukon costs 400–550 SAR for up to 6 passengers with full luggage. The journey covers 90–100km and takes 1–1.5 hours under normal traffic conditions. During Ramadan and Hajj season, prices typically rise 30–50% and journey times can double due to checkpoint queues. However, pre-booked private taxis with confirmed fixed prices — such as Haram Taxi — do not apply surge adjustments the way app taxis do." },
-      { question: "How much is a taxi from Makkah to Madinah?", answer: "A private taxi from Makkah to Madinah costs 700–900 SAR for a sedan and 950–1,200 SAR for a large SUV in 2026, covering the 420km Haramain Expressway route in approximately 4–5 hours. The Haramain High Speed Railway covers the same route in 2 hours for 200–300 SAR per person and is faster for solo travelers. However, for families of 4 or more with full pilgrimage luggage, a private taxi is typically cheaper per person than individual train tickets and offers direct hotel-to-hotel drop-off without transfers or luggage handling at stations." },
+      { question: "How much is a taxi from Jeddah airport to Makkah?", answer: "With Haram Taxi Service, a private transfer from King Abdulaziz International Airport (KAIA) in Jeddah to a Makkah hotel starts from 300 SAR in a Toyota Camry sedan (up to 4 passengers) and from 450 SAR in a GMC Yukon (up to 7 passengers). Prices are per vehicle, not per person. The journey covers about 90–100 km and usually takes 1–1.5 hours, longer during Ramadan and Hajj. The price is confirmed on WhatsApp before you book." },
+      { question: "How much is a taxi from Makkah to Madinah?", answer: "With Haram Taxi Service, a hotel-to-hotel transfer from Makkah to Madinah starts from 400 SAR in a Toyota Camry, 550 SAR in a Hyundai Staria and 1,000 SAR in a GMC Yukon. Going via Badr starts from 500 SAR (sedan) or 1,200 SAR (GMC Yukon). The drive is about 435–450 km and takes around 4–5 hours. The Haramain High Speed Railway is faster for solo travellers, while a private car is often better value for families with luggage." },
       { question: "Do taxis in Saudi Arabia have meters?", answer: "No. Street taxis in Saudi Arabia do not use meters, and there is no legally mandated rate card for unmetered taxi fares. You must negotiate and agree on a fixed price before the journey begins — entering a taxi without agreeing a price is the most common cause of overcharging disputes. App-based taxis (Uber KSA, Careem) calculate fares algorithmically before the trip but apply surge pricing during high-demand periods. However, pre-booked private transfer services provide written fixed quotes confirmed via WhatsApp before travel day, eliminating all price uncertainty regardless of traffic or demand conditions." },
       { question: "Is Uber cheap in Saudi Arabia?", answer: "Uber KSA is competitively priced for city trips during normal periods — Riyadh and Jeddah city hops typically cost 60–120 SAR. During Ramadan, peak Umrah season, and especially Hajj, surge pricing makes Uber significantly more expensive than pre-booked private taxis, and app driver availability near Makkah drops sharply. A comparison of Jeddah-to-Makkah fares during Ramadan consistently shows app taxis charging 3–4x baseline, while pre-booked fixed-price services maintain standard rates. However, for occasional short city errands in Riyadh or Jeddah during non-peak months, Uber remains a convenient and cost-effective option." },
-      { question: "What is the cheapest way to get from Jeddah to Makkah?", answer: "The cheapest option is SAPTCO public bus service (under 30 SAR), but it requires Umrah visa verification at boarding, does not operate direct airport-terminal-to-hotel routes, and has limited luggage accommodation — making it impractical for most pilgrims with full baggage. For Umrah pilgrims travelling with luggage, a shared or private taxi (250–550 SAR per vehicle) is the practical standard — for a group of 7 sharing a Staria, the per-person cost drops to approximately 50–80 SAR each. However, for solo travelers with carry-on luggage on a strict budget, the SAPTCO city bus from KAIA to Jeddah followed by an onward shared taxi to Makkah is the lowest-cost combination." }
+      { question: "What is the cheapest way to get from Jeddah to Makkah?", answer: "The cheapest option is SAPTCO public bus service (under 30 SAR), but it requires Umrah visa verification at boarding, does not operate direct airport-terminal-to-hotel routes, and has limited luggage accommodation — making it impractical for most pilgrims with full baggage. For Umrah pilgrims travelling with luggage, a private taxi is the practical standard — with Haram Taxi Service, Jeddah Airport to a Makkah hotel starts from 300 SAR per sedan or 450 SAR per GMC Yukon, shared by everyone in the vehicle. However, for solo travelers with carry-on luggage on a strict budget, the SAPTCO city bus from KAIA to Jeddah followed by an onward shared taxi to Makkah is the lowest-cost combination." }
     ]
   },
 
@@ -17621,7 +17618,7 @@ export const blogData: BlogPost[] = [
 <p>Most Umrah packages include a visit to Madinah. The main options:</p>
 <ul>
   <li><strong>Haramain High Speed Train:</strong> 2 hours, approximately 200–300 SAR per person, departs from Makkah King Abdullah station (requires taxi to the station)</li>
-  <li><strong>Private taxi:</strong> 4–5 hours, 900–1,200 SAR for the vehicle (cost-effective for families of 4+), door-to-door</li>
+  <li><strong>Private taxi:</strong> 4–5 hours, from 400 SAR (Toyota Camry) or 1,000 SAR (GMC Yukon) for the vehicle with Haram Taxi Service (cost-effective for families of 4+), door-to-door</li>
   <li><strong>Coach/bus (SAPTCO):</strong> Cheapest option but slowest and least comfortable with luggage</li>
 </ul>
 
@@ -17644,7 +17641,7 @@ export const blogData: BlogPost[] = [
     category: "Umrah Guide",
     image: "/makkah-clock-tower-new.webp",
     faqs: [
-      { question: "How do I get from Jeddah airport to Makkah for the first time?", answer: "The most reliable option for first-time Umrah pilgrims arriving at Jeddah KAIA is a pre-booked private taxi with a driver waiting in arrivals holding a sign with your name — arrange this via WhatsApp before your departure date. The 90–100km journey costs 300–550 SAR depending on vehicle size and takes 1–1.5 hours in normal traffic. The official SAPTCO taxi desk inside the terminal is the alternative if pre-booking was not arranged — negotiate a fixed price before leaving the counter. However, avoid accepting any taxi offered by individuals approaching you inside or outside the arrivals hall, as these are unregistered vehicles with no price protection or passenger recourse." },
+      { question: "How do I get from Jeddah airport to Makkah for the first time?", answer: "The most reliable option for first-time Umrah pilgrims arriving at Jeddah KAIA is a pre-booked private taxi with a driver waiting in arrivals holding a sign with your name — arrange this via WhatsApp before your departure date. The 90–100km journey starts from 300 SAR in a Toyota Camry or 450 SAR in a GMC Yukon with Haram Taxi Service, depending on vehicle size and takes 1–1.5 hours in normal traffic. The official SAPTCO taxi desk inside the terminal is the alternative if pre-booking was not arranged — negotiate a fixed price before leaving the counter. However, avoid accepting any taxi offered by individuals approaching you inside or outside the arrivals hall, as these are unregistered vehicles with no price protection or passenger recourse." },
       { question: "What documents do I need for Umrah transport?", answer: "Your Umrah visa stamped in your passport is the primary document required at Makkah's entry checkpoints — all passengers must present their passport for verification. Carry printed or digital copies of your hotel booking confirmation so your driver can take you to the correct property. For pre-booked private taxis, the driver manages all vehicle permits independently — you only need your own passport and visa. However, if you are part of an organized group Umrah package, your group leader may hold the booking documents — confirm before landing so you know what to present if asked." },
       { question: "Is there public transport from Jeddah airport to Makkah?", answer: "SAPTCO operates air-conditioned bus services from Jeddah city to Makkah for under 30 SAR, but direct terminal-to-hotel routes require a transfer and are inconvenient with full pilgrimage luggage. The Haramain High Speed Railway does not currently serve KAIA directly — it operates from Jeddah city stations requiring a separate transfer. For most Umrah pilgrims arriving with luggage and traveling as a family or group, a private taxi is the practical standard. However, for solo travelers with minimal carry-on luggage on a very tight budget, the SAPTCO airport shuttle to Jeddah city combined with an onward Makkah bus is a viable low-cost combination." },
       { question: "How do I pay for a taxi in Saudi Arabia?", answer: "Street taxis in Saudi Arabia accept cash payment in Saudi Riyals (SAR) — carry local currency exchanged at the airport before leaving arrivals. Uber KSA and Careem accept credit and debit cards linked to the app account, as well as cash in most cases. Pre-booked private services typically receive cash payment on pickup, with the fare confirmed in writing via WhatsApp beforehand. ATM access at KAIA arrivals is reliable if you prefer to withdraw rather than exchange currency — major international debit and credit cards work at Saudi ATMs without issue. However, always carry some SAR cash regardless of payment preference, as it gives you flexibility for street taxis and small tips." },
@@ -17697,14 +17694,15 @@ export const blogData: BlogPost[] = [
 <h2>Cost for Group Transport</h2>
 <h3>Jeddah Airport to Makkah (group pricing)</h3>
 <ul>
-  <li>Hyundai Staria (7 pax): 550–700 SAR</li>
-  <li>Toyota Coaster (14 pax): 900–1,200 SAR</li>
-  <li>Coach (30+ pax): 1,500–2,500 SAR</li>
+  <li>GMC Yukon (up to 7 pax): from 450 SAR</li>
+  <li>Hyundai Staria, Toyota Hiace and Toyota Coaster: quoted on request</li>
+  <li>Coach (30+ pax): quoted on request</li>
 </ul>
 <h3>Makkah to Madinah (group pricing)</h3>
 <ul>
-  <li>Hyundai Staria (7 pax): 1,100–1,400 SAR</li>
-  <li>Toyota Coaster (14 pax): 1,600–2,200 SAR</li>
+  <li>Hyundai Staria (7 pax): from 550 SAR</li>
+  <li>GMC Yukon (7 pax): from 1,000 SAR</li>
+  <li>Toyota Hiace and Toyota Coaster: quoted on request</li>
 </ul>
 
 <h2>Tips for Coordinating Large Group Arrivals</h2>

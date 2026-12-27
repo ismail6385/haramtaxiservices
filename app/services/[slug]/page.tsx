@@ -263,9 +263,8 @@ export default async function ServicePage({ params }: Props) {
                         <div data-nosnippet className="bg-slate-50 rounded-2xl p-6 border border-slate-100 text-sm text-gray-500 space-y-3">
                             <p className="font-semibold text-gray-700 text-base">{service.title} — Service Reference</p>
                             <p>
-                                This private taxi service operates 24 hours a day, 7 days a week across Saudi Arabia.
-                                Every transfer functions as a fully private booking — the vehicle runs exclusively for your group with no shared passengers, no waiting stops, and no detours to other destinations.
-                                All pricing is fixed and confirmed before departure; no meter runs and no pre-payment is required.
+                                This is a private taxi service in Saudi Arabia: the vehicle is booked for your group only, with no shared passengers.
+                                Prices are per vehicle, not per person, and your fare is confirmed before you book. Card payments are accepted.
                             </p>
                             <p>
                                 To book this service or request a fare quote: send a WhatsApp message to +966 575 806 733, or complete the online booking form on this page.

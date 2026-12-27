@@ -38,13 +38,25 @@ Haram Taxi Service is Saudi Arabia's leading private transportation provider, tr
 
 ## Popular Routes & Pricing (SAR)
 
-| Route | Distance | Starting Price |
-|-------|----------|----------------|
-| Makkah → Madinah | ~450 km | SAR 350 |
-| Madinah → Makkah | ~450 km | SAR 350 |
-| Jeddah → Makkah | ~80 km | SAR 120 |
-| Makkah → Jeddah Airport | ~85 km | SAR 130 |
-| Jeddah → Madinah | ~420 km | SAR 320 |
+Prices are per vehicle, one way unless noted.
+
+| Route | Sedan (Toyota Camry) | GMC Yukon |
+|-------|----------------------|-----------|
+| Jeddah Airport → Makkah hotel | SAR 300 | SAR 450 |
+| Makkah hotel → Jeddah Airport | SAR 250 | SAR 450 |
+| Jeddah Airport → Jeddah hotel | SAR 200 | SAR 300 |
+| Makkah ↔ Madinah (hotel to hotel) | SAR 400 | SAR 1,000 |
+| Makkah ↔ Madinah via Badr | SAR 500 | SAR 1,200 |
+| Jeddah Airport ↔ Madinah hotel | SAR 400 | SAR 1,000 |
+| Madinah Airport → Madinah hotel | SAR 150 | SAR 350 |
+| Makkah or Madinah Ziyarat | SAR 250 | SAR 450 |
+| Madinah Ziyarat + Wadi Jinn | SAR 350 | SAR 600 |
+| Masjid Aisha Meeqat | SAR 130 | SAR 250 |
+| Ji'ranah Meeqat | SAR 150 | SAR 300 |
+| Hotel ↔ Haramain train station (Makkah or Madinah) | SAR 130 | SAR 250 |
+| Jeddah → Taif and return | SAR 650 | SAR 1,000 |
+| Makkah → Taif and return | SAR 500 | SAR 1,000 |
+| Per hour | SAR 100 | SAR 130 |
 
 Full pricing: https://haramtaxiservice.com/pricing
 

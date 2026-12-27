@@ -13,7 +13,7 @@ export type Vehicle = {
 
 export const VEHICLES: Vehicle[] = [
     {
-        value: 'Toyota Camry', name: 'Toyota Camry', kind: 'Sedan', pax: 4, bags: 2, fare: 450,
+        value: 'Toyota Camry', name: 'Toyota Camry', kind: 'Sedan', pax: 4, bags: 2, fare: 400,
         img: '/toyota-camry-taxi-sedan.webp',
         text: 'For couples and small groups travelling with light luggage.',
     },
@@ -23,7 +23,7 @@ export const VEHICLES: Vehicle[] = [
         text: 'For families who need more seats and room for suitcases. Sliding doors help elderly passengers.',
     },
     {
-        value: 'GMC Yukon', name: 'GMC Yukon XL', kind: 'Full-size SUV', pax: 7, bags: 6, fare: 1000,
+        value: 'GMC Yukon', name: 'GMC Yukon', kind: 'Full-size SUV', pax: 7, bags: 6, fare: 1000,
         img: '/gmc-yukon-xl-taxi.webp',
         text: 'For families who prefer a large SUV, with a little more luggage space than the Staria.',
     },

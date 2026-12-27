@@ -8,11 +8,11 @@ export const HOME_FAQS = [
     },
     {
         question: 'How much is a taxi from Jeddah Airport to Makkah?',
-        answer: 'Starting prices are from SAR 250 in a Toyota Camry sedan, and from SAR 500 in a GMC Yukon. Family vans, group vans and minibuses are quoted on request. The final price depends on the vehicle, date and any extra stops.',
+        answer: 'Starting prices are from SAR 300 in a Toyota Camry sedan, and from SAR 450 in a GMC Yukon. Family vans, group vans and minibuses are quoted on request. The final price depends on the vehicle, date and any extra stops.',
     },
     {
         question: 'How much is a taxi from Makkah to Madinah?',
-        answer: 'From SAR 450 in a Toyota Camry, from SAR 550 in a Hyundai Staria and from SAR 1,000 in a GMC Yukon. Larger vehicles are quoted on request. The drive is about 435–450 km and usually takes 4–5 hours plus stops.',
+        answer: 'From SAR 400 in a Toyota Camry, from SAR 550 in a Hyundai Staria and from SAR 1,000 in a GMC Yukon. Going via Badr is from SAR 500 (Camry) or SAR 1,200 (GMC Yukon). Larger vehicles are quoted on request. The drive is about 435–450 km and usually takes 4–5 hours plus stops.',
     },
     {
         question: 'Can we stop for prayer or food on a long journey?',

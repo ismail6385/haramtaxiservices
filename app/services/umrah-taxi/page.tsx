@@ -214,7 +214,7 @@ const FAQS = [
     },
     {
         q: 'How are Umrah taxi fares calculated?',
-        a: 'Each quote depends on the vehicle, the pickup and destination, the date and time, the season, and any waiting time or extra stops. The full fare is confirmed before you book.',
+        a: 'Prices are per vehicle. Jeddah Airport to a Makkah hotel starts from SAR 300 in a Toyota Camry or SAR 450 in a GMC Yukon, Makkah to Madinah from SAR 400 or SAR 1,000, and Ziyarat from SAR 250 or SAR 450. Vans and minibuses depend on the vehicle, pickup and destination, date, season, waiting time and stops. The full fare is confirmed before you book.',
     },
     {
         q: 'Is the price per passenger or per vehicle?',
@@ -637,11 +637,37 @@ export default function UmrahTaxiPage() {
 
                 <div id="pricing" className="bg-brand-navy text-white rounded-lg p-8 sm:p-10 self-start">
                     <p className={`${eyebrow} text-brand-gold`}>Pricing</p>
-                    <h2 id="price-h" className="font-serif text-3xl font-bold mt-3">A quote per vehicle, confirmed before you book</h2>
-                    <p className="mt-4 text-white/70 leading-relaxed">
-                        We do not publish a fixed Umrah fare because trips differ so much. Every quote is for the whole vehicle, not per
-                        passenger, and is shaped by:
+                    <h2 id="price-h" className="font-serif text-3xl font-bold mt-3">Umrah taxi prices, per vehicle</h2>
+                    <p className="mt-4 text-white/70 leading-relaxed">Starting prices for the most-booked Umrah trips:</p>
+                    <table className="mt-5 w-full text-left text-[15px]">
+                        <caption className="sr-only">Umrah taxi starting prices in Saudi riyals</caption>
+                        <thead>
+                            <tr className="border-b border-white/25 text-xs uppercase tracking-[0.14em] text-white/55">
+                                <th scope="col" className="py-2 pr-3 font-semibold">Trip</th>
+                                <th scope="col" className="py-2 pr-3 font-semibold text-right">Sedan</th>
+                                <th scope="col" className="py-2 font-semibold text-right">GMC</th>
+                            </tr>
+                        </thead>
+                        <tbody className="divide-y divide-white/10">
+                            {[
+                                ['Jeddah Airport → Makkah hotel', '300', '450'],
+                                ['Makkah ↔ Madinah, hotel to hotel', '400', '1,000'],
+                                ['Madinah Airport → Madinah hotel', '150', '350'],
+                                ['Makkah or Madinah Ziyarat', '250', '450'],
+                                ['Masjid Aisha Meeqat', '130', '250'],
+                            ].map(([t, a, b]) => (
+                                <tr key={t}>
+                                    <th scope="row" className="py-2.5 pr-3 font-normal text-white/90">{t}</th>
+                                    <td className="py-2.5 pr-3 text-right font-bold text-brand-gold whitespace-nowrap">SAR {a}</td>
+                                    <td className="py-2.5 text-right font-bold whitespace-nowrap">SAR {b}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                    <p className="mt-3 text-sm text-white/60">
+                        Sedan = Toyota Camry (up to 4), GMC = GMC Yukon (up to 7). <Link href="/pricing" className="font-semibold text-white underline underline-offset-4">See the full price list</Link>.
                     </p>
+                    <p className="mt-6 text-white/70 leading-relaxed">Vans, minibuses and other trips are quoted for the whole vehicle, based on:</p>
                     <ul className="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 text-[15px]">
                         {[
                             'The vehicle you need',

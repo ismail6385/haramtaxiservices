@@ -5,12 +5,12 @@ import HomeHeroForm from './HomeHeroForm';
 
 // "From" prices are the lowest approved per-route prices in lib/routesData.ts.
 const ROUTES = [
-    { label: 'Jeddah Airport → Makkah', href: '/routes/jeddah-airport-to-makkah', from: 'From SAR 250' },
-    { label: 'Makkah → Madinah', href: '/routes/makkah-to-madinah', from: 'From SAR 450' },
-    { label: 'Madinah → Makkah', href: '/routes/madinah-to-makkah', from: 'From SAR 450' },
-    { label: 'Jeddah Airport → Madinah', href: '/routes/jeddah-airport-to-madinah', from: 'From SAR 450' },
+    { label: 'Jeddah Airport → Makkah', href: '/routes/jeddah-airport-to-makkah', from: 'From SAR 300' },
+    { label: 'Makkah → Madinah', href: '/routes/makkah-to-madinah', from: 'From SAR 400' },
+    { label: 'Madinah → Makkah', href: '/routes/madinah-to-makkah', from: 'From SAR 400' },
+    { label: 'Jeddah Airport → Madinah', href: '/routes/jeddah-airport-to-madinah', from: 'From SAR 400' },
     { label: 'Riyadh → Jeddah', href: '/routes/riyadh-to-jeddah', from: 'From SAR 1,500' },
-    { label: 'Makkah → Taif', href: '/routes/makkah-to-taif', from: 'Get a quote' },
+    { label: 'Makkah → Taif', href: '/routes/makkah-to-taif', from: 'Return from SAR 500' },
 ];
 
 const TRUST = [

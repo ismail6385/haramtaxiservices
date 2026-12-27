@@ -96,7 +96,7 @@ export default async function RoutePage({ params }: Props) {
         },
         "areaServed": "Saudi Arabia",
         "url": `https://haramtaxiservice.com/routes/${route.slug}`,
-        "offers": route.pricing.map(p => ({
+        "offers": route.pricing.filter(p => /\d/.test(p.price)).map(p => ({
             "@type": "Offer",
             "priceCurrency": "SAR",
             "price": p.price.replace(/[^0-9]/g, '') || "0",
