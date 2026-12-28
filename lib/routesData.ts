@@ -1066,12 +1066,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "madinah-to-makkah",
-        title: "Madinah to Makkah Taxi | Private Transfer 2027",
-        description: "Book a private taxi from Madinah to Makkah. Comfortable ride via Hijrah Highway. competitive quotes competitive quotes - WhatsApp for Quote. Stop at Meeqat included.",
+        title: "Madinah to Makkah Taxi | Hotel to Hotel from SAR 400, Miqat Stop",
+        description: "Private taxi from your Madinah hotel or airport to your Makkah hotel. Stop at Miqat Dhul Hulayfah for Ihram, optional Badr visit. Camry SAR 400, GMC SAR 1,000.",
         h1: "Madinah to Makkah Taxi Service",
         distance: "450 km",
         duration: "4 hours 30 minutes",
-        content: "Travel from the Prophet's City to the Holy City of Makkah. Our experienced drivers take you via the fast Hijrah Highway with an optional stop at Meeqat Dhul Hulayfah for those who wish to enter Ihram. Comfortable, air-conditioned vehicles ensure a smooth journey between the two holiest cities.",
+        content: "Travel from the Prophet's City to the Holy City of Makkah. Your driver stops at Miqat Dhul Hulayfah so you can enter Ihram, then takes the highway south to your Makkah hotel. A stop at Badr can be added on request.",
         pricingNote: "Via Badr (Ziyarat stop on the way): Toyota Camry from 500 SAR, GMC Yukon from 1,200 SAR.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 400 SAR", capacity: "4 Pax", luggage: "2 Bags" },
@@ -1081,8 +1081,9 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Coaster", price: "Get Quote", capacity: "17 Pax", luggage: "15 Bags" },
         ],
         faqs: [
-            { question: "Can we stop at Meeqat on the way?", answer: "Yes, our drivers will stop at Meeqat Dhul Hulayfah for you to enter Ihram before proceeding to Makkah." },
-            { question: "How long does it take from Madinah to Makkah?", answer: "The drive takes approximately 4.5 hours via the Hijrah Highway." }
+            { question: "Can we stop at the Miqat on the way?", answer: "Yes. The driver stops at Masjid Dhul Hulayfah (Abyar Ali) so you can pray and enter Ihram before continuing to Makkah." },
+            { question: "How long does it take from Madinah to Makkah?", answer: "About 4.5 hours for roughly 450 km, plus the Miqat stop and any breaks." },
+            { question: "How much is a taxi from Madinah to Makkah?", answer: "From SAR 400 in a Toyota Camry and SAR 1,000 in a GMC Yukon, per vehicle. Via Badr: SAR 500 / SAR 1,200." }
         ]
     },
     {
