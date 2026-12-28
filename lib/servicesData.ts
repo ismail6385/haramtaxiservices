@@ -1461,9 +1461,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "red-sea-taxi",
         title: "Red Sea Coast Taxi",
-        description: "Transport along the Red Sea coast from Jeddah to NEOM.",
-        content: "Explore Saudi Arabia's stunning Red Sea coastline. From Jeddah to Umluj, Al Wajh, and NEOM.",
-        features: ["Coastal Route", "Beach Access", "Diving Spots", "Scenic"],
+        description: "Private car along the Red Sea coast: Jeddah, KAEC, Yanbu, Umluj, Red Sea International Airport, Al Wajh and Duba.",
+        content: "Airport-to-resort transfers, beach trips and multi-day drives along Saudi Arabia's Red Sea coast, from Jeddah north to Umluj, Al Wajh, Duba and the NEOM area. Quoted per vehicle.",
+        features: ["Jeddah to Umluj", "Red Sea Airport pickups", "Multi-day coast trips", "Room for beach gear"],
         pricing: [{ title: "Transfer", price: "Get Quote" }],
         faqs: []
     },
