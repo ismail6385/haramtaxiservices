@@ -1397,9 +1397,9 @@ export const servicesData: ServiceData[] = [
     {
         slug: "visa-run-taxi",
         title: "Visa Run Taxi Service",
-        description: "Quick border run for visa renewal purposes.",
-        content: "Need to exit and re-enter Saudi Arabia for visa purposes? We provide efficient border run services to the nearest crossing.",
-        features: ["Fast Service", "Border Knowledge", "Wait & Return", "Multiple Borders"],
+        description: "Private car for a visa run to the nearest border — Bahrain, Qatar or Jordan — one way or there and back.",
+        content: "Need to exit and re-enter Saudi Arabia? We drive you from Riyadh, Dammam, Khobar or Tabuk to the nearest land border and back. Transport only — check your visa rules before you travel.",
+        features: ["Bahrain via the Causeway", "Qatar via Salwa", "Jordan from Tabuk", "Same-day return on request"],
         pricing: [{ title: "Visa Run", price: "Get Quote" }],
         faqs: []
     },
