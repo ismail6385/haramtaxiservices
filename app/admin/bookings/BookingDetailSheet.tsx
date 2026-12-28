@@ -26,7 +26,7 @@ import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Button } from '@/components/ui/button'
 import StatusBadge from './StatusBadge'
-import QuotationModal from './QuotationModal'
+import BookingDocumentModal, { type DocKind } from './BookingDocumentModal'
 import InvoiceModal from './InvoiceModal'
 import ReceiptModal from './ReceiptModal'
 import DriverVoucherModal from './DriverVoucherModal'
@@ -41,6 +41,7 @@ interface Props {
     onStatusChange: (id: string, status: BookingStatus) => void
     onDriverAssign: (id: string, driver: string) => Promise<void>
     onPriceUpdate: (id: string, price: number) => Promise<void>
+    onScheduleUpdate: (id: string, data: { pickup_date: string; pickup_time: string }) => Promise<boolean>
     onNoteSave: (id: string, note: string) => Promise<void>
     onPaymentUpdate: (id: string, data: { payment_status: PaymentStatus; payment_method?: PaymentMethod; amount_paid?: number }) => Promise<void>
     onRoundTripUpdate: (id: string, data: { is_round_trip: boolean; return_date?: string; return_time?: string }) => Promise<void>
@@ -137,7 +138,7 @@ function DetailShell({ variant, open, onClose, children }: {
 }
 
 export default function BookingDetailSheet({
-    booking, variant = 'sheet', open = true, onClose, onStatusChange, onDriverAssign, onPriceUpdate,
+    booking, variant = 'sheet', open = true, onClose, onStatusChange, onDriverAssign, onPriceUpdate, onScheduleUpdate,
     onNoteSave, onPaymentUpdate, onRoundTripUpdate, onDuplicate, onResendEmail,
     allBookings, updatingId,
 }: Props) {
@@ -160,7 +161,13 @@ export default function BookingDetailSheet({
     const [savingNote, setSavingNote] = useState(false)
 
     // Modal state
-    const [quoteOpen, setQuoteOpen] = useState(false)
+    const [doc, setDoc] = useState<{ kind: DocKind; revised?: boolean; autoSend?: boolean } | null>(null)
+
+    // Pickup date/time edit
+    const [scheduleEdit, setScheduleEdit] = useState(false)
+    const [dateInput, setDateInput] = useState('')
+    const [timeInput, setTimeInput] = useState('')
+    const [savingSchedule, setSavingSchedule] = useState(false)
     const [invoiceOpen, setInvoiceOpen] = useState(false)
     const [receiptOpen, setReceiptOpen] = useState(false)
     const [voucherOpen, setVoucherOpen] = useState(false)
@@ -204,6 +211,8 @@ export default function BookingDetailSheet({
         setDriverEdit(false)
         setPriceEdit(false)
         setNoteEdit(false)
+        setScheduleEdit(false)
+        setDoc(null)
         setRoundTrip(booking.is_round_trip ?? false)
         setReturnDate(booking.return_date ?? '')
         setReturnTime(booking.return_time ?? '')
@@ -278,6 +287,23 @@ export default function BookingDetailSheet({
         setSavingPrice(false)
         setPriceEdit(false)
         setPriceInput('')
+    }
+
+    const openScheduleEdit = () => {
+        setDateInput(booking.pickup_date || '')
+        setTimeInput((booking.pickup_time || '').slice(0, 5))
+        setScheduleEdit(true)
+    }
+
+    const handleScheduleSave = async (sendUpdate: boolean) => {
+        if (!dateInput || !timeInput) { toast.error('Choose a date and time'); return }
+        const unchanged = dateInput === booking.pickup_date && timeInput === (booking.pickup_time || '').slice(0, 5)
+        setSavingSchedule(true)
+        const ok = unchanged ? true : await onScheduleUpdate(booking.id, { pickup_date: dateInput, pickup_time: timeInput })
+        setSavingSchedule(false)
+        if (!ok) return
+        setScheduleEdit(false)
+        if (sendUpdate) setDoc({ kind: 'confirmation', revised: true, autoSend: true })
     }
 
     const handleNoteSave = async () => {
@@ -408,8 +434,11 @@ export default function BookingDetailSheet({
 
                         {/* Actions row 2 */}
                         <div className="flex gap-1.5">
-                            <button onClick={() => setQuoteOpen(true)} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-yellow-500/10 hover:bg-yellow-500/20 text-yellow-400 text-xs font-medium border border-yellow-500/20 transition-colors">
+                            <button onClick={() => setDoc({ kind: 'quotation' })} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-yellow-500/10 hover:bg-yellow-500/20 text-yellow-400 text-xs font-medium border border-yellow-500/20 transition-colors">
                                 <FileText className="w-3 h-3" /> Quote
+                            </button>
+                            <button onClick={() => setDoc({ kind: 'confirmation' })} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-sky-500/10 hover:bg-sky-500/20 text-sky-400 text-xs font-medium border border-sky-500/20 transition-colors">
+                                <FileText className="w-3 h-3" /> Booking
                             </button>
                             <button onClick={() => setInvoiceOpen(true)} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-purple-500/10 hover:bg-purple-500/20 text-purple-400 text-xs font-medium border border-purple-500/20 transition-colors">
                                 <FileText className="w-3 h-3" /> Invoice
@@ -521,8 +550,52 @@ export default function BookingDetailSheet({
                                                 </a>
                                             </div>
                                         </div>
-                                        <DetailRow icon={Calendar} label="Date">{booking.pickup_date}</DetailRow>
-                                        <DetailRow icon={Clock} label="Time">{booking.pickup_time}</DetailRow>
+                                        {scheduleEdit ? (
+                                            <div className="flex items-start gap-3">
+                                                <div className="w-8 h-8 rounded-lg bg-neutral-800 flex items-center justify-center shrink-0 mt-0.5">
+                                                    <Calendar className="w-4 h-4 text-neutral-500" />
+                                                </div>
+                                                <div className="flex-1 min-w-0 space-y-2">
+                                                    <p className="text-[11px] text-neutral-500">Change pickup date &amp; time</p>
+                                                    <div className="grid grid-cols-2 gap-2">
+                                                        <Input type="date" value={dateInput} onChange={e => setDateInput(e.target.value)}
+                                                            className="h-8 text-sm bg-neutral-800 border-neutral-600 text-white [color-scheme:dark]" aria-label="Pickup date" />
+                                                        <Input type="time" value={timeInput} onChange={e => setTimeInput(e.target.value)}
+                                                            className="h-8 text-sm bg-neutral-800 border-neutral-600 text-white [color-scheme:dark]" aria-label="Pickup time" />
+                                                    </div>
+                                                    <div className="flex flex-wrap gap-2">
+                                                        {booking.status === 'confirmed' && (
+                                                            <Button onClick={() => handleScheduleSave(true)} disabled={savingSchedule} size="sm"
+                                                                className="bg-yellow-500 text-black hover:bg-yellow-400 h-7 text-xs font-bold gap-1">
+                                                                {savingSchedule ? <Loader2 className="w-3 h-3 animate-spin" /> : <Send className="w-3 h-3" />} Save &amp; email updated PDF
+                                                            </Button>
+                                                        )}
+                                                        <Button onClick={() => handleScheduleSave(false)} disabled={savingSchedule} size="sm"
+                                                            className="bg-neutral-700 hover:bg-neutral-600 text-white h-7 text-xs">
+                                                            Save only
+                                                        </Button>
+                                                        <Button onClick={() => setScheduleEdit(false)} size="sm" variant="ghost" className="h-7 text-xs text-neutral-400">Cancel</Button>
+                                                    </div>
+                                                    <p className="text-[10px] text-neutral-600">The pickup reminder is reset and will be sent again before the new time.</p>
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <>
+                                                <div className="flex items-start gap-3">
+                                                    <div className="w-8 h-8 rounded-lg bg-neutral-800 flex items-center justify-center shrink-0 mt-0.5">
+                                                        <Calendar className="w-4 h-4 text-neutral-500" />
+                                                    </div>
+                                                    <div className="min-w-0">
+                                                        <p className="text-[11px] text-neutral-500 mb-0.5">Date</p>
+                                                        <div className="flex items-center gap-2 text-sm text-white font-medium leading-snug">
+                                                            {booking.pickup_date}
+                                                            <button onClick={openScheduleEdit} className="text-neutral-600 hover:text-neutral-300" aria-label="Edit pickup date and time"><Pencil className="w-3 h-3" /></button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <DetailRow icon={Clock} label="Time">{booking.pickup_time}</DetailRow>
+                                            </>
+                                        )}
 
                                         {/* Round trip toggle */}
                                         <div className="flex items-start gap-3">
@@ -665,6 +738,10 @@ export default function BookingDetailSheet({
                                                     <div className="flex items-center gap-2">
                                                         <span className="text-base font-bold text-green-400">SAR {booking.total_price.toLocaleString()}</span>
                                                         <button onClick={() => { setPriceInput(String(booking.total_price || '')); setPriceEdit(true) }} className="text-neutral-600 hover:text-neutral-300"><Pencil className="w-3 h-3" /></button>
+                                                        <button onClick={() => setDoc({ kind: 'quotation' })}
+                                                            className="ml-1 inline-flex items-center gap-1 h-6 px-2 rounded-md bg-yellow-500/15 hover:bg-yellow-500/25 text-yellow-400 text-[11px] font-semibold border border-yellow-500/30">
+                                                            <Send className="w-3 h-3" /> Quote PDF / email
+                                                        </button>
                                                     </div>
                                                 ) : (
                                                     <button onClick={() => setPriceEdit(true)} className="text-sm text-yellow-400 hover:text-yellow-300 flex items-center gap-1">
@@ -905,7 +982,8 @@ CREATE POLICY "Admin access" ON booking_logs
                     </div>
             </DetailShell>
 
-            <QuotationModal booking={booking} open={quoteOpen} onClose={() => setQuoteOpen(false)} />
+            <BookingDocumentModal booking={booking} open={!!doc} onClose={() => setDoc(null)}
+                kind={doc?.kind ?? 'quotation'} revised={doc?.revised} autoSend={doc?.autoSend} />
             <InvoiceModal booking={booking} open={invoiceOpen} onClose={() => setInvoiceOpen(false)} />
             <ReceiptModal booking={booking} open={receiptOpen} onClose={() => setReceiptOpen(false)} />
             <DriverVoucherModal booking={booking} open={voucherOpen} onClose={() => setVoucherOpen(false)} />

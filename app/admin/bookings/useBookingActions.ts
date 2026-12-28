@@ -96,6 +96,24 @@ export function useBookingActions({ supabase, getBooking, patch, onDuplicated }:
         } catch { toast.error('Failed to update price') }
     }, [supabase, patch, logAction])
 
+    /** Change pickup date/time. Resets the reminder so it goes out again for the new time. */
+    const handleScheduleUpdate = useCallback(async (id: string, data: { pickup_date: string; pickup_time: string }): Promise<boolean> => {
+        const prev = getBooking(id)
+        try {
+            const { error } = await supabase.from('bookings')
+                .update({ ...data, reminder_sent_at: null })
+                .eq('id', id)
+            if (error) throw error
+            patch(id, data)
+            toast.success('Pickup updated', { description: `${data.pickup_date} at ${data.pickup_time}` })
+            logAction(id, `Pickup changed to ${data.pickup_date} ${data.pickup_time}`, prev ? `From ${prev.pickup_date} ${prev.pickup_time}` : undefined)
+            return true
+        } catch {
+            toast.error('Failed to update pickup date/time')
+            return false
+        }
+    }, [supabase, getBooking, patch, logAction])
+
     const handleNoteSave = useCallback(async (id: string, note: string) => {
         try {
             const { error } = await supabase.from('bookings').update({ admin_notes: note || null }).eq('id', id)
@@ -169,6 +187,7 @@ export function useBookingActions({ supabase, getBooking, patch, onDuplicated }:
         handleStatusChange,
         handleDriverAssign,
         handlePriceUpdate,
+        handleScheduleUpdate,
         handleNoteSave,
         handlePaymentUpdate,
         handleRoundTripUpdate,

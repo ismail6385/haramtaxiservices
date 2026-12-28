@@ -66,9 +66,11 @@ export async function middleware(request: NextRequest) {
             }
         );
 
-        const { data: { session } } = await supabase.auth.getSession();
+        // getUser() verifies the token with Supabase Auth; getSession() only
+        // reads the cookie, which a client could forge.
+        const { data: { user } } = await supabase.auth.getUser();
 
-        if (!session) {
+        if (!user) {
             return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
         }
 

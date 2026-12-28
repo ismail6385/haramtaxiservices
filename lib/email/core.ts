@@ -76,10 +76,11 @@ ${preheader ? `<div style="display:none;max-height:0;overflow:hidden;opacity:0;"
 </html>`;
 }
 
-type SendArgs = { to: string; subject: string; html: string; text?: string; replyTo?: string };
+export type Attachment = { filename: string; content: string /* base64 */ };
+type SendArgs = { to: string; subject: string; html: string; text?: string; replyTo?: string; attachments?: Attachment[] };
 
 /** Sends one email. Throws if the email service is not configured or Resend rejects it. */
-export async function sendEmail({ to, subject, html, text, replyTo }: SendArgs) {
+export async function sendEmail({ to, subject, html, text, replyTo, attachments }: SendArgs) {
     if (!resend) throw new Error('Email service not configured (RESEND_API_KEY missing)');
     const { data, error } = await resend.emails.send({
         from: FROM,
@@ -88,6 +89,7 @@ export async function sendEmail({ to, subject, html, text, replyTo }: SendArgs) 
         html,
         ...(text ? { text } : {}),
         replyTo: replyTo || REPLY_TO,
+        ...(attachments?.length ? { attachments } : {}),
     });
     if (error) throw new Error(`Resend: ${error.message}`);
     return data;

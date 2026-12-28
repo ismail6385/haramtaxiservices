@@ -19,6 +19,7 @@ export type BookingRow = {
     return_date?: string | null;
     return_time?: string | null;
     created_at?: string | null;
+    total_price?: number | null;
 };
 
 type Email = { subject: string; html: string; text: string };
@@ -171,6 +172,47 @@ export function customerThankYou(b: BookingRow): Email {
             button(WHATSAPP_URL, 'WhatsApp us'),
     });
     return { subject, html, text: `Thank you for travelling with Haram Taxi Service. Book your next trip: ${SITE}/booking · WhatsApp ${PHONE_DISPLAY}` };
+}
+
+/* ------------------------------------------- customer: quotation / confirmation PDF */
+
+const sar = (n?: number | null) => (n ? `SAR ${Number(n).toLocaleString('en-US')}` : '');
+
+export function customerQuotation(b: BookingRow): Email {
+    const accept = `${WHATSAPP_URL}?text=${encodeURIComponent(`Hello Haram Taxi Service, I accept quotation ${ref(b.id)} (${sar(b.total_price)}).`)}`;
+    const subject = `Your quotation ${ref(b.id)} — ${sar(b.total_price)} · Haram Taxi Service`;
+    const html = layout({
+        title: 'Your price is ready',
+        preheader: `${b.pickup_location} → ${b.destination} · ${sar(b.total_price)} for the vehicle`,
+        body:
+            p(`Dear ${esc(b.customer_name)}, thank you for your request. Here is our price for your trip — the full quotation is attached as a PDF.`) +
+            details([...tripRows(b), ['Price', `${sar(b.total_price)} for the vehicle`]]) +
+            p(`<strong>To accept:</strong> tap the button below or reply to this email. Nothing is booked until you accept and we confirm.`) +
+            p(`If the date, time, route or vehicle changes, the price may change — just tell us and we will send a new quotation.`) +
+            button(accept, 'Accept on WhatsApp') +
+            button(`mailto:booking@haramtaxiservice.com?subject=${encodeURIComponent(`Accept quotation ${ref(b.id)}`)}`, 'Accept by email', '#1A1A1A'),
+    });
+    const text = `Quotation ${ref(b.id)}: ${b.pickup_location} → ${b.destination} on ${b.pickup_date} at ${time(b.pickup_time)} — ${sar(b.total_price)} for the vehicle. To accept, reply to this email or WhatsApp ${PHONE_DISPLAY}. PDF attached.`;
+    return { subject, html, text };
+}
+
+export function customerBookingDocument(b: BookingRow, revised: boolean): Email {
+    const subject = revised
+        ? `Updated booking ${ref(b.id)} — new time ${prettyDate(b.pickup_date)} ${time(b.pickup_time)}`
+        : `Booking confirmation ${ref(b.id)} — Haram Taxi Service`;
+    const html = layout({
+        title: revised ? 'Your booking has been updated' : 'Your booking confirmation',
+        preheader: `${prettyDate(b.pickup_date)} at ${time(b.pickup_time)} · ${b.pickup_location}`,
+        body:
+            p(revised
+                ? `Dear ${esc(b.customer_name)}, we have updated your booking as requested. The new details are below and in the attached PDF, which replaces any earlier confirmation.`
+                : `Dear ${esc(b.customer_name)}, your booking is confirmed. Your confirmation is attached as a PDF — keep it handy on your phone.`) +
+            details([...tripRows(b), ['Price', b.total_price ? `${sar(b.total_price)} for the vehicle` : '']]) +
+            p(`Please check the date and time. If anything is wrong, reply to this email or message us on WhatsApp.`) +
+            button(`${WHATSAPP_URL}?text=${encodeURIComponent(`Hello Haram Taxi Service, about my booking ${ref(b.id)}`)}`, 'Message us on WhatsApp'),
+    });
+    const text = `${revised ? 'Updated booking' : 'Booking confirmation'} ${ref(b.id)}: ${b.pickup_location} → ${b.destination} on ${b.pickup_date} at ${time(b.pickup_time)}. PDF attached. Changes? WhatsApp ${PHONE_DISPLAY}.`;
+    return { subject, html, text };
 }
 
 export { ADMIN_EMAIL };
