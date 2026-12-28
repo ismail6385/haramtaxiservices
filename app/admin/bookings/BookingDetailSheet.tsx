@@ -27,8 +27,7 @@ import { Textarea } from '@/components/ui/textarea'
 import { Button } from '@/components/ui/button'
 import StatusBadge from './StatusBadge'
 import BookingDocumentModal, { type DocKind } from './BookingDocumentModal'
-import InvoiceModal from './InvoiceModal'
-import ReceiptModal from './ReceiptModal'
+import EditBookingModal, { type BookingEdit } from './EditBookingModal'
 import DriverVoucherModal from './DriverVoucherModal'
 import type { Booking, BookingStatus, BookingLog, PaymentStatus, PaymentMethod } from './types'
 
@@ -42,6 +41,7 @@ interface Props {
     onDriverAssign: (id: string, driver: string) => Promise<void>
     onPriceUpdate: (id: string, price: number) => Promise<void>
     onScheduleUpdate: (id: string, data: { pickup_date: string; pickup_time: string }) => Promise<boolean>
+    onDetailsUpdate: (id: string, data: BookingEdit) => Promise<boolean>
     onNoteSave: (id: string, note: string) => Promise<void>
     onPaymentUpdate: (id: string, data: { payment_status: PaymentStatus; payment_method?: PaymentMethod; amount_paid?: number }) => Promise<void>
     onRoundTripUpdate: (id: string, data: { is_round_trip: boolean; return_date?: string; return_time?: string }) => Promise<void>
@@ -138,7 +138,7 @@ function DetailShell({ variant, open, onClose, children }: {
 }
 
 export default function BookingDetailSheet({
-    booking, variant = 'sheet', open = true, onClose, onStatusChange, onDriverAssign, onPriceUpdate, onScheduleUpdate,
+    booking, variant = 'sheet', open = true, onClose, onStatusChange, onDriverAssign, onPriceUpdate, onScheduleUpdate, onDetailsUpdate,
     onNoteSave, onPaymentUpdate, onRoundTripUpdate, onDuplicate, onResendEmail,
     allBookings, updatingId,
 }: Props) {
@@ -168,8 +168,7 @@ export default function BookingDetailSheet({
     const [dateInput, setDateInput] = useState('')
     const [timeInput, setTimeInput] = useState('')
     const [savingSchedule, setSavingSchedule] = useState(false)
-    const [invoiceOpen, setInvoiceOpen] = useState(false)
-    const [receiptOpen, setReceiptOpen] = useState(false)
+    const [editOpen, setEditOpen] = useState(false)
     const [voucherOpen, setVoucherOpen] = useState(false)
 
     // Round trip state
@@ -440,10 +439,10 @@ export default function BookingDetailSheet({
                             <button onClick={() => setDoc({ kind: 'confirmation' })} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-sky-500/10 hover:bg-sky-500/20 text-sky-400 text-xs font-medium border border-sky-500/20 transition-colors">
                                 <FileText className="w-3 h-3" /> Booking
                             </button>
-                            <button onClick={() => setInvoiceOpen(true)} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-purple-500/10 hover:bg-purple-500/20 text-purple-400 text-xs font-medium border border-purple-500/20 transition-colors">
+                            <button onClick={() => setDoc({ kind: 'invoice' })} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-purple-500/10 hover:bg-purple-500/20 text-purple-400 text-xs font-medium border border-purple-500/20 transition-colors">
                                 <FileText className="w-3 h-3" /> Invoice
                             </button>
-                            <button onClick={() => setReceiptOpen(true)} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 text-xs font-medium border border-emerald-500/20 transition-colors">
+                            <button onClick={() => setDoc({ kind: 'receipt' })} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 text-xs font-medium border border-emerald-500/20 transition-colors">
                                 <FileText className="w-3 h-3" /> Receipt
                             </button>
                             <button onClick={() => setVoucherOpen(true)} className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-400 text-xs font-medium border border-cyan-500/20 transition-colors">
@@ -453,6 +452,10 @@ export default function BookingDetailSheet({
 
                         {/* Actions row 3 */}
                         <div className="flex gap-1.5">
+                            <button onClick={() => setEditOpen(true)}
+                                className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-yellow-500 hover:bg-yellow-400 text-black text-xs font-bold transition-colors">
+                                <Pencil className="w-3 h-3" /> Edit details
+                            </button>
                             <button onClick={handleDuplicate} disabled={duplicating}
                                 className="flex-1 flex items-center justify-center gap-1 h-7 rounded-lg bg-neutral-700 hover:bg-neutral-600 text-neutral-300 text-xs font-medium border border-neutral-600 transition-colors disabled:opacity-50">
                                 {duplicating ? <Loader2 className="w-3 h-3 animate-spin" /> : <RotateCcw className="w-3 h-3" />} Duplicate
@@ -550,6 +553,12 @@ export default function BookingDetailSheet({
                                                 </a>
                                             </div>
                                         </div>
+                                        {booking.booking_type === 'hourly' && (
+                                            <DetailRow icon={Clock} label="Hourly hire">
+                                                {booking.hours ? `${booking.hours} h` : 'Hours not set'}
+                                                {booking.hourly_rate ? ` × SAR ${booking.hourly_rate.toLocaleString()}/h` : ''}
+                                            </DetailRow>
+                                        )}
                                         {scheduleEdit ? (
                                             <div className="flex items-start gap-3">
                                                 <div className="w-8 h-8 rounded-lg bg-neutral-800 flex items-center justify-center shrink-0 mt-0.5">
@@ -882,6 +891,17 @@ export default function BookingDetailSheet({
                                     {savingPayment ? <Loader2 className="w-4 h-4 animate-spin" /> : <CreditCard className="w-4 h-4" />}
                                     Save Payment Info
                                 </Button>
+                                <div className="grid grid-cols-2 gap-2">
+                                    <Button type="button" onClick={() => setDoc({ kind: 'invoice' })} variant="outline"
+                                        className="border-purple-500/30 bg-purple-500/10 text-purple-300 hover:bg-purple-500/20 hover:text-purple-200 gap-2 h-9 text-xs">
+                                        <FileText className="w-3.5 h-3.5" /> Invoice PDF / email
+                                    </Button>
+                                    <Button type="button" onClick={() => setDoc({ kind: 'receipt' })} variant="outline"
+                                        className="border-emerald-500/30 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20 hover:text-emerald-200 gap-2 h-9 text-xs">
+                                        <FileText className="w-3.5 h-3.5" /> Receipt PDF / email
+                                    </Button>
+                                </div>
+                                <p className="text-[10px] text-neutral-600">Save the payment first — the receipt uses the amount paid recorded here.</p>
                             </div>
                         )}
 
@@ -984,8 +1004,9 @@ CREATE POLICY "Admin access" ON booking_logs
 
             <BookingDocumentModal booking={booking} open={!!doc} onClose={() => setDoc(null)}
                 kind={doc?.kind ?? 'quotation'} revised={doc?.revised} autoSend={doc?.autoSend} />
-            <InvoiceModal booking={booking} open={invoiceOpen} onClose={() => setInvoiceOpen(false)} />
-            <ReceiptModal booking={booking} open={receiptOpen} onClose={() => setReceiptOpen(false)} />
+            <EditBookingModal booking={booking} open={editOpen} onClose={() => setEditOpen(false)}
+                onSave={onDetailsUpdate}
+                onSavedSendUpdate={() => setDoc({ kind: 'confirmation', revised: true, autoSend: true })} />
             <DriverVoucherModal booking={booking} open={voucherOpen} onClose={() => setVoucherOpen(false)} />
         </>
     )

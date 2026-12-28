@@ -20,6 +20,12 @@ export type BookingRow = {
     return_time?: string | null;
     created_at?: string | null;
     total_price?: number | null;
+    amount_paid?: number | null;
+    payment_status?: string | null;
+    payment_method?: string | null;
+    booking_type?: string | null;
+    hours?: number | null;
+    hourly_rate?: number | null;
 };
 
 type Email = { subject: string; html: string; text: string };
@@ -34,6 +40,19 @@ function prettyDate(d?: string | null) {
 }
 
 function tripRows(b: BookingRow): [string, unknown][] {
+    if (b.booking_type === 'hourly') {
+        return [
+            ['Reference', ref(b.id)],
+            ['Service', 'Hourly hire — car with driver'],
+            ['Start location', b.pickup_location],
+            ['Plan / area', b.destination],
+            ['Date', prettyDate(b.pickup_date)],
+            ['Start time', time(b.pickup_time)],
+            ['Hours', b.hours ? `${b.hours}` : ''],
+            ['Vehicle', b.vehicle_type],
+            ['Passengers', b.passengers],
+        ];
+    }
     return [
         ['Reference', ref(b.id)],
         ['Pickup', b.pickup_location],
@@ -214,5 +233,43 @@ export function customerBookingDocument(b: BookingRow, revised: boolean): Email 
     const text = `${revised ? 'Updated booking' : 'Booking confirmation'} ${ref(b.id)}: ${b.pickup_location} → ${b.destination} on ${b.pickup_date} at ${time(b.pickup_time)}. PDF attached. Changes? WhatsApp ${PHONE_DISPLAY}.`;
     return { subject, html, text };
 }
+
+const received = (b: BookingRow) =>
+    Number(b.amount_paid) > 0 ? Number(b.amount_paid) : b.payment_status === 'paid' ? Number(b.total_price) || 0 : 0;
+
+export function customerInvoice(b: BookingRow): Email {
+    const total = Number(b.total_price) || 0;
+    const paid = received(b);
+    const due = Math.max(0, total - paid);
+    const subject = `Invoice ${ref(b.id)} — ${sar(total)} · Haram Taxi Service`;
+    const html = layout({
+        title: 'Your invoice',
+        preheader: due ? `Balance due ${sar(due)}` : 'Paid in full — thank you',
+        body:
+            p(`Dear ${esc(b.customer_name)}, please find your invoice attached as a PDF.`) +
+            details([...tripRows(b), ['Total', sar(total)], ['Paid', paid ? sar(paid) : 'SAR 0'], ['Balance due', due ? sar(due) : 'SAR 0 — paid in full']]) +
+            p(due ? `Please quote reference <strong>${ref(b.id)}</strong> with your payment. Card payments are accepted; ask us on WhatsApp about other ways to pay.` : `This invoice is paid in full. Thank you!`) +
+            button(`${WHATSAPP_URL}?text=${encodeURIComponent(`Hello Haram Taxi Service, about invoice ${ref(b.id)}`)}`, 'Message us on WhatsApp'),
+    });
+    return { subject, html, text: `Invoice ${ref(b.id)}: total ${sar(total)}, paid ${sar(paid)}, balance ${sar(due)}. PDF attached.` };
+}
+
+export function customerReceipt(b: BookingRow): Email {
+    const total = Number(b.total_price) || 0;
+    const paid = received(b);
+    const left = Math.max(0, total - paid);
+    const subject = `Payment receipt ${ref(b.id)} — ${sar(paid)} received`;
+    const html = layout({
+        title: 'Payment received — thank you',
+        preheader: `${sar(paid)} received for booking ${ref(b.id)}`,
+        body:
+            p(`Dear ${esc(b.customer_name)}, we have received your payment. Your receipt is attached as a PDF.`) +
+            details([['Reference', ref(b.id)], ['Amount received', sar(paid)], ['Booking total', total ? sar(total) : ''], ['Balance remaining', total ? sar(left) : '']]) +
+            p(`Questions about this payment? Reply to this email or message us on WhatsApp.`),
+    });
+    return { subject, html, text: `Receipt ${ref(b.id)}: ${sar(paid)} received. Balance ${sar(left)}. PDF attached.` };
+}
+
+export const amountReceived = received;
 
 export { ADMIN_EMAIL };

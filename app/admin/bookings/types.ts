@@ -1,6 +1,7 @@
 export type BookingStatus = 'pending' | 'confirmed' | 'completed' | 'cancelled'
 export type PaymentStatus = 'unpaid' | 'partial' | 'paid'
 export type PaymentMethod = 'cash' | 'bank_transfer' | 'online' | 'other'
+export type BookingType = 'transfer' | 'hourly'
 
 export interface Booking {
     id: string
@@ -28,6 +29,10 @@ export interface Booking {
     payment_status?: PaymentStatus
     payment_method?: PaymentMethod
     amount_paid?: number
+    // Hourly hire (booking_type = 'hourly')
+    booking_type?: BookingType
+    hours?: number | null
+    hourly_rate?: number | null
 }
 
 export interface BookingLog {

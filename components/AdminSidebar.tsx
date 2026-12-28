@@ -18,6 +18,7 @@ import {
     UserCheck,
     DollarSign,
     Calendar,
+    Timer,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useState, useEffect } from 'react';
@@ -26,6 +27,7 @@ import { cn } from '@/lib/utils';
 const menuItems = [
     { name: 'Dashboard',  href: '/admin/dashboard',  icon: LayoutDashboard },
     { name: 'Bookings',   href: '/admin/bookings',   icon: CalendarCheck,  badge: true },
+    { name: 'Hourly Jobs', href: '/admin/hourly',    icon: Timer },
     { name: 'Calendar',   href: '/admin/calendar',   icon: Calendar },
     { name: 'Customers',  href: '/admin/customers',  icon: Users },
     { name: 'Drivers',    href: '/admin/drivers',    icon: UserCheck },

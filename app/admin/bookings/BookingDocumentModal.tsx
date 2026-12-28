@@ -8,7 +8,7 @@ import { toast } from 'sonner'
 import { downloadPDF, pdfToBase64, renderPDF } from './downloadPDF'
 import type { Booking } from './types'
 
-export type DocKind = 'quotation' | 'confirmation'
+export type DocKind = 'quotation' | 'confirmation' | 'invoice' | 'receipt'
 
 interface Props {
     booking: Booking | null
@@ -25,31 +25,55 @@ const NAVY = '#001f3f'
 const GOLD = '#d4af37'
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-function formatDate(d?: string) {
+const METHOD_LABEL: Record<string, string> = {
+    cash: 'Cash', bank_transfer: 'Bank transfer', online: 'Card / online', other: 'Other',
+}
+
+function formatDate(d?: string | null) {
     if (!d) return '—'
     const dt = new Date(`${d}T12:00:00`)
     if (Number.isNaN(dt.getTime())) return d
     return dt.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
 }
-const formatTime = (t?: string) => (t ? t.slice(0, 5) : '—')
+const formatTime = (t?: string | null) => (t ? t.slice(0, 5) : '—')
 const code = (id: string) => id.replace(/-/g, '').slice(0, 8).toUpperCase()
+const sar = (n: number) => `SAR ${n.toLocaleString('en-US', { maximumFractionDigits: 2 })}`
+
+/** Amount the customer has actually paid, as recorded on the Payment tab. */
+export function amountReceived(b: Booking) {
+    if (b.amount_paid && b.amount_paid > 0) return b.amount_paid
+    if (b.payment_status === 'paid' && b.total_price) return b.total_price
+    return 0
+}
+
+const META: Record<DocKind, { title: string; prefix: string; file: string }> = {
+    quotation: { title: 'Quotation', prefix: 'QT', file: 'Quotation' },
+    confirmation: { title: 'Booking Confirmation', prefix: 'BK', file: 'Booking' },
+    invoice: { title: 'Invoice', prefix: 'INV', file: 'Invoice' },
+    receipt: { title: 'Payment Receipt', prefix: 'RCP', file: 'Receipt' },
+}
 
 export default function BookingDocumentModal({ booking, open, onClose, kind, revised = false, autoSend = false }: Props) {
     const ref = useRef<HTMLDivElement>(null)
     const [busy, setBusy] = useState<'download' | 'email' | null>(null)
     const autoSentFor = useRef<string | null>(null)
 
-    const isQuote = kind === 'quotation'
-    const isRevised = !isQuote && revised
-    const hasPrice = !!booking?.total_price && booking.total_price > 0
+    const isRevised = kind === 'confirmation' && revised
+    const total = booking?.total_price && booking.total_price > 0 ? booking.total_price : 0
+    const received = booking ? amountReceived(booking) : 0
+    const balance = Math.max(0, total - received)
     const hasEmail = !!booking && EMAIL_RE.test((booking.customer_email || '').trim())
-    const canEmail = hasEmail && (!isQuote || hasPrice)
 
-    const docTitle = isQuote ? 'Quotation' : isRevised ? 'Updated Booking' : 'Booking Confirmation'
-    const docNo = booking ? `${isQuote ? 'QT' : 'BK'}-${code(booking.id)}` : ''
-    const filename = booking
-        ? `${isQuote ? 'Quotation' : isRevised ? 'Booking-Updated' : 'Booking'}-${code(booking.id)}.pdf`
-        : 'document.pdf'
+    const blocker =
+        !hasEmail ? 'No valid customer email on this booking.'
+            : (kind === 'quotation' || kind === 'invoice') && !total ? 'Set a price on the booking first.'
+                : kind === 'receipt' && !received ? 'Record a payment on the Payment tab first.'
+                    : null
+
+    const meta = META[kind]
+    const docTitle = isRevised ? 'Updated Booking' : meta.title
+    const docNo = booking ? `${meta.prefix}-${code(booking.id)}` : ''
+    const filename = booking ? `${isRevised ? 'Booking-Updated' : meta.file}-${code(booking.id)}.pdf` : 'document.pdf'
 
     const handleDownload = async () => {
         if (!ref.current) return
@@ -61,8 +85,7 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
 
     const handleEmail = async () => {
         if (!ref.current || !booking || busy) return
-        if (!hasEmail) { toast.error('No valid customer email on this booking'); return }
-        if (isQuote && !hasPrice) { toast.error('Set a price first'); return }
+        if (blocker) { toast.error(blocker); return }
         setBusy('email')
         try {
             const pdf = await renderPDF(ref.current)
@@ -82,45 +105,81 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
 
     // "Save & email update": send once the updated document has rendered.
     useEffect(() => {
-        if (!open || !autoSend || !booking) { if (!open) autoSentFor.current = null; return }
-        const key = `${booking.id}|${booking.pickup_date}|${booking.pickup_time}`
+        if (!open) { autoSentFor.current = null; return }
+        if (!autoSend || !booking) return
+        const key = `${kind}|${booking.id}|${booking.pickup_date}|${booking.pickup_time}`
         if (autoSentFor.current === key) return
         autoSentFor.current = key
         const t = setTimeout(() => { void handleEmail() }, 450)
         return () => clearTimeout(t)
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [open, autoSend, booking?.id, booking?.pickup_date, booking?.pickup_time])
+    }, [open, autoSend, kind, booking?.id, booking?.pickup_date, booking?.pickup_time])
 
     if (!booking) return null
 
+    const isHourly = booking.booking_type === 'hourly'
+    const hours = Number(booking.hours) || 0
+    const rate = Number(booking.hourly_rate) || 0
     const issued = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
 
-    const rows: [string, string][] = [
-        ['Pickup location', booking.pickup_location],
-        ['Drop-off', booking.destination],
-        ['Pickup date', formatDate(booking.pickup_date)],
-        ['Pickup time', formatTime(booking.pickup_time)],
-        ['Vehicle', booking.vehicle_type],
-        ['Passengers', String(booking.passengers)],
-        ['Bags', String(booking.luggage)],
-        ...(booking.is_round_trip ? [['Trip type', 'Round trip'] as [string, string]] : []),
-        ...(booking.return_date ? [['Return', `${formatDate(booking.return_date)}${booking.return_time ? ' at ' + formatTime(booking.return_time) : ''}`] as [string, string]] : []),
-        ...(!isQuote && booking.driver_assigned ? [['Driver', booking.driver_assigned] as [string, string]] : []),
-    ]
-
-    const notes = isQuote
+    const rows: [string, string][] = isHourly
         ? [
-            'The price is for the whole vehicle, in Saudi Riyal, for the trip described above.',
+            ['Service', 'Hourly hire — car with driver'],
+            ['Start location', booking.pickup_location],
+            ['Plan / area', booking.destination],
+            ['Date', formatDate(booking.pickup_date)],
+            ['Start time', formatTime(booking.pickup_time)],
+            ['Hours booked', hours ? `${hours} hour${hours === 1 ? '' : 's'}` : '—'],
+            ...(rate ? [['Rate', `${sar(rate)} per hour`] as [string, string]] : []),
+            ['Vehicle', booking.vehicle_type],
+            ['Passengers', String(booking.passengers)],
+        ]
+        : [
+            ['Pickup location', booking.pickup_location],
+            ['Drop-off', booking.destination],
+            ['Pickup date', formatDate(booking.pickup_date)],
+            ['Pickup time', formatTime(booking.pickup_time)],
+            ['Vehicle', booking.vehicle_type],
+            ['Passengers', String(booking.passengers)],
+            ['Bags', String(booking.luggage)],
+            ...(booking.is_round_trip ? [['Trip type', 'Round trip'] as [string, string]] : []),
+            ...(booking.return_date ? [['Return', `${formatDate(booking.return_date)}${booking.return_time ? ' at ' + formatTime(booking.return_time) : ''}`] as [string, string]] : []),
+        ]
+    if ((kind === 'confirmation' || kind === 'receipt') && booking.driver_assigned) rows.push(['Driver', booking.driver_assigned])
+
+    const lineDescription = isHourly
+        ? `Hourly hire · ${booking.vehicle_type} · ${formatDate(booking.pickup_date)} from ${formatTime(booking.pickup_time)}`
+        : `Private transfer · ${booking.pickup_location} → ${booking.destination} · ${formatDate(booking.pickup_date)} at ${formatTime(booking.pickup_time)} · ${booking.vehicle_type}${booking.is_round_trip ? ' · round trip' : ''}`
+    const lineQty = isHourly && hours && rate ? `${hours} h × ${sar(rate)}` : '1 trip'
+
+    const notes: Record<DocKind, string[]> = {
+        quotation: [
+            isHourly ? 'The price is for the vehicle with driver for the hours shown. Extra hours are charged at the hourly rate.' : 'The price is for the whole vehicle, in Saudi Riyal, for the trip described above.',
             'Nothing is booked until you accept this quotation and we confirm it.',
             'If the date, time, route, stops or vehicle change, the price may change — we will send a new quotation.',
             'Card payments are accepted.',
-        ]
-        : [
+        ],
+        confirmation: [
             'Please check the date, time and pickup point above.',
             'Be ready at the pickup point a few minutes early.',
             'Flight, hotel or plans changed? Message us on WhatsApp with your reference as soon as you can.',
             'Card payments are accepted.',
-        ]
+        ],
+        invoice: [
+            `Please quote reference #${code(booking.id)} with your payment.`,
+            'Card payments are accepted. Ask us on WhatsApp about other ways to pay.',
+        ],
+        receipt: [
+            'Please keep this receipt for your records.',
+            'Questions about a payment? Message us on WhatsApp with your reference.',
+        ],
+    }
+
+    const payBadge = received >= total && total > 0 ? { label: 'PAID', bg: '#16a34a' }
+        : received > 0 ? { label: 'PART PAID', bg: '#d97706' }
+            : { label: 'UNPAID', bg: '#dc2626' }
+
+    const label9: React.CSSProperties = { fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1.5px', color: '#888' }
 
     return (
         <Dialog open={open} onOpenChange={o => !o && onClose()}>
@@ -129,9 +188,9 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
                     <div>
                         <DialogTitle className="text-white">{docTitle}</DialogTitle>
                         <p className="text-[11px] text-neutral-500 mt-0.5 font-mono">
-                            {filename}{hasEmail ? ` → ${booking.customer_email}` : ' · no customer email'}
+                            {filename}{hasEmail ? ` → ${booking.customer_email}` : ''}
                         </p>
-                        {isQuote && !hasPrice && <p className="text-[11px] text-amber-400 mt-1">Set a price on the booking before emailing the quotation.</p>}
+                        {blocker && <p className="text-[11px] text-amber-400 mt-1">{blocker}</p>}
                     </div>
                     <div className="flex gap-2">
                         <Button onClick={handleDownload} disabled={!!busy} variant="outline" size="sm"
@@ -139,7 +198,7 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
                             {busy === 'download' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Download className="w-4 h-4" />}
                             Download PDF
                         </Button>
-                        <Button onClick={handleEmail} disabled={!!busy || !canEmail} size="sm"
+                        <Button onClick={handleEmail} disabled={!!busy || !!blocker} size="sm"
                             className="bg-yellow-500 text-black hover:bg-yellow-400 font-bold gap-2">
                             {busy === 'email' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
                             {busy === 'email' ? 'Sending…' : 'Email to customer'}
@@ -165,84 +224,146 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
                             <div style={{ fontSize: '22px', fontWeight: 800, color: GOLD, letterSpacing: '2px', textTransform: 'uppercase' }}>{docTitle}</div>
                             <div style={{ fontSize: '12px', color: '#555', fontFamily: 'monospace', marginTop: '4px' }}>{docNo}</div>
                             <div style={{ fontSize: '11px', color: '#888', marginTop: '2px' }}>Booking ref #{code(booking.id)}</div>
-                            <div style={{ fontSize: '11px', color: '#888', marginTop: '2px' }}>{isRevised ? 'Updated' : 'Issued'}: {issued}</div>
+                            <div style={{ fontSize: '11px', color: '#888', marginTop: '2px' }}>{isRevised ? 'Updated' : 'Date'}: {issued}</div>
+                            {(kind === 'invoice' || kind === 'receipt') && (
+                                <div style={{ display: 'inline-block', marginTop: '6px', background: payBadge.bg, color: '#fff', fontSize: '10px', fontWeight: 800, letterSpacing: '2px', padding: '3px 10px', borderRadius: '4px' }}>
+                                    {payBadge.label}
+                                </div>
+                            )}
                         </div>
                     </div>
 
                     {isRevised && (
                         <div style={{ background: '#fff7ed', border: '1px solid #fdba74', borderRadius: '8px', padding: '10px 14px', marginBottom: '18px', fontSize: '12px', color: '#9a3412', fontWeight: 600 }}>
-                            This updated confirmation replaces any earlier confirmation for booking #{code(booking.id)}. Please check the new date and time below.
+                            This updated confirmation replaces any earlier confirmation for booking #{code(booking.id)}. Please check the details below.
                         </div>
                     )}
 
                     {/* Parties */}
                     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', marginBottom: '22px' }}>
                         <div style={{ background: '#f8f9fb', borderLeft: `4px solid ${NAVY}`, padding: '14px 18px', borderRadius: '0 8px 8px 0' }}>
-                            <div style={{ fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1.5px', color: '#888', marginBottom: '6px' }}>{isQuote ? 'Quoted to' : 'Passenger'}</div>
+                            <div style={{ ...label9, marginBottom: '6px' }}>
+                                {kind === 'quotation' ? 'Quoted to' : kind === 'invoice' ? 'Bill to' : kind === 'receipt' ? 'Received from' : 'Passenger'}
+                            </div>
                             <div style={{ fontSize: '15px', fontWeight: 700, color: '#1a1a2e' }}>{booking.customer_name}</div>
                             <div style={{ fontSize: '12px', color: '#555', marginTop: '3px' }}>{booking.customer_phone}</div>
                             <div style={{ fontSize: '12px', color: '#555' }}>{booking.customer_email}</div>
                         </div>
                         <div style={{ background: '#f8f9fb', borderLeft: `4px solid ${GOLD}`, padding: '14px 18px', borderRadius: '0 8px 8px 0' }}>
-                            <div style={{ fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1.5px', color: '#888', marginBottom: '6px' }}>Service provider</div>
+                            <div style={{ ...label9, marginBottom: '6px' }}>Service provider</div>
                             <div style={{ fontSize: '15px', fontWeight: 700, color: '#1a1a2e' }}>Haram Taxi Service</div>
                             <div style={{ fontSize: '12px', color: '#555', marginTop: '3px' }}>WhatsApp +966 57 580 6733</div>
                             <div style={{ fontSize: '12px', color: '#555' }}>booking@haramtaxiservice.com</div>
                         </div>
                     </div>
 
-                    {/* Trip table */}
-                    <div style={{ fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1.5px', color: '#888', borderBottom: '1px solid #e5e7eb', paddingBottom: '6px', marginBottom: '10px' }}>
-                        Trip details
-                    </div>
-                    <table style={{ width: '100%', borderCollapse: 'collapse', marginBottom: '22px', fontSize: '12.5px' }}>
-                        <tbody>
-                            {rows.map(([label, value], i) => {
-                                const changed = isRevised && (label === 'Pickup date' || label === 'Pickup time')
-                                return (
-                                    <tr key={label} style={{ background: changed ? '#fffbeb' : i % 2 === 0 ? '#fff' : '#fafafa' }}>
-                                        <td style={{ padding: '9px 13px', color: '#666', borderBottom: '1px solid #f0f0f0', width: '36%' }}>{label}</td>
-                                        <td style={{ padding: '9px 13px', fontWeight: 600, color: '#222', borderBottom: '1px solid #f0f0f0' }}>{value}</td>
-                                    </tr>
-                                )
-                            })}
-                        </tbody>
-                    </table>
-
-                    {booking.special_requests && (
-                        <div style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '8px', padding: '12px 16px', marginBottom: '20px' }}>
-                            <div style={{ fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px', color: '#92400e', marginBottom: '4px' }}>Notes from the customer</div>
-                            <div style={{ fontSize: '12px', color: '#78350f', whiteSpace: 'pre-line' }}>{booking.special_requests}</div>
-                        </div>
-                    )}
-
-                    {/* Price */}
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px', marginBottom: '22px' }}>
-                        <div style={{ fontSize: '12px', color: '#555', lineHeight: 1.6, maxWidth: '55%' }}>
-                            {isQuote
-                                ? <>To accept, reply to our email or message us on WhatsApp <strong>+966 57 580 6733</strong> with reference <strong>#{code(booking.id)}</strong>.</>
-                                : <>Your reference is <strong>#{code(booking.id)}</strong>. Quote it on WhatsApp <strong>+966 57 580 6733</strong> for any change.</>}
-                        </div>
-                        <div style={{ background: NAVY, color: '#fff', borderRadius: '12px', padding: '18px 28px', textAlign: 'right', minWidth: '220px' }}>
-                            <div style={{ fontSize: '10px', letterSpacing: '1.5px', textTransform: 'uppercase', color: 'rgba(255,255,255,0.55)', marginBottom: '6px' }}>
-                                {isQuote ? 'Quoted price' : 'Agreed price'}
+                    {kind === 'invoice' || kind === 'receipt' ? (
+                        <>
+                            {/* Line item */}
+                            <div style={{ ...label9, borderBottom: '1px solid #e5e7eb', paddingBottom: '6px', marginBottom: '10px' }}>
+                                {kind === 'invoice' ? 'Services' : 'Payment for'}
                             </div>
-                            {hasPrice ? (
-                                <>
-                                    <div style={{ fontSize: '30px', fontWeight: 900, color: GOLD }}>SAR {booking.total_price!.toLocaleString('en-US')}</div>
-                                    <div style={{ fontSize: '11px', color: 'rgba(255,255,255,0.55)', marginTop: '2px' }}>for the whole vehicle</div>
-                                </>
-                            ) : (
-                                <div style={{ fontSize: '16px', fontWeight: 600, color: 'rgba(255,255,255,0.45)' }}>To be confirmed</div>
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginBottom: '18px', fontSize: '12px' }}>
+                                <thead>
+                                    <tr style={{ background: NAVY, color: '#fff' }}>
+                                        <th style={{ textAlign: 'left', padding: '9px 13px', fontSize: '10px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Description</th>
+                                        <th style={{ textAlign: 'left', padding: '9px 13px', fontSize: '10px', textTransform: 'uppercase', letterSpacing: '0.5px', width: '22%' }}>Qty</th>
+                                        <th style={{ textAlign: 'right', padding: '9px 13px', fontSize: '10px', textTransform: 'uppercase', letterSpacing: '0.5px', width: '20%' }}>Amount</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style={{ padding: '11px 13px', color: '#333', borderBottom: '1px solid #f0f0f0', lineHeight: 1.6 }}>{lineDescription}</td>
+                                        <td style={{ padding: '11px 13px', color: '#555', borderBottom: '1px solid #f0f0f0' }}>{lineQty}</td>
+                                        <td style={{ padding: '11px 13px', borderBottom: '1px solid #f0f0f0', textAlign: 'right', fontWeight: 700, color: '#1a1a2e' }}>{total ? sar(total) : 'TBC'}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            {/* Totals */}
+                            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '16px', marginBottom: '22px' }}>
+                                <div style={{ fontSize: '12px', color: '#555', lineHeight: 1.7 }}>
+                                    {kind === 'receipt' && (
+                                        <>
+                                            <div><strong>Received:</strong> {received ? sar(received) : '—'}</div>
+                                            {booking.payment_method && <div><strong>Method:</strong> {METHOD_LABEL[booking.payment_method] ?? booking.payment_method}</div>}
+                                            <div><strong>Date:</strong> {issued}</div>
+                                        </>
+                                    )}
+                                </div>
+                                <div style={{ background: '#f8f9fb', borderRadius: '10px', padding: '16px 20px', minWidth: '250px' }}>
+                                    {[
+                                        ['Total', total ? sar(total) : 'TBC'],
+                                        ['Paid', sar(received)],
+                                    ].map(([l, v]) => (
+                                        <div key={l} style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12px', marginBottom: '6px' }}>
+                                            <span style={{ color: '#666' }}>{l}</span><span style={{ fontWeight: 600 }}>{v}</span>
+                                        </div>
+                                    ))}
+                                    <div style={{ borderTop: `2px solid ${NAVY}`, paddingTop: '8px', display: 'flex', justifyContent: 'space-between' }}>
+                                        <span style={{ fontWeight: 800, color: NAVY, fontSize: '13px' }}>{kind === 'receipt' ? 'Balance remaining' : 'Balance due'}</span>
+                                        <span style={{ fontWeight: 900, color: NAVY, fontSize: '16px' }}>{total ? sar(balance) : 'TBC'}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </>
+                    ) : (
+                        <>
+                            {/* Trip table */}
+                            <div style={{ ...label9, borderBottom: '1px solid #e5e7eb', paddingBottom: '6px', marginBottom: '10px' }}>
+                                {isHourly ? 'Hire details' : 'Trip details'}
+                            </div>
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginBottom: '22px', fontSize: '12.5px' }}>
+                                <tbody>
+                                    {rows.map(([label, value], i) => (
+                                        <tr key={label} style={{ background: i % 2 === 0 ? '#fff' : '#fafafa' }}>
+                                            <td style={{ padding: '9px 13px', color: '#666', borderBottom: '1px solid #f0f0f0', width: '36%' }}>{label}</td>
+                                            <td style={{ padding: '9px 13px', fontWeight: 600, color: '#222', borderBottom: '1px solid #f0f0f0' }}>{value}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+
+                            {booking.special_requests && (
+                                <div style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '8px', padding: '12px 16px', marginBottom: '20px' }}>
+                                    <div style={{ fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px', color: '#92400e', marginBottom: '4px' }}>Notes from the customer</div>
+                                    <div style={{ fontSize: '12px', color: '#78350f', whiteSpace: 'pre-line' }}>{booking.special_requests}</div>
+                                </div>
                             )}
-                        </div>
-                    </div>
+
+                            {/* Price */}
+                            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px', marginBottom: '22px' }}>
+                                <div style={{ fontSize: '12px', color: '#555', lineHeight: 1.6, maxWidth: '55%' }}>
+                                    {kind === 'quotation'
+                                        ? <>To accept, reply to our email or message us on WhatsApp <strong>+966 57 580 6733</strong> with reference <strong>#{code(booking.id)}</strong>.</>
+                                        : <>Your reference is <strong>#{code(booking.id)}</strong>. Quote it on WhatsApp <strong>+966 57 580 6733</strong> for any change.</>}
+                                </div>
+                                <div style={{ background: NAVY, color: '#fff', borderRadius: '12px', padding: '18px 28px', textAlign: 'right', minWidth: '220px' }}>
+                                    <div style={{ fontSize: '10px', letterSpacing: '1.5px', textTransform: 'uppercase', color: 'rgba(255,255,255,0.55)', marginBottom: '6px' }}>
+                                        {kind === 'quotation' ? 'Quoted price' : 'Agreed price'}
+                                    </div>
+                                    {total ? (
+                                        <>
+                                            <div style={{ fontSize: '30px', fontWeight: 900, color: GOLD }}>{sar(total)}</div>
+                                            <div style={{ fontSize: '11px', color: 'rgba(255,255,255,0.55)', marginTop: '2px' }}>
+                                                {isHourly && hours && rate ? `${hours} h × ${sar(rate)}` : 'for the whole vehicle'}
+                                            </div>
+                                        </>
+                                    ) : (
+                                        <div style={{ fontSize: '16px', fontWeight: 600, color: 'rgba(255,255,255,0.45)' }}>To be confirmed</div>
+                                    )}
+                                </div>
+                            </div>
+                        </>
+                    )}
 
                     {/* Notes */}
                     <div style={{ background: '#f8f9fb', borderRadius: '8px', padding: '14px 18px', marginBottom: '22px' }}>
-                        <div style={{ fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px', color: '#888', marginBottom: '8px' }}>Good to know</div>
+                        <div style={{ fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px', color: '#888', marginBottom: '8px' }}>
+                            {kind === 'receipt' ? 'Thank you' : 'Good to know'}
+                        </div>
                         <ul style={{ paddingLeft: '16px', margin: 0 }}>
-                            {notes.map(t => <li key={t} style={{ fontSize: '11.5px', color: '#555', marginBottom: '4px', lineHeight: 1.5 }}>{t}</li>)}
+                            {notes[kind].map(t => <li key={t} style={{ fontSize: '11.5px', color: '#555', marginBottom: '4px', lineHeight: 1.5 }}>{t}</li>)}
                         </ul>
                     </div>
 

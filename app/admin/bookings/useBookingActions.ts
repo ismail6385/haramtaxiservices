@@ -4,6 +4,7 @@ import { useCallback, useRef, useState } from 'react'
 import { toast } from 'sonner'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import type { Booking, BookingStatus, PaymentMethod, PaymentStatus } from './types'
+import type { BookingEdit } from './EditBookingModal'
 
 // Booking actions shared by the bookings list (BookingsClient) and the full
 // booking page (BookingPageClient). Each caller decides how a change is
@@ -114,6 +115,24 @@ export function useBookingActions({ supabase, getBooking, patch, onDuplicated }:
         }
     }, [supabase, getBooking, patch, logAction])
 
+    /** Save edited booking details (only changed fields are passed in). */
+    const handleDetailsUpdate = useCallback(async (id: string, data: BookingEdit): Promise<boolean> => {
+        const timeChanged = 'pickup_date' in data || 'pickup_time' in data
+        try {
+            const { error } = await supabase.from('bookings')
+                .update(timeChanged ? { ...data, reminder_sent_at: null } : data)
+                .eq('id', id)
+            if (error) throw error
+            patch(id, Object.fromEntries(Object.entries(data).map(([k, v]) => [k, v ?? undefined])) as Partial<Booking>)
+            toast.success('Booking updated')
+            logAction(id, 'Details edited', Object.keys(data).join(', '))
+            return true
+        } catch (e) {
+            toast.error('Failed to update booking', { description: e instanceof Error ? e.message : undefined })
+            return false
+        }
+    }, [supabase, patch, logAction])
+
     const handleNoteSave = useCallback(async (id: string, note: string) => {
         try {
             const { error } = await supabase.from('bookings').update({ admin_notes: note || null }).eq('id', id)
@@ -161,6 +180,7 @@ export function useBookingActions({ supabase, getBooking, patch, onDuplicated }:
                 is_round_trip: booking.is_round_trip,
                 return_date: booking.return_date,
                 return_time: booking.return_time,
+                ...(booking.booking_type === 'hourly' ? { booking_type: 'hourly', hours: booking.hours, hourly_rate: booking.hourly_rate } : {}),
                 status: 'pending' as const,
             }
             const { data, error } = await supabase.from('bookings').insert([payload]).select().single()
@@ -188,6 +208,7 @@ export function useBookingActions({ supabase, getBooking, patch, onDuplicated }:
         handleDriverAssign,
         handlePriceUpdate,
         handleScheduleUpdate,
+        handleDetailsUpdate,
         handleNoteSave,
         handlePaymentUpdate,
         handleRoundTripUpdate,

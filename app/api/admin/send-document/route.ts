@@ -1,7 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { supabaseAdmin } from '@/lib/supabase-admin';
 import { isEmail, ref, sendEmail } from '@/lib/email/core';
-import { customerBookingDocument, customerQuotation, type BookingRow } from '@/lib/email/templates';
+import {
+    amountReceived, customerBookingDocument, customerInvoice, customerQuotation, customerReceipt, type BookingRow,
+} from '@/lib/email/templates';
 
 export const dynamic = 'force-dynamic';
 
@@ -24,7 +26,7 @@ export async function POST(request: NextRequest) {
     if (typeof bookingId !== 'string' || !UUID_RE.test(bookingId)) {
         return NextResponse.json({ error: 'Invalid booking id' }, { status: 400 });
     }
-    if (kind !== 'quotation' && kind !== 'confirmation') {
+    if (kind !== 'quotation' && kind !== 'confirmation' && kind !== 'invoice' && kind !== 'receipt') {
         return NextResponse.json({ error: 'Invalid document type' }, { status: 400 });
     }
     if (typeof pdf !== 'string' || !/^[A-Za-z0-9+/]+={0,2}$/.test(pdf)) {
@@ -42,16 +44,25 @@ export async function POST(request: NextRequest) {
     if (!isEmail(b.customer_email)) {
         return NextResponse.json({ error: 'This booking has no valid customer email' }, { status: 422 });
     }
-    if (kind === 'quotation' && !(Number(b.total_price) > 0)) {
-        return NextResponse.json({ error: 'Set a price before sending the quotation' }, { status: 422 });
+    if ((kind === 'quotation' || kind === 'invoice') && !(Number(b.total_price) > 0)) {
+        return NextResponse.json({ error: 'Set a price on the booking first' }, { status: 422 });
+    }
+    if (kind === 'receipt' && !(amountReceived(b) > 0)) {
+        return NextResponse.json({ error: 'Record a payment on the Payment tab first' }, { status: 422 });
     }
 
     const code = ref(b.id).slice(1);
     const isRevised = kind === 'confirmation' && revised === true;
-    const email = kind === 'quotation' ? customerQuotation(b) : customerBookingDocument(b, isRevised);
-    const filename = kind === 'quotation'
-        ? `Quotation-${code}.pdf`
-        : `Booking-${isRevised ? 'Updated-' : ''}${code}.pdf`;
+    const email =
+        kind === 'quotation' ? customerQuotation(b)
+            : kind === 'invoice' ? customerInvoice(b)
+                : kind === 'receipt' ? customerReceipt(b)
+                    : customerBookingDocument(b, isRevised);
+    const filename =
+        kind === 'quotation' ? `Quotation-${code}.pdf`
+            : kind === 'invoice' ? `Invoice-${code}.pdf`
+                : kind === 'receipt' ? `Receipt-${code}.pdf`
+                    : `Booking-${isRevised ? 'Updated-' : ''}${code}.pdf`;
 
     try {
         await sendEmail({ to: b.customer_email!.trim(), ...email, attachments: [{ filename, content: pdf }] });
@@ -60,7 +71,7 @@ export async function POST(request: NextRequest) {
         return NextResponse.json({ error: 'Email could not be sent' }, { status: 502 });
     }
 
-    const label = kind === 'quotation' ? 'Quotation' : isRevised ? 'Updated booking confirmation' : 'Booking confirmation';
+    const label = { quotation: 'Quotation', invoice: 'Invoice', receipt: 'Receipt', confirmation: isRevised ? 'Updated booking confirmation' : 'Booking confirmation' }[kind];
     await supabaseAdmin.from('booking_logs')
         .insert([{ booking_id: b.id, action: `${label} PDF emailed`, details: b.customer_email }])
         .then(() => undefined, () => undefined);
