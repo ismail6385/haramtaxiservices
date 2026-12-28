@@ -6213,22 +6213,22 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "madinah-to-yanbu",
-        title: "Madinah to Yanbu Taxi | Prophet's City to Red Sea Port — 220km",
-        description: "Private taxi from Madinah to Yanbu city. 220km west via Route 60, approximately 2.5 hours. Yanbu Al Bahr dive resort and Yanbu industrial zone served. Fixed rate.",
-        h1: "Madinah to Yanbu Taxi — 220km Red Sea Coast Transfer",
+        title: "Madinah to Yanbu Taxi | Private Car, About 220 km & 2.5 Hours",
+        description: "Private taxi from Madinah hotels or Madinah Airport to Yanbu Al Bahr, Yanbu Industrial City, Yanbu Airport or a Red Sea resort. Stop at Badr on request.",
+        h1: "Madinah to Yanbu Taxi — From the Prophet’s City to the Red Sea",
         distance: "220 km",
         duration: "2.5 hours",
-        content: "Travel from Madinah west to Yanbu on the Red Sea coast — a 220km drive taking approximately 2.5 hours via Route 60 through the Hejaz desert. Yanbu is a popular destination for Madinah-based pilgrims and expats heading to the Red Sea for diving, seafood, or connecting to Jeddah via the coastal highway. The route passes through the Hejaz plains before descending to the Red Sea coastal corridor. We pick up from all Madinah hotels and deliver to all Yanbu areas: Yanbu Al Bahr (old town and dive resort area), Yanbu Al Sinaiyah (industrial port), and all residential addresses.",
+        content: "Private taxi from Madinah to Yanbu on the Red Sea coast — about 220 km and around 2.5 hours of driving. Pickup from your Madinah hotel, a home, Madinah Airport (MED) or the Haramain station; drop-off in Yanbu Al Bahr, Yanbu Industrial City, Yanbu Airport (YNB) or a coastal resort. A stop at Badr can be added on request. Price per vehicle, confirmed on WhatsApp before you book.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
-            { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "7 Bags" },
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Madinah to Yanbu?", answer: "Madinah to Yanbu is approximately 220km and takes 2–2.5 hours via Route 60 west through the Hejaz plain to the Red Sea coast." },
-            { question: "What is Yanbu Al Bahr?", answer: "Yanbu Al Bahr is the historic old town and coastal resort area of Yanbu — known for world-class Red Sea diving, coral reefs, a waterfront corniche, and excellent seafood restaurants. It is distinct from the industrial port area (Yanbu Al Sinaiyah) 10km away." },
-            { question: "Can I go from Madinah to Jeddah via Yanbu?", answer: "Yes, though it adds significant distance compared to the direct Madinah–Jeddah Hijrah Highway route. Madinah → Yanbu → Jeddah via the coastal highway is approximately 580km and 6 hours. The direct Madinah → Jeddah route via Route 60 is 415km and 4 hours. The coastal route is scenic but not recommended purely for speed." }
+            { question: "How long is the drive from Madinah to Yanbu?", answer: "Madinah to Yanbu is about 220 km and takes around 2.5 hours of driving, plus any stops." },
+            { question: "What is the difference between Yanbu Al Bahr and Yanbu Industrial City?", answer: "Yanbu Al Bahr is the main city with the old town, corniche and most hotels. Yanbu Industrial City (Al Sinaiyah) is the Royal Commission industrial area, a separate zone along the coast. Tell us which one you need so the quote is right." },
+            { question: "Can I stop at Badr on the way?", answer: "Yes, on request. It adds time to the journey and is included in your quote." }
         ]
     },
     {
