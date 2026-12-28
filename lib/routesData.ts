@@ -5389,12 +5389,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "riyadh-to-madinah",
-        title: "Riyadh to Madinah Taxi | Private Umrah & Ziyarat Transfer — 840km",
-        description: "Book a trusted private taxi from Riyadh to Madinah (Al Madinah Al Munawwarah). 840km door-to-door transfer for Umrah pilgrims and Ziyarat visits — fixed rate, 24/7, WhatsApp booking. No pre-payment.",
-        h1: "Riyadh to Madinah Private Taxi — Umrah & Ziyarat Transfer",
-        distance: "840 km",
-        duration: "8–9 hours",
-        content: "Travelling from Riyadh to the Prophet's City — Al Madinah Al Munawwarah — is a journey of faith and intention. Our private taxi covers the 840km route via the Riyadh–Madinah Expressway (Route 60/65), passing through the central Najd plateau and into the Hejaz region. This is the preferred mode of travel for families and Umrah groups from Riyadh who want to arrive directly at their Madinah hotel — whether in the Central Area (Al Markaziyah), near Masjid Al-Nabawi, or in the outer residential zones — without transfers or shared schedules. We include scheduled prayer and rest stops on this long-distance route, and all drivers are trained for overnight intercity travel. Departures available from any Riyadh district: King Abdullah Financial District (KAFD), Olaya, Diplomatic Quarter, King Khalid International Airport (RUH), or any hotel. Drop-off at all Madinah hotels, Prince Mohammad Bin Abdulaziz Airport (MED), or the Haramain High Speed Railway Station.",
+        title: "Riyadh to Madinah Taxi | Private Car, ≈850 km, Overnight or Day Trip",
+        description: "Private taxi from your Riyadh home or RUH airport to your Madinah hotel, about 850 km via Qassim. Leave after Isha, arrive by morning. Quoted per vehicle.",
+        h1: "Riyadh to Madinah Taxi — Leave After Isha, Wake Up in the Prophet’s City",
+        distance: "About 850 km",
+        duration: "8–9 hours driving",
+        content: "Private car with driver from Riyadh to Madinah, about 850 km via Buraidah in Qassim. Most families leave after Isha and arrive in the morning; a daytime drive or a night in Qassim are also possible. Priced per vehicle and confirmed on WhatsApp.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -5402,13 +5402,9 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long is the drive from Riyadh to Madinah by private taxi?", answer: "The Riyadh to Madinah journey is approximately 840km and takes 8–9 hours via Route 65. We include scheduled prayer and rest stops. For overnight travel (recommended to avoid daytime heat), we recommend departing after Isha prayer and arriving in Madinah before Fajr." },
-            { question: "Can I book a Riyadh to Madinah taxi for Umrah?", answer: "Yes — this is one of our most requested routes for Riyadh-based pilgrims performing Umrah. We provide direct, door-to-door transfer from your Riyadh address to your Madinah hotel. Families with children, elderly pilgrims, and those with heavy luggage find a private taxi far more comfortable than the bus or train alternatives." },
-            { question: "What is the cheapest way to travel from Riyadh to Madinah?", answer: "The SAPTCO bus is the cheapest option at approximately SAR 100–150 per person. The Haramain Train from Riyadh's King Abdulaziz Station connects via Qassim but is not a direct Riyadh–Madinah service. A private taxi is priced per vehicle, making it cost-effective for families of 4–7 when split per head." },
-            { question: "Can I be dropped off directly at Masjid Al-Nabawi in Madinah?", answer: "Our drivers drop you at the closest permitted vehicle access point to your specific hotel in Madinah. If your hotel is within the Markaziyah zone near the Prophet's Mosque, you will be within a very short walk of the mosque entrance." },
-            { question: "Is there a Riyadh to Madinah train?", answer: "There is no direct train from Riyadh to Madinah currently. The Haramain High Speed Rail connects Madinah to Makkah, Jeddah, and KAEC — but not directly to Riyadh. A private taxi remains the most direct, flexible door-to-door option from Riyadh." },
-            { question: "Can you pick me up from King Khalid Airport (KKIA) and drop me at Madinah Airport (MED)?", answer: "Yes. We provide airport-to-airport transfers between KKIA (RUH) in Riyadh and Prince Mohammad Bin Abdulaziz Airport (MED) in Madinah. We track both flights and coordinate departure timing accordingly." },
-            { question: "What time should I depart Riyadh to reach Madinah before Fajr?", answer: "For Fajr timing in Madinah, we recommend departing Riyadh no later than 10pm. A 9-hour drive with one rest stop brings you to Madinah around 7am. For overnight Umrah departures, many pilgrims choose to leave after Isha prayer (approx. 9:30–10pm) to arrive fresh for morning prayers at Masjid Al-Nabawi." }
+            { question: "How long is the drive from Riyadh to Madinah?", answer: "About 850 km and 8–9 hours of driving, so roughly 9–10.5 hours door to door with prayer and rest stops." },
+            { question: "Is there a direct train from Riyadh to Madinah?", answer: "No. The Haramain train runs between Madinah, Makkah and Jeddah, and the northern line from Riyadh goes to Qassim and Hail. Flying or driving are the direct options." },
+            { question: "Can I be dropped off at Masjid an-Nabawi?", answer: "We drop you at your hotel, or the nearest point cars can reach when roads in the central area are closed to traffic." }
         ]
     },
     {
