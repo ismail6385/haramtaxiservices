@@ -6429,12 +6429,12 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "makkah-to-tabuk",
-        title: "Makkah to Tabuk Taxi | Long Distance Transfer — 1,400km, 13 Hours",
-        description: "Long-distance private taxi from Makkah to Tabuk Region. 1,400km via the Red Sea coastal highway north. Scheduled rest stops, two drivers for safety. Fixed rate.",
-        h1: "Makkah to Tabuk Taxi — 1,400km Holy City to Northwest Saudi Transfer",
-        distance: "1,400 km",
-        duration: "13 hours",
-        content: "Long-distance private taxi from Makkah Al-Mukarramah to Tabuk — gateway to northwest Saudi Arabia including Neom, Al Ula, and Haql. The 1,400km journey follows the Red Sea coastal highway north through Jeddah, Yanbu, and Al Wajh into Tabuk, taking approximately 13 hours with scheduled rest stops. Popular with Tabuk residents returning home after Hajj or Umrah. We assign two drivers for this distance to ensure safe and comfortable travel.",
+        title: "Makkah to Tabuk Taxi | Private Car via Madinah or the Red Sea Coast",
+        description: "Private taxi from your Makkah hotel to Tabuk, about 1,050–1,100 km via Madinah. Break or stay overnight in Madinah, or take the coast road. Quoted per car.",
+        h1: "Makkah to Tabuk Taxi — One Car, All the Way North",
+        distance: "About 1,050–1,100 km",
+        duration: "11–12 hours driving",
+        content: "Long-distance private taxi from Makkah to Tabuk. The usual road goes inland via Madinah (about 1,050–1,100 km, 11–12 hours of driving), where you can stop to pray or stay the night. The coastal road through Jeddah, Yanbu, Al Wajh and Duba is longer, at about 1,300 km. Priced per vehicle and confirmed on WhatsApp.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "3 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
@@ -6442,8 +6442,8 @@ export const routesData: RouteData[] = [
             { vehicle: "Toyota Hiace", price: "Get Quote", capacity: "11 Pax", luggage: "10 Bags" },
         ],
         faqs: [
-            { question: "How long does the Makkah to Tabuk drive take?", answer: "Makkah to Tabuk is approximately 1,400km and takes 13–14 hours via the Red Sea coastal highway through Yanbu and Al Wajh. Scheduled rest stops approximately every 3–4 hours." },
-            { question: "Do you assign two drivers for the Makkah to Tabuk journey?", answer: "Yes — for journeys over 10 hours, we assign two drivers who alternate. This ensures safety and that no single driver exceeds regulated driving hours." }
+            { question: "How long does the Makkah to Tabuk drive take?", answer: "About 11–12 hours of driving via Madinah, so 12–14 hours door to door with prayer and rest stops. The coastal road takes about 13–14 hours of driving." },
+            { question: "Can we stay overnight in Madinah on the way?", answer: "Yes. Madinah is about 4.5 hours from Makkah on the inland road. You can pray at Masjid an-Nabawi or stay the night and continue to Tabuk the next day." }
         ]
     },
     {
