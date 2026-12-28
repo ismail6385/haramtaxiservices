@@ -1305,18 +1305,19 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "riyadh-to-dammam",
-        title: "Riyadh to Dammam Taxi | Corporate & Private Transfer",
-        description: "Book a private taxi from Riyadh to Dammam or Al Khobar. 4-hour direct transfer for executives and families in VIP GMC SUVs.",
-        h1: "Riyadh to Dammam Taxi Service",
+        title: "Riyadh to Dammam Taxi | Private Car from SAR 500, About 4 Hours",
+        description: "Private taxi from Riyadh or RUH Airport to Dammam, Al Khobar, Dhahran or DMM Airport. About 400 km and 4 hours. Camry from SAR 500, GMC Yukon from SAR 1,000.",
+        h1: "Riyadh to Dammam Taxi — Private Car from SAR 500",
         distance: "400 km",
         duration: "4 hours",
-        content: "Travel across Saudi Arabia's major corporate corridor. Our Riyadh to Dammam taxi service provides a direct, uninterrupted 4-hour transfer. Avoid crowded airports and travel door-to-door in our spacious GMC Yukons or Toyota Camrys, arriving directly at your hotel or business meeting in Khobar or Dammam.",
+        content: "Private taxi from Riyadh to Dammam — about 400 km east on Highway 40, around 4 hours of driving. Pickup anywhere in Riyadh or at King Khalid International Airport (RUH); drop-off in Dammam, Al Khobar, Dhahran, Qatif, Jubail or King Fahd International Airport (DMM). Price per vehicle, confirmed on WhatsApp before you book.",
         pricing: [
             { vehicle: "Toyota Camry", price: "From 500 SAR", capacity: "4 Pax", luggage: "2 Bags" },
-            { vehicle: "GMC Yukon XL", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "6 Bags" },
+            { vehicle: "GMC Yukon", price: "From 1,000 SAR", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
-            { question: "Do you drop off in Al Khobar as well?", answer: "Yes, we drop off anywhere in the Eastern Province including Dammam, Dhahran, and Al Khobar." }
+            { question: "How long is the drive from Riyadh to Dammam?", answer: "About 400 km and around 4 hours of driving on Highway 40. With one short stop, plan for 4 to 4.5 hours door to door." },
+            { question: "Do you drop off in Al Khobar as well?", answer: "Yes, we drop off anywhere in the Eastern Province including Dammam, Dhahran, Al Khobar, Jubail and King Fahd International Airport (DMM)." }
         ]
     },
     {
