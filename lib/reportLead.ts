@@ -1,0 +1,13 @@
+// Fire-and-forget backup of a quote form to /api/lead, so the admin inbox gets
+// the details even if the visitor never presses send in WhatsApp.
+// Safe to call from client components; never throws, never blocks.
+export function reportLead(message: string) {
+    if (typeof window === 'undefined') return;
+    try {
+        const body = JSON.stringify({ page: window.location.pathname, message });
+        if (navigator.sendBeacon && navigator.sendBeacon('/api/lead', new Blob([body], { type: 'application/json' }))) return;
+        fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true }).catch(() => {});
+    } catch {
+        /* never block the WhatsApp hand-off */
+    }
+}

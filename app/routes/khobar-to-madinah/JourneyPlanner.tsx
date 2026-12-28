@@ -2,6 +2,7 @@
 
 import { useId, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 
@@ -60,6 +61,7 @@ export default function JourneyPlanner() {
             aria-labelledby={`${id}-h`}
             onSubmit={e => {
                 e.preventDefault();
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
             }}
         >

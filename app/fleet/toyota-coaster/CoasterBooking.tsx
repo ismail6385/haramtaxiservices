@@ -3,6 +3,7 @@
 import { useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 const SEATS = 17;
@@ -139,6 +140,7 @@ export default function CoasterBooking() {
                 setErrors(next);
                 const first = Object.keys(next)[0];
                 if (first) { document.getElementById(`${id}-${first}`)?.focus(); return; }
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
                 setSent(true);
             }}

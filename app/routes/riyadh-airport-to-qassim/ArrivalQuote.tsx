@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 
@@ -113,6 +114,7 @@ export default function ArrivalQuote() {
                 if (!date) next.date = 'Choose your landing date.';
                 setErrors(next);
                 if (next.date) { document.getElementById(`${id}-date`)?.focus(); return; }
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
                 setSent(true);
             }}

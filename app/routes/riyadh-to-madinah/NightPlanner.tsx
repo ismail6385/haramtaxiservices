@@ -3,6 +3,7 @@
 import { useEffect, useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { BREAKS, DEPARTURES, DRIVE, ZIYARAT, addHours, sar } from './options';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 // Values match the main booking form (lib/supabase.ts)
@@ -122,6 +123,7 @@ export default function NightPlanner() {
                 setErrors(next);
                 const first = Object.keys(next)[0];
                 if (first) { document.getElementById(`${id}-${first}`)?.focus(); return; }
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
                 setSent(true);
             }}

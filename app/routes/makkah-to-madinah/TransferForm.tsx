@@ -3,6 +3,7 @@
 import { useEffect, useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { VEHICLES, fareLabel } from './vehicles';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 
@@ -113,6 +114,7 @@ export default function TransferForm() {
                     return;
                 }
                 setError('');
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
                 setSent(true);
             }}

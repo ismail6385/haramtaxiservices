@@ -3,6 +3,7 @@
 import { useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 
@@ -76,6 +77,7 @@ export default function TripPlanner({ variant = 'light', className, heading = 'P
             className={cn(dark ? 'text-white' : 'text-gray-900', className)}
             onSubmit={(e) => {
                 e.preventDefault();
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
             }}
             aria-labelledby={`${id}-title`}

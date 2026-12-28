@@ -3,6 +3,7 @@
 import { useId, useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { cn } from '@/lib/utils';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 
@@ -183,7 +184,7 @@ export default function HomeHeroForm() {
                     Get a Quote →
                 </button>
                 <a href={waHref} target="_blank" rel="noopener noreferrer"
-                    onClick={e => { if (!validate()) e.preventDefault(); }}
+                    onClick={e => { if (!validate()) { e.preventDefault(); return; } reportLead(waText); }}
                     className="min-h-[54px] rounded-xl bg-[#1FAF54] hover:bg-[#1a9a49] text-white font-bold inline-flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold focus-visible:ring-offset-2">
                     Quote on WhatsApp
                 </a>

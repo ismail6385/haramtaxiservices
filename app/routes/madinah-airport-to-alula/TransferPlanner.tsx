@@ -3,6 +3,7 @@
 import { useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 const PICKUP = 'Madinah Airport (MED) — Prince Mohammad bin Abdulaziz International Airport';
@@ -102,6 +103,7 @@ export default function TransferPlanner() {
                     return;
                 }
                 setError('');
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
                 setSent(true);
             }}

@@ -4,6 +4,7 @@ import { useEffect, useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { EAST, RIYADH, TRIP_TYPES } from './options';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 
@@ -131,6 +132,7 @@ export default function CorridorQuote() {
                 setErrors(next);
                 const first = Object.keys(next)[0];
                 if (first) { document.getElementById(`${id}-${first}`)?.focus(); return; }
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
                 setSent(true);
             }}

@@ -3,6 +3,7 @@
 import { useEffect, useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 
@@ -173,6 +174,7 @@ export default function UmrahPlanner() {
             aria-labelledby={`${id}-h`}
             onSubmit={e => {
                 e.preventDefault();
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
                 setSent(true);
             }}

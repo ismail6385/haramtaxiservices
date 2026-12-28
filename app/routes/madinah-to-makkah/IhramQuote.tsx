@@ -3,6 +3,7 @@
 import { useEffect, useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { FARES, MADINAH_PICKUPS, sar } from './options';
+import { reportLead } from '@/lib/reportLead';
 
 const WHATSAPP = '966575806733';
 const lbl = 'block text-[12px] font-bold uppercase tracking-[0.14em] text-gray-600 mb-1.5';
@@ -102,6 +103,7 @@ export default function IhramQuote() {
                 setErrors(next);
                 const first = Object.keys(next)[0];
                 if (first) { document.getElementById(`${id}-${first}`)?.focus(); return; }
+                reportLead(message);
                 window.open(waHref, '_blank', 'noopener,noreferrer');
                 setSent(true);
             }}

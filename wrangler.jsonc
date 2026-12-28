@@ -1,12 +1,17 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "haramtaxiservices",
-  "main": ".open-next/worker.js",
+  // custom-worker.ts wraps .open-next/worker.js and adds the cron handler
+  "main": "custom-worker.ts",
   "compatibility_date": "2024-09-23",
   "compatibility_flags": ["nodejs_compat"],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
+  },
+  // Hourly: pickup reminder emails (see app/api/cron/reminders)
+  "triggers": {
+    "crons": ["0 * * * *"]
   },
   "observability": {
     "enabled": true

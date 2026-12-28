@@ -193,8 +193,9 @@ export default function BookingForm(_props: BookingFormProps) {
             if (error) throw error;
             fetch('/api/send-booking-emails', {
                 method: 'POST',
+                keepalive: true,
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ booking, price: null }),
+                body: JSON.stringify({ bookingId }),
             }).catch(err => console.error('Booking saved; email failed:', err));
             setRef(bookingId.slice(0, 8).toUpperCase());
             setStep(3);
