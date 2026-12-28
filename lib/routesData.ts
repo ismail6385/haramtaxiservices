@@ -5046,20 +5046,21 @@ export const routesData: RouteData[] = [
     },
     {
         slug: "madinah-to-dammam",
-        title: "Madinah to Dammam Taxi | Eastern Province Direct Transfer",
-        description: "Private taxi from Madinah hotel to Dammam and Al Khobar. Comfortable 11-hour long-distance service after Ziyarat.",
-        h1: "Madinah to Dammam Taxi Service",
-        distance: "1,200 km",
-        duration: "11 - 12 hours",
-        content: "Returning to the Eastern Province after visiting Madinah? Our private taxi service covers the full 1,200km from your Madinah hotel directly to your home or office in Dammam, Khobar, or Dhahran. Our vehicles are prepared for long-haul comfort with ample luggage space and experienced drivers who know the route well.",
+        title: "Madinah to Dammam Taxi | Private Car to Khobar & Dhahran, ≈1,250 km",
+        description: "Private taxi from your Madinah hotel to Dammam, Khobar, Dhahran or Jubail — about 1,200–1,250 km via Qassim and Riyadh, in one day or with a night on the way.",
+        h1: "Madinah to Dammam Taxi — From the Prophet’s City Home to the Eastern Province",
+        distance: "About 1,200–1,250 km",
+        duration: "11.5–12.5 hours driving",
+        content: "Private car with driver from your Madinah hotel to Dammam, Al Khobar, Dhahran, Qatif or Jubail. The usual road runs via Buraidah and Riyadh, about 1,200–1,250 km. Do it in one day or stay a night in Buraidah or Riyadh. Priced per vehicle and confirmed on WhatsApp.",
         pricing: [
             { vehicle: "Toyota Camry", price: "Get Quote", capacity: "4 Pax", luggage: "2 Bags" },
             { vehicle: "GMC Yukon XL", price: "Get Quote", capacity: "7 Pax", luggage: "6 Bags" },
             { vehicle: "Hyundai Staria", price: "Get Quote", capacity: "7 Pax", luggage: "5 Bags" },
         ],
         faqs: [
-            { question: "Can you pick me up from my Madinah hotel?", answer: "Yes, we pick up directly from your hotel lobby in Madinah — including hotels near Masjid Nabawi — at your schedule time." },
-            { question: "Do you serve Dhahran and Jubail as well?", answer: "Yes, our Eastern Province drop-off covers Dammam, Al Khobar, Dhahran, Jubail, and surrounding areas." }
+            { question: "Can you pick me up from my Madinah hotel?", answer: "Yes — from any Madinah hotel, including those near Masjid an-Nabawi, or from Madinah Airport." },
+            { question: "Can we split the drive over two days?", answer: "Yes. Stay a night in Buraidah or Riyadh and continue the next day; it is included in the quote." },
+            { question: "Do you drop in Khobar, Dhahran and Jubail as well?", answer: "Yes — Dammam, Al Khobar, Dhahran, Qatif, Jubail and King Fahd Airport." }
         ]
     },
     {
