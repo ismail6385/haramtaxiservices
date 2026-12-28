@@ -63,6 +63,7 @@ export default function BookingPageClient({ initialBooking, customerBookings }: 
                 onPriceUpdate={actions.handlePriceUpdate}
                 onScheduleUpdate={actions.handleScheduleUpdate}
                 onDetailsUpdate={actions.handleDetailsUpdate}
+                onLedgerSave={actions.handleLedgerSave}
                 onNoteSave={actions.handleNoteSave}
                 onPaymentUpdate={actions.handlePaymentUpdate}
                 onRoundTripUpdate={actions.handleRoundTripUpdate}

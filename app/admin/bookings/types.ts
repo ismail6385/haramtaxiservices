@@ -1,3 +1,5 @@
+import type { PaymentEntry } from '@/lib/payments'
+
 export type BookingStatus = 'pending' | 'confirmed' | 'completed' | 'cancelled'
 export type PaymentStatus = 'unpaid' | 'partial' | 'paid'
 export type PaymentMethod = 'cash' | 'bank_transfer' | 'online' | 'other'
@@ -29,6 +31,7 @@ export interface Booking {
     payment_status?: PaymentStatus
     payment_method?: PaymentMethod
     amount_paid?: number
+    payments?: PaymentEntry[]
     // Hourly hire (booking_type = 'hourly')
     booking_type?: BookingType
     hours?: number | null

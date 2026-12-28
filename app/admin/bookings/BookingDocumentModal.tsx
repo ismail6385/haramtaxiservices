@@ -7,6 +7,7 @@ import { Download, Loader2, Send } from 'lucide-react'
 import { toast } from 'sonner'
 import { downloadPDF, pdfToBase64, renderPDF } from './downloadPDF'
 import type { Booking } from './types'
+import { METHOD_LABELS, VAT_NUMBER, VAT_RATE, summarize } from '@/lib/payments'
 
 export type DocKind = 'quotation' | 'confirmation' | 'invoice' | 'receipt'
 
@@ -25,9 +26,6 @@ const NAVY = '#001f3f'
 const GOLD = '#d4af37'
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-const METHOD_LABEL: Record<string, string> = {
-    cash: 'Cash', bank_transfer: 'Bank transfer', online: 'Card / online', other: 'Other',
-}
 
 function formatDate(d?: string | null) {
     if (!d) return '—'
@@ -39,12 +37,6 @@ const formatTime = (t?: string | null) => (t ? t.slice(0, 5) : '—')
 const code = (id: string) => id.replace(/-/g, '').slice(0, 8).toUpperCase()
 const sar = (n: number) => `SAR ${n.toLocaleString('en-US', { maximumFractionDigits: 2 })}`
 
-/** Amount the customer has actually paid, as recorded on the Payment tab. */
-export function amountReceived(b: Booking) {
-    if (b.amount_paid && b.amount_paid > 0) return b.amount_paid
-    if (b.payment_status === 'paid' && b.total_price) return b.total_price
-    return 0
-}
 
 const META: Record<DocKind, { title: string; prefix: string; file: string }> = {
     quotation: { title: 'Quotation', prefix: 'QT', file: 'Quotation' },
@@ -60,8 +52,10 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
 
     const isRevised = kind === 'confirmation' && revised
     const total = booking?.total_price && booking.total_price > 0 ? booking.total_price : 0
-    const received = booking ? amountReceived(booking) : 0
-    const balance = Math.max(0, total - received)
+    const pay = summarize(booking ?? {})
+    const received = pay.received
+    const balance = pay.balance
+    const vatPct = `${Math.round(VAT_RATE * 100)}%`
     const hasEmail = !!booking && EMAIL_RE.test((booking.customer_email || '').trim())
 
     const blocker =
@@ -152,22 +146,25 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
         : `Private transfer · ${booking.pickup_location} → ${booking.destination} · ${formatDate(booking.pickup_date)} at ${formatTime(booking.pickup_time)} · ${booking.vehicle_type}${booking.is_round_trip ? ' · round trip' : ''}`
     const lineQty = isHourly && hours && rate ? `${hours} h × ${sar(rate)}` : '1 trip'
 
+    const payNote = total
+        ? `Cash or bank transfer: ${sar(total)}. Card, online or POS: ${vatPct} VAT is added (${sar(Math.round(total * (1 + VAT_RATE) * 100) / 100)}).`
+        : `Cash and bank transfer carry no VAT. Card, online or POS payments: ${vatPct} VAT is added.`
     const notes: Record<DocKind, string[]> = {
         quotation: [
             isHourly ? 'The price is for the vehicle with driver for the hours shown. Extra hours are charged at the hourly rate.' : 'The price is for the whole vehicle, in Saudi Riyal, for the trip described above.',
             'Nothing is booked until you accept this quotation and we confirm it.',
             'If the date, time, route, stops or vehicle change, the price may change — we will send a new quotation.',
-            'Card payments are accepted.',
+            payNote,
         ],
         confirmation: [
             'Please check the date, time and pickup point above.',
             'Be ready at the pickup point a few minutes early.',
             'Flight, hotel or plans changed? Message us on WhatsApp with your reference as soon as you can.',
-            'Card payments are accepted.',
+            payNote,
         ],
         invoice: [
             `Please quote reference #${code(booking.id)} with your payment.`,
-            'Card payments are accepted. Ask us on WhatsApp about other ways to pay.',
+            payNote,
         ],
         receipt: [
             'Please keep this receipt for your records.',
@@ -175,8 +172,8 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
         ],
     }
 
-    const payBadge = received >= total && total > 0 ? { label: 'PAID', bg: '#16a34a' }
-        : received > 0 ? { label: 'PART PAID', bg: '#d97706' }
+    const payBadge = pay.status === 'paid' ? { label: 'PAID', bg: '#16a34a' }
+        : pay.status === 'partial' ? { label: 'PART PAID', bg: '#d97706' }
             : { label: 'UNPAID', bg: '#dc2626' }
 
     const label9: React.CSSProperties = { fontSize: '9px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1.5px', color: '#888' }
@@ -254,6 +251,9 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
                             <div style={{ fontSize: '15px', fontWeight: 700, color: '#1a1a2e' }}>Haram Taxi Service</div>
                             <div style={{ fontSize: '12px', color: '#555', marginTop: '3px' }}>WhatsApp +966 57 580 6733</div>
                             <div style={{ fontSize: '12px', color: '#555' }}>booking@haramtaxiservice.com</div>
+                            {VAT_NUMBER && (kind === 'invoice' || kind === 'receipt') && (
+                                <div style={{ fontSize: '12px', color: '#555' }}>VAT No. {VAT_NUMBER}</div>
+                            )}
                         </div>
                     </div>
 
@@ -283,19 +283,37 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
                             {/* Totals */}
                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '16px', marginBottom: '22px' }}>
                                 <div style={{ fontSize: '12px', color: '#555', lineHeight: 1.7 }}>
-                                    {kind === 'receipt' && (
-                                        <>
-                                            <div><strong>Received:</strong> {received ? sar(received) : '—'}</div>
-                                            {booking.payment_method && <div><strong>Method:</strong> {METHOD_LABEL[booking.payment_method] ?? booking.payment_method}</div>}
-                                            <div><strong>Date:</strong> {issued}</div>
-                                        </>
+                                    {pay.entries.length > 0 && (
+                                        <table style={{ borderCollapse: 'collapse', fontSize: '11.5px', minWidth: '300px' }}>
+                                            <thead>
+                                                <tr style={{ color: '#888', textAlign: 'left' }}>
+                                                    <th style={{ padding: '4px 10px 4px 0', fontWeight: 600 }}>Date</th>
+                                                    <th style={{ padding: '4px 10px 4px 0', fontWeight: 600 }}>Method</th>
+                                                    <th style={{ padding: '4px 0', fontWeight: 600, textAlign: 'right' }}>Paid</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                {pay.entries.map(p => (
+                                                    <tr key={p.id} style={{ borderTop: '1px solid #eee' }}>
+                                                        <td style={{ padding: '5px 10px 5px 0' }}>{p.date || '—'}</td>
+                                                        <td style={{ padding: '5px 10px 5px 0' }}>
+                                                            {METHOD_LABELS[p.method]}{p.note ? <span style={{ color: '#999' }}> · {p.note}</span> : null}
+                                                            {p.vat ? <div style={{ color: '#999', fontSize: '10.5px' }}>{sar(p.amount)} + VAT {sar(p.vat)}</div> : null}
+                                                        </td>
+                                                        <td style={{ padding: '5px 0', textAlign: 'right', fontWeight: 600 }}>{sar(p.amount + p.vat)}</td>
+                                                    </tr>
+                                                ))}
+                                            </tbody>
+                                        </table>
                                     )}
                                 </div>
                                 <div style={{ background: '#f8f9fb', borderRadius: '10px', padding: '16px 20px', minWidth: '250px' }}>
-                                    {[
-                                        ['Total', total ? sar(total) : 'TBC'],
+                                    {([
+                                        ['Fare', total ? sar(total) : 'TBC'],
+                                        ...(pay.vat ? [[`VAT ${vatPct} (card / POS)`, sar(pay.vat)]] : []),
+                                        ...(pay.vat ? [['Total charged', sar((total || 0) + pay.vat)]] : []),
                                         ['Paid', sar(received)],
-                                    ].map(([l, v]) => (
+                                    ] as [string, string][]).map(([l, v]) => (
                                         <div key={l} style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12px', marginBottom: '6px' }}>
                                             <span style={{ color: '#666' }}>{l}</span><span style={{ fontWeight: 600 }}>{v}</span>
                                         </div>
@@ -304,6 +322,11 @@ export default function BookingDocumentModal({ booking, open, onClose, kind, rev
                                         <span style={{ fontWeight: 800, color: NAVY, fontSize: '13px' }}>{kind === 'receipt' ? 'Balance remaining' : 'Balance due'}</span>
                                         <span style={{ fontWeight: 900, color: NAVY, fontSize: '16px' }}>{total ? sar(balance) : 'TBC'}</span>
                                     </div>
+                                    {balance > 0 && (
+                                        <div style={{ fontSize: '10.5px', color: '#777', marginTop: '6px', textAlign: 'right' }}>
+                                            By card / online / POS: {sar(pay.balanceWithVat)} incl. VAT
+                                        </div>
+                                    )}
                                 </div>
                             </div>
                         </>

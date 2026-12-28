@@ -1,3 +1,4 @@
+import { METHOD_LABELS, VAT_RATE, summarize, type PaymentEntry } from '../payments';
 import { ADMIN_EMAIL, PHONE_DISPLAY, SITE, WHATSAPP_URL, button, details, esc, layout, p, ref } from './core';
 
 // Booking row as stored in Supabase (only the fields the emails use).
@@ -26,6 +27,7 @@ export type BookingRow = {
     booking_type?: string | null;
     hours?: number | null;
     hourly_rate?: number | null;
+    payments?: PaymentEntry[] | null;
 };
 
 type Email = { subject: string; html: string; text: string };
@@ -207,6 +209,7 @@ export function customerQuotation(b: BookingRow): Email {
             p(`Dear ${esc(b.customer_name)}, thank you for your request. Here is our price for your trip — the full quotation is attached as a PDF.`) +
             details([...tripRows(b), ['Price', `${sar(b.total_price)} for the vehicle`]]) +
             p(`<strong>To accept:</strong> tap the button below or reply to this email. Nothing is booked until you accept and we confirm.`) +
+            p(`Cash or bank transfer: <strong>${sar(b.total_price)}</strong>. Card, online or POS: ${vatPct} VAT is added (<strong>${sar(Math.round(Number(b.total_price) * (1 + VAT_RATE) * 100) / 100)}</strong>).`) +
             p(`If the date, time, route or vehicle changes, the price may change — just tell us and we will send a new quotation.`) +
             button(accept, 'Accept on WhatsApp') +
             button(`mailto:booking@haramtaxiservice.com?subject=${encodeURIComponent(`Accept quotation ${ref(b.id)}`)}`, 'Accept by email', '#1A1A1A'),
@@ -234,37 +237,52 @@ export function customerBookingDocument(b: BookingRow, revised: boolean): Email 
     return { subject, html, text };
 }
 
-const received = (b: BookingRow) =>
-    Number(b.amount_paid) > 0 ? Number(b.amount_paid) : b.payment_status === 'paid' ? Number(b.total_price) || 0 : 0;
+const received = (b: BookingRow) => summarize(b).received;
+const vatPct = `${Math.round(VAT_RATE * 100)}%`;
 
 export function customerInvoice(b: BookingRow): Email {
-    const total = Number(b.total_price) || 0;
-    const paid = received(b);
-    const due = Math.max(0, total - paid);
+    const s = summarize(b);
+    const total = s.fare;
+    const paid = s.received;
+    const due = s.balance;
     const subject = `Invoice ${ref(b.id)} — ${sar(total)} · Haram Taxi Service`;
     const html = layout({
         title: 'Your invoice',
         preheader: due ? `Balance due ${sar(due)}` : 'Paid in full — thank you',
         body:
             p(`Dear ${esc(b.customer_name)}, please find your invoice attached as a PDF.`) +
-            details([...tripRows(b), ['Total', sar(total)], ['Paid', paid ? sar(paid) : 'SAR 0'], ['Balance due', due ? sar(due) : 'SAR 0 — paid in full']]) +
-            p(due ? `Please quote reference <strong>${ref(b.id)}</strong> with your payment. Card payments are accepted; ask us on WhatsApp about other ways to pay.` : `This invoice is paid in full. Thank you!`) +
+            details([
+                ...tripRows(b),
+                ['Fare', sar(total)],
+                ['VAT (card / POS)', s.vat ? sar(s.vat) : ''],
+                ['Paid', paid ? sar(paid) : 'SAR 0'],
+                ['Balance due', due ? sar(due) : 'SAR 0 — paid in full'],
+            ]) +
+            p(due ? `Please quote reference <strong>${ref(b.id)}</strong> with your payment. Cash or bank transfer: <strong>${sar(due)}</strong>. Card, online or POS: ${vatPct} VAT is added — <strong>${sar(s.balanceWithVat)}</strong>.` : `This invoice is paid in full. Thank you!`) +
             button(`${WHATSAPP_URL}?text=${encodeURIComponent(`Hello Haram Taxi Service, about invoice ${ref(b.id)}`)}`, 'Message us on WhatsApp'),
     });
     return { subject, html, text: `Invoice ${ref(b.id)}: total ${sar(total)}, paid ${sar(paid)}, balance ${sar(due)}. PDF attached.` };
 }
 
 export function customerReceipt(b: BookingRow): Email {
-    const total = Number(b.total_price) || 0;
-    const paid = received(b);
-    const left = Math.max(0, total - paid);
+    const s = summarize(b);
+    const total = s.fare;
+    const paid = s.received;
+    const left = s.balance;
+    const last = s.entries[s.entries.length - 1];
     const subject = `Payment receipt ${ref(b.id)} — ${sar(paid)} received`;
     const html = layout({
         title: 'Payment received — thank you',
         preheader: `${sar(paid)} received for booking ${ref(b.id)}`,
         body:
             p(`Dear ${esc(b.customer_name)}, we have received your payment. Your receipt is attached as a PDF.`) +
-            details([['Reference', ref(b.id)], ['Amount received', sar(paid)], ['Booking total', total ? sar(total) : ''], ['Balance remaining', total ? sar(left) : '']]) +
+            details([
+                ['Reference', ref(b.id)],
+                ['Latest payment', last ? `${sar(last.amount + last.vat)} · ${METHOD_LABELS[last.method]}${last.vat ? ` (incl. VAT ${sar(last.vat)})` : ''}` : ''],
+                ['Total received', sar(paid)],
+                ['Fare', total ? sar(total) : ''],
+                ['Balance remaining', total ? sar(left) : ''],
+            ]) +
             p(`Questions about this payment? Reply to this email or message us on WhatsApp.`),
     });
     return { subject, html, text: `Receipt ${ref(b.id)}: ${sar(paid)} received. Balance ${sar(left)}. PDF attached.` };

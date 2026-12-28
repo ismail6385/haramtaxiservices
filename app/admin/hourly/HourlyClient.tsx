@@ -133,11 +133,11 @@ export default function HourlyClient({ initialJobs, setupNeeded }: Props) {
     return (
         <div className="p-4 sm:p-6 lg:p-8 space-y-6 text-white">
             <div className="flex flex-wrap items-center justify-between gap-3">
-                <div>
+                <div className="min-w-0">
                     <h1 className="text-2xl font-bold flex items-center gap-2"><Timer className="w-6 h-6 text-yellow-400" /> Hourly Jobs</h1>
                     <p className="text-sm text-neutral-500 mt-1">Car with driver by the hour. Quotation, booking, invoice and receipt PDFs work the same as bookings.</p>
                 </div>
-                <Button onClick={() => setCreateOpen(true)} disabled={setupNeeded} className="bg-yellow-500 text-black hover:bg-yellow-400 font-bold gap-2">
+                <Button onClick={() => setCreateOpen(true)} disabled={setupNeeded} className="w-full sm:w-auto bg-yellow-500 text-black hover:bg-yellow-400 font-bold gap-2">
                     <Plus className="w-4 h-4" /> New hourly job
                 </Button>
             </div>
@@ -175,7 +175,42 @@ export default function HourlyClient({ initialJobs, setupNeeded }: Props) {
                 ))}
             </div>
 
-            <div className="rounded-xl border border-neutral-800 bg-neutral-900 overflow-x-auto">
+            {/* Mobile: cards */}
+            <div className="md:hidden space-y-2">
+                {visible.length === 0 && (
+                    <div className="rounded-xl border border-neutral-800 bg-neutral-900 px-4 py-8 text-center text-sm text-neutral-500">
+                        {setupNeeded ? 'Finish the setup above to start adding hourly jobs.' : `No ${filter === 'all' ? '' : filter + ' '}hourly jobs yet.`}
+                    </div>
+                )}
+                {visible.map(j => (
+                    <div key={j.id} className="rounded-xl border border-neutral-800 bg-neutral-900 p-3 space-y-2">
+                        <Link href={`/admin/bookings/${j.id}`} className="block">
+                            <div className="flex items-start justify-between gap-2">
+                                <div className="min-w-0">
+                                    <div className="font-semibold">{j.customer_name}</div>
+                                    <div className="text-xs text-neutral-500">{j.pickup_date} · {(j.pickup_time || '').slice(0, 5)} · {j.hours ? `${j.hours} h` : '—'}</div>
+                                    <div className="text-xs text-neutral-500 truncate">{j.vehicle_type} · {j.pickup_location}</div>
+                                </div>
+                                <div className="text-right shrink-0">
+                                    <div className="font-semibold text-green-400">{j.total_price ? `SAR ${j.total_price.toLocaleString()}` : '—'}</div>
+                                    <div className="mt-1"><StatusBadge status={j.status} /></div>
+                                </div>
+                            </div>
+                        </Link>
+                        <div className="grid grid-cols-4 gap-1">
+                            {([['quotation', 'Quote'], ['confirmation', 'Booking'], ['invoice', 'Invoice'], ['receipt', 'Receipt']] as [DocKind, string][]).map(([k, l]) => (
+                                <button key={k} onClick={() => setDoc({ booking: j, kind: k })}
+                                    className="h-8 rounded-md text-[11px] border border-neutral-700 text-neutral-300 active:border-yellow-500/50 active:text-yellow-400">
+                                    {l}
+                                </button>
+                            ))}
+                        </div>
+                    </div>
+                ))}
+            </div>
+
+            {/* Desktop: table */}
+            <div className="hidden md:block rounded-xl border border-neutral-800 bg-neutral-900 overflow-x-auto">
                 <table className="w-full text-sm">
                     <thead>
                         <tr className="text-left text-[11px] uppercase tracking-wider text-neutral-500 border-b border-neutral-800">
@@ -234,11 +269,11 @@ export default function HourlyClient({ initialJobs, setupNeeded }: Props) {
 
             {/* New hourly job */}
             <Dialog open={createOpen} onOpenChange={o => !o && setCreateOpen(false)}>
-                <DialogContent className="max-w-2xl bg-neutral-950 border-neutral-800 text-white max-h-[90vh] overflow-y-auto">
+                <DialogContent className="w-[calc(100vw-1rem)] max-w-2xl max-h-[calc(100dvh-1rem)] overflow-y-auto overflow-x-hidden overscroll-contain bg-neutral-950 border-neutral-800 text-white p-4 sm:p-6 gap-3 rounded-xl">
                     <DialogHeader>
                         <DialogTitle className="text-white flex items-center gap-2"><Plus className="w-4 h-4 text-yellow-400" /> New hourly job</DialogTitle>
                     </DialogHeader>
-                    <form onSubmit={handleCreate} className="space-y-4 pt-2" noValidate>
+                    <form onSubmit={handleCreate} className="space-y-4 pt-1 [&_input]:min-w-0 [&_textarea]:min-w-0 [&_select]:min-w-0 [&_.grid>*]:min-w-0" noValidate>
                         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                             <div><Label className={labelCls}>Name *</Label>
                                 <Input value={form.customer_name} onChange={e => set('customer_name', e.target.value)} className={inputCls} /></div>
@@ -255,9 +290,9 @@ export default function HourlyClient({ initialJobs, setupNeeded }: Props) {
                         </div>
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                             <div><Label className={labelCls}>Date *</Label>
-                                <Input type="date" value={form.pickup_date} onChange={e => set('pickup_date', e.target.value)} className={`${inputCls} [color-scheme:dark]`} /></div>
+                                <Input type="date" value={form.pickup_date} onChange={e => set('pickup_date', e.target.value)} className={`${inputCls} [color-scheme:dark] appearance-none min-h-10 text-left`} /></div>
                             <div><Label className={labelCls}>Start time *</Label>
-                                <Input type="time" value={form.pickup_time} onChange={e => set('pickup_time', e.target.value)} className={`${inputCls} [color-scheme:dark]`} /></div>
+                                <Input type="time" value={form.pickup_time} onChange={e => set('pickup_time', e.target.value)} className={`${inputCls} [color-scheme:dark] appearance-none min-h-10 text-left`} /></div>
                             <div><Label className={labelCls}>Passengers</Label>
                                 <Input type="number" min={1} value={form.passengers} onChange={e => set('passengers', e.target.value)} className={inputCls} /></div>
                             <div><Label className={labelCls}>Status</Label>
@@ -297,9 +332,9 @@ export default function HourlyClient({ initialJobs, setupNeeded }: Props) {
                             <input type="checkbox" className="mt-0.5" checked={form.sendEmail} onChange={e => set('sendEmail', e.target.checked)} />
                             <span>After saving, email the customer the <strong>{form.status === 'pending' ? 'quotation' : 'booking confirmation'} PDF</strong>{form.customer_email.trim() ? '' : ' (needs an email above)'}.</span>
                         </label>
-                        <div className="flex justify-end gap-2">
-                            <Button type="button" variant="ghost" onClick={() => setCreateOpen(false)} className="text-neutral-400">Cancel</Button>
-                            <Button type="submit" disabled={saving} className="bg-yellow-500 text-black hover:bg-yellow-400 font-bold gap-2">
+                        <div className="sticky bottom-0 z-10 -mx-4 sm:-mx-6 -mb-4 sm:-mb-6 px-4 sm:px-6 py-3 bg-neutral-950/95 backdrop-blur border-t border-neutral-800 flex gap-2 sm:justify-end">
+                            <Button type="button" variant="ghost" onClick={() => setCreateOpen(false)} className="flex-1 sm:flex-none text-neutral-400">Cancel</Button>
+                            <Button type="submit" disabled={saving} className="flex-1 sm:flex-none bg-yellow-500 text-black hover:bg-yellow-400 font-bold gap-2">
                                 {saving && <Loader2 className="w-4 h-4 animate-spin" />} Create job
                             </Button>
                         </div>

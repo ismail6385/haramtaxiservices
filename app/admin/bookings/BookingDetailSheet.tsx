@@ -28,6 +28,8 @@ import { Button } from '@/components/ui/button'
 import StatusBadge from './StatusBadge'
 import BookingDocumentModal, { type DocKind } from './BookingDocumentModal'
 import EditBookingModal, { type BookingEdit } from './EditBookingModal'
+import PaymentLedger from './PaymentLedger'
+import type { PaymentEntry } from '@/lib/payments'
 import DriverVoucherModal from './DriverVoucherModal'
 import type { Booking, BookingStatus, BookingLog, PaymentStatus, PaymentMethod } from './types'
 
@@ -42,6 +44,7 @@ interface Props {
     onPriceUpdate: (id: string, price: number) => Promise<void>
     onScheduleUpdate: (id: string, data: { pickup_date: string; pickup_time: string }) => Promise<boolean>
     onDetailsUpdate: (id: string, data: BookingEdit) => Promise<boolean>
+    onLedgerSave: (id: string, payments: PaymentEntry[]) => Promise<boolean>
     onNoteSave: (id: string, note: string) => Promise<void>
     onPaymentUpdate: (id: string, data: { payment_status: PaymentStatus; payment_method?: PaymentMethod; amount_paid?: number }) => Promise<void>
     onRoundTripUpdate: (id: string, data: { is_round_trip: boolean; return_date?: string; return_time?: string }) => Promise<void>
@@ -138,7 +141,7 @@ function DetailShell({ variant, open, onClose, children }: {
 }
 
 export default function BookingDetailSheet({
-    booking, variant = 'sheet', open = true, onClose, onStatusChange, onDriverAssign, onPriceUpdate, onScheduleUpdate, onDetailsUpdate,
+    booking, variant = 'sheet', open = true, onClose, onStatusChange, onDriverAssign, onPriceUpdate, onScheduleUpdate, onDetailsUpdate, onLedgerSave,
     onNoteSave, onPaymentUpdate, onRoundTripUpdate, onDuplicate, onResendEmail,
     allBookings, updatingId,
 }: Props) {
@@ -177,12 +180,6 @@ export default function BookingDetailSheet({
     const [returnTime, setReturnTime] = useState('')
     const [savingRoundTrip, setSavingRoundTrip] = useState(false)
 
-    // Payment state
-    const [paymentStatus, setPaymentStatus] = useState<PaymentStatus>('unpaid')
-    const [paymentMethod, setPaymentMethod] = useState<PaymentMethod | ''>('')
-    const [amountPaid, setAmountPaid] = useState('')
-    const [savingPayment, setSavingPayment] = useState(false)
-
     // Timeline state
     const [logs, setLogs] = useState<BookingLog[]>([])
     const [logsLoading, setLogsLoading] = useState(false)
@@ -215,9 +212,6 @@ export default function BookingDetailSheet({
         setRoundTrip(booking.is_round_trip ?? false)
         setReturnDate(booking.return_date ?? '')
         setReturnTime(booking.return_time ?? '')
-        setPaymentStatus(booking.payment_status ?? 'unpaid')
-        setPaymentMethod(booking.payment_method ?? '')
-        setAmountPaid(String(booking.amount_paid ?? ''))
         setChecklist({})
         setLogs([])
         setLogsSetupNeeded(false)
@@ -263,11 +257,6 @@ export default function BookingDetailSheet({
             b.customer_phone === booking.customer_phone
         ))
         .slice(0, 5)
-
-    // Payment balance
-    const balance = booking.total_price && parseFloat(amountPaid)
-        ? booking.total_price - parseFloat(amountPaid)
-        : null
 
     const handleDriverSave = async () => {
         if (!driverInput.trim()) return
@@ -320,16 +309,6 @@ export default function BookingDetailSheet({
             return_time: roundTrip ? returnTime : undefined,
         })
         setSavingRoundTrip(false)
-    }
-
-    const handlePaymentSave = async () => {
-        setSavingPayment(true)
-        await onPaymentUpdate(booking.id, {
-            payment_status: paymentStatus,
-            payment_method: paymentMethod || undefined,
-            amount_paid: amountPaid ? parseFloat(amountPaid) : undefined,
-        })
-        setSavingPayment(false)
     }
 
     const handleDuplicate = async () => {
@@ -823,86 +802,9 @@ export default function BookingDetailSheet({
 
                         {/* ── PAYMENT TAB ───────────────────────────────────────── */}
                         {activeTab === 'payment' && (
-                            <div className="p-4 space-y-5">
-                                {/* Payment status */}
-                                <div>
-                                    <SectionLabel>Payment Status</SectionLabel>
-                                    <div className="flex gap-2">
-                                        {(['unpaid', 'partial', 'paid'] as PaymentStatus[]).map(s => (
-                                            <button key={s} onClick={() => setPaymentStatus(s)}
-                                                className={`flex-1 py-2.5 rounded-xl text-xs font-bold border transition-all capitalize ${paymentStatus === s
-                                                    ? PAYMENT_STATUS_STYLES[s] + ' ring-1 ring-current'
-                                                    : 'bg-neutral-800 text-neutral-500 border-neutral-700 hover:border-neutral-500'}`}>
-                                                {s === 'unpaid' ? '✗ Unpaid' : s === 'partial' ? '⊙ Partial' : '✓ Paid'}
-                                            </button>
-                                        ))}
-                                    </div>
-                                </div>
-
-                                {/* Payment method */}
-                                <div>
-                                    <SectionLabel>Payment Method</SectionLabel>
-                                    <div className="grid grid-cols-2 gap-2">
-                                        {[
-                                            { key: 'cash', label: 'Cash' },
-                                            { key: 'bank_transfer', label: 'Bank Transfer' },
-                                            { key: 'online', label: 'Online' },
-                                            { key: 'other', label: 'Other' },
-                                        ].map(m => (
-                                            <button key={m.key} onClick={() => setPaymentMethod(m.key as PaymentMethod)}
-                                                className={`py-2 rounded-xl text-xs font-semibold border transition-all ${paymentMethod === m.key
-                                                    ? 'bg-yellow-500/20 text-yellow-400 border-yellow-500/40'
-                                                    : 'bg-neutral-800 text-neutral-400 border-neutral-700 hover:border-neutral-500'}`}>
-                                                {m.label}
-                                            </button>
-                                        ))}
-                                    </div>
-                                </div>
-
-                                {/* Amount paid */}
-                                <div>
-                                    <SectionLabel>Amount Paid (SAR)</SectionLabel>
-                                    <Input type="number" placeholder="0.00" value={amountPaid}
-                                        onChange={e => setAmountPaid(e.target.value)}
-                                        className="bg-neutral-800 border-neutral-700 text-white text-base font-bold" />
-                                </div>
-
-                                {/* Balance due */}
-                                {booking.total_price && (
-                                    <div className="bg-neutral-800 rounded-xl p-4 space-y-2 border border-neutral-700">
-                                        <div className="flex justify-between text-sm">
-                                            <span className="text-neutral-400">Total Price</span>
-                                            <span className="text-white font-semibold">SAR {booking.total_price.toLocaleString()}</span>
-                                        </div>
-                                        <div className="flex justify-between text-sm">
-                                            <span className="text-neutral-400">Amount Paid</span>
-                                            <span className="text-green-400 font-semibold">SAR {parseFloat(amountPaid || '0').toLocaleString()}</span>
-                                        </div>
-                                        <div className="border-t border-neutral-700 pt-2 flex justify-between text-sm font-bold">
-                                            <span className="text-neutral-300">Balance Due</span>
-                                            <span className={balance && balance > 0 ? 'text-red-400' : 'text-green-400'}>
-                                                SAR {((booking.total_price) - parseFloat(amountPaid || '0')).toLocaleString()}
-                                            </span>
-                                        </div>
-                                    </div>
-                                )}
-
-                                <Button onClick={handlePaymentSave} disabled={savingPayment} className="w-full bg-yellow-500 hover:bg-yellow-400 text-black font-bold gap-2">
-                                    {savingPayment ? <Loader2 className="w-4 h-4 animate-spin" /> : <CreditCard className="w-4 h-4" />}
-                                    Save Payment Info
-                                </Button>
-                                <div className="grid grid-cols-2 gap-2">
-                                    <Button type="button" onClick={() => setDoc({ kind: 'invoice' })} variant="outline"
-                                        className="border-purple-500/30 bg-purple-500/10 text-purple-300 hover:bg-purple-500/20 hover:text-purple-200 gap-2 h-9 text-xs">
-                                        <FileText className="w-3.5 h-3.5" /> Invoice PDF / email
-                                    </Button>
-                                    <Button type="button" onClick={() => setDoc({ kind: 'receipt' })} variant="outline"
-                                        className="border-emerald-500/30 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20 hover:text-emerald-200 gap-2 h-9 text-xs">
-                                        <FileText className="w-3.5 h-3.5" /> Receipt PDF / email
-                                    </Button>
-                                </div>
-                                <p className="text-[10px] text-neutral-600">Save the payment first — the receipt uses the amount paid recorded here.</p>
-                            </div>
+                            <PaymentLedger booking={booking}
+                                onSave={payments => onLedgerSave(booking.id, payments)}
+                                onOpenDoc={(kind, autoSend) => setDoc({ kind, autoSend })} />
                         )}
 
                         {/* ── TIMELINE TAB ──────────────────────────────────────── */}

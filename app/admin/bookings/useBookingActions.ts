@@ -5,6 +5,7 @@ import { toast } from 'sonner'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import type { Booking, BookingStatus, PaymentMethod, PaymentStatus } from './types'
 import type { BookingEdit } from './EditBookingModal'
+import { METHOD_LABELS, ledgerColumns, type PaymentEntry } from '@/lib/payments'
 
 // Booking actions shared by the bookings list (BookingsClient) and the full
 // booking page (BookingPageClient). Each caller decides how a change is
@@ -133,6 +134,31 @@ export function useBookingActions({ supabase, getBooking, patch, onDuplicated }:
         }
     }, [supabase, patch, logAction])
 
+    /** Replace the booking's payment ledger and refresh the summary columns. */
+    const handleLedgerSave = useCallback(async (id: string, payments: PaymentEntry[]): Promise<boolean> => {
+        const b = getBooking(id)
+        const prevCount = b?.payments?.length ?? 0
+        const cols = ledgerColumns(b?.total_price, payments)
+        try {
+            const { error } = await supabase.from('bookings').update(cols).eq('id', id)
+            if (error) throw error
+            patch(id, { ...cols, payment_method: cols.payment_method ?? undefined } as Partial<Booking>)
+            const last = payments[payments.length - 1]
+            if (payments.length > prevCount && last) {
+                toast.success('Payment recorded', { description: `SAR ${(last.amount + last.vat).toLocaleString()} · ${METHOD_LABELS[last.method]}` })
+                logAction(id, `Payment SAR ${(last.amount + last.vat).toLocaleString()} via ${METHOD_LABELS[last.method]}`, last.vat ? `incl. VAT SAR ${last.vat}` : last.note)
+            } else {
+                toast.success('Payments updated')
+                logAction(id, 'Payment removed')
+            }
+            return true
+        } catch (e) {
+            const msg = e instanceof Error ? e.message : ''
+            toast.error('Failed to save payment', { description: /payments/.test(msg) ? 'Run the payment ledger SQL migration first.' : msg || undefined })
+            return false
+        }
+    }, [supabase, getBooking, patch, logAction])
+
     const handleNoteSave = useCallback(async (id: string, note: string) => {
         try {
             const { error } = await supabase.from('bookings').update({ admin_notes: note || null }).eq('id', id)
@@ -209,6 +235,7 @@ export function useBookingActions({ supabase, getBooking, patch, onDuplicated }:
         handlePriceUpdate,
         handleScheduleUpdate,
         handleDetailsUpdate,
+        handleLedgerSave,
         handleNoteSave,
         handlePaymentUpdate,
         handleRoundTripUpdate,
