@@ -7,6 +7,14 @@ export const SITE = 'https://haramtaxiservice.com';
 export const FROM = 'Haram Taxi Service <bookings@haramtaxiservice.com>';
 export const REPLY_TO = 'booking@haramtaxiservice.com';
 export const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'booking@haramtaxiservice.com';
+/**
+ * Mail sent to @haramtaxiservice.com lands in Resend "Receiving", not a normal
+ * inbox — so admin alerts also go to the business Gmail the owner reads.
+ * Override with ADMIN_INBOX (comma-separated) if needed.
+ */
+export const ADMIN_INBOX = (process.env.ADMIN_INBOX || 'haramtaxiservice@gmail.com')
+    .split(',').map(s => s.trim()).filter(Boolean);
+export const ADMIN_RECIPIENTS = Array.from(new Set([ADMIN_EMAIL, ...ADMIN_INBOX].map(s => s.toLowerCase())));
 export const WHATSAPP_URL = 'https://wa.me/966575806733';
 export const PHONE_DISPLAY = '+966 57 580 6733';
 
@@ -77,14 +85,14 @@ ${preheader ? `<div style="display:none;max-height:0;overflow:hidden;opacity:0;"
 }
 
 export type Attachment = { filename: string; content: string /* base64 */ };
-type SendArgs = { to: string; subject: string; html: string; text?: string; replyTo?: string; attachments?: Attachment[] };
+type SendArgs = { to: string | string[]; subject: string; html: string; text?: string; replyTo?: string; attachments?: Attachment[] };
 
 /** Sends one email. Throws if the email service is not configured or Resend rejects it. */
 export async function sendEmail({ to, subject, html, text, replyTo, attachments }: SendArgs) {
     if (!resend) throw new Error('Email service not configured (RESEND_API_KEY missing)');
     const { data, error } = await resend.emails.send({
         from: FROM,
-        to: [to],
+        to: Array.isArray(to) ? to : [to],
         subject,
         html,
         ...(text ? { text } : {}),

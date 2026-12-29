@@ -1,6 +1,6 @@
 ﻿import { NextRequest, NextResponse } from 'next/server';
 import { supabaseAdmin } from '@/lib/supabase-admin';
-import { ADMIN_EMAIL, isEmail, sendEmail } from '@/lib/email/core';
+import { ADMIN_RECIPIENTS, isEmail, sendEmail } from '@/lib/email/core';
 import { adminNewBooking, customerRequestReceived, type BookingRow } from '@/lib/email/templates';
 
 export const dynamic = 'force-dynamic';
@@ -58,7 +58,7 @@ export async function POST(request: NextRequest) {
 
     try {
         const a = adminNewBooking(b);
-        await sendEmail({ to: ADMIN_EMAIL, ...a, replyTo: isEmail(b.customer_email) ? b.customer_email!.trim() : undefined });
+        await sendEmail({ to: ADMIN_RECIPIENTS, ...a, replyTo: isEmail(b.customer_email) ? b.customer_email!.trim() : undefined });
         result.admin = 'sent';
     } catch (e) {
         console.error('Admin booking email failed:', e);

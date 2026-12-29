@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { ADMIN_EMAIL, sendEmail } from '@/lib/email/core';
+import { ADMIN_RECIPIENTS, sendEmail } from '@/lib/email/core';
 import { adminNewLead } from '@/lib/email/templates';
 
 export const dynamic = 'force-dynamic';
@@ -40,7 +40,7 @@ export async function POST(request: NextRequest) {
     }
 
     try {
-        await sendEmail({ to: ADMIN_EMAIL, ...adminNewLead({ page, message }) });
+        await sendEmail({ to: ADMIN_RECIPIENTS, ...adminNewLead({ page, message }) });
         return NextResponse.json({ ok: true });
     } catch (e) {
         console.error('Lead email failed:', e);
