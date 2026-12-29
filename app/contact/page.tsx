@@ -1,330 +1,401 @@
-﻿import BookingForm from '@/components/BookingForm';
-import { Suspense } from 'react';
-import { Clock, MapPin, CheckCircle2, MessageSquare, Headphones, Phone, Mail, Home, ChevronRight, Star } from 'lucide-react';
-import { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
-import {
-    Accordion,
-    AccordionContent,
-    AccordionItem,
-    AccordionTrigger,
-} from '@/components/ui/accordion';
+import { Suspense } from 'react';
+import BookingForm from '@/components/BookingForm';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
-import HeroBookingForm from '@/components/HeroBookingForm';
+import ContactComposer from './ContactComposer';
+
+export const dynamic = 'force-static';
+
+const URL = 'https://haramtaxiservice.com/contact';
+const PHONE = '+966575806733';
+const PHONE_DISPLAY = '+966 57 580 6733';
+const EMAIL = 'booking@haramtaxiservice.com';
+const WA = `https://wa.me/966575806733?text=${encodeURIComponent('Assalamu alaikum, I would like a price for a private transfer.')}`;
+const WA_CHANGE = `https://wa.me/966575806733?text=${encodeURIComponent('Assalamu alaikum, I would like to change my booking. My booking reference is: ')}`;
+
+const TITLE = 'Contact Haram Taxi Service | WhatsApp, Phone & Email';
+const DESCRIPTION =
+    'Contact Haram Taxi Service on WhatsApp +966 57 580 6733 or email booking@haramtaxiservice.com for private transfers in Makkah, Madinah, Jeddah and across Saudi Arabia.';
 
 export const metadata: Metadata = {
-    alternates: {
-        canonical: 'https://haramtaxiservice.com/contact',
-    },
-    title: { absolute: 'Contact Haram Taxi Service | WhatsApp & Phone 24/7' },
-    description: 'Contact Haram Taxi Service for taxi bookings in Makkah, Madinah, Jeddah, and across Saudi Arabia. Available 24 hours via WhatsApp — we reply in under 2 minutes.',
-    keywords: ['contact taxi Saudi Arabia', 'book luxury transport Makkah', 'premium transfer Madinah', 'VIP taxi Jeddah', 'executive car booking'],
-    openGraph: {
-        images: DEFAULT_OG_IMAGES,
-        title: 'Contact Us | Executive Taxi Service Saudi Arabia',
-        description: 'Contact us for premium transfers in Makkah, Madinah, and Jeddah. 24/7 VIP support available via WhatsApp.',
-        url: 'https://haramtaxiservice.com/contact',
-        type: 'website',
-    },
+    title: { absolute: TITLE },
+    description: DESCRIPTION,
+    keywords: [
+        'contact Haram Taxi Service',
+        'Haram Taxi WhatsApp number',
+        'Makkah taxi phone number',
+        'book taxi Jeddah airport to Makkah',
+        'Madinah taxi contact',
+        'private driver Saudi Arabia contact',
+    ],
+    alternates: { canonical: URL },
+    openGraph: { title: TITLE, description: DESCRIPTION, url: URL, type: 'website', images: DEFAULT_OG_IMAGES },
+    twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
-const faqs = [
+/* ------------------------------------------------------------------ data */
+
+const CHANNELS = [
     {
-        question: "How can I book a taxi?",
-        answer: "You can book through our online booking form on this page or the homepage. Fill in your details and we&apos;ll confirm your booking immediately."
+        k: 'WhatsApp',
+        v: PHONE_DISPLAY,
+        href: WA,
+        ext: true,
+        best: 'Prices, new bookings and last-minute changes. Text, voice notes and location pins all work.',
+        cta: 'Open chat',
+        primary: true,
     },
     {
-        question: "What is your response time?",
-        answer: "We aim to respond to all inquiries within a reasonable time. For urgent bookings, we provide instant confirmation."
+        k: 'Phone',
+        v: PHONE_DISPLAY,
+        href: `tel:${PHONE}`,
+        best: 'When you would rather talk it through. If we miss the call, a WhatsApp message reaches us too.',
+        cta: 'Call now',
     },
     {
-        question: "Do you operate 24/7?",
-        answer: "Yes, our taxi service is available 24 hours a day, 7 days a week including holidays."
+        k: 'Email',
+        v: EMAIL,
+        href: `mailto:${EMAIL}?subject=${encodeURIComponent('Transfer request')}`,
+        best: 'Company travel, group itineraries, invoices and receipts, or anything you want in writing.',
+        cta: 'Write email',
     },
-    {
-        question: "Can I modify my booking?",
-        answer: "Yes, you can modify your booking by contacting us through the form. We recommend making changes at least 24 hours before your scheduled pickup."
-    },
-    {
-        question: "What areas do you cover?",
-        answer: "We provide taxi services across Makkah, Madinah, Jeddah, Taif, AlUla, and other major cities in Saudi Arabia."
-    }
 ];
 
-const features = [
-    {
-        icon: Clock,
-        title: "24/7 Chauffeur Dispatch",
-        description: "Round-the-clock executive support for your peace of mind"
-    },
-    {
-        icon: CheckCircle2,
-        title: "Instant Confirmation",
-        description: "Quick booking confirmation via online form"
-    },
-    {
-        icon: MapPin,
-        title: "Wide Coverage",
-        description: "Service across all major cities in KSA"
-    },
-    {
-        icon: Headphones,
-        title: "Customer Support",
-        description: "Dedicated support team ready to help"
-    }
+const WHICH: { need: string; use: string; why: string; href?: string; ext?: boolean }[] = [
+    { need: 'A price for a trip', use: 'WhatsApp', why: 'Send pickup, drop-off, date, passengers and bags. We reply with the fare and a suitable vehicle.', href: WA, ext: true },
+    { need: 'A booking with a reference number', use: 'Booking form', why: 'You get a reference and an email copy of your request straight away.', href: '#book' },
+    { need: 'Change a pickup time or date', use: 'WhatsApp', why: 'Include your booking reference. Once updated, an amended confirmation can be emailed to you.', href: WA_CHANGE, ext: true },
+    { need: 'Invoice, receipt or quotation PDF', use: 'Email', why: 'Ask for the document you need and we send it as a PDF.', href: `mailto:${EMAIL}?subject=${encodeURIComponent('Invoice / receipt request')}` },
+    { need: 'Company or group travel', use: 'Email', why: 'Share the itinerary, dates and passenger numbers so the whole trip can be quoted in one go.', href: `mailto:${EMAIL}?subject=${encodeURIComponent('Company / group travel')}` },
 ];
 
-const contactSchema = {
-    "@context": "https://schema.org",
-    "@type": "ContactPage",
-    "name": "Contact Haram Taxi Service",
-    "description": "Contact us for taxi bookings in Makkah, Madinah, Jeddah.",
-    "url": "https://haramtaxiservice.com/contact",
-    "mainEntity": {
-        "@type": "LocalBusiness",
-        "name": "Haram Taxi Service",
-        "telephone": "+966575806733",
-        "email": "haramtaxiservice@gmail.com",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Makkah / Madinah / Jeddah",
-            "addressCountry": "SA"
+const STEPS = [
+    { t: 'You send the trip details', d: 'Pickup, drop-off, date and time, number of passengers and large bags. A hotel name or Google Maps pin is perfect.' },
+    { t: 'We reply with a price', d: 'You get the fare and the vehicle we recommend for your group and luggage. On request we email a quotation PDF.' },
+    { t: 'You confirm', d: 'Reply on WhatsApp, or use the accept link in the quotation email. Nothing is booked before you confirm.' },
+    { t: 'Before pickup', d: 'Confirmed bookings made with an email address receive a confirmation and a reminder email before the pickup time.' },
+];
+
+const FARES: { route: string; href?: string; sedan: string; gmc: string }[] = [
+    { route: 'Jeddah Airport → Makkah hotel', href: '/routes/jeddah-airport-to-makkah', sedan: '300', gmc: '450' },
+    { route: 'Makkah ↔ Madinah', href: '/routes/makkah-to-madinah', sedan: '400', gmc: '1,000' },
+    { route: 'Jeddah Airport → Madinah', href: '/routes/jeddah-airport-to-madinah', sedan: '400', gmc: '1,000' },
+    { route: 'Makkah → Jeddah Airport', sedan: '250', gmc: '450' },
+    { route: 'Madinah Airport → Madinah hotel', sedan: '150', gmc: '350' },
+    { route: 'Makkah or Madinah Ziyarat', href: '/services/ziyarat-tours', sedan: '250', gmc: '450' },
+    { route: 'Hourly hire with driver', href: '/services/hourly-chauffeur', sedan: '100 / hr', gmc: '130 / hr' },
+];
+
+const FAQS = [
+    {
+        q: 'What is the WhatsApp number for Haram Taxi Service?',
+        a: `Our WhatsApp and phone number is ${PHONE_DISPLAY}. WhatsApp is the quickest way to get a price: send your pickup, drop-off, date, time, passengers and luggage in one message.`,
+    },
+    {
+        q: 'What should I include when I ask for a price?',
+        a: 'Pickup and drop-off (hotel name, airport terminal or a map pin), the date and time, how many passengers, how many large suitcases, and the vehicle you prefer if you have one in mind. With arrivals, add your flight number.',
+    },
+    {
+        q: 'Is my booking confirmed when I send a WhatsApp message or the form?',
+        a: 'No. A message or form is a request. Your trip is booked once we reply with the price and vehicle and you confirm it.',
+    },
+    {
+        q: 'How do I change the time or date of my booking?',
+        a: 'Message us on WhatsApp or email with your booking reference (the 8-character code in your confirmation email) and the new time or date. Tell us as early as you can.',
+    },
+    {
+        q: 'How can I pay?',
+        a: 'Cash, bank transfer and card are accepted. Card, online and POS payments have 15% VAT added on top of the fare; cash and bank transfer are charged at the fare quoted. Some customers pay part in advance by bank transfer and the rest later — ask when you book.',
+    },
+    {
+        q: 'Do your drivers speak English?',
+        a: 'English-speaking drivers are available. Mention it when you book so we can arrange it.',
+    },
+    {
+        q: 'Can I request a child seat?',
+        a: 'Yes, you can request one when booking. Child seats are subject to availability, so please ask in advance.',
+    },
+    {
+        q: 'Can I get an invoice or receipt for my company?',
+        a: `Yes. Email ${EMAIL} with your booking reference and the company details to show, and we send the invoice or receipt as a PDF.`,
+    },
+];
+
+const AREAS = [
+    { href: '/locations/makkah', t: 'Makkah' },
+    { href: '/locations/madinah', t: 'Madinah' },
+    { href: '/locations/jeddah', t: 'Jeddah' },
+    { href: '/locations/taif', t: 'Taif' },
+    { href: '/services/airport-transfers', t: 'Airport transfers' },
+    { href: '/services/umrah-taxi', t: 'Umrah taxi' },
+    { href: '/services/intercity-taxi', t: 'Intercity taxi' },
+    { href: '/gcc-cross-border-taxi', t: 'GCC cross-border' },
+    { href: '/fleet', t: 'Our vehicles' },
+    { href: '/pricing', t: 'Price list' },
+];
+
+/* ---------------------------------------------------------------- schema */
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+        {
+            '@type': 'ContactPage',
+            '@id': `${URL}#webpage`,
+            url: URL,
+            name: TITLE,
+            description: DESCRIPTION,
+            inLanguage: 'en',
+            about: { '@id': 'https://haramtaxiservice.com/#organization' },
+            mainEntity: { '@id': 'https://haramtaxiservice.com/#organization' },
         },
-        "areaServed": ["Makkah", "Madinah", "Jeddah", "Taif"]
-    }
+        {
+            '@type': 'Organization',
+            '@id': 'https://haramtaxiservice.com/#organization',
+            name: 'Haram Taxi Service',
+            url: 'https://haramtaxiservice.com',
+            telephone: PHONE,
+            email: EMAIL,
+            contactPoint: [
+                { '@type': 'ContactPoint', contactType: 'reservations', telephone: PHONE, email: EMAIL, areaServed: 'SA', availableLanguage: ['English'] },
+                { '@type': 'ContactPoint', contactType: 'customer service', telephone: PHONE, email: EMAIL, areaServed: 'SA', availableLanguage: ['English'] },
+            ],
+        },
+        {
+            '@type': 'FAQPage',
+            '@id': `${URL}#faq`,
+            mainEntity: FAQS.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        },
+    ],
 };
 
-const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": faqs.map(faq => ({
-        "@type": "Question",
-        "name": faq.question,
-        "acceptedAnswer": {
-            "@type": "Answer",
-            "text": faq.answer
-        }
-    }))
-};
+/* ------------------------------------------------------------------ page */
 
 export default function ContactPage() {
     return (
-        <div className="bg-white min-h-screen">
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }} />
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-            
-            {/* Hero Section */}
-            <section id="contact-options" className="bg-gradient-to-b from-brand-navy/5 to-white pt-12 pb-20 relative overflow-hidden scroll-mt-24">
-                <div className="absolute top-0 right-0 w-96 h-96 bg-brand-navy/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                    <div className="text-center mb-16">
-                        <div className="inline-flex items-center gap-2 px-4 py-2 bg-brand-navy-pale rounded-full mb-6">
-                            <MessageSquare className="w-4 h-4 text-brand-navy" />
-                            <span className="text-brand-navy-dark text-sm font-semibold">Get in Touch</span>
-                        </div>
+        <div className="bg-[#f7f5f0] text-gray-900">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-                        <h1 className="text-5xl md:text-6xl font-display font-bold text-gray-900 mb-6 underline decoration-brand-gold decoration-4 underline-offset-8">
-                            Connect <span className="text-brand-navy">With Us</span>
+            {/* ── Hero: channels on the left, message builder on the right ── */}
+            <section className="relative overflow-hidden bg-[#0a1428] text-white">
+                <Image src="/jeddah-city-night.webp" alt="" fill priority sizes="100vw" className="object-cover opacity-[0.18]" />
+                <div className="absolute inset-0 bg-gradient-to-b from-[#0a1428]/60 via-[#0a1428]/85 to-[#0a1428]" aria-hidden="true" />
+
+                <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 pb-16 pt-10 sm:px-6 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:px-8 lg:pb-24 lg:pt-16">
+                    <div className="min-w-0">
+                        <nav aria-label="Breadcrumb" className="mb-8 text-xs text-white/50">
+                            <Link href="/" className="hover:text-white">Home</Link>
+                            <span className="mx-2">/</span>
+                            <span className="text-white/80">Contact</span>
+                        </nav>
+
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-gold">Contact</p>
+                        <h1 className="mt-3 font-display text-[2.4rem] leading-[1.05] sm:text-5xl lg:text-[3.6rem]">
+                            Contact Haram Taxi Service
                         </h1>
-
-                        <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-light">
-                            Do you require a bespoke travel arrangement for your pilgrimage? Reach out via WhatsApp or our secure portal for an immediate executive quote.
+                        <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/75">
+                            Message us on WhatsApp at <a href={WA} target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline decoration-brand-gold decoration-2 underline-offset-4">{PHONE_DISPLAY}</a> with
+                            your pickup, drop-off, date and passengers. We reply with a price and the right vehicle for private
+                            transfers in Makkah, Madinah, Jeddah and across Saudi Arabia.
                         </p>
 
-                        <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mt-10">
-                            <a href="https://wa.me/966575806733" className="inline-flex items-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#20bd5a] transition-all shadow-lg hover:scale-105 active:scale-95">
-                                <MessageSquare className="w-6 h-6" />
-                                WhatsApp Us Now
-                            </a>
-                            <a href="mailto:haramtaxiservice@gmail.com" className="inline-flex items-center gap-2 text-brand-navy hover:text-brand-navy-dark font-semibold text-lg hover:underline transition-all">
-                                <Mail className="w-5 h-5" />
-                                haramtaxiservice@gmail.com
-                            </a>
-                        </div>
-                        <HeroBookingForm className="mt-8" />
+                        <ul className="mt-10 divide-y divide-white/10 border-y border-white/10">
+                            {CHANNELS.map(c => (
+                                <li key={c.k}>
+                                    <a
+                                        href={c.href}
+                                        {...(c.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                                        className="group grid grid-cols-[5.5rem_1fr_auto] items-center gap-3 py-5 sm:grid-cols-[7rem_1fr_auto] sm:gap-5 focus-visible:outline-none focus-visible:bg-white/5"
+                                    >
+                                        <span className={`text-xs font-semibold uppercase tracking-[0.16em] ${c.primary ? 'text-[#4ade80]' : 'text-white/50'}`}>{c.k}</span>
+                                        <span className="min-w-0">
+                                            <span className="block truncate text-base font-semibold sm:text-lg">{c.v}</span>
+                                            <span className="mt-0.5 block text-sm leading-snug text-white/55">{c.best}</span>
+                                        </span>
+                                        <span className={`hidden whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold transition sm:inline-block ${c.primary ? 'bg-[#1FAF54] text-white group-hover:bg-[#1a9a49]' : 'border border-white/20 text-white group-hover:border-brand-gold group-hover:text-brand-gold'}`}>
+                                            {c.cta}
+                                        </span>
+                                        <span className="text-xl text-white/40 transition group-hover:translate-x-0.5 group-hover:text-brand-gold sm:hidden" aria-hidden="true">→</span>
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
+
+                        <p className="mt-6 text-sm text-white/50">
+                            Card payments accepted · English-speaking drivers available · Sedans, SUVs and vans
+                        </p>
                     </div>
 
-                    {/* Features Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
-                        {features.map((feature, index) => (
-                            <div key={index} className="bg-white p-6 rounded-2xl shadow-md hover:shadow-lg transition-all border border-gray-100 group">
-                                <div className="w-14 h-14 bg-brand-navy-pale rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
-                                    <feature.icon className="w-7 h-7 text-brand-navy" />
-                                </div>
-                                <h3 className="font-display font-bold text-gray-900 mb-1 text-lg">{feature.title}</h3>
-                                <p className="text-sm text-gray-600">{feature.description}</p>
-                            </div>
+                    <div className="min-w-0 lg:pt-6">
+                        <ContactComposer />
+                    </div>
+                </div>
+            </section>
+
+            {/* ── Which channel for what ── */}
+            <section aria-labelledby="which" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                <div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.6fr]">
+                    <div>
+                        <h2 id="which" className="font-display text-3xl leading-tight sm:text-4xl">Which way to reach us?</h2>
+                        <p className="mt-4 max-w-sm text-gray-600 leading-relaxed">
+                            All three reach the same team. Pick the one that suits what you need, so it gets handled in one go.
+                        </p>
+                    </div>
+                    <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white">
+                        {WHICH.map((w, i) => (
+                            <a
+                                key={w.need}
+                                href={w.href}
+                                {...(w.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                                className={`group grid grid-cols-1 gap-1 px-5 py-5 transition hover:bg-brand-gold-pale/40 sm:grid-cols-[1fr_8rem_1.4fr] sm:items-baseline sm:gap-6 sm:px-6 ${i ? 'border-t border-gray-100' : ''}`}
+                            >
+                                <span className="font-semibold text-gray-900">{w.need}</span>
+                                <span className="text-sm font-semibold text-brand-navy">
+                                    <span className="sm:hidden text-gray-400 font-normal">Use: </span>{w.use} <span aria-hidden="true" className="inline-block transition group-hover:translate-x-0.5">→</span>
+                                </span>
+                                <span className="text-sm leading-relaxed text-gray-600">{w.why}</span>
+                            </a>
                         ))}
                     </div>
                 </div>
             </section>
 
-            {/* Quick Navigation / Table of Contents */}
-            <div className="bg-white border-b border-gray-100 sticky top-[117px] z-40 shadow-sm">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-                    <nav className="flex flex-wrap items-center gap-6 text-sm">
-                        <span className="font-bold text-gray-900 uppercase tracking-wider text-[10px] text-gray-400">Quick Navigation:</span>
-                        <a href="#contact-options" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Official Support</a>
-                        <a href="#booking-form" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Direct Booking</a>
-                        <a href="#why-choose" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Corporate Commitment</a>
-                        <a href="#faq" className="text-gray-600 font-medium hover:text-brand-navy hover:underline decoration-brand-navy/30 underline-offset-4">Help Center</a>
-                    </nav>
-                </div>
-            </div>
-
-            {/* Contact Form Section */}
-            <section id="booking-form" className="py-24 bg-gray-50 border-t border-gray-100 scroll-mt-24">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="mb-12 text-center">
-                        <h2 className="text-3xl font-display font-bold text-gray-900 mb-4">Start Your Journey</h2>
-                        <p className="text-gray-600">
-                            Ready to travel? Book your ride instantly using our secure booking form below.
-                        </p>
-                    </div>
-                    <Suspense fallback={<div className="h-[400px] flex items-center justify-center text-gray-400">Loading form...</div>}>
-                        <BookingForm variant="default" />
-                    </Suspense>
+            {/* ── What happens next ── */}
+            <section aria-labelledby="next" className="border-y border-gray-200 bg-white">
+                <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+                    <h2 id="next" className="font-display text-3xl sm:text-4xl">What happens after you get in touch</h2>
+                    <ol className="mt-10 grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
+                        {STEPS.map((s, i) => (
+                            <li key={s.t} className="relative border-t-2 border-gray-900 pt-5">
+                                <span className="font-display text-5xl leading-none text-brand-gold">{String(i + 1).padStart(2, '0')}</span>
+                                <h3 className="mt-4 text-lg font-semibold">{s.t}</h3>
+                                <p className="mt-2 text-[15px] leading-relaxed text-gray-600">{s.d}</p>
+                            </li>
+                        ))}
+                    </ol>
                 </div>
             </section>
 
-            {/* Why Choose Us */}
-            <section id="why-choose" className="py-24 bg-white overflow-hidden scroll-mt-24">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            {/* ── Fares to know before you message + practical details ── */}
+            <section aria-labelledby="fares" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1.4fr_1fr]">
+                    <div className="min-w-0">
+                        <h2 id="fares" className="font-display text-3xl sm:text-4xl">Common fares, before you ask</h2>
+                        <p className="mt-3 max-w-xl text-gray-600">
+                            One-way private transfer prices in SAR for the whole vehicle, not per person. Your fare is confirmed in
+                            your reply before you book.
+                        </p>
+                        <div className="mt-8 overflow-x-auto rounded-2xl border border-gray-200 bg-white">
+                            <table className="w-full min-w-[30rem] text-left text-[15px]">
+                                <caption className="sr-only">Common private transfer fares in Saudi riyals</caption>
+                                <thead>
+                                    <tr className="border-b border-gray-200 text-xs uppercase tracking-[0.12em] text-gray-500">
+                                        <th scope="col" className="px-5 py-3 font-semibold">Trip</th>
+                                        <th scope="col" className="px-4 py-3 font-semibold text-right">Toyota Camry</th>
+                                        <th scope="col" className="px-5 py-3 font-semibold text-right">GMC Yukon</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {FARES.map(f => (
+                                        <tr key={f.route} className="border-b border-gray-100 last:border-0">
+                                            <th scope="row" className="px-5 py-3.5 font-medium">
+                                                {f.href ? <Link href={f.href} className="hover:text-brand-navy hover:underline underline-offset-4">{f.route}</Link> : f.route}
+                                            </th>
+                                            <td className="px-4 py-3.5 text-right tabular-nums">SAR {f.sedan}</td>
+                                            <td className="px-5 py-3.5 text-right tabular-nums">SAR {f.gmc}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <p className="mt-3 text-sm text-gray-500">
+                            Other routes, vans and multi-stop trips: <Link href="/pricing" className="font-semibold text-brand-navy underline underline-offset-4">full price list</Link> or ask on WhatsApp.
+                        </p>
+                    </div>
+
+                    <aside className="min-w-0 space-y-8 lg:pt-16">
                         <div>
-                            <h2 className="text-4xl font-display font-bold text-gray-900 mb-6 leading-tight">
-                                Why Choose <span className="text-brand-navy border-b-4 border-brand-gold">Haram Taxi?</span>
-                            </h2>
-                            <p className="text-gray-600 mb-10 text-lg leading-relaxed">
-                                We are dedicated to delivering the premier taxi experience in Saudi Arabia, combining professional etiquette with a flagship luxury fleet.
+                            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-gray-500">Paying</h3>
+                            <p className="mt-2 leading-relaxed text-gray-700">
+                                Cash, bank transfer or card. Card, online and POS payments add 15% VAT to the fare; cash and bank
+                                transfer are charged at the quoted fare. Part payment in advance by bank transfer is possible.
                             </p>
-                            <ul className="space-y-6">
-                                <li className="flex items-start group">
-                                    <div className="w-10 h-10 rounded-full bg-brand-navy-pale flex items-center justify-center flex-shrink-0 mr-4 group-hover:bg-brand-navy transition-colors duration-300">
-                                        <CheckCircle2 className="w-5 h-5 text-brand-navy group-hover:text-white transition-colors duration-300" />
-                                    </div>
-                                    <div>
-                                        <h3 className="font-display font-bold text-gray-900 mb-1 text-lg">Professional Drivers</h3>
-                                        <p className="text-gray-600">Experienced and licensed drivers</p>
-                                    </div>
-                                </li>
-                                <li className="flex items-start group">
-                                    <div className="w-10 h-10 rounded-full bg-brand-navy-pale flex items-center justify-center flex-shrink-0 mr-4 group-hover:bg-brand-navy transition-colors duration-300">
-                                        <CheckCircle2 className="w-5 h-5 text-brand-navy group-hover:text-white transition-colors duration-300" />
-                                    </div>
-                                    <div>
-                                        <h3 className="font-display font-bold text-gray-900 mb-1 text-lg">Sanitized Luxury Vehicles</h3>
-                                        <p className="text-gray-600">Pristine, late-model executive fleet</p>
-                                    </div>
-                                </li>
-                                <li className="flex items-start group">
-                                    <div className="w-10 h-10 rounded-full bg-brand-navy-pale flex items-center justify-center flex-shrink-0 mr-4 group-hover:bg-brand-navy transition-colors duration-300">
-                                        <CheckCircle2 className="w-5 h-5 text-brand-navy group-hover:text-white transition-colors duration-300" />
-                                    </div>
-                                    <div>
-                                        <h3 className="font-display font-bold text-gray-900 mb-1 text-lg">Competitive Quotes</h3>
-                                        <p className="text-gray-600">No hidden fees or charges</p>
-                                    </div>
-                                </li>
-                                <li className="flex items-start group">
-                                    <div className="w-10 h-10 rounded-full bg-brand-navy-pale flex items-center justify-center flex-shrink-0 mr-4 group-hover:bg-brand-navy transition-colors duration-300">
-                                        <CheckCircle2 className="w-5 h-5 text-brand-navy group-hover:text-white transition-colors duration-300" />
-                                    </div>
-                                    <div>
-                                        <h3 className="font-display font-bold text-gray-900 mb-1 text-lg">24/7 Service</h3>
-                                        <p className="text-gray-600">Always available when you need us</p>
-                                    </div>
-                                </li>
+                        </div>
+                        <div>
+                            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-gray-500">Already booked?</h3>
+                            <p className="mt-2 leading-relaxed text-gray-700">
+                                Keep your 8-character booking reference from the confirmation email. Send it with any change of
+                                time, date or pickup point.
+                            </p>
+                            <a href={WA_CHANGE} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-[44px] items-center font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">
+                                Change a booking on WhatsApp →
+                            </a>
+                        </div>
+                        <div>
+                            <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-gray-500">Good to ask for</h3>
+                            <ul className="mt-2 space-y-1.5 text-gray-700">
+                                <li>An English-speaking driver</li>
+                                <li>A child seat (subject to availability)</li>
+                                <li>A quotation, invoice or receipt as a PDF</li>
+                                <li>A bigger vehicle for extra luggage</li>
                             </ul>
                         </div>
-                        <div className="relative h-[600px] rounded-3xl overflow-hidden shadow-2xl group">
-                            <Image
-                                src="/support-team.webp"
-                                alt="Customer Support"
-                                width={800}
-                                height={600}
-                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                            />
-                            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
-                            <div className="absolute bottom-10 left-10 right-10">
-                                <div className="inline-flex items-center gap-2 px-4 py-2 bg-brand-navy rounded-full mb-4 shadow-lg">
-                                    <span className="w-2 h-2 bg-white rounded-full animate-pulse"></span>
-                                    <span className="text-white text-sm font-bold tracking-wide uppercase">Available Now</span>
-                                </div>
-                                <h3 className="text-white text-3xl font-display font-bold mb-2">Need Help?</h3>
-                                <p className="text-gray-200 text-lg">Our support team is online waiting to help you.</p>
-                            </div>
+                    </aside>
+                </div>
+            </section>
+
+            {/* ── Booking form ── */}
+            <section id="book" aria-labelledby="book-title" className="scroll-mt-28 bg-[#0a1428] text-white">
+                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[0.8fr_1.4fr] lg:px-8 lg:py-24">
+                    <div className="min-w-0">
+                        <h2 id="book-title" className="font-display text-3xl leading-tight sm:text-4xl">Prefer a form? Send a booking request</h2>
+                        <p className="mt-4 leading-relaxed text-white/70">
+                            Fill in your trip and contact details. You get a booking reference and an email copy of your request,
+                            then we contact you with the price to confirm.
+                        </p>
+                        <div className="relative mt-8 hidden aspect-[4/3] overflow-hidden rounded-2xl lg:block">
+                            <Image src="/jeddah-airport-pickup-service.webp" alt="Passenger getting into a black SUV at King Abdulaziz International Airport, Jeddah" fill sizes="(min-width:1024px) 35vw, 0px" className="object-cover" />
                         </div>
                     </div>
-                </div>
-            </section>
-
-            {/* Service Areas Links */}
-            <section className="py-16 bg-gray-50 border-t border-gray-100">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h2 className="text-2xl font-display font-bold text-gray-900 mb-10">Serving All Major Locations</h2>
-                    <div className="flex flex-wrap justify-center gap-4 text-sm font-medium">
-                        <Link href="/locations/makkah" className="px-6 py-4 bg-white border border-gray-200 rounded-full hover:border-brand-navy hover:bg-brand-navy hover:text-white transition-all shadow-sm">
-                            Taxi in Makkah
-                        </Link>
-                        <Link href="/locations/madinah" className="px-6 py-4 bg-white border border-gray-200 rounded-full hover:border-brand-navy hover:bg-brand-navy hover:text-white transition-all shadow-sm">
-                            Taxi in Madinah
-                        </Link>
-                        <Link href="/locations/jeddah" className="px-6 py-4 bg-white border border-gray-200 rounded-full hover:border-brand-navy hover:bg-brand-navy hover:text-white transition-all shadow-sm">
-                            Taxi in Jeddah
-                        </Link>
-                        <Link href="/routes/jeddah-airport-to-makkah" className="px-6 py-4 bg-white border border-gray-200 rounded-full hover:border-brand-navy hover:bg-brand-navy hover:text-white transition-all shadow-sm">
-                            Jeddah Airport VIP Transfer
-                        </Link>
-                        <Link href="/routes/makkah-to-madinah" className="px-6 py-4 bg-white border border-gray-200 rounded-full hover:border-brand-navy hover:bg-brand-navy hover:text-white transition-all shadow-sm">
-                            Makkah to Madinah Executive
-                        </Link>
+                    <div className="min-w-0 rounded-2xl bg-white p-4 text-gray-900 sm:p-8">
+                        <Suspense fallback={<div className="flex h-[420px] items-center justify-center text-gray-400">Loading form…</div>}>
+                            <BookingForm variant="default" />
+                        </Suspense>
                     </div>
                 </div>
             </section>
 
-            {/* FAQ Section */}
-            <section id="faq" className="py-24 bg-white scroll-mt-24">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-16">
-                        <h2 className="text-4xl font-display font-bold text-gray-900 mb-4">Contact & Support FAQs</h2>
-                        <p className="text-xl text-gray-600 max-w-2xl mx-auto">Common questions about our service</p>
-                    </div>
-                    <Accordion type="single" collapsible className="space-y-4">
-                        {faqs.map((faq, index) => (
-                            <AccordionItem
-                                key={index}
-                                value={`item-${index}`}
-                                className="bg-gray-50 px-6 rounded-2xl border border-gray-100 shadow-sm"
-                            >
-                                <AccordionTrigger className="text-lg font-bold font-display text-gray-900 py-6 hover:text-brand-navy text-left">
-                                    {faq.question}
-                                </AccordionTrigger>
-                                <AccordionContent className="text-gray-600 pb-6 text-base leading-relaxed">
-                                    {faq.answer}
-                                </AccordionContent>
-                            </AccordionItem>
+            {/* ── FAQ ── */}
+            <section aria-labelledby="faq-title" className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                <h2 id="faq-title" className="font-display text-3xl sm:text-4xl">Questions people ask before getting in touch</h2>
+                <div className="mt-8 divide-y divide-gray-200 border-y border-gray-200">
+                    {FAQS.map(f => (
+                        <details key={f.q} className="group py-1">
+                            <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 py-3 text-left text-[17px] font-semibold marker:hidden [&::-webkit-details-marker]:hidden">
+                                {f.q}
+                                <span className="shrink-0 text-2xl font-light text-brand-gold transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                            </summary>
+                            <p className="pb-5 pr-8 leading-relaxed text-gray-600">{f.a}</p>
+                        </details>
+                    ))}
+                </div>
+            </section>
+
+            {/* ── Where we drive ── */}
+            <section aria-labelledby="areas" className="border-t border-gray-200 bg-white">
+                <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-12 sm:px-6 lg:flex-row lg:items-center lg:gap-12 lg:px-8">
+                    <h2 id="areas" className="shrink-0 font-display text-2xl">Where we drive</h2>
+                    <ul className="flex flex-wrap gap-x-6 gap-y-3">
+                        {AREAS.map(a => (
+                            <li key={a.href}>
+                                <Link href={a.href} className="inline-flex min-h-[40px] items-center text-[15px] font-medium text-gray-700 underline decoration-gray-300 underline-offset-4 hover:text-brand-navy hover:decoration-brand-gold">
+                                    {a.t}
+                                </Link>
+                            </li>
                         ))}
-                    </Accordion>
-                </div>
-            </section>
-
-            {/* CTA Section */}
-            <section className="py-24 bg-brand-navy text-white relative overflow-hidden">
-                <div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-                    <h2 className="text-4xl md:text-5xl font-display font-bold mb-6">Ready to Book?</h2>
-                    <p className="text-xl mb-10 opacity-90 max-w-2xl mx-auto font-light">
-                        Reserve your private taxi now and experience distinguished travel across Saudi Arabia.
-                    </p>
-                    <Link
-                        href="/booking"
-                        className="inline-block bg-white text-brand-navy hover:bg-gray-100 hover:text-brand-navy-dark px-10 py-5 rounded-xl font-bold text-lg transition-all shadow-xl hover:shadow-2xl hover:scale-105"
-                    >
-                        Book Now
-                    </Link>
+                    </ul>
                 </div>
             </section>
         </div>
