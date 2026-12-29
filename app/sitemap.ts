@@ -40,7 +40,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: new Date(),
         changeFrequency: (route === '' ? 'daily' : 'weekly') as 'daily' | 'weekly',
         priority: route === '' ? 1 : 0.8,
+        ...(route === '' ? { alternates: { languages: { en: baseUrl, ar: `${baseUrl}/ar` } } } : {}),
     }))
+
+    // Arabic homepage (hreflang pair with the English homepage)
+    routes.push({
+        url: `${baseUrl}/ar`,
+        lastModified: new Date(),
+        changeFrequency: 'daily' as const,
+        priority: 0.9,
+        alternates: { languages: { en: baseUrl, ar: `${baseUrl}/ar` } },
+    })
 
     // Add fleet pages to sitemap
     const fleetSitemap = fleetPages.map((route) => ({

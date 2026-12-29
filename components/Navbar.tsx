@@ -54,8 +54,13 @@ export default function Navbar() {
             <div className="bg-brand-navy-dark w-full border-b border-brand-navy/20">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between">
                     <HeaderDate />
-                    <div className="hidden sm:block text-[11px] text-brand-navy-pale uppercase tracking-[0.2em] font-medium">
-                        Serving Saudi Arabia &amp; All GCC Countries
+                    <div className="flex items-center gap-4">
+                        <div className="hidden sm:block text-[11px] text-brand-navy-pale uppercase tracking-[0.2em] font-medium">
+                            Serving Saudi Arabia &amp; All GCC Countries
+                        </div>
+                        <Link href="/ar" hrefLang="ar" lang="ar" className="text-xs font-bold text-white hover:text-brand-gold">
+                            العربية
+                        </Link>
                     </div>
                 </div>
             </div>
@@ -271,6 +276,16 @@ export default function Navbar() {
                             className="block px-4 py-3 text-gray-700 hover:bg-brand-navy-pale hover:text-brand-navy rounded-lg font-medium transition-colors"
                         >
                             Contact
+                        </Link>
+
+                        <Link
+                            href="/ar"
+                            hrefLang="ar"
+                            lang="ar"
+                            onClick={() => setMobileMenuOpen(false)}
+                            className="block px-4 py-3 text-gray-700 hover:bg-brand-navy-pale hover:text-brand-navy rounded-lg font-medium transition-colors"
+                        >
+                            العربية
                         </Link>
 
                         <a

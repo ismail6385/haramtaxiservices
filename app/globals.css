@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Arabic pages (/ar): swap the font stacks Tailwind's font-sans / font-display read.
+   --font-ar-body / --font-ar-display come from next/font in app/ar/layout.tsx. */
+[lang="ar"] {
+  --font-inter: var(--font-ar-body), 'Segoe UI', Tahoma, sans-serif;
+  --font-playfair: var(--font-ar-display), var(--font-ar-body), 'Segoe UI', Tahoma, sans-serif;
+  letter-spacing: normal;
+}
+[lang="ar"] bdi[dir="ltr"], [lang="ar"] [dir="ltr"] { unicode-bidi: isolate; }
+
 @layer base {
   :root {
     --font-inter: 'Google Sans Text', 'Google Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;

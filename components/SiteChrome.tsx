@@ -15,7 +15,8 @@ import JsonLdService from './JsonLdService';
 export default function SiteChrome({ children }: { children: React.ReactNode }) {
     const pathname = usePathname();
 
-    if (pathname.startsWith('/admin')) {
+    // Admin has its own shell; Arabic pages (/ar) render the Arabic chrome in app/ar/layout.tsx.
+    if (pathname.startsWith('/admin') || pathname === '/ar' || pathname.startsWith('/ar/')) {
         return <>{children}</>;
     }
 

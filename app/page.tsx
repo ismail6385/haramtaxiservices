@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: '/',
+    languages: { en: '/', ar: '/ar', 'x-default': '/' },
   },
   openGraph: {
     images: DEFAULT_OG_IMAGES,
