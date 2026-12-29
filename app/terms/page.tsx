@@ -1,315 +1,253 @@
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Link from 'next/link';
-import { FileText, AlertCircle, CheckCircle, XCircle, Shield, CreditCard } from 'lucide-react';
+
+export const dynamic = 'force-static';
+
+const URL = 'https://haramtaxiservice.com/terms';
+const EMAIL = 'booking@haramtaxiservice.com';
+const PHONE_DISPLAY = '+966 57 580 6733';
+const UPDATED = '29 December 2026';
+const UPDATED_ISO = '2026-12-29';
+
+const TITLE = 'Terms & Conditions | Haram Taxi Service';
+const DESCRIPTION =
+    'The terms for booking a private transfer with Haram Taxi Service: quotes and confirmation, payment and VAT, changes and cancellation, pickup and waiting, luggage, delays and complaints.';
 
 export const metadata: Metadata = {
-    alternates: {
-        canonical: 'https://haramtaxiservice.com/terms',
-    },
-    title: 'Terms & Conditions',
-    description: 'Terms and conditions for using Haram Taxi Service. Learn about booking policies, cancellations, liability, and service agreements.',
-    robots: 'index, follow',
+    title: { absolute: TITLE },
+    description: DESCRIPTION,
+    alternates: { canonical: URL },
+    robots: { index: true, follow: true },
+    openGraph: { title: TITLE, description: DESCRIPTION, url: URL, type: 'website' },
 };
+
+/* ------------------------------------------------------------------ data
+ * Each clause has a plain-language "in short" line and the full wording.
+ * Policies the owner sets per booking (cancellation, waiting time, advance)
+ * are deliberately NOT given fixed numbers here — they are stated in the
+ * quotation / confirmation for each trip.
+ */
+
+interface Clause { id: string; stage: string; t: string; short: string; body: (string | string[])[] }
+
+const CLAUSES: Clause[] = [
+    {
+        id: 'about',
+        stage: 'Before you book',
+        t: 'About these terms',
+        short: 'These terms apply to every trip you book with us.',
+        body: [
+            'These terms apply when you ask for a price or book a trip with Haram Taxi Service ("we", "us") through this website, WhatsApp, phone or email. By confirming a booking you accept them.',
+            'We arrange private transfers with a driver in Saudi Arabia: airport transfers, hotel and city transfers, intercity journeys, Ziyarat trips and hourly hire. Some longer and cross-border routes are offered on request; whether we can do a particular trip is confirmed when we quote it.',
+        ],
+    },
+    {
+        id: 'quotes',
+        stage: 'Booking',
+        t: 'Requests, quotes and confirmation',
+        short: 'A message or form is only a request. The trip is booked when we confirm the price and you accept it.',
+        body: [
+            'A booking form, quote form or message is a request, not a booking. We reply with a price and the vehicle for the trip as you described it.',
+            'Your trip is booked once we have confirmed it and you have accepted the price — on WhatsApp, by email, or using the link in a quotation email. If you gave an email address, you receive a confirmation by email.',
+            'Please check the details in your confirmation: pickup place, date and time, drop-off, passengers and luggage. Tell us straight away if anything is wrong.',
+        ],
+    },
+    {
+        id: 'prices',
+        stage: 'Booking',
+        t: 'Prices',
+        short: 'Prices are for the whole vehicle, not per person, and cover the trip as quoted.',
+        body: [
+            'Prices are in Saudi riyals (SAR) for the whole vehicle and the trip as quoted. Prices shown on the website are for the routes and vehicles named.',
+            'If the trip changes — for example extra stops, a different pickup or drop-off, more passengers or luggage than booked, extra waiting, or extra hours on an hourly booking — the price may change. We tell you before the change is made.',
+            [
+                'Arrivals at Jeddah Airport on a tourist visa or an Umrah visa pay an additional SAR 90 airport parking fee.',
+                'Umrah visa holders are transported in a Nusuk-registered vehicle.',
+            ],
+        ],
+    },
+    {
+        id: 'payment',
+        stage: 'Paying',
+        t: 'Payment and VAT',
+        short: 'Cash, bank transfer or card. Card, online and POS payments add 15% VAT. Some bookings need an advance.',
+        body: [
+            'You can pay by cash, bank transfer or card.',
+            'Card, online and POS payments have 15% VAT added to the fare. Cash and bank transfer are charged at the fare quoted.',
+            'Some bookings need an advance payment, usually by bank transfer, with the balance paid later; other bookings are paid on the day. Whether an advance is needed, how much and when the balance is due are stated in your quotation or confirmation.',
+            'Invoices, receipts and quotations are available as PDF on request.',
+        ],
+    },
+    {
+        id: 'changes',
+        stage: 'Before the trip',
+        t: 'Changes and cancellation',
+        short: 'Tell us as early as you can. The cancellation terms for your trip are in your quotation or confirmation.',
+        body: [
+            'To change or cancel, contact us on WhatsApp or by email with your booking reference (the 8-character code in your confirmation email) as early as possible.',
+            'We try to accommodate changes but cannot promise that a new time, date or vehicle will be available.',
+            'The cancellation terms for your trip, including whether any advance payment is refundable, are stated in your quotation or booking confirmation. If they are not stated, ask us before you confirm.',
+        ],
+    },
+    {
+        id: 'pickup',
+        stage: 'On the day',
+        t: 'Pickup and waiting time',
+        short: 'Be ready at the agreed place and time. Waiting time and any extra-waiting charge are given when you book.',
+        body: [
+            'Please be ready at the agreed pickup place and time, and keep your phone or WhatsApp reachable so the driver can contact you.',
+            'For airport pickups, give us your flight number and landing time when you book, and tell us if your flight changes.',
+            'The waiting time included with your trip, and any charge for waiting longer, are given when you book. If you cannot find your driver, message us on WhatsApp.',
+        ],
+    },
+    {
+        id: 'passengers',
+        stage: 'On the day',
+        t: 'Passengers and luggage',
+        short: 'Book a vehicle that fits everyone and every bag. Tell us about large items in advance.',
+        body: [
+            'The number of passengers may not exceed the seats in the vehicle booked. Tell us the number and size of suitcases — luggage often decides the vehicle on long trips.',
+            'Large or unusual items, such as wheelchairs, prams or extra Zamzam, must be mentioned when booking so we can confirm they fit.',
+            'Child seats can be requested and are subject to availability.',
+            'Please treat the driver and vehicle with respect. The driver may refuse or end a trip if passengers behave in a way that is unsafe or unlawful.',
+        ],
+    },
+    {
+        id: 'delays',
+        stage: 'On the day',
+        t: 'Delays and things outside our control',
+        short: 'Traffic, checkpoints, road closures and weather can cause delays. Leave a margin before flights.',
+        body: [
+            'Journey times on this website are estimates. Traffic, checkpoints, road closures (including around the Haram in Makkah), weather and events outside our control can cause delays.',
+            'Please allow enough time when you have a flight, train or appointment to make. We are not responsible for missed connections caused by such events.',
+            'Cars cannot drive up to Masjid al-Haram, and roads near it often close; the driver drops you as close to your destination as the rules allow at that time.',
+        ],
+    },
+    {
+        id: 'after',
+        stage: 'After the trip',
+        t: 'Lost property and complaints',
+        short: 'Tell us quickly about anything left in the car or anything that went wrong.',
+        body: [
+            'If you leave something in the vehicle, contact us as soon as possible. We will check with the driver and help arrange its return where we can, but we cannot guarantee it will be found.',
+            `If something was not right — the vehicle, the driver, the route or the price — tell us at ${EMAIL} or on WhatsApp with your booking reference, and we will look into it.`,
+        ],
+    },
+    {
+        id: 'legal',
+        stage: 'Legal',
+        t: 'Your information, law and changes',
+        short: 'Saudi law applies. How we handle your details is in our privacy policy.',
+        body: [
+            'How we use your personal information is explained in our privacy policy.',
+            'These terms are governed by the laws of the Kingdom of Saudi Arabia.',
+            'We may update these terms. The version that applies to your trip is the one on this page when you confirm your booking.',
+        ],
+    },
+];
+
+const STAGES = Array.from(new Set(CLAUSES.map(c => c.stage)));
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${URL}#webpage`,
+    url: URL,
+    name: TITLE,
+    description: DESCRIPTION,
+    inLanguage: 'en',
+    dateModified: UPDATED_ISO,
+    publisher: { '@type': 'Organization', name: 'Haram Taxi Service', url: 'https://haramtaxiservice.com', email: EMAIL },
+};
+
+/* ------------------------------------------------------------------ page */
 
 export default function TermsPage() {
     return (
-        <div className="bg-white min-h-screen pt-12 pb-20">
-            <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                {/* Header */}
-                <div className="text-center mb-12">
-                    <FileText className="w-16 h-16 text-slate-600 mx-auto mb-6" />
-                    <h1 className="text-5xl font-bold text-gray-900 mb-4">Terms & Conditions</h1>
-                    <p className="text-xl text-gray-600">Last Updated: December 22, 2026</p>
-                    <p className="text-gray-600 mt-4">
-                        Please read these terms carefully before using our taxi services.
-                    </p>
+        <div className="bg-white text-gray-900">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+
+            {/* ── Header with the booking journey ── */}
+            <header className="bg-[#0a1428] text-white">
+                <div className="mx-auto max-w-6xl px-4 pb-10 pt-8 sm:px-6 lg:px-8 lg:pb-14 lg:pt-12">
+                    <nav aria-label="Breadcrumb" className="text-xs text-white/50">
+                        <Link href="/" className="hover:text-white">Home</Link>
+                        <span className="mx-2">/</span>
+                        <span className="text-white/80">Terms</span>
+                    </nav>
+                    <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[1.2fr_1fr] lg:items-end">
+                        <div>
+                            <h1 className="font-display text-4xl sm:text-5xl">Terms &amp; conditions</h1>
+                            <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/75">
+                                What you can expect from us, and what we ask of you, from the first message to the end of the trip.
+                            </p>
+                        </div>
+                        <p className="text-sm text-white/50 lg:text-right">Last updated <time dateTime={UPDATED_ISO}>{UPDATED}</time></p>
+                    </div>
+
+                    <ol aria-label="Sections by stage of your booking" className="mt-10 flex gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
+                        {STAGES.map((s, i) => {
+                            const first = CLAUSES.find(c => c.stage === s)!;
+                            return (
+                                <li key={s} className="shrink-0">
+                                    <a href={`#${first.id}`} className="flex min-h-[44px] items-center gap-2 rounded-full border border-white/20 px-4 text-sm transition hover:border-brand-gold hover:text-brand-gold">
+                                        <span className="text-xs tabular-nums text-brand-gold">{i + 1}</span>{s}
+                                    </a>
+                                </li>
+                            );
+                        })}
+                    </ol>
                 </div>
+            </header>
 
-                {/* Content */}
-                <div className="prose prose-lg max-w-none">
-                    {/* Introduction */}
-                    <section className="mb-12 bg-gray-50 p-8 rounded-2xl border border-gray-200">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-4">Agreement to Terms</h2>
-                        <p className="text-gray-700 leading-relaxed">
-                            By booking or using Haram Taxi Service (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), you agree to be bound by these Terms and Conditions. These terms govern your use of our taxi and transportation services in Saudi Arabia, including Makkah, Madinah, Jeddah, Taif, AlUla, and Khayber.
+            {/* ── Clauses: "in short" on the left, full wording on the right ── */}
+            <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+                <p className="border-b border-gray-200 py-6 text-sm text-gray-500">
+                    Each section starts with a short summary. The full wording underneath is what applies.
+                </p>
+                {CLAUSES.map((c, i) => {
+                    const newStage = i === 0 || CLAUSES[i - 1].stage !== c.stage;
+                    return (
+                        <section key={c.id} aria-labelledby={c.id} className="grid grid-cols-1 gap-4 border-b border-gray-200 py-10 lg:grid-cols-[17rem_1fr] lg:gap-12">
+                            <div>
+                                {newStage && <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9a7b3f]">{c.stage}</p>}
+                                <h2 id={c.id} className="mt-1 scroll-mt-28 font-display text-2xl">{c.t}</h2>
+                                <p className="mt-3 rounded-lg bg-brand-gold-pale/60 p-3 text-sm font-medium leading-relaxed text-gray-800">
+                                    <span className="sr-only">In short: </span>{c.short}
+                                </p>
+                            </div>
+                            <div className="space-y-4 text-[16px] leading-[1.75] text-gray-700 lg:pt-6">
+                                {c.body.map((b, j) =>
+                                    Array.isArray(b) ? (
+                                        <ul key={j} className="list-disc space-y-1.5 pl-5">{b.map(x => <li key={x}>{x}</li>)}</ul>
+                                    ) : c.id === 'legal' && j === 0 ? (
+                                        <p key={j}>How we use your personal information is explained in our <Link href="/privacy" className="font-semibold text-brand-navy underline underline-offset-4">privacy policy</Link>.</p>
+                                    ) : (
+                                        <p key={j}>{b}</p>
+                                    ),
+                                )}
+                            </div>
+                        </section>
+                    );
+                })}
+            </div>
+
+            {/* ── Contact ── */}
+            <section aria-labelledby="questions" className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+                <div className="grid grid-cols-1 gap-6 rounded-2xl bg-[#f6f3ec] p-6 sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center">
+                    <div>
+                        <h2 id="questions" className="font-display text-2xl">Questions about these terms?</h2>
+                        <p className="mt-2 text-gray-700">
+                            Ask before you confirm — email <a href={`mailto:${EMAIL}`} className="font-semibold text-brand-navy underline underline-offset-4">{EMAIL}</a> or
+                            WhatsApp {PHONE_DISPLAY}.
                         </p>
-                        <p className="text-gray-700 leading-relaxed mt-4">
-                            If you do not agree with any part of these terms, please do not use our services.
-                        </p>
-                    </section>
-
-                    {/* Service Description */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
-                            <CheckCircle className="w-6 h-6 text-slate-600" />
-                            Service Description
-                        </h2>
-
-                        <div className="bg-white p-6 border-l-4 border-slate-500 rounded-r-lg">
-                            <p className="text-gray-700 mb-4">Haram Taxi Service provides:</p>
-                            <ul className="space-y-2 text-gray-700">
-                                <li className="flex items-start gap-2">
-                                    <span className="text-slate-600 mt-1">✓</span>
-                                    <span>Airport transfer services (Jeddah, Madinah, Taif airports)</span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                    <span className="text-slate-600 mt-1">✓</span>
-                                    <span>Intercity taxi rides (Makkah, Madinah, Jeddah, Taif, AlUla, Khayber)</span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                    <span className="text-slate-600 mt-1">✓</span>
-                                    <span>Local city transportation and hotel transfers</span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                    <span className="text-slate-600 mt-1">✓</span>
-                                    <span>Ziyarat tours to historic Islamic sites</span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                    <span className="text-slate-600 mt-1">✓</span>
-                                    <span>Group transportation with vans and buses</span>
-                                </li>
-                            </ul>
-                            <p className="text-gray-600 text-sm mt-4 italic">
-                                Services are subject to availability and may vary based on location and demand.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Booking & Confirmation */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-6">Booking & Confirmation</h2>
-
-                        <div className="space-y-4 text-gray-700">
-                            <div className="bg-gray-50 p-6 rounded-xl">
-                                <h3 className="text-xl font-bold text-gray-900 mb-3">How to Book</h3>
-                                <p className="leading-relaxed">
-                                    Bookings can be made through our website booking form, WhatsApp, or by contacting us via email. All booking requests must include: pickup location, destination, date, time, number of passengers, and contact information.
-                                </p>
-                            </div>
-
-                            <div className="bg-gray-50 p-6 rounded-xl">
-                                <h3 className="text-xl font-bold text-gray-900 mb-3">Confirmation</h3>
-                                <p className="leading-relaxed">
-                                    A booking is confirmed only when you receive a confirmation message from us via WhatsApp or email. This confirmation will include driver details, vehicle information, and pickup time. Unconfirmed requests are not guaranteed.
-                                </p>
-                            </div>
-
-                            <div className="bg-gray-50 p-6 rounded-xl">
-                                <h3 className="text-xl font-bold text-gray-900 mb-3">Booking Accuracy</h3>
-                                <p className="leading-relaxed">
-                                    You are responsible for providing accurate booking information. Errors in pickup location, time, or passenger count may result in delays or additional charges. We recommend double-checking all details before confirmation.
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-                    {/* Pricing & Payment */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
-                            <CreditCard className="w-6 h-6 text-slate-600" />
-                            Pricing & Payment
-                        </h2>
-
-                        <div className="bg-slate-50 p-8 rounded-xl border border-slate-200 space-y-4">
-                            <div>
-                                <h3 className="font-bold text-gray-900 mb-2">Competitive Quotes</h3>
-                                <p className="text-gray-700">
-                                    We offer transparent, fixed-rate pricing quoted at the time of booking. Prices are based on route distance, vehicle type, and duration. The quoted price is final unless changes are made to the booking.
-                                </p>
-                            </div>
-
-                            <div>
-                                <h3 className="font-bold text-gray-900 mb-2">Additional Charges</h3>
-                                <p className="text-gray-700">Extra fees may apply for:</p>
-                                <ul className="mt-2 space-y-1 text-gray-700 text-sm">
-                                    <li>• Extra stops not included in original booking</li>
-                                    <li>• Excessive waiting time beyond agreed free wait period (typically 60 minutes for airports)</li>
-                                    <li>• Child seats or special equipment (if requested)</li>
-                                    <li>• Last-minute booking changes (less than 12 hours before pickup)</li>
-                                </ul>
-                            </div>
-
-                            <div>
-                                <h3 className="font-bold text-gray-900 mb-2">Payment Methods</h3>
-                                <p className="text-gray-700">
-                                    We accept cash (Saudi Riyal) and card payments upon completion of service. Corporate clients may arrange bank transfers with advance agreement. No payment is required when booking.
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-                    {/* Cancellation Policy */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
-                            <XCircle className="w-6 h-6 text-red-600" />
-                            Cancellation & Changes Policy
-                        </h2>
-
-                        <div className="border-2 border-gray-200 rounded-xl overflow-hidden">
-                            <div className="bg-green-50 p-6 border-b border-gray-200">
-                                <h3 className="font-bold text-green-900 mb-2 flex items-center gap-2">
-                                    <CheckCircle className="w-5 h-5 text-green-600" />
-                                    FREE Cancellation
-                                </h3>
-                                <p className="text-gray-700">
-                                    Cancel or modify your booking <strong>more than 12 hours before pickup</strong> at no charge. Contact us via WhatsApp or email.
-                                </p>
-                            </div>
-
-                            <div className="bg-yellow-50 p-6 border-b border-gray-200">
-                                <h3 className="font-bold text-yellow-900 mb-2 flex items-center gap-2">
-                                    <AlertCircle className="w-5 h-5 text-yellow-600" />
-                                    Partial Charge (50%)
-                                </h3>
-                                <p className="text-gray-700">
-                                    Cancellations or major changes made <strong>less than 12 hours but more than 2 hours before pickup</strong> may incur a 50% cancellation fee to compensate driver allocation.
-                                </p>
-                            </div>
-
-                            <div className="bg-red-50 p-6">
-                                <h3 className="font-bold text-red-900 mb-2 flex items-center gap-2">
-                                    <XCircle className="w-5 h-5 text-red-600" />
-                                    Full Charge (100%)
-                                </h3>
-                                <p className="text-gray-700">
-                                    Cancellations made <strong>less than 2 hours before pickup</strong> or no-shows incur the full fare, as the driver has already been dispatched and other bookings declined.
-                                </p>
-                            </div>
-                        </div>
-
-                        <p className="text-sm text-gray-600 mt-4 italic">
-                            Flight delays automatically adjust your pickup time at no charge. This policy does not apply to emergencies or situations beyond your control.
-                        </p>
-                    </section>
-
-                    {/* Customer Responsibilities */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-6">Customer Responsibilities</h2>
-
-                        <div className="space-y-3 text-gray-700">
-                            <div className="flex items-start gap-3 pl-4 border-l-2 border-slate-500">
-                                <span className="font-bold text-slate-600">→</span>
-                                <p><strong>Be Ready on Time:</strong> Be at the pickup location 5 minutes before the agreed time. Drivers will wait up to 15 minutes for hotel pickups and 60 minutes for airport pickups (from flight landing time).</p>
-                            </div>
-                            <div className="flex items-start gap-3 pl-4 border-l-2 border-slate-500">
-                                <span className="font-bold text-slate-600">→</span>
-                                <p><strong>Accurate Information:</strong> Provide correct pickup location, contact number, and flight details (for airports).</p>
-                            </div>
-                            <div className="flex items-start gap-3 pl-4 border-l-2 border-slate-500">
-                                <span className="font-bold text-slate-600">→</span>
-                                <p><strong>Respectful Behavior:</strong> Treat drivers with respect. Inappropriate behavior, harassment, or damage to vehicles may result in immediate service termination and legal action.</p>
-                            </div>
-                            <div className="flex items-start gap-3 pl-4 border-l-2 border-slate-500">
-                                <span className="font-bold text-slate-600">→</span>
-                                <p><strong>Passenger Limits:</strong> Do not exceed the vehicle&apos;s maximum passenger capacity for safety reasons.</p>
-                            </div>
-                            <div className="flex items-start gap-3 pl-4 border-l-2 border-slate-500">
-                                <span className="font-bold text-slate-600">→</span>
-                                <p><strong>Luggage:</strong> Standard luggage is included. Oversized items (bicycles, wheelchairs, large equipment) must be mentioned at booking.</p>
-                            </div>
-                        </div>
-                    </section>
-
-                    {/* Liability & Disclaimer */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
-                            <Shield className="w-6 h-6 text-slate-600" />
-                            Liability & Disclaimer
-                        </h2>
-
-                        <div className="bg-gray-50 p-8 rounded-xl space-y-6">
-                            <div>
-                                <h3 className="font-bold text-gray-900 mb-2">Our Liability</h3>
-                                <p className="text-gray-700 text-sm leading-relaxed">
-                                    While we strive for excellent service, Haram Taxi Service is not liable for delays caused by: traffic conditions, road closures, weather, accidents, flight delays beyond our tracking window, or other events outside our reasonable control. We are not liable for missed flights, appointments, or events due to such circumstances.
-                                </p>
-                            </div>
-
-                            <div>
-                                <h3 className="font-bold text-gray-900 mb-2">Lost Items</h3>
-                                <p className="text-gray-700 text-sm leading-relaxed">
-                                    We are not responsible for items left in vehicles. However, we will make reasonable efforts to assist in recovering lost belongings if reported within 24 hours. Contact us immediately with booking details and item description.
-                                </p>
-                            </div>
-
-                            <div>
-                                <h3 className="font-bold text-gray-900 mb-2">Insurance</h3>
-                                <p className="text-gray-700 text-sm leading-relaxed">
-                                    All our vehicles carry mandatory insurance as required by Saudi Arabian law. This covers accidents and third-party liability. Personal travel insurance is your responsibility.
-                                </p>
-                            </div>
-
-                            <div>
-                                <h3 className="font-bold text-gray-900 mb-2">Medical Conditions</h3>
-                                <p className="text-gray-700 text-sm leading-relaxed">
-                                    If you have medical conditions requiring special assistance, inform us at booking. We will accommodate where possible but cannot guarantee medical care during transport.
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-                    {/* Service Quality */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-4">Service Quality Commitment</h2>
-                        <div className="bg-slate-50 p-6 rounded-xl border-l-4 border-slate-500">
-                            <p className="text-gray-700 leading-relaxed">
-                                We are committed to providing safe, professional, and reliable service. If you experience issues with:
-                            </p>
-                            <ul className="mt-3 space-y-2 text-gray-700">
-                                <li>• Driver conduct or professionalism</li>
-                                <li>• Vehicle cleanliness or condition</li>
-                                <li>• Route choices or unnecessary delays</li>
-                                <li>• Pricing discrepancies</li>
-                            </ul>
-                            <p className="text-gray-700 mt-4 font-semibold">
-                                Please report to us within 24 hours via haramtaxiservice@gmail.com. We investigate all complaints seriously and take corrective action where needed.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Governing Law */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-4">Governing Law</h2>
-                        <p className="text-gray-700 leading-relaxed">
-                            These Terms and Conditions are governed by the laws of the Kingdom of Saudi Arabia. Any disputes arising from these terms or our services shall be resolved under Saudi jurisdiction.
-                        </p>
-                    </section>
-
-                    {/* Changes to Terms */}
-                    <section className="mb-12">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-4">Changes to Terms</h2>
-                        <p className="text-gray-700 leading-relaxed">
-                            We reserve the right to update these Terms and Conditions at any time. Changes will be posted on this page with an updated &quot;Last Updated&quot; date. Continued use of our services after changes constitutes acceptance of the modified terms.
-                        </p>
-                    </section>
-
-                    {/* Contact */}
-                    <section className="mb-12 bg-slate-500 text-white p-8 rounded-2xl">
-                        <h2 className="text-3xl font-bold mb-4">Questions About Terms?</h2>
-                        <p className="text-slate-50 mb-6 leading-relaxed">
-                            If you have questions about these Terms and Conditions, please contact us:
-                        </p>
-                        <div className="space-y-2 text-slate-50">
-                            <p><strong>Email:</strong> haramtaxiservice@gmail.com</p>
-                            <p><strong>Website:</strong> <Link href="/" className="underline hover:text-white">haramtaxiservice.com</Link></p>
-                            <p><strong>Response Time:</strong> We aim to respond within 48 hours</p>
-                        </div>
-                    </section>
-
-                    {/* Footer Navigation */}
-                    <div className="mt-16 pt-8 border-t border-gray-200 flex gap-6 justify-center">
-                        <Link href="/privacy" className="text-slate-600 hover:text-slate-700 font-semibold">
-                            Privacy Policy →
-                        </Link>
-                        <Link href="/about" className="text-slate-600 hover:text-slate-700 font-semibold">
-                            About Us →
-                        </Link>
-                        <Link href="/contact" className="text-slate-600 hover:text-slate-700 font-semibold">
-                            Contact →
-                        </Link>
+                    </div>
+                    <div className="flex flex-col gap-3 sm:flex-row">
+                        <a href="https://wa.me/966575806733" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-[#1FAF54] px-6 font-bold text-white transition-colors hover:bg-[#1a9a49]">WhatsApp</a>
+                        <Link href="/privacy" className="inline-flex min-h-[48px] items-center justify-center rounded-xl border-2 border-[#0a1428] px-6 font-bold transition hover:bg-[#0a1428] hover:text-white">Privacy policy</Link>
                     </div>
                 </div>
-            </div>
+            </section>
         </div>
     );
 }
