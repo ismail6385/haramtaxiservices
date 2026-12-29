@@ -1,488 +1,351 @@
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
-import { MapPin, Clock, CheckCircle2, Car, Users, Navigation, ArrowRight, AlertCircle, Wallet, Star } from 'lucide-react';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import NearbyCities from '@/components/NearbyCities';
-import PopularServicesForCity from '@/components/PopularServicesForCity';
-import CustomerUpdates from '@/components/CustomerUpdates';
-import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
-import LocationNAP from '@/components/LocationNAP';
-import HeroBookingForm from '@/components/HeroBookingForm';
+import { DEFAULT_OG_IMAGES } from '@/lib/seo';
+import MakkahItinerary from './MakkahItinerary';
+import { TRIPS } from './makkahFares';
+
+export const dynamic = 'force-static';
+
+const URL = 'https://haramtaxiservice.com/locations/makkah';
+const PHONE = '+966575806733';
+const PHONE_DISPLAY = '+966 57 580 6733';
+const wa = (t: string) => `https://wa.me/966575806733?text=${encodeURIComponent(t)}`;
+const WA = wa('Assalamu alaikum, I need a private taxi in Makkah.');
+
+const TITLE = 'Makkah Taxi | Jeddah Airport, Miqat, Ziyarat & Madinah Transfers';
+const DESCRIPTION =
+    'Private taxi in Makkah: Jeddah Airport to Makkah SAR 300, Masjid Aisha Miqat SAR 130, Makkah Ziyarat SAR 250, Makkah to Madinah SAR 400. Camry or GMC Yukon, book on WhatsApp.';
 
 export const metadata: Metadata = {
-    alternates: { canonical: 'https://haramtaxiservice.com/locations/makkah' },
-    title: 'Taxi Service Makkah | Umrah Transfers, Ziyarat Tours & Hajj 2027 Permitted',
-    description: 'Trusted taxi service in Makkah Al-Mukarramah for Hajj 2027 & Umrah. KAIA Airport to Makkah hotel, Haram transfers, Ziyarat tours, Mina & Arafat transport. Fixed rates, 24/7 WhatsApp.',
-    keywords: ['Makkah taxi', 'Hajj 2027 taxi', 'KAIA airport to Makkah', 'Umrah taxi Makkah', 'Makkah Ziyarat tour', 'Mina Arafat transport', 'Haram hotel transfer', 'private taxi Makkah', 'Aziziyah taxi Makkah', 'Makkah Madinah taxi'],
-    openGraph: {
-        title: 'Makkah Taxi Service — Hajj 2027 Transport & Ziyarat Tours',
-        description: 'Professional taxi service in Makkah for Hajj & Umrah. Airport transfers, Haram hotel transport, Mina/Arafat Hajj transfers, Ziyarat tours. Fixed rates 24/7.',
-        url: 'https://haramtaxiservice.com/locations/makkah',
-        type: 'website',
-        images: [{ url: '/makkah-royal-clock-tower.webp', width: 1200, height: 630, alt: 'Makkah Royal Clock Tower and Masjid Al-Haram' }],
+    title: { absolute: TITLE },
+    description: DESCRIPTION,
+    keywords: [
+        'Makkah taxi',
+        'taxi in Makkah',
+        'Jeddah airport to Makkah taxi',
+        'Masjid Aisha taxi',
+        'Tan’eem Miqat taxi',
+        'Ji’ranah Miqat taxi',
+        'Makkah Ziyarat taxi',
+        'Makkah to Madinah taxi',
+        'Makkah to Taif taxi',
+        'private driver Makkah',
+    ],
+    alternates: { canonical: URL },
+    openGraph: { title: TITLE, description: DESCRIPTION, url: URL, type: 'website', images: DEFAULT_OG_IMAGES },
+    twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
+};
+
+/* ------------------------------------------------------------------ data */
+
+const MIQAT = [
+    {
+        t: 'Masjid Aisha (Tan’eem)',
+        price: 'SAR 130 Camry · SAR 250 GMC',
+        d: 'The nearest Miqat to the Haram, on the north side of Makkah. The usual choice for another Umrah during your stay.',
     },
-};
-
-const localBusinessSchema = {
-    "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "TaxiService"],
-    "name": "Haram Taxi Service — Makkah Al-Mukarramah",
-    "description": "Professional taxi and transport service in Makkah. Hajj 2027 permitted vehicles, KAIA airport transfers, Ziyarat tours, Haram hotel transport.",
-    "@id": "https://haramtaxiservice.com/locations/makkah",
-    "url": "https://haramtaxiservice.com/locations/makkah",
-    "telephone": "+966575806733",
-    "email": "booking@haramtaxiservice.com",
-    "priceRange": "$$",
-    "currenciesAccepted": "SAR",
-    "paymentAccepted": "Cash, Bank Transfer",
-    "hasMap": "https://maps.google.com/?q=Haram+Taxi+Service+Makkah+Saudi+Arabia",
-    "address": { "@type": "PostalAddress", "streetAddress": "Al Aziziyah, Misfalah District", "addressLocality": "Makkah Al-Mukarramah", "addressRegion": "Makkah Province", "addressCountry": "SA" },
-    "geo": { "@type": "GeoCoordinates", "latitude": 21.4225, "longitude": 39.8262 },
-    "areaServed": [
-        { "@type": "City", "name": "Makkah Al-Mukarramah" },
-        { "@type": "Place", "name": "Masjid Al-Haram area" },
-        { "@type": "Place", "name": "Aziziyah, Makkah" },
-        { "@type": "Place", "name": "Misfalah, Makkah" },
-        { "@type": "Place", "name": "Mina, Makkah" },
-        { "@type": "Place", "name": "Arafat plain, Makkah" }
-    ],
-    "sameAs": [
-        "https://www.facebook.com/haramtaxiservice",
-        "https://www.instagram.com/haramtaxiservice",
-        "https://wa.me/966575806733"
-    ],
-};
-
-const faqs = [
-    { question: "How do I book a taxi from KAIA Jeddah Airport to my Makkah hotel?", answer: "WhatsApp us with your flight number, arrival date, and Makkah hotel name. We confirm instantly, assign a driver, and send you their details before you land. Your driver meets you at KAIA arrivals with a name board. Drive to Makkah takes 1.5–2 hours depending on checkpoint traffic." },
-    { question: "Do you have Hajj-permitted vehicles for 2027?", answer: "Yes. Our GMC Yukon XLs and Toyota Staria vans carry the required Ministry of Hajj permits to pass Makkah security cordons and reach inner hotel zones. Without these permits, taxis cannot enter the Haram zone — pre-booking with a licensed operator is essential for Hajj 2027." },
-    { question: "How long does it take from KAIA Airport to Makkah?", answer: "1.5–2 hours via the Haramain Highway under normal conditions. During peak Hajj days (8th–13th Dhul Hijjah), allow 2.5–3 hours due to checkpoint queues. We account for this in all Hajj bookings and track your flight for delays." },
-    { question: "What is the closest private taxi drop-off to Masjid Al-Haram?", answer: "Private vehicles cannot enter the immediate Haram pedestrian zone. We drop you at the nearest legally permitted checkpoint (Ajyad, Kudai, or the hotel's designated access point), which is a manageable walk to the Grand Mosque. We know which access points are open at each time during Hajj." },
-    { question: "Can you arrange Mina, Arafat, and Muzdalifah transfers during Hajj?", answer: "Yes — but Hajj ritual site transfers (Mina, Arafat, Muzdalifah) during the 8th–13th Dhul Hijjah are strictly regulated. Only registered Hajj transport operators can provide these transfers and they must be booked as part of a Hajj package. Contact us well in advance to arrange Hajj movement logistics." },
-    { question: "Can you arrange Makkah to Madinah transport after Hajj?", answer: "Yes. Post-Hajj Makkah to Madinah transfers (4.5 hours via Hijrah Highway) are one of our most popular services. Book at least 48 hours in advance — vehicles fill up quickly after the main Hajj days. We include the Miqat stop if you are travelling to Madinah first." },
-    { question: "Do you offer Makkah Ziyarat tours (Hira, Thawr, Mina)?", answer: "Yes. Our Makkah Ziyarat tour visits Jabal Al-Nour (Cave of Hira), Jabal Thawr (Cave of Thawr), Mina tent city, the plain of Arafat, and Muzdalifah. Half-day and full-day options. Fixed rate with a driver who understands the Islamic significance of each site." },
-    { question: "What is your Makkah taxi price for large groups?", answer: "Group pricing depends on your party size and vehicle type. GMC Yukon XL seats 7 with luggage (ideal for families). Toyota Hiace seats 12. Toyota Coaster for 24+. WhatsApp us your group size and route — we confirm the fixed rate immediately. No hidden charges, no surge pricing during Hajj." },
-    { question: "Which Makkah hotel areas can you reach?", answer: "We serve all Makkah hotel zones: Markaziah (Clock Tower / Abraj Al-Bait area), Aziziyah, Misfalah, Shisha, Kudai, Jarwal, and outer districts. Each zone has specific vehicle access rules that our drivers know in detail." },
-    { question: "Can I book Makkah transport for Umrah outside Hajj season?", answer: "Yes — we operate 24/7 year-round. Umrah season (especially Ramadan) is our busiest non-Hajj period. Booking in advance during Ramadan is strongly recommended as vehicles are in high demand." },
-    { question: "Do you offer pickup from Makkah to KAIA Airport?", answer: "Yes. Makkah to KAIA departure transfers are available 24 hours a day. We recommend booking 24 hours in advance. Allow 2.5–3 hours from Makkah for peak Hajj periods; 1.5–2 hours at other times. Your driver monitors for road access changes." },
-    { question: "What vehicles do you use for Makkah airport transfers?", answer: "Toyota Camry (1–3 passengers, standard luggage), GMC Yukon XL (4–7 passengers, large Hajj luggage), Toyota Staria/Hyundai Staria (5–7 passengers, family comfort), Toyota Hiace (8–12 passengers, group transfers). All vehicles are air-conditioned and regularly maintained." }
+    {
+        t: 'Ji’ranah',
+        price: 'SAR 150 Camry · SAR 300 GMC',
+        d: 'Further out from the city centre. Some pilgrims prefer it; the round trip takes longer than Tan’eem.',
+    },
 ];
 
+const ZIYARAT = [
+    { img: '/jabal-al-nour-hira-cave.webp', alt: 'Path up Jabal al-Nour to the Cave of Hira', t: 'Jabal al-Nour', s: 'The mountain of the Cave of Hira', href: '/locations/makkah/jabal-al-nour' },
+    { img: '/mina-tent-city-makkah.webp', alt: 'The tents of Mina outside Makkah', t: 'Mina', s: 'The valley of tents', href: '/locations/makkah/mina' },
+    { img: '/makkah-royal-clock-tower.webp', alt: 'The clock tower beside Masjid al-Haram', t: 'Around the Haram', s: 'Hotels, drop-off points and access', href: '/locations/makkah/masjid-al-haram' },
+];
+
+const AREAS = [
+    { t: 'Masjid al-Haram area', s: 'Central hotels and access points', href: '/locations/makkah/masjid-al-haram' },
+    { t: 'Aziziyah', s: 'Hotels between the Haram and Mina', href: '/locations/makkah/aziziyah' },
+    { t: 'Mina', s: 'Valley east of the city', href: '/locations/makkah/mina' },
+    { t: 'Muzdalifah', s: 'Between Mina and Arafat', href: '/locations/makkah/muzdalifah' },
+    { t: 'Arafat', s: 'Plain of Arafat and Jabal al-Rahmah', href: '/locations/makkah/arafat' },
+    { t: 'Jabal al-Nour', s: 'Cave of Hira', href: '/locations/makkah/jabal-al-nour' },
+];
+
+const FURTHER = [
+    { t: 'Makkah to Taif', href: '/routes/makkah-to-taif' },
+    { t: 'Makkah to Badr', href: '/routes/makkah-to-badr' },
+    { t: 'Makkah to Madinah Airport', href: '/routes/makkah-to-madinah-airport' },
+    { t: 'Makkah to Riyadh', href: '/routes/makkah-to-riyadh' },
+    { t: 'Makkah to Dammam', href: '/routes/makkah-to-dammam' },
+    { t: 'Jeddah taxi', href: '/locations/jeddah' },
+    { t: 'Madinah taxi', href: '/locations/madinah' },
+];
+
+const FAQS = [
+    {
+        q: 'How much is a taxi from Jeddah Airport to Makkah?',
+        a: 'From Jeddah Airport to a hotel in Makkah it is SAR 300 in a Toyota Camry or SAR 450 in a GMC Yukon, for the whole vehicle. If you arrive on a tourist visa or an Umrah visa, a SAR 90 airport parking fee is added.',
+    },
+    {
+        q: 'How much is a taxi from Makkah to Masjid Aisha for Umrah?',
+        a: 'Makkah to the Miqat at Masjid Aisha (Tan’eem) and back is SAR 130 in a Toyota Camry or SAR 250 in a GMC Yukon. Ji’ranah Miqat and back is SAR 150 or SAR 300.',
+    },
+    {
+        q: 'How much is a taxi from Makkah to Madinah?',
+        a: 'Makkah hotel to Madinah hotel is SAR 400 in a Toyota Camry or SAR 1,000 in a GMC Yukon. Via Badr it is SAR 500 or SAR 1,200. The drive is about 4.5 hours on the direct road.',
+    },
+    {
+        q: 'How much is a taxi from Makkah to Jeddah Airport?',
+        a: 'Makkah hotel to Jeddah Airport is SAR 250 in a Toyota Camry or SAR 450 in a GMC Yukon. Leave enough time for traffic leaving Makkah and for airport check-in.',
+    },
+    {
+        q: 'What does the Makkah Ziyarat include?',
+        a: 'Makkah Ziyarat is SAR 250 in a Toyota Camry or SAR 450 in a GMC Yukon. It usually covers places such as Jabal al-Nour, Jabal Thawr, Mina, Muzdalifah and Arafat. Tell us which places matter most to you.',
+    },
+    {
+        q: 'Can the taxi drop us right at Masjid al-Haram?',
+        a: 'Cars cannot drive up to the Haram itself, and roads close to it are often closed, especially around prayer times and in busy seasons. The driver drops you as close to your hotel as the traffic rules allow at that time.',
+    },
+    {
+        q: 'Do you provide transport between Mina, Muzdalifah and Arafat during Hajj?',
+        a: 'Movement between the holy sites on the days of Hajj is organised through official Hajj packages. Outside the Hajj days you can visit Mina, Muzdalifah and Arafat as part of a Makkah Ziyarat.',
+    },
+    {
+        q: 'I am on an Umrah visa. Anything I should know?',
+        a: 'Umrah visa holders are transported in a Nusuk-registered vehicle. At Jeddah Airport, arrivals on an Umrah or tourist visa pay a SAR 90 airport parking fee on top of the fare.',
+    },
+    {
+        q: 'How do I pay?',
+        a: 'Cash, bank transfer or card. Card, online and POS payments add 15% VAT to the fare; cash and bank transfer are charged at the fare quoted.',
+    },
+    {
+        q: 'Do you have English-speaking drivers in Makkah?',
+        a: 'English-speaking drivers are available. Mention it when you book so we can arrange one.',
+    },
+];
+
+/* ---------------------------------------------------------------- schema */
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+        {
+            '@type': 'WebPage',
+            '@id': `${URL}#webpage`,
+            url: URL,
+            name: TITLE,
+            description: DESCRIPTION,
+            inLanguage: 'en',
+            breadcrumb: {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://haramtaxiservice.com' },
+                    { '@type': 'ListItem', position: 2, name: 'Locations', item: 'https://haramtaxiservice.com/locations' },
+                    { '@type': 'ListItem', position: 3, name: 'Makkah', item: URL },
+                ],
+            },
+        },
+        {
+            '@type': 'TaxiService',
+            '@id': `${URL}#service`,
+            name: 'Private taxi and transfers in Makkah',
+            serviceType: 'Private taxi with driver',
+            url: URL,
+            areaServed: { '@type': 'City', name: 'Makkah', containedInPlace: { '@type': 'Country', name: 'Saudi Arabia' } },
+            provider: { '@type': 'Organization', name: 'Haram Taxi Service', url: 'https://haramtaxiservice.com', telephone: PHONE, email: 'booking@haramtaxiservice.com' },
+            hasOfferCatalog: {
+                '@type': 'OfferCatalog',
+                name: 'Makkah fares',
+                itemListElement: TRIPS.filter((t, i, a) => a.findIndex(x => x.trip === t.trip) === i).flatMap(t => [
+                    { '@type': 'Offer', name: `${t.trip} — Toyota Camry`, price: t.camry, priceCurrency: 'SAR' },
+                    { '@type': 'Offer', name: `${t.trip} — GMC Yukon`, price: t.gmc, priceCurrency: 'SAR' },
+                ]),
+            },
+        },
+        {
+            '@type': 'FAQPage',
+            '@id': `${URL}#faq`,
+            mainEntity: FAQS.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        },
+    ],
+};
+
+/* ------------------------------------------------------------------ page */
+
 export default function MakkahPage() {
-    const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-    };
-
-    const districts = [
-        { name: 'Masjid Al-Haram', desc: 'The Grand Mosque — Tawaf, Sa\'i, Zamzam & Kaaba proximity', href: '/locations/makkah/masjid-al-haram', color: 'bg-emerald-700', emoji: '🕌' },
-        { name: 'Mina', desc: 'Tent City — Jamarat (Ramy Al-Jamarat) & Hajj ritual hub', href: '/locations/makkah/mina', color: 'bg-amber-700', emoji: '⛺' },
-        { name: 'Arafat', desc: 'Plain of Arafat — Wuquf on 9 Dhul Hijjah, Jabal Al-Rahma', href: '/locations/makkah/arafat', color: 'bg-orange-700', emoji: '🌄' },
-        { name: 'Jabal Al-Nour', desc: 'Mountain of Light — Cave of Hira, first Quranic revelation', href: '/locations/makkah/jabal-al-nour', color: 'bg-stone-700', emoji: '🏔️' },
-        { name: 'Aziziyah', desc: 'Outer hotel district — 3km from Haram, major pilgrim zone', href: '/locations/makkah/aziziyah', color: 'bg-blue-800', emoji: '🏨' },
-        { name: 'Muzdalifah', desc: 'Open-air Hajj site — overnight 9–10 Dhul Hijjah, pebble collection', href: '/locations/makkah/muzdalifah', color: 'bg-purple-800', emoji: '🌙' },
-    ];
-
-    const landmarks = [
-        { name: 'Masjid Al-Haram', note: 'The Grand Mosque — world\'s largest' },
-        { name: 'The Holy Kaaba', note: 'The Qibla of all Muslims' },
-        { name: 'Zamzam Well', note: 'Sacred water, 5000+ years old' },
-        { name: 'Abraj Al-Bait (Clock Tower)', note: 'Tallest clock tower in the world' },
-        { name: 'Jabal Al-Nour (Hira Cave)', note: 'First Quranic revelation, 621 CE' },
-        { name: 'Jabal Thawr (Cave of Thawr)', note: 'Hijrah — Prophet & Abu Bakr RA hid here' },
-        { name: 'Mina Tent City', note: 'World\'s largest annual tent city' },
-        { name: 'Plain of Arafat', note: 'Wuquf — the essence of Hajj' },
-        { name: 'Muzdalifah', note: 'Open-air overnight site between Arafat & Mina' },
-        { name: 'Masjid Al-Khayf', note: 'Prophetic mosque in Mina valley' },
-        { name: 'Masjid Namirah', note: 'Massive mosque at the boundary of Arafat' },
-        { name: 'Jannat Al-Mualla', note: 'Cemetery — Khadijah RA & Prophet\'s family' },
-    ];
-
     return (
-        <div className="bg-white min-h-screen">
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+        <div className="bg-[#fbf8f1] text-gray-900">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-            {/* Hajj 2027 urgency banner */}
-            <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
-                <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                <span>Hajj 2027 — Hajj-permitted vehicles are booking fast. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Hajj%202027%20taxi%20in%20Makkah" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline ml-1">Reserve now via WhatsApp.</a></span>
-            </div>
-
-            {/* Hero */}
-            <section className="relative h-[520px] bg-gray-900">
-                <Image src="/makkah-royal-clock-tower.webp" alt="Makkah Al-Mukarramah — Abraj Al-Bait Clock Tower and Masjid Al-Haram" width={1200} height={520} className="w-full h-full object-cover opacity-55" sizes="100vw" priority />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 to-transparent" />
-                <div className="absolute inset-0 flex items-center">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-                        <div className="max-w-3xl">
-                            <div className="inline-flex items-center gap-2 px-4 py-2 bg-emerald-700 rounded-full mb-6">
-                                <MapPin className="w-4 h-4 text-white" />
-                                <span className="text-white text-sm font-semibold uppercase tracking-wider">Makkah Al-Mukarramah — The Holiest City</span>
-                            </div>
-                            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
-                                Makkah Taxi Service — <span className="text-amber-400">Hajj 2027</span> & Umrah Transport
-                            </h1>
-                            <p className="text-xl text-gray-200 mb-8 leading-relaxed">
-                                Trusted private taxi in <strong>Makkah Al-Mukarramah</strong> — KAIA Airport transfers, Haram hotel transport, Ziyarat tours, Mina & Arafat Hajj transfers. Fixed rates, Hajj-permitted vehicles, 24/7 WhatsApp booking.
-                            </p>
-                            <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Makkah%20taxi%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer">
-                                <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-6 text-lg flex items-center gap-2 shadow-lg">
-                                    <WhatsAppIcon className="w-5 h-5" />Book Makkah Taxi — WhatsApp
-                                </Button>
-                            </a>
-                            <HeroBookingForm className="mt-8" defaultPickup="Makkah" />
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Quick stats */}
-            <section className="py-10 bg-emerald-900 text-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                        <div><div className="text-3xl font-bold mb-1">24/7</div><div className="text-sm opacity-85">KAIA Airport Service</div></div>
-                        <div><div className="text-3xl font-bold mb-1">1.5 hrs</div><div className="text-sm opacity-85">KAIA to Makkah Hotel</div></div>
-                        <div><div className="text-3xl font-bold mb-1">12+</div><div className="text-sm opacity-85">Ziyarat Sites Covered</div></div>
-                        <div><div className="text-3xl font-bold mb-1">100%</div><div className="text-sm opacity-85">Fixed Rate — No Surge</div></div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Contextual intercity link */}
-            <section className="py-10 bg-emerald-50 border-b border-emerald-100">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <p className="text-lg text-gray-700 leading-relaxed">
-                        Continuing your journey after Umrah? Book a private <Link href="/routes/makkah-to-madinah" className="font-bold text-emerald-800 hover:underline">Makkah to Madinah taxi</Link> for the 4.5-hour transfer via the Hijrah Highway, with a Miqat stop included if needed.
+            {/* ── Hero: centred, under the minarets ── */}
+            <section className="relative isolate overflow-hidden bg-[#070d1c] text-white">
+                <Image src="/makkah-haram-night-view.webp" alt="" fill priority sizes="100vw" className="-z-10 object-cover object-[50%_35%] opacity-45" />
+                <div className="absolute inset-0 -z-10 bg-gradient-to-b from-[#070d1c]/70 via-[#070d1c]/40 to-[#070d1c]" aria-hidden="true" />
+                <div className="mx-auto max-w-4xl px-4 pb-16 pt-8 text-center sm:px-6 lg:pb-24 lg:pt-10">
+                    <nav aria-label="Breadcrumb" className="text-left text-xs text-white/55 sm:text-center">
+                        <Link href="/" className="hover:text-white">Home</Link>
+                        <span className="mx-2">/</span>
+                        <Link href="/locations" className="hover:text-white">Locations</Link>
+                        <span className="mx-2">/</span>
+                        <span className="text-white/85">Makkah</span>
+                    </nav>
+                    <p className="mt-16 text-[11px] font-semibold uppercase tracking-[0.26em] text-brand-gold sm:mt-24">Makkah al-Mukarramah</p>
+                    <h1 className="mt-4 font-display text-[2.6rem] leading-[1.03] sm:text-6xl lg:text-7xl">Makkah taxi &amp; Umrah transfers</h1>
+                    <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/80">
+                        Your own car and driver in Makkah: Jeddah Airport to your hotel from <strong className="text-white">SAR 300</strong>, Masjid Aisha
+                        Miqat from <strong className="text-white">SAR 130</strong>, Ziyarat from <strong className="text-white">SAR 250</strong> and on to
+                        Madinah from <strong className="text-white">SAR 400</strong>. Prices are for the whole vehicle.
                     </p>
+                    <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
+                        <a href="#plan" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-brand-gold px-7 font-bold text-[#070d1c] transition hover:brightness-105">
+                            Build your Makkah plan
+                        </a>
+                        <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-[#1FAF54] px-7 font-bold transition-colors hover:bg-[#1a9a49]">
+                            WhatsApp {PHONE_DISPLAY}
+                        </a>
+                    </div>
+                    <dl className="mx-auto mt-14 grid max-w-2xl grid-cols-3 divide-x divide-white/15 border-y border-white/15 py-5 text-sm">
+                        <div><dt className="text-white/50">Jeddah Airport</dt><dd className="mt-1 font-semibold">≈ 1–1.5 hrs</dd></div>
+                        <div><dt className="text-white/50">Masjid Aisha</dt><dd className="mt-1 font-semibold">North of the Haram</dd></div>
+                        <div><dt className="text-white/50">Madinah</dt><dd className="mt-1 font-semibold">≈ 4.5 hrs</dd></div>
+                    </dl>
                 </div>
             </section>
 
-            {/* Districts grid */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-12">
-                        <h2 className="text-4xl font-bold text-gray-900 mb-4">Makkah Districts & Sacred Sites</h2>
-                        <p className="text-xl text-gray-600 max-w-3xl mx-auto">Each district has specific vehicle access rules, entry protocols, and transport logistics. Our drivers know all of them.</p>
-                    </div>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        {districts.map((d) => (
-                            <Link key={d.name} href={d.href} className="block group">
-                                <div className={`${d.color} text-white p-6 rounded-2xl hover:scale-[1.02] transition-all shadow-md`}>
-                                    <div className="text-3xl mb-3">{d.emoji}</div>
-                                    <h3 className="text-xl font-bold mb-2">{d.name}</h3>
-                                    <p className="text-sm opacity-85 mb-4">{d.desc}</p>
-                                    <div className="flex items-center gap-2 text-sm font-semibold">
-                                        <span>Transport guide</span><ArrowRight className="w-4 h-4" />
-                                    </div>
-                                </div>
-                            </Link>
-                        ))}
-                    </div>
+            {/* ── Itinerary builder ── */}
+            <section id="plan" aria-labelledby="plan-title" className="scroll-mt-24 mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
+                <div className="mb-8 max-w-2xl">
+                    <h2 id="plan-title" className="font-display text-3xl sm:text-4xl">Plan your whole stay in one message</h2>
+                    <p className="mt-3 text-gray-600">Tick what you need — arrival, Miqat trips, Ziyarat, a day in Taif, onward to Madinah — and send the list to us in one go.</p>
                 </div>
+                <MakkahItinerary />
             </section>
 
-            {/* Travel times */}
-            <section className="py-12 bg-gray-50 border-y border-gray-200">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">Travel Times from Makkah</h2>
-                    <div className="overflow-x-auto">
-                        <table className="w-full bg-white rounded-xl overflow-hidden shadow-sm text-sm">
-                            <thead className="bg-emerald-900 text-white">
-                                <tr>
-                                    <th className="px-6 py-4 text-left font-semibold">Destination</th>
-                                    <th className="px-6 py-4 text-left font-semibold">Distance</th>
-                                    <th className="px-6 py-4 text-left font-semibold">Drive Time</th>
-                                    <th className="px-6 py-4 text-left font-semibold">Notes</th>
-                                </tr>
-                            </thead>
-                            <tbody className="divide-y divide-gray-100">
-                                {[
-                                    { dest: 'KAIA Jeddah Airport', dist: '90 km', time: '1.5 hrs', note: 'Via Haramain Highway' },
-                                    { dest: 'Jeddah City', dist: '80 km', time: '1 hr', note: 'Via Route 40' },
-                                    { dest: 'Taif', dist: '90 km', time: '1.5 hrs', note: 'Via Taif Mountain Road' },
-                                    { dest: 'Madinah', dist: '450 km', time: '4.5 hrs', note: 'Via Hijrah Highway — Miqat stop available' },
-                                    { dest: 'Riyadh', dist: '950 km', time: '9–10 hrs', note: 'Via Route 40 east' },
-                                    { dest: 'Abha', dist: '500 km', time: '5 hrs', note: 'Via Taif-Abha highway' },
-                                    { dest: 'Yanbu', dist: '350 km', time: '3.5 hrs', note: 'Via coastal highway' },
-                                    { dest: 'Al Baha', dist: '340 km', time: '3.5 hrs', note: 'Via Taif highland road' },
-                                ].map((row, i) => (
-                                    <tr key={i} className="hover:bg-gray-50">
-                                        <td className="px-6 py-4 font-medium text-gray-900">{row.dest}</td>
-                                        <td className="px-6 py-4 text-gray-600">{row.dist}</td>
-                                        <td className="px-6 py-4 font-bold text-emerald-800">{row.time}</td>
-                                        <td className="px-6 py-4 text-gray-500">{row.note}</td>
-                                    </tr>
-                                ))}
-                            </tbody>
-                        </table>
+            {/* ── Another Umrah: Miqat ── */}
+            <section aria-labelledby="miqat" className="border-y border-[#e9dfca] bg-white">
+                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[0.9fr_1.3fr] lg:px-8 lg:py-20">
+                    <div>
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9a7b3f]">Another Umrah from Makkah</p>
+                        <h2 id="miqat" className="mt-3 font-display text-3xl leading-tight sm:text-4xl">Going out to the Miqat</h2>
+                        <p className="mt-4 leading-relaxed text-gray-600">
+                            If you are already in Makkah and want to perform another Umrah, you leave the Haram boundary to enter ihram. The driver
+                            takes you there, waits while you prepare, and brings you back to the Haram area.
+                        </p>
+                        <a href={wa('Assalamu alaikum, I would like a car to Masjid Aisha (Tan’eem) Miqat and back.\nDate & time: \nPassengers: \nHotel: ')} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-[48px] items-center justify-center rounded-xl bg-[#0a1428] px-6 font-bold text-white transition hover:bg-[#13213f]">
+                            Book a Miqat trip
+                        </a>
                     </div>
-                </div>
-            </section>
-
-            {/* Problems solved */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-14">
-                        <h2 className="text-4xl font-bold text-gray-900 mb-4">Makkah Transport — Problems We Solve</h2>
-                        <p className="text-xl text-gray-600">The Holy City has unique transport challenges. Our local knowledge eliminates every one of them.</p>
-                    </div>
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                        {[
-                            { problem: 'Haram Access Restrictions', detail: 'Private vehicles cannot enter the pedestrian Haram zone. First-time visitors often end up dropped far from their hotel with heavy luggage.', solution: 'We know the closest legal drop-off point for every Markaziah hotel — your walk is minimised.' },
-                            { problem: 'Hajj Security Checkpoints', detail: 'During Hajj, all vehicles entering Makkah pass through Ministry of Interior checkpoints. Vehicles without Hajj permits are turned back.', solution: 'Our fleet carries valid Hajj transport permits — zero checkpoint delays for your booking.' },
-                            { problem: 'Peak Prayer Hour Traffic', detail: 'Gridlock after Maghrib and Isha prayers is severe around the Haram. Taxis refuse short trips; walking with elderly family members is dangerous.', solution: 'Pre-scheduled rides and driver coordination ensures you are always picked up on time, every prayer.' },
-                        ].map((p, i) => (
-                            <div key={i} className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mb-5">
-                                    <AlertCircle className="w-6 h-6 text-red-500" />
-                                </div>
-                                <h3 className="text-xl font-bold text-gray-900 mb-3">{p.problem}</h3>
-                                <p className="text-gray-600 mb-4 text-sm">{p.detail}</p>
-                                <div className="flex items-start gap-2 text-emerald-700 font-medium text-sm">
-                                    <CheckCircle2 className="w-5 h-5 mt-0.5 flex-shrink-0" />
-                                    <span>{p.solution}</span>
-                                </div>
+                    <div className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[#e9dfca] bg-[#e9dfca] sm:grid-cols-2">
+                        {MIQAT.map(m => (
+                            <div key={m.t} className="bg-[#fbf8f1] p-6">
+                                <h3 className="font-display text-2xl">{m.t}</h3>
+                                <p className="mt-1 text-sm font-semibold text-[#9a7b3f]">{m.price}</p>
+                                <p className="mt-3 leading-relaxed text-gray-700">{m.d}</p>
                             </div>
                         ))}
                     </div>
                 </div>
             </section>
 
-            {/* Makkah landmarks */}
-            <section className="py-16 bg-gray-50">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Makkah Sacred Sites & Landmarks</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                        {landmarks.map((l, i) => (
-                            <div key={i} className="bg-white p-5 rounded-xl border border-gray-100 flex items-start gap-4">
-                                <MapPin className="w-5 h-5 text-emerald-600 mt-0.5 flex-shrink-0" />
-                                <div>
-                                    <div className="font-semibold text-gray-900 text-sm">{l.name}</div>
-                                    <div className="text-xs text-gray-500 mt-0.5">{l.note}</div>
+            {/* ── Ziyarat ── */}
+            <section aria-labelledby="ziyarat" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+                    <div>
+                        <h2 id="ziyarat" className="font-display text-3xl sm:text-4xl">Makkah Ziyarat</h2>
+                        <p className="mt-2 max-w-xl text-gray-600">SAR 250 in a Camry or SAR 450 in a GMC Yukon — the historic places around Makkah at your own pace.</p>
+                    </div>
+                    <Link href="/routes/makkah-ziyarat-tour" className="font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">Ziyarat details →</Link>
+                </div>
+                <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-[1.4fr_1fr_1fr]">
+                    {ZIYARAT.map((z, i) => (
+                        <Link key={z.t} href={z.href} className={`group relative block overflow-hidden rounded-2xl ${i === 0 ? 'col-span-2 md:col-span-1 md:row-span-1' : ''}`}>
+                            <div className={`relative ${i === 0 ? 'aspect-[16/10] md:aspect-[4/5]' : 'aspect-[4/5]'}`}>
+                                <Image src={z.img} alt={z.alt} fill sizes="(min-width:768px) 33vw, 50vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.03]" />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/75 to-transparent" aria-hidden="true" />
+                                <div className="absolute inset-x-0 bottom-0 p-4 text-white sm:p-5">
+                                    <h3 className="font-display text-lg sm:text-xl">{z.t}</h3>
+                                    <p className="text-xs text-white/75 sm:text-sm">{z.s}</p>
                                 </div>
+                            </div>
+                        </Link>
+                    ))}
+                </div>
+            </section>
+
+            {/* ── Practical: drop-off, Hajj, visas ── */}
+            <section aria-labelledby="know" className="bg-[#0a1428] text-white">
+                <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                    <h2 id="know" className="max-w-2xl font-display text-3xl leading-tight sm:text-4xl">What to know about getting around Makkah</h2>
+                    <div className="mt-12 grid grid-cols-1 gap-x-12 gap-y-10 md:grid-cols-2">
+                        {[
+                            ['Drop-off near the Haram', 'Cars cannot drive up to Masjid al-Haram, and nearby roads often close around prayer times and in busy seasons. The driver drops you as close to your hotel as the rules allow at that moment — send the exact hotel name.'],
+                            ['Arriving on an Umrah visa', 'Umrah visa holders are transported in a Nusuk-registered vehicle. At Jeddah Airport, arrivals on an Umrah or tourist visa pay a SAR 90 airport parking fee on top of the fare.'],
+                            ['During the days of Hajj', 'Movement between Mina, Muzdalifah and Arafat on the days of Hajj is organised through official Hajj packages. Outside those days, these sites can be part of a Makkah Ziyarat.'],
+                            ['Choosing the vehicle', 'Toyota Camry for up to 4 passengers and about 3 suitcases. GMC Yukon for up to 7 passengers, or when you carry Zamzam and full Umrah luggage. Ask about vans for larger groups.'],
+                        ].map(([t, d]) => (
+                            <div key={t} className="border-t border-white/15 pt-5">
+                                <h3 className="text-lg font-semibold text-brand-gold">{t}</h3>
+                                <p className="mt-2 leading-relaxed text-white/75">{d}</p>
                             </div>
                         ))}
                     </div>
                 </div>
             </section>
 
-            {/* How It Works */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-4xl font-bold text-gray-900 mb-14 text-center">How Makkah Booking Works</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                        {[
-                            { n: '1', title: 'WhatsApp Your Details', desc: 'Send us your hotel name, travel date, and group size. We confirm the exact pickup point based on Makkah access rules.' },
-                            { n: '2', title: 'Driver Details Confirmed', desc: 'Receive your driver\'s name, mobile number, and vehicle plate. No waiting, no searching in the heat.' },
-                            { n: '3', title: 'Arrive at the Haram', desc: 'Your driver navigates the checkpoints and drops you at the closest legal access point to your hotel. Fixed rate — no extras.' },
-                        ].map((s, i) => (
-                            <div key={i} className="text-center">
-                                <div className="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-6 shadow-md">
-                                    <span className="text-3xl font-bold text-emerald-700">{s.n}</span>
-                                </div>
-                                <h3 className="text-xl font-bold text-gray-900 mb-3">{s.title}</h3>
-                                <p className="text-gray-600">{s.desc}</p>
-                            </div>
+            {/* ── Areas & further ── */}
+            <section aria-labelledby="areas" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+                <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1.3fr_1fr]">
+                    <div>
+                        <h2 id="areas" className="font-display text-2xl sm:text-3xl">Areas of Makkah</h2>
+                        <ul className="mt-6 grid grid-cols-1 gap-x-8 sm:grid-cols-2">
+                            {AREAS.map(a => (
+                                <li key={a.href} className="border-b border-[#e9dfca]">
+                                    <Link href={a.href} className="group block py-3.5">
+                                        <span className="font-semibold group-hover:text-brand-navy">{a.t}</span>
+                                        <span className="block text-sm text-gray-500">{a.s}</span>
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 className="font-display text-2xl sm:text-3xl">Beyond Makkah</h2>
+                        <ul className="mt-6 flex flex-wrap gap-2">
+                            {FURTHER.map(f => (
+                                <li key={f.href}>
+                                    <Link href={f.href} className="inline-flex min-h-[40px] items-center rounded-full border border-[#d9cba9] px-4 text-sm font-medium transition hover:border-brand-navy hover:bg-brand-navy hover:text-white">{f.t}</Link>
+                                </li>
+                            ))}
+                        </ul>
+                        <p className="mt-5 text-sm text-gray-500">Longer routes are quoted per trip on WhatsApp.</p>
+                    </div>
+                </div>
+            </section>
+
+            {/* ── FAQ ── */}
+            <section aria-labelledby="faq" className="border-t border-[#e9dfca] bg-white">
+                <div className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                    <h2 id="faq" className="text-center font-display text-3xl sm:text-4xl">Makkah taxi questions</h2>
+                    <div className="mt-10 divide-y divide-[#e9dfca] border-y border-[#e9dfca]">
+                        {FAQS.map(f => (
+                            <details key={f.q} className="group">
+                                <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 py-4 text-left text-[17px] font-semibold [&::-webkit-details-marker]:hidden">
+                                    {f.q}
+                                    <span className="shrink-0 text-2xl font-light text-[#9a7b3f] transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                                </summary>
+                                <p className="pb-5 pr-8 leading-relaxed text-gray-600">{f.a}</p>
+                            </details>
                         ))}
                     </div>
                 </div>
             </section>
 
-            {/* Services */}
-            <section className="py-20 bg-gray-50">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-4xl font-bold text-gray-900 mb-14 text-center">Makkah Transport Services</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {[
-                            { name: 'KAIA Airport to Makkah', desc: 'Meet & greet at KAIA arrivals — direct to your Makkah hotel. Flight tracked for delays. Hajj permits included.', icon: Navigation, href: '/routes/jeddah-airport-to-makkah' },
-                            { name: 'Haram Hotel Transport', desc: 'Daily hotel-to-Haram transfers. Pre-scheduled so you reach every Fajr and Isha prayer on time.', icon: MapPin, href: '/services/hotel-to-haram-transport' },
-                            { name: 'Makkah Ziyarat Tour', desc: 'Jabal Al-Nour (Cave of Hira), Jabal Thawr, Mina, Arafat, Muzdalifah. Half-day and full-day options.', icon: Navigation, href: '/services/makkah-ziyarat' },
-                            { name: 'Makkah to Madinah', desc: 'Post-Hajj / Umrah intercity — 4.5 hours via Hijrah Highway. Miqat stop included. Fixed rate.', icon: Car, href: '/routes/makkah-to-madinah' },
-                            { name: 'Group Hajj Transport', desc: 'Coordinated multi-vehicle transport for families and Umrah groups. Yukon XL, Hiace, and Coaster options.', icon: Users, href: '/fleet' },
-                            { name: 'Makkah to Jeddah City', desc: '80km to Jeddah city centre or port. Popular for layover pilgrims and Umrah groups.', icon: Car, href: '/routes/makkah-to-jeddah' },
-                        ].map((s, i) => (
-                            <Link key={i} href={s.href} className="block group">
-                                <div className="bg-white p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all border border-transparent group-hover:border-emerald-100 h-full">
-                                    <div className="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-emerald-600 transition-colors">
-                                        <s.icon className="w-6 h-6 text-emerald-600 group-hover:text-white transition-colors" />
-                                    </div>
-                                    <h3 className="text-xl font-bold text-gray-900 mb-2">{s.name}</h3>
-                                    <p className="text-gray-600 text-sm">{s.desc}</p>
-                                </div>
-                            </Link>
-                        ))}
+            {/* ── Closing ── */}
+            <section className="bg-[#f3ead6]">
+                <div className="mx-auto flex max-w-4xl flex-col items-center gap-5 px-4 py-14 text-center sm:px-6">
+                    <h2 className="font-display text-3xl">Ready when you land</h2>
+                    <p className="max-w-xl text-gray-700">Send your flight, hotel and dates. We reply with the fares and the vehicle, and nothing is booked until you confirm.</p>
+                    <div className="flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
+                        <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-[#1FAF54] px-7 font-bold text-white transition-colors hover:bg-[#1a9a49]">WhatsApp us</a>
+                        <a href={`tel:${PHONE}`} className="inline-flex min-h-[52px] items-center justify-center rounded-xl border-2 border-[#0a1428] px-7 font-bold transition hover:bg-[#0a1428] hover:text-white">Call {PHONE_DISPLAY}</a>
+                        <Link href="/booking" className="inline-flex min-h-[52px] items-center justify-center px-4 font-semibold text-brand-navy underline underline-offset-4">Booking form</Link>
                     </div>
-                </div>
-            </section>
-
-            {/* Why choose us */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                        <div>
-                            <h2 className="text-4xl font-bold text-gray-900 mb-6">Why Choose Haram Taxi in Makkah?</h2>
-                            <p className="text-gray-600 mb-8 text-lg leading-relaxed">Makkah transport requires specific local expertise — Hajj permits, checkpoint knowledge, Haram zone access rules, and hotel-by-hotel drop-off protocols. We have operated in Makkah for years and know every detail.</p>
-                            <ul className="space-y-4">
-                                {[
-                                    'Hajj-permitted vehicles — Ministry of Hajj clearance passes',
-                                    'Checkpoint navigation knowledge for all Makkah cordons',
-                                    'Closest legal Haram drop-off for every hotel zone',
-                                    'Flight tracking — your driver waits at no extra cost',
-                                    'Fixed rates agreed before travel — zero surprises',
-                                    '24/7 WhatsApp — English, Arabic, Urdu support',
-                                    'Serving pilgrims from 50+ countries',
-                                ].map((f, i) => (
-                                    <li key={i} className="flex items-center gap-3 text-gray-700">
-                                        <CheckCircle2 className="w-5 h-5 text-emerald-600 flex-shrink-0" />
-                                        {f}
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                        <div className="relative h-[480px] rounded-2xl overflow-hidden shadow-2xl">
-                            <Image src="/makkah-haram-night-view.webp" alt="Masjid Al-Haram Makkah night view — Haram Taxi Service" width={800} height={480} className="w-full h-full object-cover" />
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Popular routes */}
-            <section className="py-16 bg-gray-50">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Popular Routes from Makkah</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-                        {[
-                            { from: 'Makkah', to: 'KAIA Jeddah Airport', time: '1.5 hrs', href: '/routes/makkah-to-jeddah-airport' },
-                            { from: 'Makkah', to: 'Madinah', time: '4.5 hrs', href: '/routes/makkah-to-madinah' },
-                            { from: 'Makkah', to: 'Taif', time: '1.5 hrs', href: '/routes/makkah-to-taif' },
-                            { from: 'Makkah', to: 'Riyadh', time: '9–10 hrs', href: '/routes/makkah-to-riyadh' },
-                            { from: 'KAIA Jeddah Airport', to: 'Makkah', time: '1.5 hrs', href: '/routes/jeddah-airport-to-makkah' },
-                            { from: 'Madinah', to: 'Makkah', time: '4.5 hrs', href: '/routes/madinah-to-makkah' },
-                            { from: 'Makkah', to: 'Abha', time: '5 hrs', href: '/routes/makkah-to-abha' },
-                            { from: 'Makkah', to: 'Yanbu', time: '3.5 hrs', href: '/routes/makkah-to-yanbu' },
-                        ].map((r, i) => (
-                            <Link key={i} href={r.href} className="block group">
-                                <div className="bg-white p-5 rounded-xl border border-gray-100 hover:border-emerald-200 hover:shadow-md transition-all">
-                                    <div className="text-xs text-gray-400 mb-1">{r.from}</div>
-                                    <div className="flex items-center gap-2 mb-2">
-                                        <span className="font-bold text-gray-900 text-sm">{r.to}</span>
-                                        <ArrowRight className="w-3 h-3 text-gray-400 group-hover:text-emerald-600 transition-colors" />
-                                    </div>
-                                    <div className="flex items-center gap-1 text-xs text-emerald-700 font-semibold">
-                                        <Clock className="w-3 h-3" />{r.time}
-                                    </div>
-                                </div>
-                            </Link>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            <PopularServicesForCity city="Makkah" services={[
-                { label: 'Umrah Taxi Service', href: '/services/umrah-taxi' },
-                { label: 'Makkah Ziyarat Tour', href: '/services/makkah-ziyarat' },
-                { label: 'Hotel to Haram Transport', href: '/services/hotel-to-haram-transport' },
-                { label: 'Private Chauffeur Service', href: '/services/chauffeur-service' },
-            ]} />
-
-            {/* Pricing */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-12">
-                        <div className="inline-flex items-center gap-2 px-4 py-2 bg-emerald-50 rounded-full mb-4">
-                            <Wallet className="w-4 h-4 text-emerald-700" />
-                            <span className="text-emerald-800 text-sm font-semibold">Fixed Pricing — No Surge</span>
-                        </div>
-                        <h2 className="text-4xl font-bold text-gray-900 mb-4">Makkah Taxi Pricing Guide</h2>
-                        <p className="text-xl text-gray-600 max-w-2xl mx-auto">Prices are agreed on WhatsApp before you travel. What you see is what you pay. No Hajj surcharges.</p>
-                    </div>
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                        {[
-                            { vehicle: 'Toyota Camry', seats: '1–3 passengers', use: 'Solo & couple transfers, airport pickups', badge: 'Standard' },
-                            { vehicle: 'GMC Yukon XL', seats: '4–7 passengers', use: 'Family Hajj transfers, large luggage groups', badge: 'Most Popular' },
-                            { vehicle: 'Toyota Hiace / Staria', seats: '8–12 passengers', use: 'Group Hajj transport, Umrah delegations', badge: 'Groups' },
-                        ].map((v, i) => (
-                            <div key={i} className={`p-8 rounded-2xl border-2 ${i === 1 ? 'border-emerald-600 bg-emerald-50' : 'border-gray-200 bg-gray-50'}`}>
-                                {i === 1 && <div className="text-xs font-bold text-emerald-700 bg-emerald-200 px-3 py-1 rounded-full inline-block mb-4">Most Popular</div>}
-                                <h3 className={`text-xl font-bold mb-2 ${i === 1 ? 'text-emerald-900' : 'text-gray-900'}`}>{v.vehicle}</h3>
-                                <p className="text-sm text-gray-600 mb-1">{v.seats}</p>
-                                <p className="text-sm text-gray-500">{v.use}</p>
-                                <a href="https://wa.me/966575806733?text=I%20need%20a%20Makkah%20taxi%20quote" target="_blank" rel="noopener noreferrer" className={`mt-6 block text-center py-3 rounded-xl font-semibold text-sm ${i === 1 ? 'bg-emerald-700 text-white' : 'bg-white border border-gray-300 text-gray-700'} hover:opacity-90 transition-opacity`}>
-                                    Get WhatsApp Quote
-                                </a>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* Testimonials */}
-            <section className="py-20 bg-gray-50">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-4xl font-bold text-gray-900 mb-3 text-center">Trusted by Hajj & Umrah Pilgrims</h2>
-                    <p className="text-center text-gray-500 mb-12">From 50+ countries worldwide</p>
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                        {[
-                            { name: 'Br. Tariq J.', country: 'London, UK', review: 'After a 12-hour flight from London to KAIA, the last thing my family wanted was to negotiate with taxi drivers. Our driver was waiting with a name board, the Yukon was cold, and we arrived at the Haram hotel within 90 minutes. The fixed price was confirmed before we even left London.' },
-                            { name: 'Sister Ayesha N.', country: 'Jakarta, Indonesia', review: 'Booked via WhatsApp — confirmed in 5 minutes. Driver knew exactly which Makkah drop-off point was closest to our Aziziyah hotel. Professional and respectful throughout. Will use again without hesitation.' },
-                            { name: 'Br. Imran H.', country: 'Lahore, Pakistan', review: 'Five people and full Hajj luggage. The Yukon XL handled everything comfortably. Our driver cleared every Makkah checkpoint without delays. The fixed price meant no disputes on arrival. Pre-booking is the only sensible way to travel during Hajj.' },
-                        ].map((r, i) => (
-                            <div key={i} className="bg-white p-8 rounded-2xl border border-gray-100 flex flex-col">
-                                <div className="flex gap-1 mb-4">{[...Array(5)].map((_, j) => <Star key={j} className="w-4 h-4 text-amber-400 fill-amber-400" />)}</div>
-                                <p className="text-gray-700 leading-relaxed mb-6 italic flex-1">&quot;{r.review}&quot;</p>
-                                <div className="border-t border-gray-100 pt-4">
-                                    <p className="font-bold text-gray-900 text-sm">{r.name}</p>
-                                    <p className="text-gray-400 text-xs mt-0.5">{r.country}</p>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            <CustomerUpdates location="Makkah" />
-
-            {/* FAQ */}
-            <section className="py-20 bg-white">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Makkah Taxi FAQ</h2>
-                    <Accordion type="single" collapsible className="space-y-4">
-                        {faqs.map((faq, i) => (
-                            <AccordionItem key={i} value={`item-${i}`} className="bg-gray-50 px-6 rounded-xl border-0">
-                                <AccordionTrigger className="text-base font-semibold text-gray-900 py-5 hover:text-emerald-700 text-left">{faq.question}</AccordionTrigger>
-                                <AccordionContent className="text-gray-600 pb-5 text-sm leading-relaxed">{faq.answer}</AccordionContent>
-                            </AccordionItem>
-                        ))}
-                    </Accordion>
-                </div>
-            </section>
-
-            <NearbyCities currentCity="makkah" />
-
-            {/* NAP — Local SEO contact block */}
-            <LocationNAP
-                city="Makkah"
-                address="Service Area: Makkah Al-Mukarramah, Saudi Arabia"
-                mapsUrl="https://maps.google.com/?q=Haram+Taxi+Service+Makkah+Saudi+Arabia"
-                reviewCount={312}
-                nearbyAreas={["Masjid Al-Haram", "Aziziyah", "Misfalah", "Kudai", "Jarwal", "Shisha", "Mina", "Arafat", "Muzdalifah", "Abraj Al-Bait"]}
-            />
-
-            {/* Final CTA */}
-            <section className="py-20 bg-emerald-900 text-white text-center">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h2 className="text-4xl font-bold mb-4">Book Your Makkah Taxi for Hajj 2027</h2>
-                    <p className="text-xl mb-2 opacity-90">Hajj-permitted vehicles. Fixed rates. 24/7 WhatsApp. No pre-payment required.</p>
-                    <p className="text-sm mb-8 opacity-70">Trusted by pilgrims from 50+ countries. Instant WhatsApp confirmation.</p>
-                    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Makkah%20taxi%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer">
-                        <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-10 py-6 text-lg flex items-center gap-2 mx-auto shadow-lg">
-                            <WhatsAppIcon className="w-5 h-5" />Book Makkah Taxi — WhatsApp
-                        </Button>
-                    </a>
                 </div>
             </section>
         </div>
