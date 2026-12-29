@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
+import { trackEvent } from '@/lib/attribution';
 import { MessageCircle } from 'lucide-react';
 
 const WhatsAppIcon = ({ className }: { className?: string }) => (
@@ -36,6 +37,7 @@ export default function WhatsAppButton() {
         const phoneNumber = '966575806733';
         const message = "As-salamu alaykum, I want to book a taxi. Please provide details.";
         const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        trackEvent('whatsapp_click');
         window.open(url, '_blank');
     };
 

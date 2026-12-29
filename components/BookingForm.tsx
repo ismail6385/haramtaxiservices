@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, ArrowRight, Check, MessageCircle } from 'lucide-react';
 import { supabase, vehicles } from '@/lib/supabase';
 import { countryCodes } from '@/data/countryCodes';
+import { getAttribution } from '@/lib/attribution';
 import { cn } from '@/lib/utils';
 
 const WHATSAPP = '966575806733';
@@ -189,7 +190,11 @@ export default function BookingForm(_props: BookingFormProps) {
 
         try {
             // No .select(): visitors may insert but not read bookings (RLS).
-            const { error } = await supabase.from('bookings').insert([booking]);
+            let { error } = await supabase.from('bookings').insert([{ ...booking, ...getAttribution() }]);
+            // Source columns not added yet (migration 20261229_booking_sources.sql) → save without them.
+            if (error && (error.code === 'PGRST204' || error.code === '42703')) {
+                ({ error } = await supabase.from('bookings').insert([booking]));
+            }
             if (error) throw error;
             fetch('/api/send-booking-emails', {
                 method: 'POST',

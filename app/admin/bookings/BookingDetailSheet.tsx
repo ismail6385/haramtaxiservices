@@ -10,6 +10,7 @@ import {
     Copy, ExternalLink, RotateCcw, Send, Printer, RefreshCw,
     CreditCard, ArrowLeftRight, CheckSquare, Square, History,
     AlertCircle,
+    Globe,
 } from 'lucide-react'
 import {
     Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription,
@@ -642,6 +643,15 @@ export default function BookingDetailSheet({
                                         {booking.special_requests && (
                                             <DetailRow icon={StickyNote} label="Special Requests">
                                                 <span className="text-neutral-300 font-normal">{booking.special_requests}</span>
+                                            </DetailRow>
+                                        )}
+                                        {(booking.source_page || booking.referrer || booking.utm) && (
+                                            <DetailRow icon={Globe} label="Came from">
+                                                {booking.source_page && <span className="font-mono text-xs break-all">{booking.source_page}</span>}
+                                                <span className="block text-xs text-neutral-400 font-normal">
+                                                    {booking.utm ? `Campaign: ${booking.utm}` : booking.referrer ? `via ${booking.referrer}` : 'Direct / WhatsApp link'}
+                                                    {booking.landing_page && booking.landing_page !== booking.source_page ? ` · landed on ${booking.landing_page}` : ''}
+                                                </span>
                                             </DetailRow>
                                         )}
                                     </div>

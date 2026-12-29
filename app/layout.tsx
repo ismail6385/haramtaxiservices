@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import SiteChrome from '@/components/SiteChrome';
+import AttributionTracker from '@/components/AttributionTracker';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
 
 // Only site-wide defaults belong here: every page that doesn't override a
@@ -231,6 +232,7 @@ try {
         <SiteChrome>
           {children}
         </SiteChrome>
+        <AttributionTracker />
       </body>
     </html>
   );

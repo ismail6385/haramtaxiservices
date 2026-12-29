@@ -19,6 +19,7 @@ import {
     DollarSign,
     Calendar,
     Timer,
+    Globe,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useState, useEffect } from 'react';
@@ -36,6 +37,7 @@ const menuItems = [
     { name: 'Pricing',    href: '/admin/pricing',    icon: DollarSign },
     { name: 'Expenses',   href: '/admin/expenses',   icon: Wallet },
     { name: 'Reports',    href: '/admin/reports',    icon: BarChart2 },
+    { name: 'Sources',    href: '/admin/sources',    icon: Globe },
     { name: 'Settings',   href: '/admin/settings',   icon: Settings },
 ];
 

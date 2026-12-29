@@ -32,6 +32,10 @@ export interface Booking {
     payment_method?: PaymentMethod
     amount_paid?: number
     payments?: PaymentEntry[]
+    source_page?: string | null
+    landing_page?: string | null
+    referrer?: string | null
+    utm?: string | null
     // Hourly hire (booking_type = 'hourly')
     booking_type?: BookingType
     hours?: number | null
