@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
-import MadinahFareBoard, { FARES } from './MadinahFareBoard';
+import MadinahFareBoard from './MadinahFareBoard';
+import { FARES } from './madinahFares';
 
 export const dynamic = 'force-static';
 
