@@ -1,643 +1,459 @@
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
-import { MapPin, Clock, CheckCircle2, Car, ArrowRight, AlertCircle, Wallet, Star, Navigation, BookOpen } from 'lucide-react';
-import {
-    Accordion,
-    AccordionContent,
-    AccordionItem,
-    AccordionTrigger,
-} from '@/components/ui/accordion';
-import NearbyCities from '@/components/NearbyCities';
-import PopularServicesForCity from '@/components/PopularServicesForCity';
-import CustomerUpdates from '@/components/CustomerUpdates';
-import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
-import LocationNAP from '@/components/LocationNAP';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
-import HeroBookingForm from '@/components/HeroBookingForm';
+import MadinahFareBoard, { FARES } from './MadinahFareBoard';
+
+export const dynamic = 'force-static';
+
+const URL = 'https://haramtaxiservice.com/locations/madinah';
+const PHONE = '+966575806733';
+const PHONE_DISPLAY = '+966 57 580 6733';
+const wa = (t: string) => `https://wa.me/966575806733?text=${encodeURIComponent(t)}`;
+const WA = wa('Assalamu alaikum, I need a private taxi in Madinah.');
+
+const TITLE = 'Madinah Taxi | MED Airport, Ziyarat & Makkah Transfers';
+const DESCRIPTION =
+    'Private taxi in Madinah: MED airport to hotel from SAR 150, Madinah Ziyarat SAR 250, Madinah to Makkah SAR 400. Toyota Camry or GMC Yukon. Book on WhatsApp.';
 
 export const metadata: Metadata = {
-    alternates: {
-        canonical: 'https://haramtaxiservice.com/locations/madinah',
-    },
-    title: 'Taxi Service Madinah | Airport Transfers & Umrah Taxi',
-    description: 'Trusted 24/7 taxi in Madinah. MED airport transfers, Quba & Uhud Ziyarat tours, Madinah to Makkah (4.5 hrs), Wadi Al-Jinn, and Hajj 2027 — fixed fares, no surge.',
-    keywords: ['Madinah taxi', 'Madinah airport taxi', 'MED airport transfer Madinah', 'Madinah Ziyarat taxi', 'Madinah to Makkah taxi', 'Hajj 2027 taxi Madinah', 'Quba Mosque taxi', 'Mount Uhud taxi Madinah', 'Wadi Al-Jinn taxi', 'Madinah intercity taxi'],
-    openGraph: {
-        images: DEFAULT_OG_IMAGES,
-        title: 'Madinah Taxi — MED Airport, Ziyarat & Hajj 2027',
-        description: 'Professional taxi in Madinah, City of the Prophet ﷺ. Airport transfers, Ziyarat tours, Makkah connections, Wadi Al-Jinn. 24/7 fixed rates.',
-        url: 'https://haramtaxiservice.com/locations/madinah',
-        type: 'website',
-    },
+    title: { absolute: TITLE },
+    description: DESCRIPTION,
+    keywords: [
+        'Madinah taxi',
+        'taxi in Madinah',
+        'Madinah airport taxi',
+        'MED airport to Madinah hotel',
+        'Madinah Ziyarat taxi',
+        'Madinah to Makkah taxi',
+        'Madinah to Jeddah airport taxi',
+        'Wadi Al-Jinn taxi',
+        'private driver Madinah',
+    ],
+    alternates: { canonical: URL },
+    openGraph: { title: TITLE, description: DESCRIPTION, url: URL, type: 'website', images: DEFAULT_OG_IMAGES },
+    twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
+/* ------------------------------------------------------------------ data */
+
+const STAGES = [
+    {
+        n: '01',
+        t: 'Arriving in Madinah',
+        lead: 'Most visitors land at Prince Mohammad bin Abdulaziz Airport (MED), come up from Jeddah Airport, or drive in from Makkah after Umrah.',
+        points: [
+            { k: 'From MED Airport', v: 'Around 20–30 minutes to the hotels around Masjid an-Nabawi, depending on traffic.', href: '/locations/madinah/med-airport' },
+            { k: 'From Jeddah Airport', v: 'About 4 hours by road — useful when your flight lands in Jeddah but your first stay is Madinah.', href: '/routes/jeddah-airport-to-madinah' },
+            { k: 'From Makkah', v: 'About 4.5 hours on the Hijrah Highway, or a longer drive via Badr if you want to stop there.', href: '/routes/makkah-to-madinah' },
+        ],
+    },
+    {
+        n: '02',
+        t: 'While you stay',
+        lead: 'Ziyarat, a day out to Wadi Al-Jinn, train-station runs, or a driver by the hour for shopping and errands.',
+        points: [
+            { k: 'Madinah Ziyarat', v: 'The historic sites around the city in one private trip, at your own pace.', href: '/services/madinah-ziyarat' },
+            { k: 'Wadi Al-Jinn', v: 'Add the valley north of the city to your Ziyarat, or go on its own.', href: '/locations/madinah/wadi-al-jinn' },
+            { k: 'Hourly driver', v: 'Keep one car and driver for a few hours — SAR 100/hr in a Camry, 130/hr in a GMC Yukon.', href: '/services/hourly-chauffeur' },
+        ],
+    },
+    {
+        n: '03',
+        t: 'Leaving Madinah',
+        lead: 'Back to the airport, on to Makkah for Umrah, or down to Jeddah for a flight home.',
+        points: [
+            { k: 'To Makkah', v: 'Heading for Umrah? Ask the driver to stop at the Miqat at Dhul Hulayfah (Abyar Ali) to enter ihram.', href: '/routes/madinah-to-makkah' },
+            { k: 'To Jeddah Airport', v: 'About 4 hours by road. Leave enough time for check-in on top of the drive.', href: '/routes/madinah-hotel-to-jeddah-airport' },
+            { k: 'To MED Airport', v: 'A short hop from central Madinah — tell us your flight time and we suggest a pickup time.', href: '/routes/madinah-hotel-to-madinah-airport' },
+        ],
+    },
+];
+
+const ZIYARAT = [
+    { img: '/quba-mosque-madinah.webp', alt: 'Masjid Quba in Madinah', t: 'Masjid Quba', d: 'The first mosque built in Islam, south of the city centre.', href: '/locations/madinah/quba' },
+    { img: '/mount-uhud-historical-site.webp', alt: 'Mount Uhud on the north side of Madinah', t: 'Mount Uhud', d: 'Site of the Battle of Uhud and the martyrs’ graveyard.', href: '/locations/madinah/mount-uhud' },
+    { img: '/masjid-nabawi-green-dome.webp', alt: 'Green Dome of Masjid an-Nabawi', t: 'Around the Haram', d: 'Masjid an-Nabawi and Jannat al-Baqi are a walk from most central hotels.', href: '/locations/madinah/markaziah' },
+];
+
+const ZIYARAT_STOPS = ['Masjid Quba', 'Masjid al-Qiblatain', 'Mount Uhud & the martyrs’ graveyard', 'The Seven Mosques (Khandaq)', 'Wadi Al-Jinn (add-on)'];
+
+const VEHICLES = [
+    { name: 'Toyota Camry', seats: 'Up to 4 passengers', bags: 'About 3 suitcases', fit: 'Couples and small families with normal luggage. Lowest fare on every route.', href: '/fleet/toyota-camry', img: '/toyota-camry-taxi-sedan.webp' },
+    { name: 'GMC Yukon', seats: 'Up to 7 passengers', bags: 'About 5 suitcases', fit: 'Larger families, or anyone travelling with Zamzam and full Umrah luggage.', href: '/fleet/gmc-yukon', img: '/gmc-yukon-xl-taxi.webp' },
+    { name: 'Hyundai Staria', seats: 'Up to 7 passengers', bags: 'About 6 suitcases', fit: 'Families who want van space and easy sliding-door access. Ask for the fare.', href: '/fleet/hyundai-staria', img: '/hyundai-staria-family-taxi.webp' },
+];
+
+const AREAS = [
+    { t: 'Markaziah', s: 'Central hotels around Masjid an-Nabawi', href: '/locations/madinah/markaziah' },
+    { t: 'MED Airport', s: 'Prince Mohammad bin Abdulaziz Airport', href: '/locations/madinah/med-airport' },
+    { t: 'Quba', s: 'Masjid Quba and the south of the city', href: '/locations/madinah/quba' },
+    { t: 'Mount Uhud', s: 'North of the city', href: '/locations/madinah/mount-uhud' },
+    { t: 'Al-Aqiq & Miqat', s: 'Dhul Hulayfah (Abyar Ali)', href: '/locations/madinah/al-aqiq' },
+    { t: 'Wadi Al-Jinn', s: 'Valley trip north of Madinah', href: '/locations/madinah/wadi-al-jinn' },
+];
+
+const FURTHER = [
+    { t: 'Madinah to Yanbu', href: '/routes/madinah-to-yanbu' },
+    { t: 'Madinah to AlUla', href: '/routes/madinah-to-alula' },
+    { t: 'Madinah Airport to AlUla', href: '/routes/madinah-airport-to-alula' },
+    { t: 'Madinah to Tabuk', href: '/routes/madinah-to-tabuk' },
+    { t: 'Madinah to Riyadh', href: '/routes/madinah-to-riyadh' },
+    { t: 'Madinah to Dammam', href: '/routes/madinah-to-dammam' },
+];
+
+const FAQS = [
+    {
+        q: 'How much is a taxi from Madinah Airport to my hotel?',
+        a: 'From Madinah Airport (MED) to a hotel in Madinah it is SAR 150 in a Toyota Camry or SAR 350 in a GMC Yukon, for the whole vehicle. Going back from the hotel to the airport is SAR 150 or SAR 250.',
+    },
+    {
+        q: 'How much is a taxi from Madinah to Makkah?',
+        a: 'Madinah hotel to Makkah hotel is SAR 400 in a Toyota Camry or SAR 1,000 in a GMC Yukon. Going via Badr is SAR 500 or SAR 1,200. The drive takes about 4.5 hours on the direct road.',
+    },
+    {
+        q: 'Can we stop at the Miqat on the way from Madinah to Makkah?',
+        a: 'Yes, ask for it when you book. The Miqat for travellers leaving Madinah is Dhul Hulayfah (Abyar Ali), on the edge of the city on the road to Makkah.',
+    },
+    {
+        q: 'What does the Madinah Ziyarat include and how much is it?',
+        a: 'Madinah Ziyarat is SAR 250 in a Toyota Camry or SAR 450 in a GMC Yukon. It usually covers Masjid Quba, Masjid al-Qiblatain, Mount Uhud and the Seven Mosques; tell us which places matter most to you. Adding Wadi Al-Jinn makes it SAR 350 or SAR 600.',
+    },
+    {
+        q: 'How much is a taxi from Madinah to Jeddah Airport?',
+        a: 'Madinah hotel to Jeddah Airport is SAR 400 in a Toyota Camry or SAR 1,000 in a GMC Yukon. The road journey is about 4 hours, so plan your pickup with time for check-in.',
+    },
+    {
+        q: 'Can I get a taxi between my hotel and the Haramain train station?',
+        a: 'Yes. Hotel to Madinah train station, or station to hotel, is SAR 130 in a Toyota Camry or SAR 250 in a GMC Yukon.',
+    },
+    {
+        q: 'Which vehicle should I choose for my family?',
+        a: 'A Toyota Camry suits up to 4 passengers with around 3 suitcases. For 5 to 7 passengers, or lots of luggage and Zamzam, choose a GMC Yukon or a Hyundai Staria. Tell us your passenger count and bags and we will suggest one.',
+    },
+    {
+        q: 'How do I pay?',
+        a: 'Cash, bank transfer or card. Card, online and POS payments add 15% VAT to the fare; cash and bank transfer are charged at the fare quoted.',
+    },
+    {
+        q: 'Do you have English-speaking drivers in Madinah?',
+        a: 'English-speaking drivers are available. Mention it when you book so we can arrange one.',
+    },
+];
+
+/* ---------------------------------------------------------------- schema */
+
+const allFares = [...FARES.arrive, ...FARES.stay, ...FARES.leave].filter((f, i, a) => a.findIndex(x => x.trip === f.trip) === i);
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+        {
+            '@type': 'WebPage',
+            '@id': `${URL}#webpage`,
+            url: URL,
+            name: TITLE,
+            description: DESCRIPTION,
+            inLanguage: 'en',
+            breadcrumb: {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://haramtaxiservice.com' },
+                    { '@type': 'ListItem', position: 2, name: 'Locations', item: 'https://haramtaxiservice.com/locations' },
+                    { '@type': 'ListItem', position: 3, name: 'Madinah', item: URL },
+                ],
+            },
+        },
+        {
+            '@type': 'TaxiService',
+            '@id': `${URL}#service`,
+            name: 'Private taxi and transfers in Madinah',
+            serviceType: 'Private taxi with driver',
+            url: URL,
+            areaServed: { '@type': 'City', name: 'Madinah', containedInPlace: { '@type': 'Country', name: 'Saudi Arabia' } },
+            provider: { '@type': 'Organization', name: 'Haram Taxi Service', url: 'https://haramtaxiservice.com', telephone: PHONE, email: 'booking@haramtaxiservice.com' },
+            hasOfferCatalog: {
+                '@type': 'OfferCatalog',
+                name: 'Madinah fares',
+                itemListElement: allFares.flatMap(f => [
+                    { '@type': 'Offer', name: `${f.trip} — Toyota Camry`, price: f.sedan, priceCurrency: 'SAR' },
+                    { '@type': 'Offer', name: `${f.trip} — GMC Yukon`, price: f.gmc, priceCurrency: 'SAR' },
+                ]),
+            },
+        },
+        {
+            '@type': 'FAQPage',
+            '@id': `${URL}#faq`,
+            mainEntity: FAQS.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        },
+    ],
+};
+
+/* ------------------------------------------------------------------ page */
+
 export default function MadinahPage() {
-    const services = [
-        { name: 'MED Airport Transfer', description: 'Meet & greet from Prince Mohammad bin Abdulaziz Airport (MED) to your Madinah hotel. Flight tracked, 24/7.', icon: Navigation, href: '/services/madinah-airport-transfer' },
-        { name: 'Ziyarat Tour', description: 'Quba Mosque, Mount Uhud, Qiblatain, Seven Mosques, Jannat Al-Baqi — optimised half-day and full-day Ziyarat packages.', icon: BookOpen, href: '/services/madinah-ziyarat' },
-        { name: 'Madinah to Makkah', description: '4.5-hour Hajj-permitted transfer to Makkah hotels — all Markaziah hotels and Haram-adjacent areas served.', icon: ArrowRight, href: '/routes/madinah-to-makkah' },
-        { name: 'Wadi Al-Jinn Tour', description: 'Private taxi to the magnetic hills of Wadi Al-Jinn (Al-Baida Valley) — 40km north of Madinah. Popular day trip.', icon: MapPin, href: '/services/madinah-wadi-jinn-tour' },
-        { name: 'Haramain Train Station', description: 'Transfers to Madinah Haramain High Speed Railway station — connect to Jeddah, KAIA, and Makkah by train.', icon: Clock, href: '/routes/train-station-transfers-madinah' },
-        { name: 'Intercity Routes', description: 'Madinah to Riyadh, Yanbu, Tabuk, Al Ula, Dammam, Jeddah and all intercity destinations — fixed rates.', icon: Car, href: '/routes' },
-    ];
-
-    const features = [
-        'Licensed Madinah taxi drivers familiar with all Ziyarat sites',
-        'Clean, air-conditioned fleet — Camry, GMC Yukon XL, Staria, Hiace',
-        'Fixed upfront fares — no meters, no surge, no hidden charges',
-        '24/7 service including late-night MED airport arrivals',
-        'English & Arabic-speaking support via WhatsApp',
-        'Meet & greet with name board at MED arrivals',
-    ];
-
-    const faqs = [
-        {
-            question: "How do I book a taxi from Madinah Airport (MED) to my hotel?",
-            answer: "WhatsApp us your flight number, arrival date, and hotel name. We confirm instantly and send your driver's details before you land. Your driver meets you at arrivals with a name board and assists with luggage. The journey to central Madinah Markaziah hotels takes 20–30 minutes."
-        },
-        {
-            question: "How long does the Madinah to Makkah taxi take?",
-            answer: "Approximately 4–4.5 hours via the Hijrah Highway under normal conditions. During Hajj and peak Umrah season, allow 4.5–5.5 hours due to checkpoint traffic. All our vehicles are fully air-conditioned with comfortable seating. We recommend booking 48 hours in advance during Hajj season."
-        },
-        {
-            question: "What Ziyarat sites do you cover in Madinah?",
-            answer: "Our half-day and full-day Ziyarat tours cover all major sites: Quba Mosque (the first mosque in Islam), Mount Uhud (Battle of Uhud site and martyrs' graveyard), Masjid Al-Qiblatain (the mosque of two Qiblas), the Seven Mosques (Sab'a Masajid), Jannat Al-Baqi cemetery, Masjid Al-Ijabah, and Wadi Al-Jinn (Magnetic Hill) as an optional add-on."
-        },
-        {
-            question: "Are you offering Hajj 2027 transport from Madinah?",
-            answer: "Yes. We handle the full Madinah leg of your Hajj journey — MED airport arrival, hotel pickups, Ziyarat tours, and the Madinah to Makkah intercity transfer (4.5 hrs). Hajj slots fill fast — we recommend booking at least 3–4 weeks before your travel dates."
-        },
-        {
-            question: "What is Wadi Al-Jinn (Al-Baida Valley)?",
-            answer: "Wadi Al-Jinn — also called Wadi Al-Baida or the Magnetic Valley — is a valley approximately 40km north of Madinah where cars appear to roll uphill by themselves due to an optical illusion created by the landscape gradient. It is one of the most popular day trips from Madinah for pilgrims and tourists. Our drivers take you there and wait while you experience the phenomenon."
-        },
-        {
-            question: "Can I book a taxi from Madinah to KAIA Jeddah Airport for my departure flight?",
-            answer: "Yes. Madinah to KAIA Jeddah Airport is approximately 415km and 4 hours. Allow 4 hours travel time plus a 2-hour check-in buffer — depart Madinah at least 6 hours before your flight. We offer very early morning departures (4–5am) for morning flights."
-        },
-        {
-            question: "How far is Prince Mohammad bin Abdulaziz Airport (MED) from Madinah hotels?",
-            answer: "MED airport is approximately 17km from the Prophet's Mosque (Masjid Al-Nabawi) and the Markaziah hotel district — a 20–30 minute drive. For hotels in the outer ring areas of Madinah, add 5–10 minutes."
-        },
-        {
-            question: "Can I book a Madinah to Yanbu taxi?",
-            answer: "Yes. Madinah to Yanbu is approximately 220km and 2.5 hours via Route 60 west to the Red Sea coast. A popular route for pilgrims finishing Madinah and connecting to Yanbu's port or dive sites, or continuing to Jeddah."
-        },
-        {
-            question: "What is the best vehicle for a family with Hajj luggage in Madinah?",
-            answer: "The GMC Yukon XL is ideal for families with full Hajj luggage — 7 passengers plus all bags. For larger groups of 8–11, the Toyota Hiace minibus. Budget-conscious couples or solo travelers are well served by the Toyota Camry. All vehicles are Hajj-permitted for Makkah checkpoint entry."
-        },
-        {
-            question: "Can I book a dedicated driver for my entire Madinah stay?",
-            answer: "Yes. Multi-day private driver packages are popular with families who want dedicated transportation for airport arrival, daily Ziyarat visits, shopping at Madinah's markets, and departure — all in one booking. WhatsApp us with your arrival date, departure date, and intended itinerary for a fixed multi-day package rate."
-        },
-        {
-            question: "Do you serve pilgrims staying in the outer Madinah ring hotels?",
-            answer: "Yes. We serve all Madinah hotel zones — the inner Markaziah ring (Prophet's Mosque-adjacent), the mid-ring (Al-Aziziah, Al-Rawabi), and the outer ring areas. Simply provide your exact hotel name when booking and your driver will know exactly where to go."
-        },
-        {
-            question: "Can I go from Madinah directly to Riyadh by taxi?",
-            answer: "Yes. Madinah to Riyadh is approximately 900km and takes 9–10 hours via Route 40 (King Abdulaziz Highway) east. We recommend the GMC Yukon XL or Staria for family comfort on this long route. Split-day with an overnight stop is available. WhatsApp for a fixed quote."
-        }
-    ];
-
-    const popularRoutes = [
-        { from: 'MED Airport', to: 'Madinah Hotels', duration: '25 min', href: '/routes/madinah-hotel-to-madinah-airport' },
-        { from: 'Madinah', to: 'Makkah', duration: '4.5 hrs', href: '/routes/madinah-to-makkah' },
-        { from: 'Madinah', to: 'KAIA Jeddah Airport', duration: '4 hrs', href: '/routes/madinah-hotel-to-jeddah-airport' },
-        { from: 'Madinah', to: 'Ziyarat Tour', duration: '3–6 hrs', href: '/routes/madinah-ziyarat-tour' },
-        { from: 'Madinah', to: 'Yanbu', duration: '2.5 hrs', href: '/routes/madinah-to-yanbu' },
-        { from: 'Madinah', to: 'Tabuk', duration: '5 hrs', href: '/routes/madinah-to-tabuk' },
-        { from: 'Madinah', to: 'Al Ula', duration: '3.5 hrs', href: '/routes/madinah-to-alula' },
-        { from: 'Madinah', to: 'Riyadh', duration: '9–10 hrs', href: '/routes/madinah-to-riyadh' },
-    ];
-
-    const localBusinessSchema = {
-        "@context": "https://schema.org",
-        "@type": ["LocalBusiness", "TaxiService"],
-        "name": "Haram Taxi Service — Madinah",
-        "description": "Trusted taxi service in Madinah Al Munawwarah. Airport transfers, Masjid Al-Nabawi hotel transport, Ziyarat tours, Madinah to Makkah intercity. Fixed rates, 24/7.",
-        "image": "https://haramtaxiservice.com/masjid-nabawi-madinah.webp",
-        "@id": "https://haramtaxiservice.com/locations/madinah",
-        "url": "https://haramtaxiservice.com/locations/madinah",
-        "telephone": "+966575806733",
-        "email": "booking@haramtaxiservice.com",
-        "priceRange": "$$",
-        "currenciesAccepted": "SAR",
-        "paymentAccepted": "Cash, Bank Transfer",
-        "hasMap": "https://maps.google.com/?q=Haram+Taxi+Service+Madinah+Saudi+Arabia",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Markaziyah District, near Masjid Al-Nabawi",
-            "addressLocality": "Madinah",
-            "addressRegion": "Al Madinah Province",
-            "postalCode": "42311",
-            "addressCountry": "SA"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 24.5247,
-            "longitude": 39.5692
-        },
-        "areaServed": [
-            { "@type": "City", "name": "Madinah Al Munawwarah" },
-            { "@type": "Place", "name": "Markaziyah, Madinah" },
-            { "@type": "Place", "name": "Masjid Al-Nabawi area" },
-            { "@type": "Place", "name": "Prince Mohammad bin Abdulaziz Airport (MED)" },
-            { "@type": "Place", "name": "Quba Mosque area, Madinah" },
-            { "@type": "Place", "name": "Al Haram district, Madinah" }
-        ],
-        "sameAs": [
-            "https://www.facebook.com/haramtaxiservice",
-            "https://www.instagram.com/haramtaxiservice",
-            "https://wa.me/966575806733"
-        ],
-    };
-
-    const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faqs.map(faq => ({
-            "@type": "Question",
-            "name": faq.question,
-            "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
-        }))
-    };
-
     return (
-        <>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+        <div className="bg-[#faf8f3] text-gray-900">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-            <div className="bg-white min-h-screen">
-                {/* Breadcrumb */}
-                <div className="bg-gray-50 py-4">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-gray-600">
-                        <Link href="/" className="hover:text-slate-500">Home</Link>
-                        <span className="mx-2">/</span>
-                        <Link href="/locations" className="hover:text-slate-500">Locations</Link>
-                        <span className="mx-2">/</span>
-                        <span className="text-gray-900 font-medium">Madinah</span>
-                    </div>
-                </div>
+            {/* ── Hero: ivory, arch-framed photo, fare board ── */}
+            <section className="relative overflow-hidden">
+                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 pb-14 pt-8 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12 lg:px-8 lg:pb-20 lg:pt-12">
+                    <div className="min-w-0">
+                        <nav aria-label="Breadcrumb" className="text-xs text-gray-500">
+                            <Link href="/" className="hover:text-brand-navy">Home</Link>
+                            <span className="mx-2">/</span>
+                            <Link href="/locations" className="hover:text-brand-navy">Locations</Link>
+                            <span className="mx-2">/</span>
+                            <span className="text-gray-800">Madinah</span>
+                        </nav>
 
-                {/* Hajj 2027 Urgency Banner */}
-                <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
-                    <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                    <span>Hajj 2027 Madinah transport booking is now open — limited slots. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20in%20Madinah%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Reserve via WhatsApp.</a></span>
-                </div>
-
-                {/* Hero */}
-                <section className="relative h-[500px] bg-gray-900 border-b-4 border-slate-500">
-                    <Image
-                        src="/masjid-nabawi-madinah.webp"
-                        alt="Taxi service in Madinah — Prophet's Mosque Al-Masjid An-Nabawi"
-                        width={1200}
-                        height={500}
-                        className="w-full h-full object-cover opacity-60"
-                        sizes="100vw"
-                        priority
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
-                    <div className="absolute inset-0 flex items-center">
-                        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-                            <div className="max-w-3xl">
-                                <div className="inline-flex items-center gap-2 px-4 py-2 bg-brand-navy rounded-full mb-6">
-                                    <MapPin className="w-4 h-4 text-white" />
-                                    <span className="text-white text-sm font-semibold uppercase tracking-wider">Al Madinah Al Munawwarah · Saudi Arabia</span>
-                                </div>
-                                <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 font-display">
-                                    Madinah Taxi — MED Airport, <span className="text-brand-gold">Ziyarat</span> &amp; Hajj 2027
+                        <div className="mt-8 grid grid-cols-1 items-end gap-8 sm:grid-cols-[1fr_11rem] lg:grid-cols-[1fr_13rem]">
+                            <div className="min-w-0">
+                                <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-gold">Al-Madinah al-Munawwarah</p>
+                                <h1 className="mt-3 font-display text-[2.5rem] leading-[1.02] sm:text-5xl lg:text-[3.75rem]">
+                                    Madinah taxi &amp; private transfers
                                 </h1>
-                                <p className="text-xl text-gray-200 mb-6 font-light leading-relaxed">
-                                    Trusted 24/7 taxi in <strong>Madinah Al Munawwarah</strong>. <Link href="/services/madinah-airport-transfer" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">MED airport transfers</Link>, <Link href="/services/madinah-ziyarat" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Quba &amp; Uhud Ziyarat tours</Link>, <Link href="/routes/madinah-to-makkah" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Makkah transfers</Link>, Wadi Al-Jinn — fixed fares, no surge.
-                                </p>
-                                <div className="flex items-center gap-2 mb-8 text-slate-100 font-medium bg-white/10 w-fit px-4 py-2 rounded-lg backdrop-blur-sm">
-                                    <MapPin className="w-5 h-5" />
-                                    <span>Markaziah · Quba · Uhud · MED Airport · Al-Aqiq Miqat · Wadi Al-Jinn</span>
-                                </div>
-                                <div className="flex flex-wrap gap-4">
-                                    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20taxi%20in%20Madinah." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                                        <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-6 text-lg w-full sm:w-auto shadow-lg hover:scale-105 transition-transform flex items-center justify-center border-0">
-                                            <WhatsAppIcon className="w-5 h-5 mr-2" />
-                                            Book via WhatsApp
-                                        </Button>
-                                    </a>
-                                </div>
-                                <HeroBookingForm className="mt-8" defaultPickup="Madinah" />
+                            </div>
+                            <div className="relative hidden aspect-[3/4] overflow-hidden rounded-t-full sm:block">
+                                <Image src="/madinah-nabawi-umbrellas.webp" alt="Courtyard umbrellas at Masjid an-Nabawi, Madinah" fill priority sizes="(min-width:1024px) 13rem, 11rem" className="object-cover" />
                             </div>
                         </div>
-                    </div>
-                </section>
 
-                {/* Quick Stats */}
-                <section className="py-12 bg-brand-navy text-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                            <div><div className="text-3xl font-bold mb-2">24/7</div><div className="text-sm opacity-90">MED Airport Service</div></div>
-                            <div><div className="text-3xl font-bold mb-2">4.5 hrs</div><div className="text-sm opacity-90">To Makkah</div></div>
-                            <div><div className="text-3xl font-bold mb-2">10+</div><div className="text-sm opacity-90">Ziyarat Sites Covered</div></div>
-                            <div><div className="text-3xl font-bold mb-2">100%</div><div className="text-sm opacity-90">Fixed Pricing</div></div>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Contextual intercity link */}
-                <section className="py-10 bg-slate-50 border-b border-slate-100">
-                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                        <p className="text-lg text-gray-700 leading-relaxed">
-                            Arriving from Makkah, or heading there next? Our private <Link href="/routes/madinah-to-makkah" className="font-bold text-brand-navy hover:underline">Madinah to Makkah taxi</Link> covers the 4.5-hour Hijrah Highway transfer with a Hajj-permitted vehicle when needed.
+                        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-gray-700">
+                            A private car and driver for your whole Madinah trip: Madinah Airport to your hotel from <strong>SAR 150</strong>,
+                            Madinah Ziyarat from <strong>SAR 250</strong>, and Madinah to Makkah from <strong>SAR 400</strong> — prices for the whole
+                            vehicle, in a Toyota Camry or a GMC Yukon.
                         </p>
-                    </div>
-                </section>
 
-                {/* Districts Grid */}
-                <section className="py-16 bg-white border-b border-gray-100">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-10">
-                            <h2 className="text-3xl font-bold text-gray-900 mb-3">Taxi by Madinah District &amp; Area</h2>
-                            <p className="text-gray-600">Select your area for tailored transfer and Ziyarat information</p>
+                        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                            <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-[#1FAF54] px-7 font-bold text-white transition-colors hover:bg-[#1a9a49]">
+                                WhatsApp {PHONE_DISPLAY}
+                            </a>
+                            <a href={`tel:${PHONE}`} className="inline-flex min-h-[52px] items-center justify-center rounded-xl border-2 border-gray-900 px-7 font-bold transition-colors hover:bg-gray-900 hover:text-white">
+                                Call us
+                            </a>
                         </div>
-                        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-                            {[
-                                { name: 'Markaziah', sub: "Prophet's Mosque Zone", href: '/locations/madinah/markaziah', color: 'bg-green-50 border-green-200 hover:border-green-400' },
-                                { name: 'Quba District', sub: 'First Mosque in Islam', href: '/locations/madinah/quba', color: 'bg-emerald-50 border-emerald-200 hover:border-emerald-400' },
-                                { name: 'Mount Uhud', sub: 'Battle of Uhud Site', href: '/locations/madinah/mount-uhud', color: 'bg-stone-50 border-stone-200 hover:border-stone-400' },
-                                { name: 'MED Airport', sub: 'Prince Mohammad Airport', href: '/locations/madinah/med-airport', color: 'bg-blue-50 border-blue-200 hover:border-blue-400' },
-                                { name: 'Al-Aqiq / Miqat', sub: 'Dhul Hulayfah Miqat', href: '/locations/madinah/al-aqiq', color: 'bg-amber-50 border-amber-200 hover:border-amber-400' },
-                                { name: 'Wadi Al-Jinn', sub: 'Magnetic Hill Day Trip', href: '/locations/madinah/wadi-al-jinn', color: 'bg-purple-50 border-purple-200 hover:border-purple-400' },
-                            ].map((d, i) => (
-                                <Link key={i} href={d.href} className={`block p-5 rounded-xl border-2 transition-all ${d.color} group`}>
-                                    <MapPin className="w-6 h-6 text-gray-500 mb-3 group-hover:text-gray-700" />
-                                    <div className="font-bold text-gray-900 mb-1 text-sm">{d.name}</div>
-                                    <div className="text-xs text-gray-500">{d.sub}</div>
-                                </Link>
-                            ))}
-                        </div>
-                    </div>
-                </section>
 
-                {/* Travel Times */}
-                <section className="py-12 bg-gray-50 border-b border-gray-200">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">Travel Times from Madinah</h2>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                            {[
-                                { city: 'Makkah', dist: '450 km', route: 'Hijrah Highway', time: '4.5 hrs', href: '/routes/madinah-to-makkah' },
-                                { city: 'KAIA Jeddah Airport', dist: '415 km', route: 'Hijrah Highway', time: '4 hrs', href: '/routes/madinah-hotel-to-jeddah-airport' },
-                                { city: 'Yanbu', dist: '220 km', route: 'Route 60 West', time: '2.5 hrs', href: '/routes/madinah-to-yanbu' },
-                                { city: 'Tabuk', dist: '500 km', route: 'Route 65 North', time: '5 hrs', href: '/routes/madinah-to-tabuk' },
-                                { city: 'Al Ula', dist: '340 km', route: 'Route 65 North', time: '3.5 hrs', href: '/routes/madinah-to-alula' },
-                                { city: 'Riyadh', dist: '900 km', route: 'Route 40 East', time: '9–10 hrs', href: '/routes/madinah-to-riyadh' },
-                            ].map((r, i) => (
-                                <div key={i} className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-center justify-between hover:shadow-md transition-shadow">
-                                    <div>
-                                        <div className="font-semibold text-gray-900">
-                                            <Link href={r.href} className="hover:text-slate-600 underline decoration-gray-200">{r.city}</Link>
-                                        </div>
-                                        <div className="text-xs text-gray-500">{r.dist} · {r.route}</div>
-                                    </div>
-                                    <div className="text-xl font-bold text-brand-navy-dark">{r.time}</div>
-                                </div>
-                            ))}
-                        </div>
+                        <dl className="mt-10 grid max-w-xl grid-cols-3 border-t border-gray-300 pt-5 text-sm">
+                            <div><dt className="text-gray-500">MED → Haram</dt><dd className="mt-1 font-semibold">≈ 20–30 min</dd></div>
+                            <div><dt className="text-gray-500">To Makkah</dt><dd className="mt-1 font-semibold">≈ 4.5 hrs</dd></div>
+                            <div><dt className="text-gray-500">To Jeddah Airport</dt><dd className="mt-1 font-semibold">≈ 4 hrs</dd></div>
+                        </dl>
                     </div>
-                </section>
 
-                {/* Ziyarat Sites */}
-                <section className="py-16 bg-white border-b border-gray-100">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-10">
-                            <h2 className="text-3xl font-bold text-gray-900 mb-3">Madinah Ziyarat Sites — Taxi Access</h2>
-                            <p className="text-gray-600 max-w-2xl mx-auto">We transfer to every major Ziyarat site and Islamic landmark in Madinah — fixed rate, door to entrance</p>
-                        </div>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                            {[
-                                { name: 'Masjid Al-Nabawi (Prophet\'s Mosque)', time: 'Markaziah — central Madinah', href: '/locations/madinah/markaziah' },
-                                { name: 'Masjid Quba', time: '10 min south — first mosque in Islam', href: '/locations/madinah/quba' },
-                                { name: 'Mount Uhud', time: '15 min north — Battle of Uhud site', href: '/locations/madinah/mount-uhud' },
-                                { name: 'Jannat Al-Baqi Cemetery', time: 'Markaziah — adjacent to Prophet\'s Mosque', href: '/locations/madinah/markaziah' },
-                                { name: 'Masjid Al-Qiblatain', time: '20 min — Mosque of the Two Qiblas', href: '/routes/madinah-ziyarat-tour' },
-                                { name: 'Sab\'a Masajid (Seven Mosques)', time: '20 min — Battle of the Trench sites', href: '/routes/madinah-ziyarat-tour' },
-                                { name: 'Masjid Al-Ijabah', time: '15 min — accepted prayer site', href: '/routes/madinah-ziyarat-tour' },
-                                { name: 'Miqat Dhul Hulayfah (Abyar Ali)', time: '10 min west — Ihram entry point', href: '/locations/madinah/al-aqiq' },
-                                { name: 'Wadi Al-Jinn (Magnetic Valley)', time: '40 min north — popular day trip', href: '/locations/madinah/wadi-al-jinn' },
-                                { name: 'Madinah Museum (Al-Madina Museum)', time: 'City center — Islamic history', href: '/locations/madinah/markaziah' },
-                                { name: 'Bir Ali (Dhul Hulayfah Well)', time: '10 min west — near Miqat', href: '/locations/madinah/al-aqiq' },
-                                { name: 'MED Airport', time: 'Prince Mohammad bin Abdulaziz Airport', href: '/locations/madinah/med-airport' },
-                            ].map((lm, i) => (
-                                <Link key={i} href={lm.href} className="flex items-center justify-between p-4 bg-gray-50 rounded-xl border border-gray-200 hover:border-slate-400 hover:bg-white transition-all group">
-                                    <div className="flex items-center gap-3">
-                                        <MapPin className="w-4 h-4 text-slate-400 flex-shrink-0" />
-                                        <span className="font-medium text-gray-800 text-sm group-hover:text-slate-700">{lm.name}</span>
-                                    </div>
-                                    <span className="text-xs text-gray-400 whitespace-nowrap ml-2">{lm.time}</span>
-                                </Link>
-                            ))}
-                        </div>
+                    <div className="min-w-0 lg:pt-10">
+                        <MadinahFareBoard />
                     </div>
-                </section>
+                </div>
+            </section>
 
-                {/* Problems Solved */}
-                <section className="py-20 bg-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Common Transport Challenges in Madinah</h2>
-                            <p className="text-xl text-gray-600 font-light">We solve the problems pilgrims face in the Prophet&apos;s City.</p>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mb-6">
-                                    <AlertCircle className="w-6 h-6 text-red-500" />
+            {/* ── Your trip in three stages ── */}
+            <section aria-labelledby="stages" className="border-t border-gray-200 bg-white">
+                <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                    <h2 id="stages" className="max-w-2xl font-display text-3xl leading-tight sm:text-4xl">Getting around Madinah, from arrival to departure</h2>
+                    <div className="mt-12 space-y-14">
+                        {STAGES.map(s => (
+                            <div key={s.n} className="grid grid-cols-1 gap-6 lg:grid-cols-[5rem_0.9fr_1.6fr] lg:gap-10">
+                                <span className="font-display text-5xl leading-none text-brand-gold" aria-hidden="true">{s.n}</span>
+                                <div>
+                                    <h3 className="text-2xl font-semibold">{s.t}</h3>
+                                    <p className="mt-3 leading-relaxed text-gray-600">{s.lead}</p>
                                 </div>
-                                <h3 className="text-xl font-bold text-gray-900 mb-4">Late-Night Airport Arrivals</h3>
-                                <p className="text-gray-600 mb-4 text-sm leading-relaxed">Many Hajj and Umrah flights arrive after midnight at MED. Finding reliable, safe transport at 2am in an unfamiliar city with heavy Hajj luggage is stressful for families and solo travelers alike.</p>
-                                <div className="flex items-center text-brand-navy-dark font-medium">
-                                    <CheckCircle2 className="w-5 h-5 mr-2 flex-shrink-0" />
-                                    <span className="text-sm">Pre-booked meet & greet, 24/7, no late-night surcharge</span>
-                                </div>
-                            </div>
-                            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mb-6">
-                                    <AlertCircle className="w-6 h-6 text-red-500" />
-                                </div>
-                                <h3 className="text-xl font-bold text-gray-900 mb-4">Ziyarat Timing &amp; Sequence</h3>
-                                <p className="text-gray-600 mb-4 text-sm leading-relaxed">Quba, Uhud, Qiblatain, the Seven Mosques, Baqi — visiting all Ziyarat sites efficiently requires knowing the right sequence, opening times, gender-separate visiting schedules, and distances between sites.</p>
-                                <div className="flex items-center text-brand-navy-dark font-medium">
-                                    <CheckCircle2 className="w-5 h-5 mr-2 flex-shrink-0" />
-                                    <span className="text-sm">Knowledgeable drivers with optimised Ziyarat routes</span>
-                                </div>
-                            </div>
-                            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mb-6">
-                                    <AlertCircle className="w-6 h-6 text-red-500" />
-                                </div>
-                                <h3 className="text-xl font-bold text-gray-900 mb-4">Markaziah Hotel Zone Navigation</h3>
-                                <p className="text-gray-600 mb-4 text-sm leading-relaxed">Madinah&apos;s Markaziah hotel zone has three rings of hotels with dozens of properties — some facing directly onto the Masjid Al-Nabawi plaza, others 500m–2km away. Street addresses and navigation are challenging for non-Arabic speakers.</p>
-                                <div className="flex items-center text-brand-navy-dark font-medium">
-                                    <CheckCircle2 className="w-5 h-5 mr-2 flex-shrink-0" />
-                                    <span className="text-sm">Local-knowledge drivers who know every Madinah hotel</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Services Grid */}
-                <section className="py-20 bg-gray-50">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Madinah Taxi Services</h2>
-                            <p className="text-xl text-gray-600 font-light">From MED airport arrivals to Ziyarat tours and intercity routes — everything covered.</p>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                            {services.map((service, index) => (
-                                <Link key={index} href={service.href} className="block group">
-                                    <div className="bg-white p-8 rounded-2xl border border-gray-100 hover:border-slate-300 hover:shadow-md transition-all h-full">
-                                        <div className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-slate-100">
-                                            <service.icon className="w-6 h-6 text-slate-600" />
-                                        </div>
-                                        <h3 className="text-xl font-bold text-gray-900 mb-3">{service.name}</h3>
-                                        <p className="text-gray-600 text-sm leading-relaxed">{service.description}</p>
-                                    </div>
-                                </Link>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                {/* Why Choose Us */}
-                <section className="py-20 bg-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="grid md:grid-cols-2 gap-16 items-center">
-                            <div>
-                                <h2 className="text-4xl font-bold text-gray-900 mb-6">Why Choose Haram Taxi in Madinah?</h2>
-                                <ul className="space-y-4">
-                                    {features.map((feature, i) => (
-                                        <li key={i} className="flex items-start gap-3">
-                                            <CheckCircle2 className="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" />
-                                            <span className="text-gray-700">{feature}</span>
+                                <ul className="divide-y divide-gray-200 border-y border-gray-200">
+                                    {s.points.map(p => (
+                                        <li key={p.k}>
+                                            <Link href={p.href} className="group grid grid-cols-1 gap-1 py-4 sm:grid-cols-[11rem_1fr_auto] sm:items-baseline sm:gap-5">
+                                                <span className="font-semibold text-brand-navy">{p.k}</span>
+                                                <span className="text-[15px] leading-relaxed text-gray-700">{p.v}</span>
+                                                <span className="hidden text-gray-400 transition group-hover:translate-x-0.5 group-hover:text-brand-gold sm:inline" aria-hidden="true">→</span>
+                                            </Link>
                                         </li>
                                     ))}
                                 </ul>
-                                <div className="mt-8">
-                                    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Madinah%20taxi" target="_blank" rel="noopener noreferrer">
-                                        <Button className="bg-[#25D366] hover:bg-[#1ebd5b] text-white border-0 flex items-center gap-2">
-                                            <WhatsAppIcon className="w-4 h-4" />
-                                            Book via WhatsApp
-                                        </Button>
-                                    </a>
-                                </div>
                             </div>
-                            <div className="relative h-80 rounded-2xl overflow-hidden shadow-xl bg-gray-200">
-                                <Image
-                                    src="/green-dome-detail.webp"
-                                    alt="Green Dome of Prophet's Mosque — Madinah taxi service"
-                                    fill
-                                    className="object-cover"
-                                />
-                            </div>
-                        </div>
+                        ))}
                     </div>
-                </section>
+                </div>
+            </section>
 
-                {/* Popular Routes */}
-                <section className="py-20 bg-gray-50">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Popular Madinah Taxi Routes</h2>
-                            <p className="text-xl text-gray-600 font-light">Airport connections, Ziyarat tours, and intercity routes from the Prophet&apos;s City.</p>
+            {/* ── Ziyarat ── */}
+            <section aria-labelledby="ziyarat" className="bg-[#0a1428] text-white">
+                <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                    <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1.3fr] lg:items-end">
+                        <div>
+                            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-gold">Madinah Ziyarat</p>
+                            <h2 id="ziyarat" className="mt-3 font-display text-3xl leading-tight sm:text-4xl">Visit the historic sites with your own driver</h2>
+                            <p className="mt-4 leading-relaxed text-white/70">
+                                SAR 250 in a Toyota Camry or SAR 450 in a GMC Yukon. Add Wadi Al-Jinn for SAR 350 / 600. You choose the
+                                order and how long to spend at each stop.
+                            </p>
                         </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            {popularRoutes.map((route, index) => (
-                                <Link key={index} href={route.href} className="block group">
-                                    <div className="bg-white p-6 rounded-xl border border-gray-200 hover:border-slate-400 hover:shadow-md transition-all">
-                                        <div className="flex items-center justify-between mb-4">
-                                            <div className="flex-1">
-                                                <div className="text-xs text-gray-500 mb-1">From</div>
-                                                <div className="font-bold text-gray-900">{route.from}</div>
-                                            </div>
-                                            <ArrowRight className="w-6 h-6 text-slate-500 mx-4 group-hover:translate-x-1 transition-transform" />
-                                            <div className="flex-1 text-right">
-                                                <div className="text-xs text-gray-500 mb-1">To</div>
-                                                <div className="font-bold text-gray-900">{route.to}</div>
-                                            </div>
-                                        </div>
-                                        <div className="flex items-center justify-between text-sm">
-                                            <div className="flex items-center gap-2 text-gray-600 font-medium">
-                                                <Clock className="w-4 h-4" />{route.duration}
-                                            </div>
-                                            <div className="font-bold text-slate-500 group-hover:text-slate-700">Get Quote →</div>
-                                        </div>
-                                    </div>
-                                </Link>
+                        <ol className="flex flex-wrap gap-x-6 gap-y-2 text-[15px] text-white/85 lg:justify-end">
+                            {ZIYARAT_STOPS.map((z, i) => (
+                                <li key={z} className="flex items-baseline gap-2"><span className="text-xs text-brand-gold tabular-nums">{i + 1}</span>{z}</li>
                             ))}
-                        </div>
+                        </ol>
                     </div>
-                </section>
 
-                <PopularServicesForCity city="Madinah" services={[
-                    { label: 'Umrah Taxi Service', href: '/services/umrah-taxi' },
-                    { label: 'Madinah Ziyarat Tour', href: '/services/madinah-ziyarat' },
-                    { label: 'Madinah Airport Transfer', href: '/services/madinah-airport-transfer' },
-                    { label: 'Private Chauffeur Service', href: '/services/chauffeur-service' },
-                ]} />
-
-                {/* Pricing */}
-                <section className="py-20 bg-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-12">
-                            <div className="inline-flex items-center gap-2 px-4 py-2 bg-slate-100 rounded-full mb-4">
-                                <Wallet className="w-4 h-4 text-brand-navy-dark" />
-                                <span className="text-slate-800 text-sm font-semibold">Fixed Price Transparency</span>
-                            </div>
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Madinah Taxi Pricing</h2>
-                            <p className="text-xl text-gray-600 max-w-3xl mx-auto font-light">Fixed rates for every route — airport, Ziyarat, Makkah, and intercity. The price quoted on WhatsApp is the exact price you pay.</p>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-                            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                <h3 className="text-2xl font-bold text-gray-900 mb-6">What Determines Your Fare?</h3>
-                                <ul className="space-y-4">
-                                    <li className="flex items-start">
-                                        <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center mr-4 flex-shrink-0 shadow-sm">
-                                            <Navigation className="w-4 h-4 text-slate-500" />
-                                        </div>
-                                        <div>
-                                            <h4 className="font-semibold text-gray-900">Route Distance</h4>
-                                            <p className="text-gray-600 text-xs">MED airport (20 min), Ziyarat city tour (3–6 hrs), Makkah intercity (4.5 hrs) — each has a distinct fixed rate.</p>
-                                        </div>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center mr-4 flex-shrink-0 shadow-sm">
-                                            <Car className="w-4 h-4 text-slate-500" />
-                                        </div>
-                                        <div>
-                                            <h4 className="font-semibold text-gray-900">Vehicle Type</h4>
-                                            <p className="text-gray-600 text-xs">Toyota Camry for 1–3 passengers. GMC Yukon XL for Hajj families with full luggage. Toyota Hiace for groups of 8–11.</p>
-                                        </div>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center mr-4 flex-shrink-0 shadow-sm">
-                                            <BookOpen className="w-4 h-4 text-slate-500" />
-                                        </div>
-                                        <div>
-                                            <h4 className="font-semibold text-gray-900">Ziyarat Package</h4>
-                                            <p className="text-gray-600 text-xs">Half-day (Quba + Uhud + 2 sites) or full-day (all 8+ sites including Wadi Al-Jinn) — each has a fixed package rate.</p>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div className="bg-brand-navy p-8 rounded-2xl text-white flex flex-col justify-center shadow-lg">
-                                <h3 className="text-2xl font-bold mb-6">No Hajj or Ramadan Surcharges</h3>
-                                <p className="mb-6 opacity-95 text-lg font-light leading-relaxed">During Hajj 2027 and Ramadan, unlicensed taxis around the Haram in Madinah charge 3–5× standard rates. Our fixed pricing is year-round — the same rate whether it is Muharram or Dhul Hijjah.</p>
-                                <Link href="/booking">
-                                    <Button className="bg-white text-brand-navy-dark hover:bg-gray-100 w-full text-lg h-12 border-0 shadow-md">
-                                        Get Your Fixed Quote
-                                    </Button>
-                                </Link>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Testimonials */}
-                <section className="py-20 bg-gray-50">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-12">
-                            <p className="text-slate-400 text-xs font-bold uppercase tracking-widest mb-3">Real Pilgrim Reviews</p>
-                            <h2 className="text-3xl font-bold text-gray-900 mb-3">Pilgrims From Around the World Trust Our Madinah Service</h2>
-                            <div className="flex flex-wrap justify-center gap-2 mt-4">
-                                {['United Kingdom', 'Pakistan', 'Indonesia', 'Malaysia', 'South Africa', 'India', 'Nigeria'].map(c => (
-                                    <span key={c} className="px-3 py-1 bg-white rounded-full text-gray-600 text-sm border border-gray-200">{c}</span>
-                                ))}
-                            </div>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                            {[
-                                { name: 'Br. Yusuf A.', country: 'Johannesburg, South Africa', text: 'Arrived at Prince Mohammad bin Abdulaziz Airport at 2am. Our driver was waiting with a name board, calm and professional. He knew exactly where our hotel in Markaziah Madinah was. Zero stress after a long journey.', stars: 5 },
-                                { name: 'Ustaz Rahimullah', country: 'Dhaka, Bangladesh', text: 'Booked a full-day Ziyarat tour for our group of 8. The driver took us to Quba Mosque, Uhud, Qiblatain, and 5 other sites in perfect sequence. He shared knowledge about each location. Truly the best way to visit Madinah.', stars: 5 },
-                                { name: 'Sister Maryam T.', country: 'Birmingham, United Kingdom', text: 'We needed a Madinah to Makkah transfer for Hajj. The journey was comfortable, the van was cold and clean, and we arrived in exactly 4.5 hours as promised. Booking on WhatsApp was instant — highly recommend.', stars: 5 },
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-8 rounded-2xl border border-gray-100">
-                                    <div className="flex mb-4">
-                                        {[...Array(review.stars)].map((_, s) => (<Star key={s} className="w-5 h-5 text-amber-400 fill-amber-400" />))}
-                                    </div>
-                                    <p className="text-gray-700 text-sm leading-relaxed mb-6 italic">&ldquo;{review.text}&rdquo;</p>
-                                    <div>
-                                        <div className="font-bold text-gray-900">{review.name}</div>
-                                        <div className="text-sm text-gray-500">{review.country}</div>
+                    <div className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-[1.3fr_1fr_1fr]">
+                        {ZIYARAT.map((z, i) => (
+                            <Link key={z.t} href={z.href} className="group relative block overflow-hidden rounded-2xl">
+                                <div className={`relative ${i === 0 ? 'aspect-[4/3] md:aspect-auto md:h-full md:min-h-[22rem]' : 'aspect-[4/3] md:aspect-[3/4]'}`}>
+                                    <Image src={z.img} alt={z.alt} fill sizes="(min-width:768px) 33vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.03]" />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" aria-hidden="true" />
+                                    <div className="absolute inset-x-0 bottom-0 p-5">
+                                        <h3 className="font-display text-xl">{z.t}</h3>
+                                        <p className="mt-1 text-sm text-white/75">{z.d}</p>
                                     </div>
                                 </div>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                {/* Customer Updates */}
-                <div className="container mx-auto px-4 py-8">
-                    <CustomerUpdates location="Madinah" />
-                </div>
-
-                {/* FAQs */}
-                <section className="py-20 bg-gray-50">
-                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-12">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions — Madinah Taxi</h2>
-                            <p className="text-xl text-gray-600 font-light">Everything you need to know about taxi service in Madinah, Ziyarat tours, and airport transfers.</p>
-                        </div>
-                        <Accordion type="single" collapsible className="space-y-4">
-                            {faqs.map((faq, index) => (
-                                <AccordionItem key={index} value={`item-${index}`} className="bg-white px-6 rounded-xl border border-gray-100 shadow-sm">
-                                    <AccordionTrigger className="text-lg font-semibold text-gray-900 py-6 hover:text-slate-500 text-left">
-                                        {faq.question}
-                                    </AccordionTrigger>
-                                    <AccordionContent className="text-gray-600 pb-6 text-base leading-relaxed font-sans">
-                                        {faq.answer}
-                                    </AccordionContent>
-                                </AccordionItem>
-                            ))}
-                        </Accordion>
-                    </div>
-                </section>
-
-                {/* Nearby Cities */}
-                <div className="container mx-auto px-4 py-20">
-                    <NearbyCities currentCity="madinah" />
-                </div>
-
-                {/* NAP — Local SEO contact block */}
-                <LocationNAP
-                    city="Madinah"
-                    address="Service Area: Madinah, Saudi Arabia (including areas near Masjid Al-Nabawi)"
-                    mapsUrl="https://maps.google.com/?q=Haram+Taxi+Service+Madinah+Saudi+Arabia"
-                    reviewCount={345}
-                    nearbyAreas={["Masjid Al-Nabawi", "Markaziyah", "Al Haram district", "Quba Mosque", "MED Airport", "Al Aqiq", "Al Jamawat", "Qiblatain Mosque area"]}
-                />
-
-                {/* Final CTA */}
-                <section className="py-20 bg-brand-navy text-white">
-                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                        <h2 className="text-4xl font-bold mb-4">Book Your Madinah Taxi for Hajj 2027</h2>
-                        <p className="text-xl mb-2 opacity-95 font-light">MED airport transfers, Ziyarat tours, Makkah intercity &amp; more — all fixed-rate.</p>
-                        <p className="text-sm mb-8 opacity-80">No pre-payment. Instant WhatsApp confirmation. 24/7 across all Madinah districts.</p>
-                        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                            <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Madinah%20taxi%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer">
-                                <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-6 text-lg border-0 shadow-lg flex items-center gap-2">
-                                    <WhatsAppIcon className="w-5 h-5" />
-                                    Book via WhatsApp Now
-                                </Button>
-                            </a>
-                            <Link href="/booking">
-                                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-brand-navy-dark px-8 py-6 text-lg">
-                                    Get Online Quote
-                                </Button>
                             </Link>
-                        </div>
+                        ))}
                     </div>
-                </section>
-            </div>
-        </>
+
+                    <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+                        <a href={wa('Assalamu alaikum, I would like to book a Madinah Ziyarat.\nDate: \nPassengers: \nAdd Wadi Al-Jinn: yes / no')} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-brand-gold px-6 font-bold text-[#0a1428] transition hover:brightness-105">
+                            Book a Ziyarat on WhatsApp
+                        </a>
+                        <Link href="/services/madinah-ziyarat" className="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-white/25 px-6 font-semibold transition hover:border-brand-gold hover:text-brand-gold">
+                            Ziyarat details
+                        </Link>
+                    </div>
+                </div>
+            </section>
+
+            {/* ── Vehicles ── */}
+            <section aria-labelledby="cars" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+                    <h2 id="cars" className="font-display text-3xl sm:text-4xl">Which car for your group?</h2>
+                    <p className="max-w-md text-gray-600">Count passengers and large suitcases — that decides the vehicle more than anything else.</p>
+                </div>
+                <div className="mt-10 divide-y divide-gray-200 border-y border-gray-200">
+                    {VEHICLES.map(v => (
+                        <Link key={v.name} href={v.href} className="group grid grid-cols-[6.5rem_1fr] items-center gap-4 py-5 sm:grid-cols-[10rem_12rem_1fr_auto] sm:gap-8">
+                            <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-gray-100">
+                                <Image src={v.img} alt={v.name} fill sizes="10rem" className="object-cover" />
+                            </div>
+                            <div className="min-w-0">
+                                <h3 className="text-lg font-semibold group-hover:text-brand-navy">{v.name}</h3>
+                                <p className="text-sm text-gray-500">{v.seats} · {v.bags}</p>
+                            </div>
+                            <p className="col-span-2 text-[15px] leading-relaxed text-gray-700 sm:col-span-1">{v.fit}</p>
+                            <span className="hidden text-gray-400 transition group-hover:translate-x-0.5 group-hover:text-brand-gold sm:inline" aria-hidden="true">→</span>
+                        </Link>
+                    ))}
+                </div>
+                <p className="mt-4 text-sm text-gray-500">Bigger group? Ask on WhatsApp about vans and minibuses. Child seats can be requested and are subject to availability.</p>
+            </section>
+
+            {/* ── Practical notes ── */}
+            <section aria-labelledby="notes" className="border-y border-gray-200 bg-white">
+                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[1fr_1.4fr] lg:px-8 lg:py-20">
+                    <div className="relative hidden aspect-[4/5] overflow-hidden rounded-t-[12rem] lg:block">
+                        <Image src="/madinah-night-view.webp" alt="Madinah at night" fill sizes="35vw" className="object-cover" />
+                    </div>
+                    <div className="min-w-0">
+                        <h2 id="notes" className="font-display text-3xl sm:text-4xl">Good to know before you book</h2>
+                        <dl className="mt-8 space-y-7">
+                            <div>
+                                <dt className="font-semibold">Send your hotel name, not just the area</dt>
+                                <dd className="mt-1.5 leading-relaxed text-gray-600">Central Madinah has many hotels close together around the Haram. The exact hotel name — or a Google Maps pin — gets you dropped at the right entrance.</dd>
+                            </div>
+                            <div>
+                                <dt className="font-semibold">Arriving by air? Add your flight number</dt>
+                                <dd className="mt-1.5 leading-relaxed text-gray-600">Include the flight number and landing time with your booking so the pickup is planned around your arrival.</dd>
+                            </div>
+                            <div>
+                                <dt className="font-semibold">Going on to Makkah for Umrah</dt>
+                                <dd className="mt-1.5 leading-relaxed text-gray-600">Tell us if you want to stop at the Miqat at Dhul Hulayfah (Abyar Ali) to enter ihram. It is on the way out of the city, so it fits naturally into the journey.</dd>
+                            </div>
+                            <div>
+                                <dt className="font-semibold">Visiting the Rawdah</dt>
+                                <dd className="mt-1.5 leading-relaxed text-gray-600">Entry to the Rawdah in Masjid an-Nabawi needs a time slot booked through the Nusuk app. Book that first, then plan your transport around it.</dd>
+                            </div>
+                            <div>
+                                <dt className="font-semibold">Paying</dt>
+                                <dd className="mt-1.5 leading-relaxed text-gray-600">Cash, bank transfer or card. Card, online and POS payments add 15% VAT; cash and bank transfer are charged at the quoted fare.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+
+            {/* ── Areas & onward routes ── */}
+            <section aria-labelledby="areas" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+                <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+                    <div>
+                        <h2 id="areas" className="font-display text-2xl sm:text-3xl">Areas in and around Madinah</h2>
+                        <ul className="mt-6 grid grid-cols-1 gap-x-8 sm:grid-cols-2">
+                            {AREAS.map(a => (
+                                <li key={a.href} className="border-b border-gray-200">
+                                    <Link href={a.href} className="group block py-3.5">
+                                        <span className="font-semibold group-hover:text-brand-navy">{a.t}</span>
+                                        <span className="block text-sm text-gray-500">{a.s}</span>
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 className="font-display text-2xl sm:text-3xl">Further from Madinah</h2>
+                        <p className="mt-3 text-gray-600">Longer drives are priced per trip — ask on WhatsApp for a fare.</p>
+                        <ul className="mt-5 flex flex-wrap gap-2">
+                            {FURTHER.map(f => (
+                                <li key={f.href}>
+                                    <Link href={f.href} className="inline-flex min-h-[40px] items-center rounded-full border border-gray-300 px-4 text-sm font-medium transition hover:border-brand-navy hover:bg-brand-navy hover:text-white">
+                                        {f.t}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            {/* ── FAQ ── */}
+            <section aria-labelledby="faq" className="border-t border-gray-200 bg-white">
+                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[0.7fr_1.3fr] lg:px-8 lg:py-24">
+                    <div>
+                        <h2 id="faq" className="font-display text-3xl leading-tight sm:text-4xl">Madinah taxi questions</h2>
+                        <p className="mt-4 text-gray-600">Still unsure? Send your question on WhatsApp.</p>
+                        <a href={WA} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex min-h-[44px] items-center font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">
+                            Ask on WhatsApp →
+                        </a>
+                    </div>
+                    <div className="divide-y divide-gray-200 border-y border-gray-200">
+                        {FAQS.map(f => (
+                            <details key={f.q} className="group">
+                                <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 py-4 text-left text-[17px] font-semibold [&::-webkit-details-marker]:hidden">
+                                    {f.q}
+                                    <span className="shrink-0 text-2xl font-light text-brand-gold transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                                </summary>
+                                <p className="pb-5 pr-8 leading-relaxed text-gray-600">{f.a}</p>
+                            </details>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── Closing CTA ── */}
+            <section className="relative overflow-hidden bg-[#0a1428] text-white">
+                <Image src="/masjid-nabawi-madinah.webp" alt="" fill sizes="100vw" className="object-cover opacity-20" />
+                <div className="relative mx-auto flex max-w-7xl flex-col items-start gap-6 px-4 py-16 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+                    <div>
+                        <h2 className="font-display text-3xl sm:text-4xl">Planning your days in Madinah?</h2>
+                        <p className="mt-2 max-w-xl text-white/75">Send your dates, hotel and the trips you need — airport, Ziyarat, Makkah — and we quote them together.</p>
+                    </div>
+                    <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+                        <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-[#1FAF54] px-7 font-bold transition-colors hover:bg-[#1a9a49]">
+                            WhatsApp us
+                        </a>
+                        <Link href="/booking" className="inline-flex min-h-[52px] items-center justify-center rounded-xl border border-white/30 px-7 font-semibold transition hover:border-brand-gold hover:text-brand-gold">
+                            Booking form
+                        </Link>
+                    </div>
+                </div>
+            </section>
+        </div>
     );
 }
