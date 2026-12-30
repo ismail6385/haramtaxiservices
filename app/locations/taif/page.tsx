@@ -1,664 +1,389 @@
-﻿import { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
-import { MapPin, Clock, CheckCircle2, Car, Phone, MessageCircle, ArrowRight, AlertCircle, Wallet, Star, Navigation, Building2, Mountain } from 'lucide-react';
-import {
-    Accordion,
-    AccordionContent,
-    AccordionItem,
-    AccordionTrigger,
-} from '@/components/ui/accordion';
-import NearbyCities from '@/components/NearbyCities';
-import PopularServicesForCity from '@/components/PopularServicesForCity';
-import CustomerUpdates from '@/components/CustomerUpdates';
-import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { DEFAULT_OG_IMAGES } from '@/lib/seo';
-import HeroBookingForm from '@/components/HeroBookingForm';
+import TaifDayPlanner from './TaifDayPlanner';
+import { STARTS, STOPS } from './taifTrips';
+
+export const dynamic = 'force-static';
+
+const URL = 'https://haramtaxiservice.com/locations/taif';
+const PHONE = '+966575806733';
+const PHONE_DISPLAY = '+966 57 580 6733';
+const wa = (t: string) => `https://wa.me/966575806733?text=${encodeURIComponent(t)}`;
+const WA = wa('Assalamu alaikum, I need a taxi for Taif.');
+
+const TITLE = 'Taif Taxi | Day Trips from Makkah & Jeddah, Al Hada, Shafa & Rose Farms';
+const DESCRIPTION =
+    'Private taxi to Taif: Makkah to Taif and back SAR 500, Jeddah to Taif and back SAR 650 in a Toyota Camry. Al Hada, Al Shafa, rose farms and Taif city with your own driver. Book on WhatsApp.';
 
 export const metadata: Metadata = {
-    alternates: {
-        canonical: 'https://haramtaxiservice.com/locations/taif',
-    },
-    title: 'Taif Taxi Service | Miqat Transfer, Mountain Tours & Hajj 2027',
-    description: 'Trusted Taif taxi 24/7. Miqat transfers to Makkah (90 min), Al Hada & Shafa mountain tours, rose farm visits, airport transfers — fixed fares, no surge pricing.',
-    keywords: ['Taif taxi', 'Taif to Makkah taxi', 'Taif Miqat taxi Hajj 2027', 'Hajj 2027 Taif transport', 'Taif taxi service', 'Taif mountain tour taxi', 'Taif Al Hada Shafa tour', 'Al Hada taxi', 'Shafa taxi', 'Taif rose farm tour', 'Taif airport taxi', 'Taif chauffeur service'],
-    openGraph: {
-        images: DEFAULT_OG_IMAGES,
-        title: 'Taif Taxi Service | Miqat, Mountain Tours & Hajj 2027',
-        description: 'Professional taxi in Taif. Miqat transfers for Hajj/Umrah, Al Hada mountain tours, rose farm visits. Book 24/7 via WhatsApp.',
-        url: 'https://haramtaxiservice.com/locations/taif',
-        type: 'website',
-    },
+    title: { absolute: TITLE },
+    description: DESCRIPTION,
+    keywords: [
+        'Taif taxi',
+        'Makkah to Taif taxi',
+        'Jeddah to Taif taxi',
+        'Taif day trip from Makkah',
+        'Al Hada taxi',
+        'Al Shafa Taif',
+        'Taif rose farm tour',
+        'Taif to Makkah taxi',
+        'private driver Taif',
+    ],
+    alternates: { canonical: URL },
+    openGraph: { title: TITLE, description: DESCRIPTION, url: URL, type: 'website', images: DEFAULT_OG_IMAGES },
+    twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
+/* ------------------------------------------------------------------ data */
+
+const PROFILE = [
+    { x: 40, y: 190, t: 'Jeddah', s: 'near sea level' },
+    { x: 330, y: 168, t: 'Makkah', s: 'about 300 m' },
+    { x: 560, y: 70, t: 'Al Hada', s: 'the climb' },
+    { x: 760, y: 40, t: 'Taif', s: 'about 1,800 m' },
+];
+
+const ONWARD = [
+    { t: 'Taif to Makkah', d: 'About 90 km · 1.5–2 h', href: '/routes/taif-to-makkah' },
+    { t: 'Taif to Jeddah Airport', d: 'About 170 km · 2.5–3 h', href: '/routes/taif-to-jeddah-airport' },
+    { t: 'Taif Airport to Makkah', d: 'From TIF to your hotel', href: '/routes/taif-airport-to-makkah' },
+    { t: 'Taif to Madinah', d: 'Long drive · quote on WhatsApp', href: '/routes/taif-to-madinah' },
+    { t: 'Taif to Al Baha', d: 'About 220 km · around 3 h', href: '/routes/taif-to-al-baha' },
+    { t: 'Taif to Abha', d: 'Through the southern mountains', href: '/routes/taif-to-abha' },
+    { t: 'Taif to Riyadh', d: 'About 780 km · around 8 h', href: '/routes/taif-to-riyadh' },
+    { t: 'Taif to Khobar', d: 'Across the country · quote on WhatsApp', href: '/routes/taif-to-khobar' },
+];
+
+const FAQS = [
+    {
+        q: 'How much is a taxi from Makkah to Taif and back?',
+        a: 'A Makkah to Taif day trip with return to Makkah is SAR 500 in a Toyota Camry or SAR 1,000 in a GMC Yukon, for the whole vehicle. Tell us the places you want to see and we confirm the plan and waiting time in your quotation.',
+    },
+    {
+        q: 'How much is a taxi from Jeddah to Taif and back?',
+        a: 'A Jeddah to Taif day trip with return to Jeddah is SAR 650 in a Toyota Camry or SAR 1,000 in a GMC Yukon, for the whole vehicle.',
+    },
+    {
+        q: 'Do you do one-way trips to or from Taif?',
+        a: 'Yes. One-way trips such as Taif to Makkah, Taif to Jeddah Airport or Taif to Riyadh are quoted on WhatsApp for your date and vehicle.',
+    },
+    {
+        q: 'How long is the drive from Makkah to Taif?',
+        a: 'About 90 km, usually 1.5 to 2 hours depending on the road and traffic. There are two roads: the Al Hada mountain road and the As-Sayl road.',
+    },
+    {
+        q: 'Where is the Miqat if I go from Taif to Makkah for Umrah?',
+        a: 'Pilgrims coming from Taif enter ihram at Qarn al-Manazil, at As-Sayl al-Kabir on the As-Sayl road. On the Al Hada road, Wadi Mahram is used. Tell the driver you are going for Umrah and which Miqat you want, and they will stop there.',
+    },
+    {
+        q: 'When is the Taif rose season?',
+        a: 'The roses bloom in spring, and the harvest is usually around March and April. Outside that time the farms are quieter, but the mountains and viewpoints are worth the trip all year.',
+    },
+    {
+        q: 'Can I hire a driver by the hour in Taif?',
+        a: 'Yes. A driver by the hour is SAR 100 per hour in a Toyota Camry or SAR 130 per hour in a GMC Yukon. Tell us how many hours you need when you book.',
+    },
+    {
+        q: 'Which vehicle should I choose for the mountain roads?',
+        a: 'Both are fine on the Taif roads. The Toyota Camry suits up to 4 passengers. The GMC Yukon takes up to 7 passengers and gives more room for families on a long day out.',
+    },
+    {
+        q: 'How do I pay?',
+        a: 'Cash, bank transfer or card. Card, online and POS payments add 15% VAT to the fare; cash and bank transfer are charged at the fare quoted. Some bookings need an advance; your quotation says if yours does.',
+    },
+    {
+        q: 'Do you have English-speaking drivers?',
+        a: 'English-speaking drivers are available. Mention it when you book so we can arrange one.',
+    },
+];
+
+/* ---------------------------------------------------------------- schema */
+
+const priced = STARTS.filter(s => s.camry && s.gmc);
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+        {
+            '@type': 'WebPage',
+            '@id': `${URL}#webpage`,
+            url: URL,
+            name: TITLE,
+            description: DESCRIPTION,
+            inLanguage: 'en',
+            breadcrumb: {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://haramtaxiservice.com' },
+                    { '@type': 'ListItem', position: 2, name: 'Locations', item: 'https://haramtaxiservice.com/locations' },
+                    { '@type': 'ListItem', position: 3, name: 'Taif', item: URL },
+                ],
+            },
+        },
+        {
+            '@type': 'TaxiService',
+            '@id': `${URL}#service`,
+            name: 'Private taxi and day trips in Taif',
+            serviceType: 'Private taxi with driver',
+            url: URL,
+            areaServed: { '@type': 'City', name: 'Taif', containedInPlace: { '@type': 'Country', name: 'Saudi Arabia' } },
+            provider: { '@type': 'Organization', name: 'Haram Taxi Service', url: 'https://haramtaxiservice.com', telephone: PHONE, email: 'booking@haramtaxiservice.com' },
+            hasOfferCatalog: {
+                '@type': 'OfferCatalog',
+                name: 'Taif fares',
+                itemListElement: priced.flatMap(s => {
+                    const name = s.id === 'jeddah' ? 'Jeddah to Taif day trip, return' : s.id === 'makkah' ? 'Makkah to Taif day trip, return' : 'Driver by the hour in Taif';
+                    return [
+                        { '@type': 'Offer', name: `${name} — Toyota Camry`, price: s.camry, priceCurrency: 'SAR' },
+                        { '@type': 'Offer', name: `${name} — GMC Yukon`, price: s.gmc, priceCurrency: 'SAR' },
+                    ];
+                }),
+            },
+        },
+        {
+            '@type': 'FAQPage',
+            '@id': `${URL}#faq`,
+            mainEntity: FAQS.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        },
+    ],
+};
+
+/* ------------------------------------------------------------------ page */
+
 export default function TaifPage() {
-    const services = [
-        { name: 'Miqat Transfer', description: 'Direct transfer to Qarn al-Manazil Miqat for Hajj & Umrah pilgrims from any Taif hotel.', icon: MapPin, href: '/routes/taif-to-makkah' },
-        { name: 'Al Hada Mountain Tour', description: 'Scenic cable car, zigzag road viewpoints, and mountain resort visits in Al Hada.', icon: Mountain, href: '/locations/taif/al-hada' },
-        { name: 'Transfer to Makkah', description: '90-minute fixed-rate transfer via Al Hada mountain road directly to your Makkah hotel.', icon: ArrowRight, href: '/routes/taif-to-makkah' },
-        { name: 'Rose Farm Tour', description: "Visit Taif's world-famous Damask rose farms and traditional perfume distilleries.", icon: Car, href: '/locations/taif/wadi-naaman' },
-        { name: 'Airport Transfer', description: 'Reliable pickups and drop-offs at Taif Regional Airport (TIF) — all flights tracked.', icon: Navigation, href: '/locations/taif/city-center' },
-        { name: '24/7 Service', description: 'Round-the-clock availability across all Taif districts, mountain resorts, and hotels.', icon: Clock, href: '/booking' },
-    ];
-
-    const features = [
-        'Licensed professional Taif & mountain-route chauffeurs',
-        'Clean, modern, air-conditioned fleet — Camry, Yukon XL, Staria, Hiace',
-        'Fixed upfront quotes — no hidden charges, no surge pricing',
-        '24/7 availability across Taif city and mountain areas',
-        'English & Arabic-speaking support via WhatsApp',
-        'Specialized Al Hada & Shafa mountain driving expertise',
-    ];
-
-    const faqs = [
-        {
-            question: "How long is the taxi ride from Taif to Makkah?",
-            answer: "The taxi journey from Taif to Makkah takes approximately 1.5 to 2 hours depending on traffic and the chosen route — scenic Al Hada mountain road (Route 15) or the faster As Sail Al Kabir highway. All fares are fixed and confirmed before departure."
-        },
-        {
-            question: "Do you offer Miqat transfers for Hajj 2027 and Umrah?",
-            answer: "Yes. We provide direct transfers from any Taif hotel or resort to the Miqat at Qarn al-Manazil (As-Sail Al-Kabir) and onwards to Makkah for Hajj 2027 and Umrah pilgrims. Our drivers know the Miqat facilities and can wait while you prepare your Ihram."
-        },
-        {
-            question: "Do you provide mountain tour services in Al Hada and Shafa?",
-            answer: "Yes, we offer full-day and half-day tours to Al Hada and Shafa mountains. Our chauffeurs are highly experienced with Taif's winding mountain roads. Popular stops include the Al Hada Cable Car (Telefric), zigzag road viewpoints, Shafa Palace area, and mountain cafes."
-        },
-        {
-            question: "Is taxi service available 24/7 in all Taif areas?",
-            answer: "Yes, we serve Taif city center, Al Hada, Shafa, Al Hawiya, Al Rudaf, and Wadi Naaman round the clock. Pre-booking is strongly recommended for early-morning Fajr Umrah transfers and late-night arrivals at Taif Airport."
-        },
-        {
-            question: "How much does a Taif to Jeddah Airport taxi cost?",
-            answer: "Taif to King Abdulaziz International Airport (KAIA) Jeddah is approximately 170km and takes 2.5 hours. Fares vary by vehicle — we recommend the GMC Yukon XL for families with luggage. Message us on WhatsApp with your group size for an instant fixed quote."
-        },
-        {
-            question: "Can I book a full-day rose farm tour in Taif?",
-            answer: "Yes. Taif is the rose capital of Saudi Arabia, famous for Damask roses used in oud and attar perfumes. Our rose farm tours (best March–April) cover the Wadi Naaman rose farms, traditional distilleries, and honey markets. We customize the itinerary around your Taif schedule."
-        },
-        {
-            question: "Is there Uber available in Taif mountain areas?",
-            answer: "App-based rides have limited availability in mountain areas like Al Hada and Shafa, and are not suited for long-distance Makkah transfers. Pre-booking with us guarantees a mountain-experienced driver, a fixed price, and 24/7 availability — especially critical during Hajj season."
-        },
-        {
-            question: "What vehicle is best for a Taif to Riyadh long-distance taxi?",
-            answer: "For the 780km Taif–Riyadh route (approximately 8 hours), we recommend the GMC Yukon XL or Toyota Staria for maximum comfort with luggage space. Round-trip discounts are available — contact us on WhatsApp for a custom package."
-        },
-        {
-            question: "Do you serve Al Hawiya and all Taif mountain resorts?",
-            answer: "Yes. We cover all Taif districts and mountain resorts including Al Hada, Shafa, Al Hawiya, and all hotel and resort areas. Our drivers know every road in the Taif highlands, including private resort access roads that are challenging for non-local drivers."
-        },
-        {
-            question: "Can I book a Taif to Madinah direct taxi?",
-            answer: "Yes. Taif to Madinah is approximately 500km (4.5–5 hours) via the bypass route avoiding Makkah city center. This is a popular route for pilgrims completing Umrah and proceeding to Madinah. We offer direct door-to-hotel transfers with scheduled prayer stops."
-        },
-        {
-            question: "Is the Al Hada zigzag road safe at night?",
-            answer: "The Al Hada mountain road (30+ switchback turns) requires an experienced local driver, especially at night or in foggy weather. All our Taif chauffeurs are fully trained on this route and drive it regularly. We do not recommend unfamiliar drivers on this road after dark."
-        },
-        {
-            question: "Can I get a taxi from Taif for Hajj without pre-booking?",
-            answer: "During Hajj 2027, demand surges dramatically and ad-hoc taxis become unavailable or unreliable. We strongly recommend pre-booking at least 2–4 weeks before your Hajj departure. WhatsApp us now to lock in your Miqat transfer date and vehicle."
-        }
-    ];
-
-    const popularRoutes = [
-        { from: 'Taif', to: 'Makkah', duration: '1.5 hrs', href: '/routes/taif-to-makkah' },
-        { from: 'Taif', to: 'Jeddah Airport (KAIA)', duration: '2.5 hrs', href: '/routes/taif-to-jeddah-airport' },
-        { from: 'Taif', to: 'Madinah', duration: '4.5–5 hrs', href: '/routes/taif-to-madinah' },
-        { from: 'Taif', to: 'Riyadh', duration: '8–8.5 hrs', href: '/routes/taif-to-riyadh' },
-        { from: 'Taif City', to: 'Al Hada Mountain', duration: '30 min', href: '/locations/taif/al-hada' },
-        { from: 'Taif', to: 'Shafa Mountains', duration: '45 min', href: '/locations/taif/shafa' },
-        { from: 'Taif', to: 'Abha', duration: '5 hrs', href: '/routes/taif-to-abha' },
-        { from: 'Taif', to: 'Al Baha', duration: '3 hrs', href: '/routes/taif-to-al-baha' },
-    ];
-
-    const localBusinessSchema = {
-        "@context": "https://schema.org",
-        "@type": ["LocalBusiness", "TaxiService"],
-        "name": "Haram Taxi Service — Taif",
-        "image": "https://haramtaxiservice.com/taif-mountains-view.webp",
-        "@id": "https://haramtaxiservice.com/locations/taif",
-        "url": "https://haramtaxiservice.com/locations/taif",
-        "telephone": "+966575806733",
-        "email": "booking@haramtaxiservice.com",
-        "priceRange": "$$",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Taif",
-            "addressRegion": "Makkah Province",
-            "postalCode": "26511",
-            "addressCountry": "SA"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 21.2703,
-            "longitude": 40.4150
-        },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "00:00",
-            "closes": "23:59"
-        },
-        "areaServed": { "@type": "City", "name": "Taif" }
-    };
-
-    const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faqs.map(faq => ({
-            "@type": "Question",
-            "name": faq.question,
-            "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
-        }))
-    };
+    const line = PROFILE.map((p, i) => `${i ? 'L' : 'M'}${p.x} ${p.y}`).join(' ');
 
     return (
-        <>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+        <div className="bg-[#f6f8f3] text-gray-900">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-            <div className="bg-white min-h-screen">
-                {/* Breadcrumb */}
-                <div className="bg-gray-50 py-4">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-gray-600">
-                        <Link href="/" className="hover:text-slate-500">Home</Link>
+            {/* ── Hero: mountain photo with the climb drawn across it ── */}
+            <section className="relative isolate overflow-hidden bg-[#0a1428] text-white">
+                <Image src="/taif-al-hada.webp" alt="Mountain road climbing through green terraces near Taif" fill priority sizes="100vw" className="-z-10 object-cover object-[50%_60%] opacity-55" />
+                <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#0a1428] via-[#0a1428]/75 to-[#0a1428]/20" aria-hidden="true" />
+                <div className="mx-auto max-w-7xl px-4 pb-14 pt-8 sm:px-6 lg:pb-20 lg:pt-10">
+                    <nav aria-label="Breadcrumb" className="text-xs text-white/55">
+                        <Link href="/" className="hover:text-white">Home</Link>
                         <span className="mx-2">/</span>
-                        <Link href="/locations" className="hover:text-slate-500">Locations</Link>
+                        <Link href="/locations" className="hover:text-white">Locations</Link>
                         <span className="mx-2">/</span>
-                        <span className="text-gray-900 font-medium">Taif</span>
+                        <span className="text-white/85">Taif</span>
+                    </nav>
+                    <div className="mt-14 max-w-2xl sm:mt-20">
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#b9d3a8]">Taif · Sarawat mountains</p>
+                        <h1 className="mt-4 font-display text-[2.5rem] leading-[1.04] sm:text-6xl">Taif taxi &amp; mountain day trips</h1>
+                        <p className="mt-6 text-lg leading-relaxed text-white/80">
+                            Leave the heat of Makkah or Jeddah for the day. Your own car and driver up to Taif, around Al Hada, Al Shafa and the rose
+                            farms, and back to your hotel the same evening.
+                        </p>
                     </div>
+                    <dl className="mt-9 grid max-w-2xl grid-cols-1 gap-3 sm:grid-cols-2">
+                        {STARTS.filter(s => s.id !== 'taif').map(s => (
+                            <div key={s.id} className="rounded-2xl border border-white/15 bg-white/[0.07] p-4 backdrop-blur-sm">
+                                <dt className="text-sm text-white/70">{s.label}, and back</dt>
+                                <dd className="mt-1 font-display text-3xl">SAR {s.camry}<span className="ml-2 text-sm font-sans text-white/60">Camry · SAR {s.gmc?.toLocaleString('en-US')} GMC</span></dd>
+                            </div>
+                        ))}
+                    </dl>
+                    <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                        <a href="#plan" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-brand-gold px-7 font-bold text-[#0a1428] transition hover:brightness-105">
+                            Plan your Taif day
+                        </a>
+                        <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-[#1FAF54] px-7 font-bold transition-colors hover:bg-[#1a9a49]">
+                            WhatsApp {PHONE_DISPLAY}
+                        </a>
+                    </div>
+                    <p className="mt-4 text-xs text-white/55">Prices are for the whole vehicle. Card, online and POS payments add 15% VAT.</p>
                 </div>
+            </section>
 
-                {/* Hajj 2027 Urgency Banner */}
-                <div className="bg-amber-500 text-black py-3 px-4 text-center font-bold text-sm flex items-center justify-center gap-3">
-                    <span className="w-2 h-2 rounded-full bg-black animate-pulse inline-block" />
-                    <span>Hajj 2027 Miqat transfers from Taif are booking fast. <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Taif%20to%20Makkah%20Miqat%20transfer%20for%20Hajj%202027" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Secure your seat via WhatsApp now.</a></span>
-                </div>
-
-                {/* Hero */}
-                <section className="relative h-[500px] bg-gray-900 border-b-4 border-slate-500">
-                    <Image
-                        src="/taif-mountains-view.webp"
-                        alt="Taxi service in Taif — Mountain view Al Hada"
-                        width={1200}
-                        height={500}
-                        className="w-full h-full object-cover opacity-60"
-                        sizes="100vw"
-                        priority
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
-                    <div className="absolute inset-0 flex items-center">
-                        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-                            <div className="max-w-3xl">
-                                <div className="inline-flex items-center gap-2 px-4 py-2 bg-brand-navy rounded-full mb-6">
-                                    <MapPin className="w-4 h-4 text-white" />
-                                    <span className="text-white text-sm font-semibold uppercase tracking-wider">City of Roses · Taif, Saudi Arabia</span>
-                                </div>
-                                <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 font-display">
-                                    Taif Taxi — Miqat, Mountains &amp; <span className="text-brand-gold">Hajj 2027</span>
-                                </h1>
-                                <p className="text-xl text-gray-200 mb-6 font-light leading-relaxed">
-                                    Trusted 24/7 taxi in <strong>Taif, Saudi Arabia</strong>. Fixed-rate <Link href="/routes/taif-to-makkah" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Miqat transfers to Makkah</Link> (90 min), <Link href="/locations/taif/al-hada" className="text-brand-gold hover:text-white underline decoration-brand-gold/30">Al Hada mountain tours</Link>, rose farm visits, and reliable airport pickups — no surge pricing.
-                                </p>
-                                <div className="flex items-center gap-2 mb-8 text-slate-100 font-medium bg-white/10 w-fit px-4 py-2 rounded-lg backdrop-blur-sm">
-                                    <MapPin className="w-5 h-5" />
-                                    <span>Al Hada · Shafa · Al Hawiya · City Center · Wadi Naaman</span>
-                                </div>
-                                <div className="flex flex-wrap gap-4">
-                                    <a href="https://wa.me/966575806733?text=Hello%20Haram%20Taxi%20Service%2C%20I%20would%20like%20to%20book%20a%20ride%20in%20Taif." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                                        <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-6 text-lg w-full sm:w-auto shadow-lg hover:scale-105 transition-transform flex items-center justify-center border-0">
-                                            <WhatsAppIcon className="w-5 h-5 mr-2" />
-                                            Book via WhatsApp
-                                        </Button>
-                                    </a>
-                                </div>
-                                <HeroBookingForm className="mt-8" defaultPickup="Taif" />
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Quick Stats */}
-                <section className="py-12 bg-brand-navy text-white shadow-inner">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                            <div><div className="text-3xl font-bold mb-2">24/7</div><div className="text-sm opacity-90">Service in Taif</div></div>
-                            <div><div className="text-3xl font-bold mb-2">90 min</div><div className="text-sm opacity-90">To Makkah Miqat</div></div>
-                            <div><div className="text-3xl font-bold mb-2">6</div><div className="text-sm opacity-90">Districts Covered</div></div>
-                            <div><div className="text-3xl font-bold mb-2">100%</div><div className="text-sm opacity-90">Fixed Pricing</div></div>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Taif Districts */}
-                <section className="py-16 bg-white border-b border-gray-100">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-10">
-                            <h2 className="text-3xl font-bold text-gray-900 mb-3">Taxi by Taif District & Area</h2>
-                            <p className="text-gray-600">Select your area for tailored transfer and tour information</p>
-                        </div>
-                        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-                            {[
-                                { name: 'Al Hada', sub: 'Cable Car & Zigzag Road', href: '/locations/taif/al-hada', color: 'bg-green-50 border-green-200 hover:border-green-400' },
-                                { name: 'Shafa', sub: 'Highland Resort Area', href: '/locations/taif/shafa', color: 'bg-sky-50 border-sky-200 hover:border-sky-400' },
-                                { name: 'Al Hawiya', sub: 'Mountain Residential', href: '/locations/taif/al-hawiya', color: 'bg-amber-50 border-amber-200 hover:border-amber-400' },
-                                { name: 'City Center', sub: 'Shubra Palace & Souq', href: '/locations/taif/city-center', color: 'bg-stone-50 border-stone-200 hover:border-stone-400' },
-                                { name: 'Al Rudaf', sub: 'Parks & Recreation', href: '/locations/taif/al-rudaf', color: 'bg-emerald-50 border-emerald-200 hover:border-emerald-400' },
-                                { name: 'Wadi Naaman', sub: 'Rose Farms & Honey', href: '/locations/taif/wadi-naaman', color: 'bg-pink-50 border-pink-200 hover:border-pink-400' },
-                            ].map((d, i) => (
-                                <Link key={i} href={d.href} className={`block p-5 rounded-xl border-2 transition-all ${d.color} group`}>
-                                    <Mountain className="w-6 h-6 text-gray-500 mb-3 group-hover:text-gray-700 transition-colors" />
-                                    <div className="font-bold text-gray-900 mb-1 text-sm">{d.name}</div>
-                                    <div className="text-xs text-gray-500">{d.sub}</div>
-                                </Link>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                {/* Travel Times */}
-                <section className="py-12 bg-gray-50 border-b border-gray-200">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">Travel Times from Taif</h2>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                            {[
-                                { city: 'Makkah', dist: '90 km', route: 'Al Hada Mountain Road', time: '1.5 hrs', href: '/routes/taif-to-makkah' },
-                                { city: 'Jeddah Airport', dist: '170 km', route: 'Route 15 via Makkah bypass', time: '2.5 hrs', href: '/routes/taif-to-jeddah-airport' },
-                                { city: 'Madinah', dist: '500 km', route: 'Route 15 & Route 60', time: '4.5–5 hrs', href: '/routes/taif-to-madinah' },
-                                { city: 'Riyadh', dist: '780 km', route: 'Route 65 East', time: '8–8.5 hrs', href: '/routes/taif-to-riyadh' },
-                                { city: 'Abha', dist: '470 km', route: 'Route 15 South', time: '5 hrs', href: '/routes/taif-to-abha' },
-                                { city: 'Al Baha', dist: '220 km', route: 'Route 15 South', time: '3 hrs', href: '/routes/taif-to-al-baha' },
-                            ].map((r, i) => (
-                                <div key={i} className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-center justify-between hover:shadow-md transition-shadow">
-                                    <div>
-                                        <div className="font-semibold text-gray-900">
-                                            <Link href={r.href} className="hover:text-slate-600 underline decoration-gray-200">{r.city}</Link>
-                                        </div>
-                                        <div className="text-xs text-gray-500">Distance: {r.dist} · {r.route}</div>
-                                    </div>
-                                    <div className="text-xl font-bold text-brand-navy-dark">{r.time}</div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                {/* Problems Solved */}
-                <section className="py-20 bg-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Common Transport Challenges in Taif</h2>
-                            <p className="text-xl text-gray-600 font-light">We solve the transport problems visitors and pilgrims face in the Taif highlands.</p>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mb-6">
-                                    <AlertCircle className="w-6 h-6 text-red-500" />
-                                </div>
-                                <h3 className="text-xl font-bold text-gray-900 mb-4">Mountain Road Safety</h3>
-                                <p className="text-gray-600 mb-4 text-sm leading-relaxed">Al Hada&apos;s 30+ switchback turns and steep gradients require specialist local knowledge — especially at night, in fog, or during summer rain. Unfamiliar drivers overheat vehicles or misjudge blind corners.</p>
-                                <div className="flex items-center text-brand-navy-dark font-medium">
-                                    <CheckCircle2 className="w-5 h-5 mr-2 flex-shrink-0" />
-                                    <span className="text-sm">Expert mountain-certified chauffeurs</span>
-                                </div>
-                            </div>
-                            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mb-6">
-                                    <AlertCircle className="w-6 h-6 text-red-500" />
-                                </div>
-                                <h3 className="text-xl font-bold text-gray-900 mb-4">Scattered Tourist Sites</h3>
-                                <p className="text-gray-600 mb-4 text-sm leading-relaxed">Shubra Palace, rose farms, the cable car, Abdullah Ibn Abbas Mosque, and Al Rudaf Park are spread across the city and mountains — making ad-hoc travel complicated and expensive without a planned tour.</p>
-                                <div className="flex items-center text-brand-navy-dark font-medium">
-                                    <CheckCircle2 className="w-5 h-5 mr-2 flex-shrink-0" />
-                                    <span className="text-sm">Pre-planned full-day tour packages</span>
-                                </div>
-                            </div>
-                            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mb-6">
-                                    <AlertCircle className="w-6 h-6 text-red-500" />
-                                </div>
-                                <h3 className="text-xl font-bold text-gray-900 mb-4">Hajj Season Availability</h3>
-                                <p className="text-gray-600 mb-4 text-sm leading-relaxed">During Hajj 2027, demand for Miqat transfers surges dramatically. Ad-hoc taxis disappear, prices triple, and pilgrims are left stranded during the most critical days of their journey.</p>
-                                <div className="flex items-center text-brand-navy-dark font-medium">
-                                    <CheckCircle2 className="w-5 h-5 mr-2 flex-shrink-0" />
-                                    <span className="text-sm">Guaranteed pre-booked Hajj transfers</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Taif Landmarks */}
-                <section className="py-16 bg-white border-b border-gray-100">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-10">
-                            <h2 className="text-3xl font-bold text-gray-900 mb-3">Taif Landmarks — Taxi Access</h2>
-                            <p className="text-gray-600 max-w-2xl mx-auto">We transfer to every major Taif attraction, mountain site, and institution — fixed rate, door to entrance</p>
-                        </div>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                            {[
-                                { name: 'Al Hada Cable Car (Telefric)', time: '30 min from City Center', href: '/locations/taif/al-hada' },
-                                { name: 'Shubra Palace Museum', time: 'Taif City Center', href: '/locations/taif/city-center' },
-                                { name: 'Shafa Mountains & Viewpoints', time: '45 min from City Center', href: '/locations/taif/shafa' },
-                                { name: 'Damask Rose Farms (Wadi Naaman)', time: '30 min — best March/April', href: '/locations/taif/wadi-naaman' },
-                                { name: 'Abdullah Ibn Abbas Mosque', time: 'Taif City — 10 min', href: '/locations/taif/city-center' },
-                                { name: 'Al Rudaf Park', time: 'City area — 15 min', href: '/locations/taif/al-rudaf' },
-                                { name: 'Al Hawiya Waterfall Area', time: '35 min from City Center', href: '/locations/taif/al-hawiya' },
-                                { name: 'Taif Regional Airport (TIF)', time: '20 min from City Center', href: '/locations/taif/city-center' },
-                                { name: 'Qarn al-Manazil Miqat', time: 'En route to Makkah — 45 min', href: '/routes/taif-to-makkah' },
-                                { name: 'Al Baz Tower', time: 'Taif City Center', href: '/locations/taif/city-center' },
-                                { name: 'Taif Zoo', time: 'City area — 15 min', href: '/locations/taif/al-rudaf' },
-                                { name: 'Honey & Fruit Markets', time: 'Wadi Naaman — 30 min', href: '/locations/taif/wadi-naaman' },
-                            ].map((lm, i) => (
-                                <Link key={i} href={lm.href} className="flex items-center justify-between p-4 bg-gray-50 rounded-xl border border-gray-200 hover:border-slate-400 hover:bg-white transition-all group">
-                                    <div className="flex items-center gap-3">
-                                        <MapPin className="w-4 h-4 text-slate-400 flex-shrink-0" />
-                                        <span className="font-medium text-gray-800 text-sm group-hover:text-slate-700">{lm.name}</span>
-                                    </div>
-                                    <span className="text-xs text-gray-400 whitespace-nowrap ml-2">{lm.time}</span>
-                                </Link>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                {/* Pricing Guide */}
-                <section className="py-20 bg-gray-50">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-12">
-                            <div className="inline-flex items-center gap-2 px-4 py-2 bg-slate-100 rounded-full mb-4">
-                                <Wallet className="w-4 h-4 text-brand-navy-dark" />
-                                <span className="text-slate-800 text-sm font-semibold">Fixed Price Transparency</span>
-                            </div>
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Taxi Pricing in the City of Roses</h2>
-                            <p className="text-xl text-gray-600 max-w-3xl mx-auto font-light">
-                                Fixed rates for every route — mountain tours, Miqat transfers, airport runs, and intercity. The price quoted on WhatsApp is the exact price you pay.
+            {/* ── The climb: elevation profile ── */}
+            <section aria-labelledby="climb" className="border-b border-[#dfe6dc] bg-white">
+                <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:py-20">
+                    <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:items-center">
+                        <div>
+                            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#4d6b4a]">Why people go</p>
+                            <h2 id="climb" className="mt-3 font-display text-3xl leading-tight sm:text-4xl">From the coast to the mountain in one morning</h2>
+                            <p className="mt-4 leading-relaxed text-gray-600">
+                                Taif sits high in the Sarawat mountains, so the air is noticeably cooler than in Makkah or Jeddah. From Makkah the road climbs
+                                steadily, and on the Al Hada road it winds through hairpin bends with views back over the plain.
+                            </p>
+                            <p className="mt-3 leading-relaxed text-gray-600">
+                                Makkah to Taif is about 90 km, usually 1.5 to 2 hours. Jeddah to Taif is about 170 km, usually 2.5 to 3 hours.
                             </p>
                         </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
-                            <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                                <h3 className="text-2xl font-bold text-gray-900 mb-6">What Determines Your Fare?</h3>
-                                <ul className="space-y-4">
-                                    <li className="flex items-start">
-                                        <div className="w-8 h-8 bg-slate-50 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                                            <Mountain className="w-4 h-4 text-slate-500" />
-                                        </div>
-                                        <div>
-                                            <h4 className="font-semibold text-gray-900">Route Terrain</h4>
-                                            <p className="text-gray-600 text-xs">Mountain routes (Al Hada/Shafa) require specialist drivers and higher fuel consumption. City transfers within Taif are separately priced.</p>
-                                        </div>
+                        <figure className="min-w-0">
+                            <svg viewBox="0 0 800 240" role="img" aria-label="Elevation rises from Jeddah near sea level to Makkah at about 300 metres and Taif at about 1,800 metres" className="h-auto w-full">
+                                <defs>
+                                    <linearGradient id="hill" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0" stopColor="#4d6b4a" stopOpacity="0.35" />
+                                        <stop offset="1" stopColor="#4d6b4a" stopOpacity="0.03" />
+                                    </linearGradient>
+                                </defs>
+                                <path d={`${line} L760 220 L40 220 Z`} fill="url(#hill)" />
+                                <path d={line} fill="none" stroke="#4d6b4a" strokeWidth="3" strokeLinejoin="round" />
+                                <line x1="40" x2="760" y1="220" y2="220" stroke="#dfe6dc" />
+                                {PROFILE.map(p => (
+                                    <g key={p.t}>
+                                        <circle cx={p.x} cy={p.y} r="6" fill="#0a1428" />
+                                        <text x={p.x} y={p.y - 16} textAnchor={p.x > 700 ? 'end' : p.x < 100 ? 'start' : 'middle'} className="fill-[#0a1428] text-[17px] font-bold">{p.t}</text>
+                                        <text x={p.x} y={p.y + 26} textAnchor={p.x > 700 ? 'end' : p.x < 100 ? 'start' : 'middle'} className="fill-gray-500 text-[13px]">{p.s}</text>
+                                    </g>
+                                ))}
+                            </svg>
+                            <figcaption className="mt-2 text-xs text-gray-500">Heights are approximate and not to scale.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            {/* ── Planner ── */}
+            <section id="plan" aria-labelledby="plan-h" className="scroll-mt-20">
+                <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:py-20">
+                    <div className="max-w-2xl">
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#4d6b4a]">Day-trip planner</p>
+                        <h2 id="plan-h" className="mt-3 font-display text-3xl leading-tight sm:text-4xl">Plan your Taif day, see the fare</h2>
+                        <p className="mt-4 leading-relaxed text-gray-600">
+                            Choose where you start, the car and the places you want to see. The plan goes to us on WhatsApp and we confirm the timing.
+                        </p>
+                    </div>
+                    <div className="mt-8">
+                        <TaifDayPlanner />
+                    </div>
+                </div>
+            </section>
+
+            {/* ── Places ── */}
+            <section aria-labelledby="places" className="bg-white">
+                <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:py-20">
+                    <div className="grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-start">
+                        <div>
+                            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#4d6b4a]">Where to go</p>
+                            <h2 id="places" className="mt-3 font-display text-3xl leading-tight sm:text-4xl">Places around Taif</h2>
+                            <ol className="mt-8 divide-y divide-[#e7ece4] border-y border-[#e7ece4]">
+                                {STOPS.map((s, i) => (
+                                    <li key={s.id}>
+                                        <Link href={s.href} className="group flex items-baseline gap-4 py-4">
+                                            <span className="font-display text-xl text-[#4d6b4a] tabular-nums">{String(i + 1).padStart(2, '0')}</span>
+                                            <span className="min-w-0 flex-1">
+                                                <span className="block font-bold group-hover:underline">{s.t}</span>
+                                                <span className="block text-sm text-gray-500">{s.s}</span>
+                                            </span>
+                                            <span aria-hidden="true" className="text-gray-400 transition group-hover:translate-x-1 group-hover:text-[#0a1428]">→</span>
+                                        </Link>
                                     </li>
-                                    <li className="flex items-start">
-                                        <div className="w-8 h-8 bg-slate-50 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                                            <Car className="w-4 h-4 text-slate-500" />
-                                        </div>
-                                        <div>
-                                            <h4 className="font-semibold text-gray-900">Vehicle Type</h4>
-                                            <p className="text-gray-600 text-xs">Toyota Camry for 1–3 passengers. GMC Yukon XL for families with luggage. Toyota Hiace for groups of 8–11.</p>
-                                        </div>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <div className="w-8 h-8 bg-slate-50 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                                            <Clock className="w-4 h-4 text-slate-500" />
-                                        </div>
-                                        <div>
-                                            <h4 className="font-semibold text-gray-900">Tour Duration</h4>
-                                            <p className="text-gray-600 text-xs">Half-day tours (3–4 hours) and full-day tours (7–8 hours) with driver-as-guide are priced per itinerary, not per kilometer.</p>
-                                        </div>
-                                    </li>
-                                </ul>
+                                ))}
+                            </ol>
+                            <p className="mt-4 text-sm text-gray-500">
+                                Opening days and times for the cable car, parks and palace change. Check before you go, or ask us and we will tell you what we know.
+                            </p>
+                        </div>
+                        <figure className="overflow-hidden rounded-3xl bg-[#0a1428] text-white">
+                            <div className="relative aspect-[4/3]">
+                                <Image src="/taif-rose-gardens.webp" alt="Rose fields in Taif at harvest time with mountains behind" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
                             </div>
-                            <div className="bg-slate-700 p-8 rounded-2xl text-white flex flex-col justify-center shadow-lg">
-                                <h3 className="text-2xl font-bold mb-6">No Summer or Hajj Surcharges</h3>
-                                <p className="mb-6 opacity-95 text-lg font-light leading-relaxed">
-                                    Taif&apos;s summer peak and Hajj 2027 season see many drivers double or triple fares. Haram Taxi maintains ethical fixed pricing year-round — your Miqat transfer quote is the same in Rajab as it is in Dhul Hijjah.
+                            <figcaption className="p-6">
+                                <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-gold">Rose season</p>
+                                <p className="mt-2 font-display text-2xl">Spring, around March and April</p>
+                                <p className="mt-2 text-sm leading-relaxed text-white/70">
+                                    Taif is known for its roses and rose water. The farms are at their best during the spring harvest. If roses are the reason for
+                                    your trip, send us your dates first.
                                 </p>
-                                <Link href="/booking">
-                                    <Button className="bg-white text-brand-navy-dark hover:bg-gray-100 w-full text-lg h-12 border-0 shadow-md">
-                                        Get Your Fixed Quote
-                                    </Button>
-                                </Link>
-                            </div>
-                        </div>
+                            </figcaption>
+                        </figure>
                     </div>
-                </section>
-
-                {/* How It Works */}
-                <section className="py-20 bg-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">How It Works in Taif</h2>
-                            <p className="text-xl text-gray-600 font-light">Book, confirm, and travel in three simple steps</p>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
-                            <div className="hidden md:block absolute top-12 left-[16%] right-[16%] h-1 bg-gray-100 -z-10" />
-                            <div className="bg-white p-6 relative">
-                                <div className="w-24 h-24 bg-slate-50 rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-white shadow-lg">
-                                    <span className="text-3xl font-bold text-slate-500">1</span>
-                                </div>
-                                <h3 className="text-xl font-bold text-center text-gray-900 mb-3">Share Your Details</h3>
-                                <p className="text-center text-gray-600">WhatsApp us your pickup location (hotel, resort, or address), destination, date, and number of passengers. We confirm instantly.</p>
-                            </div>
-                            <div className="bg-white p-6 relative">
-                                <div className="w-24 h-24 bg-slate-50 rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-white shadow-lg">
-                                    <span className="text-3xl font-bold text-slate-500">2</span>
-                                </div>
-                                <h3 className="text-xl font-bold text-center text-gray-900 mb-3">Receive Driver Details</h3>
-                                <p className="text-center text-gray-600">We send your driver&apos;s name, vehicle model, and direct number before travel. For airport pickups, your driver tracks the flight.</p>
-                            </div>
-                            <div className="bg-white p-6 relative">
-                                <div className="w-24 h-24 bg-slate-50 rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-white shadow-lg">
-                                    <span className="text-3xl font-bold text-slate-500">3</span>
-                                </div>
-                                <h3 className="text-xl font-bold text-center text-gray-900 mb-3">Travel Comfortably</h3>
-                                <p className="text-center text-gray-600">Your driver arrives on time at your location. No pre-payment required. Pay the fixed agreed price on arrival or at journey end.</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Services Grid */}
-                <section className="py-20 bg-gray-50">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Taif Taxi Services</h2>
-                            <p className="text-xl text-gray-600 font-light">From Miqat transfers to mountain tours — everything covered.</p>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                            {services.map((service, index) => (
-                                <Link key={index} href={service.href} className="block group">
-                                    <div className="bg-white p-8 rounded-2xl border border-gray-100 hover:border-slate-300 hover:shadow-md transition-all h-full">
-                                        <div className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-slate-100 transition-colors">
-                                            <service.icon className="w-6 h-6 text-slate-600" />
-                                        </div>
-                                        <h3 className="text-xl font-bold text-gray-900 mb-3">{service.name}</h3>
-                                        <p className="text-gray-600 text-sm leading-relaxed">{service.description}</p>
-                                    </div>
-                                </Link>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                {/* Why Choose Us */}
-                <section className="py-20 bg-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="grid md:grid-cols-2 gap-16 items-center">
-                            <div>
-                                <h2 className="text-4xl font-bold text-gray-900 mb-6">Why Choose Haram Taxi in Taif?</h2>
-                                <ul className="space-y-4">
-                                    {features.map((feature, i) => (
-                                        <li key={i} className="flex items-start gap-3">
-                                            <CheckCircle2 className="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" />
-                                            <span className="text-gray-700">{feature}</span>
-                                        </li>
-                                    ))}
-                                </ul>
-                                <div className="mt-8 flex gap-4">
-                                    <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Taif%20taxi" target="_blank" rel="noopener noreferrer">
-                                        <Button className="bg-[#25D366] hover:bg-[#1ebd5b] text-white border-0 flex items-center gap-2">
-                                            <WhatsAppIcon className="w-4 h-4" />
-                                            Book via WhatsApp
-                                        </Button>
-                                    </a>
-                                </div>
-                            </div>
-                            <div className="relative h-80 rounded-2xl overflow-hidden shadow-xl">
-                                <Image
-                                    src="/taif-mountains-view.webp"
-                                    alt="Haram Taxi chauffeur in Taif mountains"
-                                    fill
-                                    className="object-cover"
-                                    sizes="(max-width: 768px) 100vw, 50vw"
-                                />
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Popular Routes */}
-                <section className="py-20 bg-gray-50">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Popular Taif Taxi Routes</h2>
-                            <p className="text-xl text-gray-600 font-light">Mountain transfers and intercity connections from Taif.</p>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            {popularRoutes.map((route, index) => (
-                                <Link key={index} href={route.href} className="block group">
-                                    <div className="bg-white p-6 rounded-xl border border-gray-200 hover:border-slate-400 hover:shadow-md transition-all">
-                                        <div className="flex items-center justify-between mb-4">
-                                            <div className="flex-1">
-                                                <div className="text-xs text-gray-500 mb-1">From</div>
-                                                <div className="font-bold text-gray-900">{route.from}</div>
-                                            </div>
-                                            <ArrowRight className="w-6 h-6 text-slate-500 mx-4 group-hover:translate-x-1 transition-transform" />
-                                            <div className="flex-1 text-right">
-                                                <div className="text-xs text-gray-500 mb-1">To</div>
-                                                <div className="font-bold text-gray-900">{route.to}</div>
-                                            </div>
-                                        </div>
-                                        <div className="flex items-center justify-between text-sm">
-                                            <div className="flex items-center gap-2 text-gray-600 font-medium">
-                                                <Clock className="w-4 h-4" />{route.duration}
-                                            </div>
-                                            <div className="font-bold text-slate-500 group-hover:text-slate-700">Get Quote →</div>
-                                        </div>
-                                    </div>
-                                </Link>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                <PopularServicesForCity city="Taif" services={[
-                    { label: 'Taif Rose Farm Tour', href: '/services/taif-rose-farm-tour' },
-                    { label: 'Taif Mountain Tour', href: '/services/taif-mountain-tour' },
-                    { label: 'Ziyarat Taxi Tours', href: '/services/ziyarat-tours' },
-                    { label: 'Group Transportation', href: '/services/group-transport' },
-                ]} />
-
-                {/* Testimonials */}
-                <section className="py-20 bg-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-12">
-                            <h2 className="text-3xl font-bold text-gray-900 mb-3">What Our Taif Passengers Say</h2>
-                            <p className="text-gray-600">Real reviews from pilgrims, tourists, and residents</p>
-                        </div>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                            {[
-                                {
-                                    name: "Ahmad Al-Farsi",
-                                    role: "Hajj Pilgrim from Malaysia",
-                                    text: "Booked a Miqat transfer from our Al Hada hotel to Makkah for Hajj 2025. The driver arrived 10 minutes early, knew the exact Miqat facilities, and waited patiently while we prepared our Ihram. Absolutely essential service.",
-                                    stars: 5
-                                },
-                                {
-                                    name: "Fatima Hussain",
-                                    role: "Taif Summer Visitor",
-                                    text: "We hired a driver for a full-day Al Hada and rose farm tour. He showed us the cable car, took us to a traditional rose distillery in Wadi Naaman, and drove us safely through the zigzag road. Best day of our summer holiday.",
-                                    stars: 5
-                                },
-                                {
-                                    name: "Ibrahim Al-Rashid",
-                                    role: "Taif to Jeddah Airport Transfer",
-                                    text: "Needed an early morning transfer from Shafa to Jeddah Airport. The Yukon arrived at 4am, clean and on time. Driver was professional and delivered me to KAIA Terminal 1 with plenty of time. Fixed price, no surprises.",
-                                    stars: 5
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                                    <div className="flex mb-4">
-                                        {[...Array(review.stars)].map((_, s) => (
-                                            <Star key={s} className="w-5 h-5 text-amber-400 fill-amber-400" />
-                                        ))}
-                                    </div>
-                                    <p className="text-gray-700 text-sm leading-relaxed mb-6 italic">&ldquo;{review.text}&rdquo;</p>
-                                    <div>
-                                        <div className="font-bold text-gray-900">{review.name}</div>
-                                        <div className="text-sm text-gray-500">{review.role}</div>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                {/* Customer Updates */}
-                <div className="container mx-auto px-4 py-8">
-                    <CustomerUpdates location="Taif" />
                 </div>
+            </section>
 
-                {/* FAQs */}
-                <section className="py-20 bg-gray-50">
-                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="text-center mb-12">
-                            <h2 className="text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions — Taif Taxi</h2>
-                            <p className="text-xl text-gray-600 font-light">Everything you need to know about taxi service in Taif and the Hejaz mountains.</p>
-                        </div>
-                        <Accordion type="single" collapsible className="space-y-4">
-                            {faqs.map((faq, index) => (
-                                <AccordionItem key={index} value={`item-${index}`} className="bg-white px-6 rounded-xl border border-gray-100 shadow-sm">
-                                    <AccordionTrigger className="text-lg font-semibold text-gray-900 py-6 hover:text-slate-500 text-left">
-                                        {faq.question}
-                                    </AccordionTrigger>
-                                    <AccordionContent className="text-gray-600 pb-6 text-base leading-relaxed font-sans">
-                                        {faq.answer}
-                                    </AccordionContent>
-                                </AccordionItem>
-                            ))}
-                        </Accordion>
+            {/* ── Miqat ── */}
+            <section aria-labelledby="miqat" className="bg-[#0a1428] text-white">
+                <div className="mx-auto grid max-w-7xl gap-8 px-4 py-14 sm:px-6 lg:grid-cols-[1fr_1.4fr] lg:py-16">
+                    <div>
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-gold">Taif to Makkah for Umrah</p>
+                        <h2 id="miqat" className="mt-3 font-display text-3xl leading-tight sm:text-4xl">The Miqat is on your way down</h2>
                     </div>
-                </section>
-
-                {/* Nearby Cities */}
-                <div className="container mx-auto px-4 py-20">
-                    <NearbyCities currentCity="taif" />
+                    <div className="grid gap-4 sm:grid-cols-2">
+                        <div className="rounded-2xl border border-white/15 p-5">
+                            <p className="font-bold">Qarn al-Manazil</p>
+                            <p className="mt-1 text-sm text-white/60">As-Sayl al-Kabir, on the As-Sayl road</p>
+                            <p className="mt-3 text-sm leading-relaxed text-white/80">The Miqat for pilgrims coming from Taif and the Najd side. There is a mosque where you can change into ihram.</p>
+                        </div>
+                        <div className="rounded-2xl border border-white/15 p-5">
+                            <p className="font-bold">Wadi Mahram</p>
+                            <p className="mt-1 text-sm text-white/60">On the Al Hada road</p>
+                            <p className="mt-3 text-sm leading-relaxed text-white/80">Used by pilgrims who go down the Al Hada road. Tell us which Miqat you want so the driver takes that road.</p>
+                        </div>
+                        <a href={wa('Assalamu alaikum, I need a taxi from Taif to Makkah for Umrah, with a stop at the Miqat.')} target="_blank" rel="noopener noreferrer"
+                            className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-[#1FAF54] px-6 font-bold transition-colors hover:bg-[#1a9a49] sm:col-span-2 sm:justify-self-start">
+                            Book Taif to Makkah with a Miqat stop
+                        </a>
+                    </div>
                 </div>
+            </section>
 
-                {/* Final CTA */}
-                <section className="py-20 bg-slate-700 text-white">
-                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                        <h2 className="text-4xl font-bold mb-4">Book Your Taif Taxi Now</h2>
-                        <p className="text-xl mb-2 opacity-95 font-light">Miqat transfers, mountain tours, airport runs &amp; intercity — all fixed-rate, no surprises.</p>
-                        <p className="text-sm mb-8 opacity-80">No pre-payment. Instant WhatsApp confirmation. 24/7 service across all Taif districts.</p>
-                        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                            <a href="https://wa.me/966575806733?text=Assalamu%20Alaikum%2C%20I%20need%20a%20Taif%20taxi" target="_blank" rel="noopener noreferrer">
-                                <Button size="lg" className="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-6 text-lg border-0 shadow-lg flex items-center gap-2">
-                                    <WhatsAppIcon className="w-5 h-5" />
-                                    Book via WhatsApp Now
-                                </Button>
-                            </a>
-                            <Link href="/booking">
-                                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-slate-700 px-8 py-6 text-lg">
-                                    Get Online Quote
-                                </Button>
-                            </Link>
-                        </div>
+            {/* ── Onward routes ── */}
+            <section aria-labelledby="onward">
+                <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:py-20">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#4d6b4a]">From Taif</p>
+                    <h2 id="onward" className="mt-3 font-display text-3xl leading-tight sm:text-4xl">Onward trips from Taif</h2>
+                    <p className="mt-3 max-w-2xl text-gray-600">One-way trips are quoted on WhatsApp for your date and vehicle. Distances and times are approximate.</p>
+                    <ul className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                        {ONWARD.map(r => (
+                            <li key={r.href}>
+                                <Link href={r.href} className="flex h-full flex-col rounded-2xl border border-[#dfe6dc] bg-white p-5 transition hover:border-[#4d6b4a] hover:shadow-sm">
+                                    <span className="font-bold">{r.t}</span>
+                                    <span className="mt-1 text-sm text-gray-500">{r.d}</span>
+                                </Link>
+                            </li>
+                        ))}
+                    </ul>
+                    <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                        <Link href="/routes/makkah-to-taif" className="font-semibold text-[#0a1428] underline-offset-4 hover:underline">Makkah to Taif</Link>
+                        <Link href="/routes/jeddah-to-taif" className="font-semibold text-[#0a1428] underline-offset-4 hover:underline">Jeddah to Taif</Link>
+                        <Link href="/locations/makkah" className="font-semibold text-[#0a1428] underline-offset-4 hover:underline">Makkah taxi</Link>
+                        <Link href="/locations/jeddah" className="font-semibold text-[#0a1428] underline-offset-4 hover:underline">Jeddah taxi</Link>
+                        <Link href="/locations/madinah" className="font-semibold text-[#0a1428] underline-offset-4 hover:underline">Madinah taxi</Link>
                     </div>
-                </section>
-            </div>
-        </>
+                </div>
+            </section>
+
+            {/* ── FAQ ── */}
+            <section aria-labelledby="faq" className="border-t border-[#dfe6dc] bg-white">
+                <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 lg:py-20">
+                    <h2 id="faq" className="font-display text-3xl leading-tight sm:text-4xl">Taif taxi questions</h2>
+                    <div className="mt-8 divide-y divide-[#e7ece4] border-y border-[#e7ece4]">
+                        {FAQS.map(f => (
+                            <details key={f.q} className="group py-1">
+                                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-semibold [&::-webkit-details-marker]:hidden">
+                                    <span>{f.q}</span>
+                                    <span aria-hidden="true" className="text-xl text-[#4d6b4a] transition-transform group-open:rotate-45">+</span>
+                                </summary>
+                                <p className="pb-5 leading-relaxed text-gray-600">{f.a}</p>
+                            </details>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── Closing CTA ── */}
+            <section className="bg-[#4d6b4a] text-white">
+                <div className="mx-auto flex max-w-7xl flex-col items-start gap-6 px-4 py-12 sm:px-6 lg:flex-row lg:items-center lg:justify-between">
+                    <div>
+                        <p className="font-display text-3xl">Going up to Taif?</p>
+                        <p className="mt-2 text-white/80">Send your date, pickup and the places you want to see. We reply with the plan and fare.</p>
+                    </div>
+                    <div className="flex flex-col gap-3 sm:flex-row">
+                        <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-[#1FAF54] px-7 font-bold transition-colors hover:bg-[#1a9a49]">
+                            WhatsApp {PHONE_DISPLAY}
+                        </a>
+                        <a href={`tel:${PHONE}`} className="inline-flex min-h-[52px] items-center justify-center rounded-xl border border-white/40 px-7 font-bold transition hover:bg-white/10">
+                            Call us
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
     );
 }
