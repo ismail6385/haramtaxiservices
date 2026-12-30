@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         '/locations',
         '/privacy',
         '/terms',
+        '/refund-policy',
         '/services', // The main services page
         '/routes',   // The main routes page
         '/gcc-cross-border-taxi',

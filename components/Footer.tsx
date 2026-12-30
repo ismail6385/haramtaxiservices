@@ -201,6 +201,7 @@ export default function Footer() {
                     <ul className="flex flex-wrap gap-x-6 gap-y-1">
                         <li><Link href="/privacy" className={`inline-flex min-h-[36px] items-center text-gray-400 hover:text-white ${focus}`}>Privacy Policy</Link></li>
                         <li><Link href="/terms" className={`inline-flex min-h-[36px] items-center text-gray-400 hover:text-white ${focus}`}>Terms of Service</Link></li>
+                        <li><Link href="/refund-policy" className={`inline-flex min-h-[36px] items-center text-gray-400 hover:text-white ${focus}`}>Refund Policy</Link></li>
                         <li><Link href="/contact" className={`inline-flex min-h-[36px] items-center text-gray-400 hover:text-white ${focus}`}>Contact</Link></li>
                         <li><Link href="/ar" hrefLang="ar" lang="ar" className={`inline-flex min-h-[36px] items-center text-gray-400 hover:text-white ${focus}`}>العربية</Link></li>
                     </ul>
